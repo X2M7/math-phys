@@ -1,16 +1,17 @@
 ---
-title: 维特代数 / Witt algebra
-description: 维特代数 — Witt algebra。中英文名称、参考来源与关联词条。
+title: Witt代数 / Witt algebra
+description: Witt代数 — Witt algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: witt-algebra
-  zh: 维特代数
+  zh: Witt代数
   en: Witt algebra
   variants:
     - Witt 代数
     - Witt 代數
     - 維特代數
+    - 维特代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维特代数** · **Witt algebra**
+**Witt代数** · **Witt algebra**
 
 代数 / Algebra
 

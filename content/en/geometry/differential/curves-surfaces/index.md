@@ -52,15 +52,15 @@ This branch and its subdivisions contain **20 concepts**.
 ## Concept entries
 
 - [Differentiable curve / 曲线的微分几何](/concepts/differentiable-curve)
-- [Frenet–Serret formulas / 弗莱纳公式](/concepts/frenetserret-formulas)
-- [Gaussian curvature / 高斯曲率](/concepts/gaussian-curvature)
+- [Frenet–Serret formulas / Frenet–Serret公式](/concepts/frenetserret-formulas)
+- [Gaussian curvature / Gauss曲率](/concepts/gaussian-curvature)
 - [First fundamental form / 第一基本形式](/concepts/first-fundamental-form)
 - [Caustic (mathematics) / 焦散线](/concepts/caustic-mathematics)
 - [Center of curvature / 曲率中心](/concepts/center-of-curvature)
 - [Contact (mathematics) / 切点](/concepts/contact-mathematics)
 - [Envelope (mathematics) / 包络线](/concepts/envelope-mathematics)
 - [Evolute / 渐屈线](/concepts/evolute)
-- [Gauss map / 高斯映射](/concepts/gauss-map)
+- [Gauss map / Gauss映射](/concepts/gauss-map)
 - [Inflection point / 拐点](/concepts/inflection-point)
 - [Involute / 渐伸线](/concepts/involute)
 - [Mean curvature / 平均曲率](/concepts/mean-curvature)

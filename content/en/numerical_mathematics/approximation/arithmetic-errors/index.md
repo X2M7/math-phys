@@ -52,7 +52,7 @@ This branch and its subdivisions contain **14 concepts**.
 - [Catastrophic cancellation / 灾难性抵消](/concepts/catastrophic-cancellation)
 - [False precision / 假精确](/concepts/false-precision)
 - [Guard digit / 警戒位](/concepts/guard-digit)
-- [Kahan summation algorithm / 卡韩求和算法](/concepts/kahan-summation-algorithm)
+- [Kahan summation algorithm / Kahan求和算法](/concepts/kahan-summation-algorithm)
 - [Propagation of uncertainty / 误差传播](/concepts/propagation-of-uncertainty)
 - [Round-off error / 舍入误差](/concepts/round-off-error)
 - [Significant figures / 有效数字](/concepts/significant-figures)

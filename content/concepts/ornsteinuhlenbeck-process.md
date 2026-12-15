@@ -1,16 +1,17 @@
 ---
-title: 奥恩斯坦-乌伦贝克过程 / Ornstein–Uhlenbeck process
-description: 奥恩斯坦-乌伦贝克过程 — Ornstein–Uhlenbeck process。中英文名称、参考来源与关联词条。
+title: Ornstein–Uhlenbeck过程 / Ornstein–Uhlenbeck process
+description: Ornstein–Uhlenbeck过程 — Ornstein–Uhlenbeck process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ornsteinuhlenbeck-process
-  zh: 奥恩斯坦-乌伦贝克过程
+  zh: Ornstein–Uhlenbeck过程
   en: Ornstein–Uhlenbeck process
   variants:
     - Ornstein–Uhlenbeck 過程
     - 奧恩斯坦-烏倫貝克過程
     - Ornstein-Uhlenbeck process
+    - 奥恩斯坦-乌伦贝克过程
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奥恩斯坦-乌伦贝克过程** · **Ornstein–Uhlenbeck process**
+**Ornstein–Uhlenbeck过程** · **Ornstein–Uhlenbeck process**
 
 概率与统计 / Probability and statistics
 

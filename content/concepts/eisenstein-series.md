@@ -1,14 +1,15 @@
 ---
-title: 艾森斯坦级数 / Eisenstein series
-description: 艾森斯坦级数 — Eisenstein series。中英文名称、参考来源与关联词条。
+title: Eisenstein级数 / Eisenstein series
+description: Eisenstein级数 — Eisenstein series。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eisenstein-series
-  zh: 艾森斯坦级数
+  zh: Eisenstein级数
   en: Eisenstein series
   variants:
     - 艾森斯坦級數
+    - 艾森斯坦级数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**艾森斯坦级数** · **Eisenstein series**
+**Eisenstein级数** · **Eisenstein series**
 
 数论 / Number theory
 

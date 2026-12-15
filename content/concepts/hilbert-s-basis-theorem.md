@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特基定理 / Hilbert's basis theorem
-description: 希尔伯特基定理 — Hilbert's basis theorem。中英文名称、参考来源与关联词条。
+title: Hilbert基定理 / Hilbert's basis theorem
+description: Hilbert基定理 — Hilbert's basis theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-basis-theorem
-  zh: 希尔伯特基定理
+  zh: Hilbert基定理
   en: Hilbert's basis theorem
   variants:
     - 希爾伯特基定理
+    - 希尔伯特基定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特基定理** · **Hilbert's basis theorem**
+**Hilbert基定理** · **Hilbert's basis theorem**
 
 代数 / Algebra
 

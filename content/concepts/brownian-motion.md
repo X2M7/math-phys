@@ -1,14 +1,15 @@
 ---
-title: 布朗运动 / Brownian motion
-description: 布朗运动 — Brownian motion。中英文名称、参考来源与关联词条。
+title: Brown运动 / Brownian motion
+description: Brown运动 — Brownian motion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brownian-motion
-  zh: 布朗运动
+  zh: Brown运动
   en: Brownian motion
   variants:
     - 布朗運動
+    - 布朗运动
   subjects:
     - 概率与统计 / Probability and statistics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布朗运动** · **Brownian motion**
+**Brown运动** · **Brownian motion**
 
 概率与统计 / Probability and statistics · 热力学与统计物理 / Thermodynamics and statistical physics
 

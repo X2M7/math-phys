@@ -1,14 +1,15 @@
 ---
-title: 斯通空间 / Stone space
-description: 斯通空间 — Stone space。中英文名称、参考来源与关联词条。
+title: Stone空间 / Stone space
+description: Stone空间 — Stone space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stone-space
-  zh: 斯通空间
+  zh: Stone空间
   en: Stone space
   variants:
     - profinite space
+    - 斯通空间
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**斯通空间** · **Stone space**
+**Stone空间** · **Stone space**
 
 拓扑学 / Topology
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**斯通空间**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**斯通空间**。
 
 - [术语在线：《数学名词》（1993，第一版）—斯通空间](https://www.termonline.cn/wordDetail?base=1&subject=8567698426a911eea972b068e6519520&termName=%E6%96%AF%E9%80%9A%E7%A9%BA%E9%97%B4)（全国科学技术名词审定委员会）。来源原译名：斯通空间；原文英文：Stone space。定位：术语编码 03\.0299；数学\_组合学·一般数学系统\_序·格·一般数学系统；公布年度 1993；记录 ID 8567698426a911eea972b068e6519520。
 

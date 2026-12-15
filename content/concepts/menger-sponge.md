@@ -1,17 +1,18 @@
 ---
-title: 门格海绵 / Menger sponge
-description: 门格海绵 — Menger sponge。中英文名称、参考来源与关联词条。
+title: Menger海绵 / Menger sponge
+description: Menger海绵 — Menger sponge。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: menger-sponge
-  zh: 门格海绵
+  zh: Menger海绵
   en: Menger sponge
   variants:
     - 門格海綿
     - Menger universal curve
     - Menger cube
     - Sierpinski sponge
+    - 门格海绵
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**门格海绵** · **Menger sponge**
+**Menger海绵** · **Menger sponge**
 
 拓扑学 / Topology
 

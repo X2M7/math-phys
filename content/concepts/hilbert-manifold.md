@@ -1,13 +1,14 @@
 ---
-title: 希尔伯特流形 / Hilbert manifold
-description: 希尔伯特流形 — Hilbert manifold。中英文名称、参考来源与关联词条。
+title: Hilbert流形 / Hilbert manifold
+description: Hilbert流形 — Hilbert manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-manifold
-  zh: 希尔伯特流形
+  zh: Hilbert流形
   en: Hilbert manifold
-  variants: []
+  variants:
+    - 希尔伯特流形
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**希尔伯特流形** · **Hilbert manifold**
+**Hilbert流形** · **Hilbert manifold**
 
 几何学 / Geometry · 拓扑学 / Topology
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**希尔伯特流形**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**希尔伯特流形**。
 
 - [术语在线：《数学名词》（1993，第一版）—希尔伯特流形](https://www.termonline.cn/wordDetail?base=1&subject=a16633e226a911ee9279b068e6519520&termName=%E5%B8%8C%E5%B0%94%E4%BC%AF%E7%89%B9%E6%B5%81%E5%BD%A2)（全国科学技术名词审定委员会）。来源原译名：希尔伯特流形；原文英文：Hilbert manifold。定位：术语编码 07\.0374；数学\_泛函分析\_非线性泛函分析；公布年度 1993；记录 ID a16633e226a911ee9279b068e6519520。
 

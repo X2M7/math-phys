@@ -1,14 +1,15 @@
 ---
-title: 德林费尔德模 / Drinfeld module
-description: 德林费尔德模 — Drinfeld module。中英文名称、参考来源与关联词条。
+title: Drinfeld模 / Drinfeld module
+description: Drinfeld模 — Drinfeld module。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: drinfeld-module
-  zh: 德林费尔德模
+  zh: Drinfeld模
   en: Drinfeld module
   variants:
     - 德林費爾德模
+    - 德林费尔德模
   subjects:
     - 几何学 / Geometry
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德林费尔德模** · **Drinfeld module**
+**Drinfeld模** · **Drinfeld module**
 
 几何学 / Geometry · 数论 / Number theory
 

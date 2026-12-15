@@ -1,14 +1,15 @@
 ---
-title: 勒壤得拟谱法 / Legendre pseudospectral method
-description: 勒壤得拟谱法 — Legendre pseudospectral method。中英文名称、参考来源与关联词条。
+title: Legendre拟谱法 / Legendre pseudospectral method
+description: Legendre拟谱法 — Legendre pseudospectral method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: legendre-pseudospectral-method
-  zh: 勒壤得拟谱法
+  zh: Legendre拟谱法
   en: Legendre pseudospectral method
   variants:
     - 勒壤得擬譜法
+    - 勒壤得拟谱法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒壤得拟谱法** · **Legendre pseudospectral method**
+**Legendre拟谱法** · **Legendre pseudospectral method**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -51,7 +51,7 @@ treeConcepts:
 - [范畴论](/zh/foundations_of_mathematics/category-theory/) · 20世纪中叶形成，持续发展 · 80 个概念
   - [范畴、函子与自然变换](/zh/foundations_of_mathematics/category-theory/categories-and-functors/) · 25 个概念
   - [泛性质、极限与伴随](/zh/foundations_of_mathematics/category-theory/universality-and-adjunctions/) · 19 个概念
-  - [加性、阿贝尔与导出范畴](/zh/foundations_of_mathematics/category-theory/additive-and-derived-categories/) · 11 个概念
+  - [加性、Abel与导出范畴](/zh/foundations_of_mathematics/category-theory/additive-and-derived-categories/) · 11 个概念
   - [幺半与张量结构](/zh/foundations_of_mathematics/category-theory/monoidal-and-tensor-structures/) · 10 个概念
   - [层、拓扑斯与叠](/zh/foundations_of_mathematics/category-theory/sheaves-and-toposes/) · 20世纪后半叶形成并发展 · 6 个概念
   - [高阶范畴与同伦结构](/zh/foundations_of_mathematics/category-theory/higher-and-homotopical/) · 20世纪后半叶至今 · 7 个概念
@@ -61,6 +61,6 @@ treeConcepts:
 - [数学基础 / Foundations of mathematics](/concepts/foundations-of-mathematics)
 - [数学对象 / Mathematical object](/concepts/mathematical-object)
 - [数学结构 / Mathematical structure](/concepts/mathematical-structure)
-- [希尔伯特的23个问题 / Hilbert's problems](/concepts/hilbert-s-problems)
+- [Hilbert的23个问题 / Hilbert's problems](/concepts/hilbert-s-problems)
 
 <!-- concept-tree:end -->

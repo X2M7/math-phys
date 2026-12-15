@@ -1,14 +1,15 @@
 ---
-title: 道斯极限 / Dawes' limit
-description: 道斯极限 — Dawes' limit。中英文名称、参考来源与关联词条。
+title: Dawes极限 / Dawes' limit
+description: Dawes极限 — Dawes' limit。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dawes-limit
-  zh: 道斯极限
+  zh: Dawes极限
   en: Dawes' limit
   variants:
     - 道斯極限
+    - 道斯极限
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**道斯极限** · **Dawes' limit**
+**Dawes极限** · **Dawes' limit**
 
 电磁学与光学 / Electromagnetism and optics
 

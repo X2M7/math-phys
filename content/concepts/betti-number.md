@@ -1,15 +1,16 @@
 ---
-title: 贝蒂数 / Betti number
-description: 贝蒂数 — Betti number。中英文名称、参考来源与关联词条。
+title: Betti数 / Betti number
+description: Betti数 — Betti number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: betti-number
-  zh: 贝蒂数
+  zh: Betti数
   en: Betti number
   variants:
     - Betti numbers
     - 貝蒂數
+    - 贝蒂数
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝蒂数** · **Betti number**
+**Betti数** · **Betti number**
 
 拓扑学 / Topology
 

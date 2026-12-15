@@ -1,14 +1,15 @@
 ---
-title: 希钦系统 / Hitchin system
-description: 希钦系统 — Hitchin system。中英文名称、参考来源与关联词条。
+title: Hitchin系统 / Hitchin system
+description: Hitchin系统 — Hitchin system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hitchin-system
-  zh: 希钦系统
+  zh: Hitchin系统
   en: Hitchin system
   variants:
     - 希欽系統
+    - 希钦系统
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希钦系统** · **Hitchin system**
+**Hitchin系统** · **Hitchin system**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 几何学 / Geometry
 

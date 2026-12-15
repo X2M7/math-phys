@@ -1,16 +1,17 @@
 ---
-title: 哈密顿向量场 / Hamiltonian vector field
-description: 哈密顿向量场 — Hamiltonian vector field。中英文名称、参考来源与关联词条。
+title: Hamilton向量场 / Hamiltonian vector field
+description: Hamilton向量场 — Hamiltonian vector field。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamiltonian-vector-field
-  zh: 哈密顿向量场
+  zh: Hamilton向量场
   en: Hamiltonian vector field
   variants:
     - 哈密顿流
     - 哈密顿矢量场
     - 哈密頓向量場
+    - 哈密顿向量场
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 几何学 / Geometry
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿向量场** · **Hamiltonian vector field**
+**Hamilton向量场** · **Hamiltonian vector field**
 
 经典力学与连续介质 / Classical and continuum mechanics · 几何学 / Geometry
 

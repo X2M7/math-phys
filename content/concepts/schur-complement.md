@@ -1,14 +1,15 @@
 ---
-title: 舒尔补 / Schur complement
-description: 舒尔补 — Schur complement。中英文名称、参考来源与关联词条。
+title: Schur补 / Schur complement
+description: Schur补 — Schur complement。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schur-complement
-  zh: 舒尔补
+  zh: Schur补
   en: Schur complement
   variants:
     - 舒爾補
+    - 舒尔补
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**舒尔补** · **Schur complement**
+**Schur补** · **Schur complement**
 
 代数 / Algebra
 

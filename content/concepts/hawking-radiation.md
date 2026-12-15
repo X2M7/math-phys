@@ -1,17 +1,18 @@
 ---
-title: 霍金辐射 / Hawking radiation
-description: 霍金辐射 — Hawking radiation。中英文名称、参考来源与关联词条。
+title: Hawking辐射 / Hawking radiation
+description: Hawking辐射 — Hawking radiation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hawking-radiation
-  zh: 霍金辐射
+  zh: Hawking辐射
   en: Hawking radiation
   variants:
     - 黑洞輻射
     - Unruh radiation
     - black hole evaporation
     - 霍金輻射
+    - 霍金辐射
   subjects:
     - 代数 / Algebra
     - 宇宙学 / Cosmology
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍金辐射** · **Hawking radiation**
+**Hawking辐射** · **Hawking radiation**
 
 代数 / Algebra · 宇宙学 / Cosmology · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles · 相对论与引力 / Relativity and gravitation
 

@@ -1,16 +1,17 @@
 ---
-title: 福克-普朗克方程 / Fokker–Planck equation
-description: 福克-普朗克方程 — Fokker–Planck equation。中英文名称、参考来源与关联词条。
+title: Fokker–Planck方程 / Fokker–Planck equation
+description: Fokker–Planck方程 — Fokker–Planck equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fokkerplanck-equation
-  zh: 福克-普朗克方程
+  zh: Fokker–Planck方程
   en: Fokker–Planck equation
   variants:
     - 佛客－普朗克方程式
     - Kolmogorov forward equation (diffusion)
     - Smoluchowski equation
+    - 福克-普朗克方程
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**福克-普朗克方程** · **Fokker–Planck equation**
+**Fokker–Planck方程** · **Fokker–Planck equation**
 
 概率与统计 / Probability and statistics
 

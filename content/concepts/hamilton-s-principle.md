@@ -1,14 +1,15 @@
 ---
-title: 哈密顿原理 / Hamilton's principle
-description: 哈密顿原理 — Hamilton's principle。中英文名称、参考来源与关联词条。
+title: Hamilton原理 / Hamilton's principle
+description: Hamilton原理 — Hamilton's principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamilton-s-principle
-  zh: 哈密顿原理
+  zh: Hamilton原理
   en: Hamilton's principle
   variants:
     - 哈密頓原理
+    - 哈密顿原理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿原理** · **Hamilton's principle**
+**Hamilton原理** · **Hamilton's principle**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics
 

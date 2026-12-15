@@ -1,14 +1,15 @@
 ---
-title: 格罗滕迪克-泰希缪勒群 / Grothendieck–Teichmüller group
-description: 格罗滕迪克-泰希缪勒群 — Grothendieck–Teichmüller group。中英文名称、参考来源与关联词条。
+title: Grothendieck–Teichmüller群 / Grothendieck–Teichmüller group
+description: Grothendieck–Teichmüller群 — Grothendieck–Teichmüller group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grothendieckteichmuller-group
-  zh: 格罗滕迪克-泰希缪勒群
+  zh: Grothendieck–Teichmüller群
   en: Grothendieck–Teichmüller group
   variants:
     - 格羅滕迪克-泰希繆勒群
+    - 格罗滕迪克-泰希缪勒群
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格罗滕迪克-泰希缪勒群** · **Grothendieck–Teichmüller group**
+**Grothendieck–Teichmüller群** · **Grothendieck–Teichmüller group**
 
 数论 / Number theory
 

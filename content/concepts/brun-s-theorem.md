@@ -1,13 +1,14 @@
 ---
-title: 布朗定理 / Brun's theorem
-description: 布朗定理 — Brun's theorem。中英文名称、参考来源与关联词条。
+title: Brun定理 / Brun's theorem
+description: Brun定理 — Brun's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brun-s-theorem
-  zh: 布朗定理
+  zh: Brun定理
   en: Brun's theorem
-  variants: []
+  variants:
+    - 布朗定理
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布朗定理** · **Brun's theorem**
+**Brun定理** · **Brun's theorem**
 
 数论 / Number theory
 

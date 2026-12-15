@@ -1,15 +1,16 @@
 ---
-title: 格拉德斯通-戴尔关系 / Gladstone–Dale relation
-description: 格拉德斯通-戴尔关系 — Gladstone–Dale relation。中英文名称、参考来源与关联词条。
+title: Gladstone–Dale关系 / Gladstone–Dale relation
+description: Gladstone–Dale关系 — Gladstone–Dale relation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gladstonedale-relation
-  zh: 格拉德斯通-戴尔关系
+  zh: Gladstone–Dale关系
   en: Gladstone–Dale relation
   variants:
     - 格拉德斯通－戴尔关系
     - 格拉德斯通-戴爾關係
+    - 格拉德斯通-戴尔关系
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 电磁学与光学 / Electromagnetism and optics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格拉德斯通-戴尔关系** · **Gladstone–Dale relation**
+**Gladstone–Dale关系** · **Gladstone–Dale relation**
 
 经典力学与连续介质 / Classical and continuum mechanics · 电磁学与光学 / Electromagnetism and optics
 

@@ -1,13 +1,14 @@
 ---
-title: 加藤不等式 / Kato's inequality
-description: 加藤不等式 — Kato's inequality。中英文名称、参考来源与关联词条。
+title: Kato不等式 / Kato's inequality
+description: Kato不等式 — Kato's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kato-s-inequality
-  zh: 加藤不等式
+  zh: Kato不等式
   en: Kato's inequality
-  variants: []
+  variants:
+    - 加藤不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**加藤不等式** · **Kato's inequality**
+**Kato不等式** · **Kato's inequality**
 
 分析学 / Analysis
 

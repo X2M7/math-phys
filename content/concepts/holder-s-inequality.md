@@ -1,15 +1,15 @@
 ---
-title: 赫尔德不等式 / Hölder's inequality
-description: 赫尔德不等式 — Hölder's inequality。中英文名称、参考来源与关联词条。
+title: Hölder不等式 / Hölder's inequality
+description: Hölder不等式 — Hölder's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: holder-s-inequality
-  zh: 赫尔德不等式
+  zh: Hölder不等式
   en: Hölder's inequality
   variants:
-    - Hölder不等式
     - 赫爾德不等式
+    - 赫尔德不等式
   subjects:
     - 分析学 / Analysis
     - 概率与统计 / Probability and statistics
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**赫尔德不等式** · **Hölder's inequality**
+**Hölder不等式** · **Hölder's inequality**
 
 分析学 / Analysis · 概率与统计 / Probability and statistics
 

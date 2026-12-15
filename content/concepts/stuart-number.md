@@ -1,15 +1,16 @@
 ---
-title: 斯图尔特数 / Stuart number
-description: 斯图尔特数 — Stuart number。中英文名称、参考来源与关联词条。
+title: Stuart数 / Stuart number
+description: Stuart数 — Stuart number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stuart-number
-  zh: 斯图尔特数
+  zh: Stuart数
   en: Stuart number
   variants:
     - magnetic force parameter
     - 斯圖爾特數
+    - 斯图尔特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯图尔特数** · **Stuart number**
+**Stuart数** · **Stuart number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

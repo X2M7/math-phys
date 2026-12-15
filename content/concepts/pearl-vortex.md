@@ -1,13 +1,14 @@
 ---
-title: 珀尔涡旋 / Pearl vortex
-description: 珀尔涡旋 — Pearl vortex。中英文名称、参考来源与关联词条。
+title: Pearl涡旋 / Pearl vortex
+description: Pearl涡旋 — Pearl vortex。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pearl-vortex
-  zh: 珀尔涡旋
+  zh: Pearl涡旋
   en: Pearl vortex
-  variants: []
+  variants:
+    - 珀尔涡旋
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**珀尔涡旋** · **Pearl vortex**
+**Pearl涡旋** · **Pearl vortex**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**珀尔涡旋**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**珀尔涡旋**。
 
 - [术语在线：《物理学名词》（2019，第三版）—珀尔涡旋](https://www.termonline.cn/wordDetail?base=1&subject=73bf041126ac11ee8c57b068e6519520&termName=%E7%8F%80%E5%B0%94%E6%B6%A1%E6%97%8B)（全国科学技术名词审定委员会）。来源原译名：珀尔涡旋；原文英文：Pearl vortex。定位：术语编码 08\.3220；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID 73bf041126ac11ee8c57b068e6519520。
 

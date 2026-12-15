@@ -1,14 +1,15 @@
 ---
-title: 奥内佐格数 / Ohnesorge number
-description: 奥内佐格数 — Ohnesorge number。中英文名称、参考来源与关联词条。
+title: Ohnesorge数 / Ohnesorge number
+description: Ohnesorge数 — Ohnesorge number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ohnesorge-number
-  zh: 奥内佐格数
+  zh: Ohnesorge数
   en: Ohnesorge number
   variants:
     - 奧內佐格數
+    - 奥内佐格数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奥内佐格数** · **Ohnesorge number**
+**Ohnesorge数** · **Ohnesorge number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

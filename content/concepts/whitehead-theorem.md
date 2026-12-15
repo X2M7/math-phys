@@ -1,14 +1,15 @@
 ---
-title: 怀特黑德定理 / Whitehead theorem
-description: 怀特黑德定理 — Whitehead theorem。中英文名称、参考来源与关联词条。
+title: Whitehead定理 / Whitehead theorem
+description: Whitehead定理 — Whitehead theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: whitehead-theorem
-  zh: 怀特黑德定理
+  zh: Whitehead定理
   en: Whitehead theorem
   variants:
     - 懷特黑德定理
+    - 怀特黑德定理
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**怀特黑德定理** · **Whitehead theorem**
+**Whitehead定理** · **Whitehead theorem**
 
 拓扑学 / Topology
 

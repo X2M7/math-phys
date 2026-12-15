@@ -1,14 +1,15 @@
 ---
-title: 塔斯基不可定义定理 / Tarski's undefinability theorem
-description: 塔斯基不可定义定理 — Tarski's undefinability theorem。中英文名称、参考来源与关联词条。
+title: Tarski不可定义定理 / Tarski's undefinability theorem
+description: Tarski不可定义定理 — Tarski's undefinability theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: tarski-s-undefinability-theorem
-  zh: 塔斯基不可定义定理
+  zh: Tarski不可定义定理
   en: Tarski's undefinability theorem
   variants:
     - 塔斯基不可定義定理
+    - 塔斯基不可定义定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**塔斯基不可定义定理** · **Tarski's undefinability theorem**
+**Tarski不可定义定理** · **Tarski's undefinability theorem**
 
 数学基础与逻辑 / Foundations and logic
 

@@ -63,16 +63,16 @@ This branch and its subdivisions contain **21 concepts**.
 - [Binomial theorem / 二项式定理](/concepts/binomial-theorem)
 - [Difference of two squares / 平方差](/concepts/difference-of-two-squares)
 - [Discriminant / 判别式](/concepts/discriminant)
-- [Eisenstein's criterion / 艾森斯坦判别法](/concepts/eisenstein-s-criterion)
+- [Eisenstein's criterion / Eisenstein判别法](/concepts/eisenstein-s-criterion)
 - [Formal power series / 形式幂级数](/concepts/formal-power-series)
 - [Freshman's dream / 中一新生之梦](/concepts/freshman-s-dream)
 - [Homogeneous polynomial / 齐次多项式](/concepts/homogeneous-polynomial)
 - [Irreducible polynomial / 不可约多项式](/concepts/irreducible-polynomial)
 - [Multiplicity (mathematics) / 重复度](/concepts/multiplicity-mathematics)
-- [Newton's identities / 牛顿恒等式](/concepts/newton-s-identities)
+- [Newton's identities / Newton恒等式](/concepts/newton-s-identities)
 - [Rational function / 有理函数](/concepts/rational-function)
 - [Separable polynomial / 可分多项式](/concepts/separable-polynomial)
-- [Wu's method of characteristic set / 吴消元法](/concepts/wu-s-method-of-characteristic-set)
+- [Wu's method of characteristic set / Wu消元法](/concepts/wu-s-method-of-characteristic-set)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

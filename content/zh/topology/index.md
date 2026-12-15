@@ -36,7 +36,7 @@ treeConcepts: []
   - [空间、开集与构造](/zh/topology/general/spaces-constructions/) · 39 个概念
   - [收敛、分离与可数性](/zh/topology/general/convergence-separation/) · 37 个概念
   - [紧致性、连通性与完备现象](/zh/topology/general/compactness-connectedness/) · 25 个概念
-- [代数拓扑](/zh/topology/algebraic/) · 19世纪末庞加莱的方法；20世纪系统发展 · 71 个概念
+- [代数拓扑](/zh/topology/algebraic/) · 19世纪末Poincaré的方法；20世纪系统发展 · 71 个概念
   - [基本群与同伦](/zh/topology/algebraic/fundamental-homotopy/) · 24 个概念
   - [同调、上同调与谱序列](/zh/topology/algebraic/homology-cohomology/) · 24 个概念
   - [纤维丛与特征类](/zh/topology/algebraic/bundles-characteristic/) · 21 个概念

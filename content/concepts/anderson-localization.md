@@ -1,15 +1,16 @@
 ---
-title: 安德森局域化 / Anderson localization
-description: 安德森局域化 — Anderson localization。中英文名称、参考来源与关联词条。
+title: Anderson局域化 / Anderson localization
+description: Anderson局域化 — Anderson localization。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: anderson-localization
-  zh: 安德森局域化
+  zh: Anderson局域化
   en: Anderson localization
   variants:
     - 安德森局域
     - 安德森局域[化]
+    - 安德森局域化
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**安德森局域化** · **Anderson localization**
+**Anderson局域化** · **Anderson localization**
 
 凝聚态物理 / Condensed matter physics
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**安德森局域化**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**安德森局域化**。
 
 - [术语在线：《物理学名词》（2019，第三版）—安德森局域\[化\]](https://www.termonline.cn/wordDetail?base=1&subject=deb970a726ac11eea29db068e6519520&termName=%E5%AE%89%E5%BE%B7%E6%A3%AE%E5%B1%80%E5%9F%9F%5B%E5%8C%96%5D)（全国科学技术名词审定委员会）。来源原译名：安德森局域\[化\]；原文英文：Anderson localization。定位：术语编码 08\.0680；物理学\_凝聚态物理学\_结构；公布年度 2019；记录 ID deb970a726ac11eea29db068e6519520。
 

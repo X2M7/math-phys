@@ -1,15 +1,16 @@
 ---
-title: 马格努斯效应 / Magnus effect
-description: 马格努斯效应 — Magnus effect。中英文名称、参考来源与关联词条。
+title: Magnus效应 / Magnus effect
+description: Magnus效应 — Magnus effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: magnus-effect
-  zh: 马格努斯效应
+  zh: Magnus效应
   en: Magnus effect
   variants:
     - 馬格納斯效應
     - 馬格努斯效應
+    - 马格努斯效应
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马格努斯效应** · **Magnus effect**
+**Magnus效应** · **Magnus effect**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

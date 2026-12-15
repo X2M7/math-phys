@@ -1,11 +1,11 @@
 ---
-title: 科恩系列分布 / Bilinear time–frequency distribution
-description: 科恩系列分布 — Bilinear time–frequency distribution。中英文名称、参考来源与关联词条。
+title: Cohen系列分布 / Bilinear time–frequency distribution
+description: Cohen系列分布 — Bilinear time–frequency distribution。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bilinear-timefrequency-distribution
-  zh: 科恩系列分布
+  zh: Cohen系列分布
   en: Bilinear time–frequency distribution
   variants:
     - 科恩克萊斯分佈
@@ -14,6 +14,7 @@ concept:
     - bilinear time–frequency distribution
     - quadratic time–frequency distribution
     - 科恩系列分佈
+    - 科恩系列分布
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科恩系列分布** · **Bilinear time–frequency distribution**
+**Cohen系列分布** · **Bilinear time–frequency distribution**
 
 分析学 / Analysis
 

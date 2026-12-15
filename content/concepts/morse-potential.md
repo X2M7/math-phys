@@ -1,16 +1,16 @@
 ---
-title: 莫尔斯势 / Morse potential
-description: 莫尔斯势 — Morse potential。中英文名称、参考来源与关联词条。
+title: Morse势 / Morse potential
+description: Morse势 — Morse potential。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morse-potential
-  zh: 莫尔斯势
+  zh: Morse势
   en: Morse potential
   variants:
     - Morse勢
-    - Morse势
     - 莫爾斯勢
+    - 莫尔斯势
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫尔斯势** · **Morse potential**
+**Morse势** · **Morse potential**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

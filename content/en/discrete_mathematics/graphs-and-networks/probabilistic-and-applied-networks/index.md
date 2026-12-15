@@ -56,8 +56,8 @@ This branch and its subdivisions contain **14 concepts**.
 - [Consensus dynamics / 共识动力学](/concepts/consensus-dynamics)
 - [Graph (abstract data type) / 图 (数据结构)](/concepts/graph-abstract-data-type)
 - [Graphical game theory / 图博弈论](/concepts/graphical-game-theory)
-- [Markov chain / 马尔可夫链](/concepts/markov-chain)
-- [Petri net / 佩特里网](/concepts/petri-net)
+- [Markov chain / Markov链](/concepts/markov-chain)
+- [Petri net / Petri网](/concepts/petri-net)
 - [Signal-flow graph / 信号流图](/concepts/signal-flow-graph)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

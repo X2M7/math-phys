@@ -1,13 +1,14 @@
 ---
-title: 朗斯基行列式 / Wronskian
-description: 朗斯基行列式 — Wronskian。中英文名称、参考来源与关联词条。
+title: Wroński行列式 / Wronskian
+description: Wroński行列式 — Wronskian。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wronskian
-  zh: 朗斯基行列式
+  zh: Wroński行列式
   en: Wronskian
-  variants: []
+  variants:
+    - 朗斯基行列式
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗斯基行列式** · **Wronskian**
+**Wroński行列式** · **Wronskian**
 
 微分方程与动力系统 / Differential equations and dynamics
 

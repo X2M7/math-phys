@@ -1,11 +1,11 @@
 ---
-title: 黑塞矩阵 / Hessian matrix
-description: 黑塞矩阵 — Hessian matrix。中英文名称、参考来源与关联词条。
+title: Hesse矩阵 / Hessian matrix
+description: Hesse矩阵 — Hessian matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hessian-matrix
-  zh: 黑塞矩阵
+  zh: Hesse矩阵
   en: Hessian matrix
   variants:
     - 海森矩阵
@@ -13,6 +13,7 @@ concept:
     - 黑森矩阵
     - 海森矩陣
     - 黑塞矩陣
+    - 黑塞矩阵
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黑塞矩阵** · **Hessian matrix**
+**Hesse矩阵** · **Hessian matrix**
 
 分析学 / Analysis
 

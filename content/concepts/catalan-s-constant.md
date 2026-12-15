@@ -1,15 +1,16 @@
 ---
-title: 卡塔兰常数 / Catalan's constant
-description: 卡塔兰常数 — Catalan's constant。中英文名称、参考来源与关联词条。
+title: Catalan常数 / Catalan's constant
+description: Catalan常数 — Catalan's constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: catalan-s-constant
-  zh: 卡塔兰常数
+  zh: Catalan常数
   en: Catalan's constant
   variants:
     - 卡塔蘭常數
     - G
+    - 卡塔兰常数
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡塔兰常数** · **Catalan's constant**
+**Catalan常数** · **Catalan's constant**
 
 离散数学 / Discrete mathematics
 

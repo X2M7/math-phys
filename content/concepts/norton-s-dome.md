@@ -1,14 +1,15 @@
 ---
-title: 诺顿穹顶 / Norton's dome
-description: 诺顿穹顶 — Norton's dome。中英文名称、参考来源与关联词条。
+title: Norton穹顶 / Norton's dome
+description: Norton穹顶 — Norton's dome。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: norton-s-dome
-  zh: 诺顿穹顶
+  zh: Norton穹顶
   en: Norton's dome
   variants:
     - 諾頓穹頂
+    - 诺顿穹顶
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**诺顿穹顶** · **Norton's dome**
+**Norton穹顶** · **Norton's dome**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

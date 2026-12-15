@@ -1,17 +1,18 @@
 ---
-title: 拉德马赫系统 / Rademacher system
-description: 拉德马赫系统 — Rademacher system。中英文名称、参考来源与关联词条。
+title: Rademacher系统 / Rademacher system
+description: Rademacher系统 — Rademacher system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rademacher-system
-  zh: 拉德马赫系统
+  zh: Rademacher系统
   en: Rademacher system
   variants:
     - 拉德马赫函數
     - 拉德馬赫函數
     - Rademacher function
     - 拉德馬赫系統
+    - 拉德马赫系统
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉德马赫系统** · **Rademacher system**
+**Rademacher系统** · **Rademacher system**
 
 分析学 / Analysis
 

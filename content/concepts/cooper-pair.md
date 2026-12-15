@@ -1,16 +1,17 @@
 ---
-title: 库柏对 / Cooper pair
-description: 库柏对 — Cooper pair。中英文名称、参考来源与关联词条。
+title: Cooper对 / Cooper pair
+description: Cooper对 — Cooper pair。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cooper-pair
-  zh: 库柏对
+  zh: Cooper对
   en: Cooper pair
   variants:
     - 库珀对
     - BCS pair
     - 庫柏對
+    - 库柏对
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**库柏对** · **Cooper pair**
+**Cooper对** · **Cooper pair**
 
 凝聚态物理 / Condensed matter physics
 

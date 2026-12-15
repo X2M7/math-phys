@@ -1,15 +1,16 @@
 ---
-title: 华氏引理 / Hua's lemma
-description: 华氏引理 — Hua's lemma。中英文名称、参考来源与关联词条。
+title: Hua引理 / Hua's lemma
+description: Hua引理 — Hua's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hua-s-lemma
-  zh: 华氏引理
+  zh: Hua引理
   en: Hua's lemma
   variants:
     - 華氏不變式
     - 華氏引理
+    - 华氏引理
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**华氏引理** · **Hua's lemma**
+**Hua引理** · **Hua's lemma**
 
 数论 / Number theory
 

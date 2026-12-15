@@ -1,14 +1,15 @@
 ---
-title: 普罗海特-苏-摩尔斯常数 / Prouhet–Thue–Morse constant
-description: 普罗海特-苏-摩尔斯常数 — Prouhet–Thue–Morse constant。中英文名称、参考来源与关联词条。
+title: Prouhet–Thue–Morse常数 / Prouhet–Thue–Morse constant
+description: Prouhet–Thue–Morse常数 — Prouhet–Thue–Morse constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: prouhetthuemorse-constant
-  zh: 普罗海特-苏-摩尔斯常数
+  zh: Prouhet–Thue–Morse常数
   en: Prouhet–Thue–Morse constant
   variants:
     - 普羅海特-蘇-摩爾斯常數
+    - 普罗海特-苏-摩尔斯常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普罗海特-苏-摩尔斯常数** · **Prouhet–Thue–Morse constant**
+**Prouhet–Thue–Morse常数** · **Prouhet–Thue–Morse constant**
 
 数论 / Number theory
 

@@ -1,11 +1,11 @@
 ---
-title: 柏拉图立体 / Platonic solid
-description: 柏拉图立体 — Platonic solid。中英文名称、参考来源与关联词条。
+title: Plato立体 / Platonic solid
+description: Plato立体 — Platonic solid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: platonic-solid
-  zh: 柏拉图立体
+  zh: Plato立体
   en: Platonic solid
   variants:
     - 正凸多面体
@@ -19,6 +19,7 @@ concept:
     - 凸正多面體
     - Platonic polyhedron
     - 柏拉圖立體
+    - 柏拉图立体
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柏拉图立体** · **Platonic solid**
+**Plato立体** · **Platonic solid**
 
 几何学 / Geometry
 

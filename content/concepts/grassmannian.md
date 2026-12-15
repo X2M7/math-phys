@@ -1,15 +1,16 @@
 ---
-title: 格拉斯曼流形 / Grassmannian
-description: 格拉斯曼流形 — Grassmannian。中英文名称、参考来源与关联词条。
+title: Grassmann流形 / Grassmannian
+description: Grassmann流形 — Grassmannian。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grassmannian
-  zh: 格拉斯曼流形
+  zh: Grassmann流形
   en: Grassmannian
   variants:
     - 格拉斯曼空間
     - Grassmann manifold
+    - 格拉斯曼流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格拉斯曼流形** · **Grassmannian**
+**Grassmann流形** · **Grassmannian**
 
 几何学 / Geometry
 

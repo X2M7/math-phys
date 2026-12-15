@@ -1,16 +1,17 @@
 ---
-title: 爱因斯坦模型 / Einstein solid
-description: 爱因斯坦模型 — Einstein solid。中英文名称、参考来源与关联词条。
+title: Einstein模型 / Einstein solid
+description: Einstein模型 — Einstein solid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einstein-solid
-  zh: 爱因斯坦模型
+  zh: Einstein模型
   en: Einstein solid
   variants:
     - 爱因斯坦热容
     - 愛因斯坦模型
     - Einstein model
+    - 爱因斯坦模型
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦模型** · **Einstein solid**
+**Einstein模型** · **Einstein solid**
 
 凝聚态物理 / Condensed matter physics
 

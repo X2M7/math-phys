@@ -1,11 +1,11 @@
 ---
-title: 欧拉-拉格朗日方程 / Euler–Lagrange equation
-description: 欧拉-拉格朗日方程 — Euler–Lagrange equation。中英文名称、参考来源与关联词条。
+title: Euler–Lagrange方程 / Euler–Lagrange equation
+description: Euler–Lagrange方程 — Euler–Lagrange equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eulerlagrange-equation
-  zh: 欧拉-拉格朗日方程
+  zh: Euler–Lagrange方程
   en: Euler–Lagrange equation
   variants:
     - 欧拉－拉格朗日方程
@@ -14,6 +14,7 @@ concept:
     - Lagrange's equations of the second kind
     - Euler-Lagrange equation
     - 歐拉-拉格朗日方程
+    - 欧拉-拉格朗日方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉-拉格朗日方程** · **Euler–Lagrange equation**
+**Euler–Lagrange方程** · **Euler–Lagrange equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

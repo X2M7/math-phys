@@ -38,7 +38,7 @@ treeConcepts:
   - [统计模型与参数估计](/zh/probability_statistics/inference/estimation/) · 9 个概念
   - [检验、回归与试验设计](/zh/probability_statistics/inference/testing-regression/) · 14 个概念
 - [随机过程与随机分析](/zh/probability_statistics/processes/) · 19世纪随机运动背景；20世纪过程与随机分析理论 · 54 个概念
-  - [随机游动、马尔可夫过程与时间序列](/zh/probability_statistics/processes/markov-processes/) · 22 个概念
+  - [随机游动、Markov过程与时间序列](/zh/probability_statistics/processes/markov-processes/) · 22 个概念
   - [鞅、随机积分与随机微分方程](/zh/probability_statistics/processes/martingales-equations/) · 24 个概念
   - [随机场、随机矩阵与随机几何](/zh/probability_statistics/processes/random-fields-geometry/) · 8 个概念
 

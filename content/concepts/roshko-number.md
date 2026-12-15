@@ -1,15 +1,16 @@
 ---
-title: 罗什科数 / Roshko number
-description: 罗什科数 — Roshko number。中英文名称、参考来源与关联词条。
+title: Roshko数 / Roshko number
+description: Roshko数 — Roshko number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: roshko-number
-  zh: 罗什科数
+  zh: Roshko数
   en: Roshko number
   variants:
     - Ro
     - 羅什科數
+    - 罗什科数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**罗什科数** · **Roshko number**
+**Roshko数** · **Roshko number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,15 +1,16 @@
 ---
-title: 泽尔多维奇数 / Zeldovich number
-description: 泽尔多维奇数 — Zeldovich number。中英文名称、参考来源与关联词条。
+title: Zeldovich数 / Zeldovich number
+description: Zeldovich数 — Zeldovich number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zeldovich-number
-  zh: 泽尔多维奇数
+  zh: Zeldovich数
   en: Zeldovich number
   variants:
     - Zel'dovich number
     - 澤爾多維奇數
+    - 泽尔多维奇数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泽尔多维奇数** · **Zeldovich number**
+**Zeldovich数** · **Zeldovich number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

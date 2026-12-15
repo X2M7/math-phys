@@ -1,11 +1,11 @@
 ---
-title: 离散时间傅里叶变换 / Discrete-time Fourier transform
-description: 离散时间傅里叶变换 — Discrete-time Fourier transform。中英文名称、参考来源与关联词条。
+title: 离散时间Fourier变换 / Discrete-time Fourier transform
+description: 离散时间Fourier变换 — Discrete-time Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: discrete-time-fourier-transform
-  zh: 离散时间傅里叶变换
+  zh: 离散时间Fourier变换
   en: Discrete-time Fourier transform
   variants:
     - DTFT
@@ -13,6 +13,7 @@ concept:
     - 離散時間傅里葉變換
     - 离散时间傅立叶变换
     - discrete-time Fourier transform
+    - 离散时间傅里叶变换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**离散时间傅里叶变换** · **Discrete-time Fourier transform**
+**离散时间Fourier变换** · **Discrete-time Fourier transform**
 
 分析学 / Analysis
 

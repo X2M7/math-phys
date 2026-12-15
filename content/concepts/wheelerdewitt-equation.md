@@ -1,17 +1,18 @@
 ---
-title: 惠勒-德威特方程式 / Wheeler–DeWitt equation
-description: 惠勒-德威特方程式 — Wheeler–DeWitt equation。中英文名称、参考来源与关联词条。
+title: Wheeler–DeWitt方程式 / Wheeler–DeWitt equation
+description: Wheeler–DeWitt方程式 — Wheeler–DeWitt equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wheelerdewitt-equation
-  zh: 惠勒-德威特方程式
+  zh: Wheeler–DeWitt方程式
   en: Wheeler–DeWitt equation
   variants:
     - 惠勒－德威特方程式
     - 惠勒-得卫特方程
     - 惠-得方程
     - 惠勒-得衛特方程式
+    - 惠勒-德威特方程式
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**惠勒-德威特方程式** · **Wheeler–DeWitt equation**
+**Wheeler–DeWitt方程式** · **Wheeler–DeWitt equation**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

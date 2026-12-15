@@ -38,7 +38,7 @@ treeConcepts:
 - [电荷、静电场与介质](/zh/physics/electromagnetism/electrostatics/) · 28 个概念
 - [磁场与磁响应](/zh/physics/electromagnetism/magnetism/) · 55 个概念
 - [电流、电路与感应](/zh/physics/electromagnetism/circuits/) · 20 个概念
-- [麦克斯韦理论、相对论与辐射](/zh/physics/electromagnetism/maxwell/) · 19世纪场的统一；麦克斯韦1865年论文是重要节点 · 47 个概念
+- [Maxwell理论、相对论与辐射](/zh/physics/electromagnetism/maxwell/) · 19世纪场的统一；Maxwell于1865年发表的论文是重要节点 · 47 个概念
 - [等离子体与磁流体](/zh/physics/electromagnetism/plasma/) · 12 个概念
 
 ## 本层概念

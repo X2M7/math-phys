@@ -1,14 +1,15 @@
 ---
-title: 迪恩数 / Dean number
-description: 迪恩数 — Dean number。中英文名称、参考来源与关联词条。
+title: Dean数 / Dean number
+description: Dean数 — Dean number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dean-number
-  zh: 迪恩数
+  zh: Dean数
   en: Dean number
   variants:
     - 迪恩數
+    - 迪恩数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**迪恩数** · **Dean number**
+**Dean数** · **Dean number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

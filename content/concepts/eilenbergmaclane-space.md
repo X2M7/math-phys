@@ -1,11 +1,11 @@
 ---
-title: 艾伦伯格–麦克莱恩空间 / Eilenberg–MacLane space
-description: 艾伦伯格–麦克莱恩空间 — Eilenberg–MacLane space。中英文名称、参考来源与关联词条。
+title: Eilenberg–MacLane空间 / Eilenberg–MacLane space
+description: Eilenberg–MacLane空间 — Eilenberg–MacLane space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eilenbergmaclane-space
-  zh: 艾伦伯格–麦克莱恩空间
+  zh: Eilenberg–MacLane空间
   en: Eilenberg–MacLane space
   variants:
     - 艾伦伯格-麦克兰恩空间
@@ -13,6 +13,7 @@ concept:
     - 艾倫伯格-麥克蘭恩空間
     - Eilenberg–Mac Lane space
     - 艾倫伯格–麥克萊恩空間
+    - 艾伦伯格–麦克莱恩空间
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**艾伦伯格–麦克莱恩空间** · **Eilenberg–MacLane space**
+**Eilenberg–MacLane空间** · **Eilenberg–MacLane space**
 
 拓扑学 / Topology
 

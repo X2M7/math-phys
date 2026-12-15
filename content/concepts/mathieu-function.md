@@ -1,14 +1,15 @@
 ---
-title: 马丢函数 / Mathieu function
-description: 马丢函数 — Mathieu function。中英文名称、参考来源与关联词条。
+title: Mathieu函数 / Mathieu function
+description: Mathieu函数 — Mathieu function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mathieu-function
-  zh: 马丢函数
+  zh: Mathieu函数
   en: Mathieu function
   variants:
     - 馬丟函數
+    - 马丢函数
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马丢函数** · **Mathieu function**
+**Mathieu函数** · **Mathieu function**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,14 +1,15 @@
 ---
-title: 克莱罗方程 / Clairaut's equation
-description: 克莱罗方程 — Clairaut's equation。中英文名称、参考来源与关联词条。
+title: Clairaut方程 / Clairaut's equation
+description: Clairaut方程 — Clairaut's equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clairaut-s-equation
-  zh: 克莱罗方程
+  zh: Clairaut方程
   en: Clairaut's equation
   variants:
     - 克萊羅方程
+    - 克莱罗方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱罗方程** · **Clairaut's equation**
+**Clairaut方程** · **Clairaut's equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,14 +1,15 @@
 ---
-title: 伯努利过程 / Bernoulli process
-description: 伯努利过程 — Bernoulli process。中英文名称、参考来源与关联词条。
+title: Bernoulli过程 / Bernoulli process
+description: Bernoulli过程 — Bernoulli process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bernoulli-process
-  zh: 伯努利过程
+  zh: Bernoulli过程
   en: Bernoulli process
   variants:
     - 伯努利過程
+    - 伯努利过程
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯努利过程** · **Bernoulli process**
+**Bernoulli过程** · **Bernoulli process**
 
 概率与统计 / Probability and statistics
 

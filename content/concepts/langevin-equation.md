@@ -1,14 +1,15 @@
 ---
-title: 朗之万方程 / Langevin equation
-description: 朗之万方程 — Langevin equation。中英文名称、参考来源与关联词条。
+title: Langevin方程 / Langevin equation
+description: Langevin方程 — Langevin equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: langevin-equation
-  zh: 朗之万方程
+  zh: Langevin方程
   en: Langevin equation
   variants:
     - 朗之萬方程
+    - 朗之万方程
   subjects:
     - 概率与统计 / Probability and statistics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗之万方程** · **Langevin equation**
+**Langevin方程** · **Langevin equation**
 
 概率与统计 / Probability and statistics · 热力学与统计物理 / Thermodynamics and statistical physics
 

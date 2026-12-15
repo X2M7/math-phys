@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第二十三问题 / Hilbert's twenty-third problem
-description: 希尔伯特第二十三问题 — Hilbert's twenty-third problem。中英文名称、参考来源与关联词条。
+title: Hilbert第二十三问题 / Hilbert's twenty-third problem
+description: Hilbert第二十三问题 — Hilbert's twenty-third problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-twenty-third-problem
-  zh: 希尔伯特第二十三问题
+  zh: Hilbert第二十三问题
   en: Hilbert's twenty-third problem
   variants:
     - 希爾伯特第二十三問題
+    - 希尔伯特第二十三问题
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第二十三问题** · **Hilbert's twenty-third problem**
+**Hilbert第二十三问题** · **Hilbert's twenty-third problem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

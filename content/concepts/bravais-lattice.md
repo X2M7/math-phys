@@ -1,11 +1,11 @@
 ---
-title: 布拉菲晶格 / Bravais lattice
-description: 布拉菲晶格 — Bravais lattice。中英文名称、参考来源与关联词条。
+title: Bravais晶格 / Bravais lattice
+description: Bravais晶格 — Bravais lattice。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bravais-lattice
-  zh: 布拉菲晶格
+  zh: Bravais晶格
   en: Bravais lattice
   variants:
     - 布拉维点阵
@@ -17,6 +17,7 @@ concept:
     - 布拉伐晶格
     - 布拉菲格子
     - crystal lattice
+    - 布拉菲晶格
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布拉菲晶格** · **Bravais lattice**
+**Bravais晶格** · **Bravais lattice**
 
 凝聚态物理 / Condensed matter physics
 

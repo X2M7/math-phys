@@ -56,8 +56,8 @@ treeConcepts:
 - [共识动力学 / Consensus dynamics](/concepts/consensus-dynamics)
 - [图 (数据结构) / Graph (abstract data type)](/concepts/graph-abstract-data-type)
 - [图博弈论 / Graphical game theory](/concepts/graphical-game-theory)
-- [马尔可夫链 / Markov chain](/concepts/markov-chain)
-- [佩特里网 / Petri net](/concepts/petri-net)
+- [Markov链 / Markov chain](/concepts/markov-chain)
+- [Petri网 / Petri net](/concepts/petri-net)
 - [信号流图 / Signal-flow graph](/concepts/signal-flow-graph)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。

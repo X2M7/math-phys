@@ -1,14 +1,15 @@
 ---
-title: 韦伯数 / Weber number
-description: 韦伯数 — Weber number。中英文名称、参考来源与关联词条。
+title: Weber数 / Weber number
+description: Weber数 — Weber number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weber-number
-  zh: 韦伯数
+  zh: Weber数
   en: Weber number
   variants:
     - 韋伯數
+    - 韦伯数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**韦伯数** · **Weber number**
+**Weber数** · **Weber number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

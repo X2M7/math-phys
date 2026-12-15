@@ -1,14 +1,13 @@
 ---
-title: 亨斯托克-考兹维尔积分 / Henstock–Kurzweil integral
-description: 亨斯托克-考兹维尔积分 — Henstock–Kurzweil integral。中英文名称、参考来源与关联词条。
+title: Henstock–Kurzweil积分 / Henstock–Kurzweil integral
+description: Henstock–Kurzweil积分 — Henstock–Kurzweil integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: henstockkurzweil-integral
-  zh: 亨斯托克-考兹维尔积分
+  zh: Henstock–Kurzweil积分
   en: Henstock–Kurzweil integral
   variants:
-    - Henstock–Kurzweil积分
     - Denjoy integral
     - narrow Denjoy integral
     - Luzin integral
@@ -17,6 +16,7 @@ concept:
     - Henstock integral
     - generalized Riemann integral
     - 亨斯托克-考茲維爾積分
+    - 亨斯托克-考兹维尔积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -25,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亨斯托克-考兹维尔积分** · **Henstock–Kurzweil integral**
+**Henstock–Kurzweil积分** · **Henstock–Kurzweil integral**
 
 分析学 / Analysis
 

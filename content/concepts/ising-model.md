@@ -1,16 +1,17 @@
 ---
-title: 易辛模型 / Ising model
-description: 易辛模型 — Ising model。中英文名称、参考来源与关联词条。
+title: Ising模型 / Ising model
+description: Ising模型 — Ising model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ising-model
-  zh: 易辛模型
+  zh: Ising模型
   en: Ising model
   variants:
     - 伊辛模型
     - 爱星
     - 依星
+    - 易辛模型
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**易辛模型** · **Ising model**
+**Ising模型** · **Ising model**
 
 凝聚态物理 / Condensed matter physics · 热力学与统计物理 / Thermodynamics and statistical physics
 

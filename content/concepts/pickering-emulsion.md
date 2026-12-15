@@ -1,14 +1,14 @@
 ---
-title: 皮克林乳液 / Pickering emulsion
-description: 皮克林乳液 — Pickering emulsion。中英文名称、参考来源与关联词条。
+title: Pickering乳液 / Pickering emulsion
+description: Pickering乳液 — Pickering emulsion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pickering-emulsion
-  zh: 皮克林乳液
+  zh: Pickering乳液
   en: Pickering emulsion
   variants:
-    - Pickering乳液
+    - 皮克林乳液
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**皮克林乳液** · **Pickering emulsion**
+**Pickering乳液** · **Pickering emulsion**
 
 凝聚态物理 / Condensed matter physics
 

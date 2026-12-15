@@ -1,11 +1,11 @@
 ---
-title: 焦耳-汤姆孙效应 / Joule–Thomson effect
-description: 焦耳-汤姆孙效应 — Joule–Thomson effect。中英文名称、参考来源与关联词条。
+title: Joule–Thomson效应 / Joule–Thomson effect
+description: Joule–Thomson效应 — Joule–Thomson effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: joulethomson-effect
-  zh: 焦耳-汤姆孙效应
+  zh: Joule–Thomson效应
   en: Joule–Thomson effect
   variants:
     - 焦耳-湯姆生效應
@@ -17,6 +17,7 @@ concept:
     - Joule–Kelvin effect
     - Joule-Thomson effect
     - 焦耳-湯姆孫效應
+    - 焦耳-汤姆孙效应
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**焦耳-汤姆孙效应** · **Joule–Thomson effect**
+**Joule–Thomson效应** · **Joule–Thomson effect**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,13 +1,14 @@
 ---
-title: 耿恩-彼得森槽 / Gunn–Peterson trough
-description: 耿恩-彼得森槽 — Gunn–Peterson trough。中英文名称、参考来源与关联词条。
+title: Gunn–Peterson槽 / Gunn–Peterson trough
+description: Gunn–Peterson槽 — Gunn–Peterson trough。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gunnpeterson-trough
-  zh: 耿恩-彼得森槽
+  zh: Gunn–Peterson槽
   en: Gunn–Peterson trough
-  variants: []
+  variants:
+    - 耿恩-彼得森槽
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**耿恩-彼得森槽** · **Gunn–Peterson trough**
+**Gunn–Peterson槽** · **Gunn–Peterson trough**
 
 宇宙学 / Cosmology
 

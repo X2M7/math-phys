@@ -1,14 +1,15 @@
 ---
-title: 小平消没定理 / Kodaira vanishing theorem
-description: 小平消没定理 — Kodaira vanishing theorem。中英文名称、参考来源与关联词条。
+title: Kodaira消没定理 / Kodaira vanishing theorem
+description: Kodaira消没定理 — Kodaira vanishing theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kodaira-vanishing-theorem
-  zh: 小平消没定理
+  zh: Kodaira消没定理
   en: Kodaira vanishing theorem
   variants:
     - 小平消沒定理
+    - 小平消没定理
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**小平消没定理** · **Kodaira vanishing theorem**
+**Kodaira消没定理** · **Kodaira vanishing theorem**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic · 几何学 / Geometry · 拓扑学 / Topology
 

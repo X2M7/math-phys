@@ -1,11 +1,11 @@
 ---
-title: 焦耳加热 / Joule heating
-description: 焦耳加热 — Joule heating。中英文名称、参考来源与关联词条。
+title: Joule加热 / Joule heating
+description: Joule加热 — Joule heating。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: joule-heating
-  zh: 焦耳加热
+  zh: Joule加热
   en: Joule heating
   variants:
     - resistive heating
@@ -14,6 +14,7 @@ concept:
     - resistive loss
     - Joule effect
     - 焦耳加熱
+    - 焦耳加热
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**焦耳加热** · **Joule heating**
+**Joule加热** · **Joule heating**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

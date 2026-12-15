@@ -1,14 +1,15 @@
 ---
-title: 李代数 / Lie algebra
-description: 李代数 — Lie algebra。中英文名称、参考来源与关联词条。
+title: Lie代数 / Lie algebra
+description: Lie代数 — Lie algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-algebra
-  zh: 李代数
+  zh: Lie代数
   en: Lie algebra
   variants:
     - 李代數
+    - 李代数
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李代数** · **Lie algebra**
+**Lie代数** · **Lie algebra**
 
 代数 / Algebra · 几何学 / Geometry
 

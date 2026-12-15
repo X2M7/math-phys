@@ -1,15 +1,16 @@
 ---
-title: 哈代-李特尔伍德极大函数 / Hardy–Littlewood maximal function
-description: 哈代-李特尔伍德极大函数 — Hardy–Littlewood maximal function。中英文名称、参考来源与关联词条。
+title: Hardy–Littlewood极大函数 / Hardy–Littlewood maximal function
+description: Hardy–Littlewood极大函数 — Hardy–Littlewood maximal function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hardylittlewood-maximal-function
-  zh: 哈代-李特尔伍德极大函数
+  zh: Hardy–Littlewood极大函数
   en: Hardy–Littlewood maximal function
   variants:
     - 哈代－李特爾伍德極大函數
     - 哈代-李特爾伍德極大函數
+    - 哈代-李特尔伍德极大函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈代-李特尔伍德极大函数** · **Hardy–Littlewood maximal function**
+**Hardy–Littlewood极大函数** · **Hardy–Littlewood maximal function**
 
 分析学 / Analysis
 

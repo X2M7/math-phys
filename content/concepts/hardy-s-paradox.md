@@ -1,14 +1,15 @@
 ---
-title: 哈代悖论 / Hardy's paradox
-description: 哈代悖论 — Hardy's paradox。中英文名称、参考来源与关联词条。
+title: Hardy悖论 / Hardy's paradox
+description: Hardy悖论 — Hardy's paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hardy-s-paradox
-  zh: 哈代悖论
+  zh: Hardy悖论
   en: Hardy's paradox
   variants:
     - 哈代悖論
+    - 哈代悖论
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈代悖论** · **Hardy's paradox**
+**Hardy悖论** · **Hardy's paradox**
 
 量子力学与量子信息 / Quantum mechanics and information
 

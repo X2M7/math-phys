@@ -1,14 +1,15 @@
 ---
-title: 哥德尔数 / Gödel numbering
-description: 哥德尔数 — Gödel numbering。中英文名称、参考来源与关联词条。
+title: Gödel数 / Gödel numbering
+description: Gödel数 — Gödel numbering。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: godel-numbering
-  zh: 哥德尔数
+  zh: Gödel数
   en: Gödel numbering
   variants:
     - 哥德爾數
+    - 哥德尔数
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哥德尔数** · **Gödel numbering**
+**Gödel数** · **Gödel numbering**
 
 数学基础与逻辑 / Foundations and logic
 

@@ -1,15 +1,16 @@
 ---
-title: 法图引理 / Fatou's lemma
-description: 法图引理 — Fatou's lemma。中英文名称、参考来源与关联词条。
+title: Fatou引理 / Fatou's lemma
+description: Fatou引理 — Fatou's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fatou-s-lemma
-  zh: 法图引理
+  zh: Fatou引理
   en: Fatou's lemma
   variants:
     - 法圖引理
     - Fatou lemma
+    - 法图引理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**法图引理** · **Fatou's lemma**
+**Fatou引理** · **Fatou's lemma**
 
 分析学 / Analysis
 

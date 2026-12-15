@@ -1,15 +1,16 @@
 ---
-title: 哈恩-巴拿赫定理 / Hahn–Banach theorem
-description: 哈恩-巴拿赫定理 — Hahn–Banach theorem。中英文名称、参考来源与关联词条。
+title: Hahn–Banach定理 / Hahn–Banach theorem
+description: Hahn–Banach定理 — Hahn–Banach theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hahnbanach-theorem
-  zh: 哈恩-巴拿赫定理
+  zh: Hahn–Banach定理
   en: Hahn–Banach theorem
   variants:
     - 哈恩－巴拿赫定理
     - Hahn–Banach separation theorem
+    - 哈恩-巴拿赫定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈恩-巴拿赫定理** · **Hahn–Banach theorem**
+**Hahn–Banach定理** · **Hahn–Banach theorem**
 
 代数 / Algebra
 

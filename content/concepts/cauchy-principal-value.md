@@ -1,13 +1,14 @@
 ---
-title: 柯西主值 / Cauchy principal value
-description: 柯西主值 — Cauchy principal value。中英文名称、参考来源与关联词条。
+title: Cauchy主值 / Cauchy principal value
+description: Cauchy主值 — Cauchy principal value。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-principal-value
-  zh: 柯西主值
+  zh: Cauchy主值
   en: Cauchy principal value
-  variants: []
+  variants:
+    - 柯西主值
   subjects:
     - 分析学 / Analysis
     - 概率与统计 / Probability and statistics
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西主值** · **Cauchy principal value**
+**Cauchy主值** · **Cauchy principal value**
 
 分析学 / Analysis · 概率与统计 / Probability and statistics
 

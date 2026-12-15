@@ -1,15 +1,16 @@
 ---
-title: 刘维尔–阿诺德定理 / Liouville–Arnold theorem
-description: 刘维尔–阿诺德定理 — Liouville–Arnold theorem。中英文名称、参考来源与关联词条。
+title: Liouville–Arnold定理 / Liouville–Arnold theorem
+description: Liouville–Arnold定理 — Liouville–Arnold theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: liouvillearnold-theorem
-  zh: 刘维尔–阿诺德定理
+  zh: Liouville–Arnold定理
   en: Liouville–Arnold theorem
   variants:
     - Liouville-Arnold theorem
     - 劉維爾–阿諾德定理
+    - 刘维尔–阿诺德定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**刘维尔–阿诺德定理** · **Liouville–Arnold theorem**
+**Liouville–Arnold定理** · **Liouville–Arnold theorem**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

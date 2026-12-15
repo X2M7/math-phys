@@ -1,17 +1,18 @@
 ---
-title: 贝克-坎贝尔-豪斯多夫公式 / Baker–Campbell–Hausdorff formula
-description: 贝克-坎贝尔-豪斯多夫公式 — Baker–Campbell–Hausdorff formula。中英文名称、参考来源与关联词条。
+title: Baker–Campbell–Hausdorff公式 / Baker–Campbell–Hausdorff formula
+description: Baker–Campbell–Hausdorff公式 — Baker–Campbell–Hausdorff formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bakercampbellhausdorff-formula
-  zh: 贝克-坎贝尔-豪斯多夫公式
+  zh: Baker–Campbell–Hausdorff公式
   en: Baker–Campbell–Hausdorff formula
   variants:
     - BCH 公式
     - 貝克-豪斯多夫引理
     - Baker-Campbell-Hausdorff公式
     - 貝克-坎貝爾-豪斯多夫公式
+    - 贝克-坎贝尔-豪斯多夫公式
   subjects:
     - 离散数学 / Discrete mathematics
     - 几何学 / Geometry
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝克-坎贝尔-豪斯多夫公式** · **Baker–Campbell–Hausdorff formula**
+**Baker–Campbell–Hausdorff公式** · **Baker–Campbell–Hausdorff formula**
 
 离散数学 / Discrete mathematics · 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

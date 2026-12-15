@@ -1,5 +1,5 @@
 ---
-title: 麦克斯韦理论、相对论与辐射
+title: Maxwell理论、相对论与辐射
 description: 统一场方程、势、能动张量、电磁波与辐射。
 lang: zh
 alt: /en/physics/electromagnetism/maxwell/
@@ -13,7 +13,7 @@ treeNode: physics-electromagnetism-maxwell
 treePathZh:
   - 物理学
   - 电磁场与电路
-  - 麦克斯韦理论、相对论与辐射
+  - Maxwell理论、相对论与辐射
 treePathEn:
   - Physics
   - Electromagnetic fields and circuits
@@ -74,7 +74,7 @@ treeConcepts:
 
 统一场方程、势、能动张量、电磁波与辐射。
 
-**发展阶段**：19世纪场的统一；麦克斯韦1865年论文是重要节点
+**发展阶段**：19世纪场的统一；Maxwell于1865年发表的论文是重要节点
 
 本分支及下级分类收录 **47 个概念**。
 
@@ -82,14 +82,14 @@ treeConcepts:
 
 - [电磁学 / Electromagnetism](/concepts/electromagnetism)
 - [电磁场 / Electromagnetic field](/concepts/electromagnetic-field)
-- [马克士威方程组 / Maxwell's equations](/concepts/maxwell-s-equations)
+- [Maxwell方程组 / Maxwell's equations](/concepts/maxwell-s-equations)
 - [电磁波方程式 / Electromagnetic wave equation](/concepts/electromagnetic-wave-equation)
 - [电磁辐射 / Electromagnetic radiation](/concepts/electromagnetic-radiation)
-- [坡印廷向量 / Poynting vector](/concepts/poynting-vector)
+- [Poynting向量 / Poynting vector](/concepts/poynting-vector)
 - [电磁场的动力学理论 / A Dynamical Theory of the Electromagnetic Field](/concepts/a-dynamical-theory-of-the-electromagnetic-field)
-- [阿哈罗诺夫-玻姆效应 / Aharonov–Bohm effect](/concepts/aharonovbohm-effect)
-- [阿斯卡莱恩效应 / Askaryan radiation](/concepts/askaryan-radiation)
-- [契忍可夫辐射 / Cherenkov radiation](/concepts/cherenkov-radiation)
+- [Aharonov–Bohm效应 / Aharonov–Bohm effect](/concepts/aharonovbohm-effect)
+- [Askaryan效应 / Askaryan radiation](/concepts/askaryan-radiation)
+- [Cherenkov辐射 / Cherenkov radiation](/concepts/cherenkov-radiation)
 - [经典电磁学 / Classical electromagnetism](/concepts/classical-electromagnetism)
 - [经典电磁理论的协变形式 / Covariant formulation of classical electromagnetism](/concepts/covariant-formulation-of-classical-electromagnetism)
 - [位移电流 / Displacement current density](/concepts/displacement-current-density)
@@ -105,22 +105,22 @@ treeConcepts:
 - [重力电磁性 / Gravitoelectromagnetism](/concepts/gravitoelectromagnetism)
 - [自由空间阻抗 / Impedance of free space](/concepts/impedance-of-free-space)
 - [非齐次的电磁波方程 / Inhomogeneous electromagnetic wave equation](/concepts/inhomogeneous-electromagnetic-wave-equation)
-- [杰斐缅柯方程式 / Jefimenko's equations](/concepts/jefimenko-s-equations)
-- [拉莫尔方程式 / Larmor formula](/concepts/larmor-formula)
+- [Jefimenko方程式 / Jefimenko's equations](/concepts/jefimenko-s-equations)
+- [Larmor方程式 / Larmor formula](/concepts/larmor-formula)
 - [光 / Light](/concepts/light)
-- [洛伦兹力 / Lorentz force](/concepts/lorentz-force)
-- [洛伦兹力测速仪 / Lorentz force velocimetry](/concepts/lorentz-force-velocimetry)
-- [洛伦茨规范 / Lorenz gauge condition](/concepts/lorenz-gauge-condition)
+- [Lorentz力 / Lorentz force](/concepts/lorentz-force)
+- [Lorentz力测速仪 / Lorentz force velocimetry](/concepts/lorentz-force-velocimetry)
+- [Lorenz规范 / Lorenz gauge condition](/concepts/lorenz-gauge-condition)
 - [电磁场的数学表述 / Mathematical descriptions of the electromagnetic field](/concepts/mathematical-descriptions-of-the-electromagnetic-field)
-- [马克士威应力张量 / Maxwell stress tensor](/concepts/maxwell-stress-tensor)
-- [弯曲时空中的麦克斯韦方程组 / Maxwell's equations in curved spacetime](/concepts/maxwell-s-equations-in-curved-spacetime)
+- [Maxwell应力张量 / Maxwell stress tensor](/concepts/maxwell-stress-tensor)
+- [弯曲时空中的Maxwell方程组 / Maxwell's equations in curved spacetime](/concepts/maxwell-s-equations-in-curved-spacetime)
 - [重力场中电荷辐射悖论 / Paradox of radiation of charged particles in a gravitational field](/concepts/paradox-of-radiation-of-charged-particles-in-a-gravitational-field)
 - [磁导率 / Permeability (electromagnetism)](/concepts/permeability-electromagnetism)
-- [坡印亭-罗伯逊效应 / Poynting–Robertson effect](/concepts/poyntingrobertson-effect)
+- [Poynting–Robertson效应 / Poynting–Robertson effect](/concepts/poyntingrobertson-effect)
 - [邻近效应 / Proximity effect (electromagnetism)](/concepts/proximity-effect-electromagnetism)
 - [辐射捕获 / Radiation trapping](/concepts/radiation-trapping)
 - [互易定理 / Reciprocity (electromagnetism)](/concepts/reciprocity-electromagnetism)
-- [索末菲恒等式 / Sommerfeld identity](/concepts/sommerfeld-identity)
+- [Sommerfeld恒等式 / Sommerfeld identity](/concepts/sommerfeld-identity)
 - [同步辐射 / Synchrotron radiation](/concepts/synchrotron-radiation)
 - [热辐射 / Thermal radiation](/concepts/thermal-radiation)
 - [穿越辐射 / Transition radiation](/concepts/transition-radiation)

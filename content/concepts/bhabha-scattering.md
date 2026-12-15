@@ -1,13 +1,14 @@
 ---
-title: 巴巴散射 / Bhabha scattering
-description: 巴巴散射 — Bhabha scattering。中英文名称、参考来源与关联词条。
+title: Bhabha散射 / Bhabha scattering
+description: Bhabha散射 — Bhabha scattering。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bhabha-scattering
-  zh: 巴巴散射
+  zh: Bhabha散射
   en: Bhabha scattering
-  variants: []
+  variants:
+    - 巴巴散射
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴巴散射** · **Bhabha scattering**
+**Bhabha散射** · **Bhabha scattering**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

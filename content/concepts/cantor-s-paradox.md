@@ -1,14 +1,15 @@
 ---
-title: 康托尔悖论 / Cantor's paradox
-description: 康托尔悖论 — Cantor's paradox。中英文名称、参考来源与关联词条。
+title: Cantor悖论 / Cantor's paradox
+description: Cantor悖论 — Cantor's paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cantor-s-paradox
-  zh: 康托尔悖论
+  zh: Cantor悖论
   en: Cantor's paradox
   variants:
     - 康托爾悖論
+    - 康托尔悖论
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康托尔悖论** · **Cantor's paradox**
+**Cantor悖论** · **Cantor's paradox**
 
 数学基础与逻辑 / Foundations and logic
 

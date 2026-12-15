@@ -1,14 +1,15 @@
 ---
-title: 泰勒-库埃特流 / Taylor–Couette flow
-description: 泰勒-库埃特流 — Taylor–Couette flow。中英文名称、参考来源与关联词条。
+title: Taylor–Couette流 / Taylor–Couette flow
+description: Taylor–Couette流 — Taylor–Couette flow。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: taylorcouette-flow
-  zh: 泰勒-库埃特流
+  zh: Taylor–Couette流
   en: Taylor–Couette flow
   variants:
     - 泰勒-庫埃特流
+    - 泰勒-库埃特流
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泰勒-库埃特流** · **Taylor–Couette flow**
+**Taylor–Couette流** · **Taylor–Couette flow**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

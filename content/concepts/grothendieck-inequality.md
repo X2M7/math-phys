@@ -1,14 +1,15 @@
 ---
-title: 格罗滕迪克不等式 / Grothendieck inequality
-description: 格罗滕迪克不等式 — Grothendieck inequality。中英文名称、参考来源与关联词条。
+title: Grothendieck不等式 / Grothendieck inequality
+description: Grothendieck不等式 — Grothendieck inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grothendieck-inequality
-  zh: 格罗滕迪克不等式
+  zh: Grothendieck不等式
   en: Grothendieck inequality
   variants:
     - 格羅滕迪克不等式
+    - 格罗滕迪克不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格罗滕迪克不等式** · **Grothendieck inequality**
+**Grothendieck不等式** · **Grothendieck inequality**
 
 分析学 / Analysis
 

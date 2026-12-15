@@ -1,11 +1,11 @@
 ---
-title: 魏尔斯特拉斯椭圆函数 / Weierstrass elliptic function
-description: 魏尔斯特拉斯椭圆函数 — Weierstrass elliptic function。中英文名称、参考来源与关联词条。
+title: Weierstrass椭圆函数 / Weierstrass elliptic function
+description: Weierstrass椭圆函数 — Weierstrass elliptic function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weierstrass-elliptic-function
-  zh: 魏尔斯特拉斯椭圆函数
+  zh: Weierstrass椭圆函数
   en: Weierstrass elliptic function
   variants:
     - 魏尔施特拉斯椭圆函数
@@ -14,6 +14,7 @@ concept:
     - P-functions
     - ℘
     - 魏爾斯特拉斯橢圓函數
+    - 魏尔斯特拉斯椭圆函数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏尔斯特拉斯椭圆函数** · **Weierstrass elliptic function**
+**Weierstrass椭圆函数** · **Weierstrass elliptic function**
 
 数论 / Number theory
 

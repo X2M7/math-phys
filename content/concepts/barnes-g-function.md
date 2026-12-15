@@ -1,15 +1,16 @@
 ---
-title: 巴尼斯G函数 / Barnes G-function
-description: 巴尼斯G函数 — Barnes G-function。中英文名称、参考来源与关联词条。
+title: Barnes G函数 / Barnes G-function
+description: Barnes G函数 — Barnes G-function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: barnes-g-function
-  zh: 巴尼斯G函数
+  zh: Barnes G函数
   en: Barnes G-function
   variants:
     - G函数
     - 巴尼斯G函數
+    - 巴尼斯G函数
   subjects:
     - 分析学 / Analysis
     - 数论 / Number theory
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴尼斯G函数** · **Barnes G-function**
+**Barnes G函数** · **Barnes G-function**
 
 分析学 / Analysis · 数论 / Number theory
 

@@ -1,15 +1,15 @@
 ---
-title: 斯科特连续性 / Scott continuity
-description: 斯科特连续性 — Scott continuity。中英文名称、参考来源与关联词条。
+title: Scott连续性 / Scott continuity
+description: Scott连续性 — Scott continuity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: scott-continuity
-  zh: 斯科特连续性
+  zh: Scott连续性
   en: Scott continuity
   variants:
-    - Scott连续性
     - 斯科特連續性
+    - 斯科特连续性
   subjects:
     - 离散数学 / Discrete mathematics
     - 拓扑学 / Topology
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯科特连续性** · **Scott continuity**
+**Scott连续性** · **Scott continuity**
 
 离散数学 / Discrete mathematics · 拓扑学 / Topology
 

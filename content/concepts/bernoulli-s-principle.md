@@ -1,11 +1,11 @@
 ---
-title: 伯努利定律 / Bernoulli's principle
-description: 伯努利定律 — Bernoulli's principle。中英文名称、参考来源与关联词条。
+title: Bernoulli定律 / Bernoulli's principle
+description: Bernoulli定律 — Bernoulli's principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bernoulli-s-principle
-  zh: 伯努利定律
+  zh: Bernoulli定律
   en: Bernoulli's principle
   variants:
     - 伯努利原理
@@ -17,6 +17,7 @@ concept:
     - 白努利定律
     - 白努利原理
     - Bernoulli's equation
+    - 伯努利定律
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯努利定律** · **Bernoulli's principle**
+**Bernoulli定律** · **Bernoulli's principle**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

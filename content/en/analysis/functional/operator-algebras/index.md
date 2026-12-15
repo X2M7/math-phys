@@ -49,20 +49,20 @@ This branch and its subdivisions contain **16 concepts**.
 
 - [Operator algebra / 算子代数](/concepts/operator-algebra)
 - [C\*-algebra / C\*-代数](/concepts/c-star-algebra)
-- [Von Neumann algebra / 冯·诺伊曼代数](/concepts/von-neumann-algebra)
-- [Banach algebra / 巴拿赫代数](/concepts/banach-algebra)
+- [Von Neumann algebra / Von Neumann代数](/concepts/von-neumann-algebra)
+- [Banach algebra / Banach代数](/concepts/banach-algebra)
 - [Density matrix / 密度矩阵](/concepts/density-matrix)
-- [Fock space / 福克空间](/concepts/fock-space)
-- [Gelfand representation / 盖尔范德表示](/concepts/gelfand-representation)
-- [Gelfand–Naimark–Segal construction / 盖尔范德–奈马克–西格尔构造](/concepts/gelfandnaimarksegal-construction)
+- [Fock space / Fock空间](/concepts/fock-space)
+- [Gelfand representation / Gelfand表示](/concepts/gelfand-representation)
+- [Gelfand–Naimark–Segal construction / Gelfand–Naimark–Segal构造](/concepts/gelfandnaimarksegal-construction)
 - [Noncommutative topology / 非交换拓扑](/concepts/noncommutative-topology)
 - [Operator (physics) / 算符](/concepts/operator-physics)
 - [Operator space / 算子空间](/concepts/operator-space)
 - [Operator system / 算子系统](/concepts/operator-system)
 - [Partial trace / 分迹](/concepts/partial-trace)
 - [Quantum state / 量子态](/concepts/quantum-state)
-- [Stinespring dilation theorem / 斯坦斯普林扩张定理](/concepts/stinespring-dilation-theorem)
-- [Stone–von Neumann theorem / 斯通-冯诺伊曼定理](/concepts/stonevon-neumann-theorem)
+- [Stinespring dilation theorem / Stinespring扩张定理](/concepts/stinespring-dilation-theorem)
+- [Stone–von Neumann theorem / Stone–von Neumann定理](/concepts/stonevon-neumann-theorem)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

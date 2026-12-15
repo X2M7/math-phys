@@ -1,15 +1,16 @@
 ---
-title: 斯科惹函数 / Scorer's function
-description: 斯科惹函数 — Scorer's function。中英文名称、参考来源与关联词条。
+title: Scorer函数 / Scorer's function
+description: Scorer函数 — Scorer's function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: scorer-s-function
-  zh: 斯科惹函数
+  zh: Scorer函数
   en: Scorer's function
   variants:
     - Scorer函數
     - 斯科惹函數
+    - 斯科惹函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯科惹函数** · **Scorer's function**
+**Scorer函数** · **Scorer's function**
 
 分析学 / Analysis
 

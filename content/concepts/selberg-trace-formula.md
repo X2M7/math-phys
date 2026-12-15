@@ -1,14 +1,15 @@
 ---
-title: 塞尔伯格迹公式 / Selberg trace formula
-description: 塞尔伯格迹公式 — Selberg trace formula。中英文名称、参考来源与关联词条。
+title: Selberg迹公式 / Selberg trace formula
+description: Selberg迹公式 — Selberg trace formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: selberg-trace-formula
-  zh: 塞尔伯格迹公式
+  zh: Selberg迹公式
   en: Selberg trace formula
   variants:
     - 塞爾伯格跡公式
+    - 塞尔伯格迹公式
   subjects:
     - 分析学 / Analysis
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**塞尔伯格迹公式** · **Selberg trace formula**
+**Selberg迹公式** · **Selberg trace formula**
 
 分析学 / Analysis · 数论 / Number theory
 

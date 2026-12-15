@@ -1,17 +1,18 @@
 ---
-title: 阿基米德公理 / Archimedean property
-description: 阿基米德公理 — Archimedean property。中英文名称、参考来源与关联词条。
+title: Archimedes公理 / Archimedean property
+description: Archimedes公理 — Archimedean property。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: archimedean-property
-  zh: 阿基米德公理
+  zh: Archimedes公理
   en: Archimedean property
   variants:
     - 阿基米德原理 (數學)
     - 阿基米德性
     - 阿基米德原理 (数学)
     - 阿基米德性質
+    - 阿基米德公理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿基米德公理** · **Archimedean property**
+**Archimedes公理** · **Archimedean property**
 
 代数 / Algebra
 

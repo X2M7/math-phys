@@ -1,17 +1,18 @@
 ---
-title: 厄农映射 / Hénon map
-description: 厄农映射 — Hénon map。中英文名称、参考来源与关联词条。
+title: Hénon映射 / Hénon map
+description: Hénon映射 — Hénon map。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: henon-map
-  zh: 厄农映射
+  zh: Hénon映射
   en: Hénon map
   variants:
     - 艾儂對映
     - Henon map
     - Henon mapping
     - 厄農映射
+    - 厄农映射
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**厄农映射** · **Hénon map**
+**Hénon映射** · **Hénon map**
 
 微分方程与动力系统 / Differential equations and dynamics
 

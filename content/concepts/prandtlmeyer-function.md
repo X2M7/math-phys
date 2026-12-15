@@ -1,15 +1,16 @@
 ---
-title: 普朗特-迈耶函数 / Prandtl–Meyer function
-description: 普朗特-迈耶函数 — Prandtl–Meyer function。中英文名称、参考来源与关联词条。
+title: Prandtl–Meyer函数 / Prandtl–Meyer function
+description: Prandtl–Meyer函数 — Prandtl–Meyer function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: prandtlmeyer-function
-  zh: 普朗特-迈耶函数
+  zh: Prandtl–Meyer函数
   en: Prandtl–Meyer function
   variants:
     - 普朗特－迈耶函数
     - 普朗特-邁耶函數
+    - 普朗特-迈耶函数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗特-迈耶函数** · **Prandtl–Meyer function**
+**Prandtl–Meyer函数** · **Prandtl–Meyer function**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

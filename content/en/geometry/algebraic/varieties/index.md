@@ -49,16 +49,16 @@ This branch and its subdivisions contain **14 concepts**.
 - [Algebraic variety / 代数簇](/concepts/algebraic-variety)
 - [Birational geometry / 双有理几何](/concepts/birational-geometry)
 - [Resolution of singularities / 奇点解消](/concepts/resolution-of-singularities)
-- [Bézout's theorem / 贝祖定理](/concepts/bezout-s-theorem)
+- [Bézout's theorem / Bézout定理](/concepts/bezout-s-theorem)
 - [Enumerative geometry / 枚举几何](/concepts/enumerative-geometry)
-- [Fermat curve / 费马曲线](/concepts/fermat-curve)
-- [Hilbert's fifteenth problem / 希尔伯特第十五问题](/concepts/hilbert-s-fifteenth-problem)
+- [Fermat curve / Fermat曲线](/concepts/fermat-curve)
+- [Hilbert's fifteenth problem / Hilbert第十五问题](/concepts/hilbert-s-fifteenth-problem)
 - [Hypersurface / 超曲面](/concepts/hypersurface)
-- [Jacobian conjecture / 雅可比猜想](/concepts/jacobian-conjecture)
+- [Jacobian conjecture / Jacobi猜想](/concepts/jacobian-conjecture)
 - [Rational mapping / 有理映射](/concepts/rational-mapping)
 - [Rational variety / 有理簇](/concepts/rational-variety)
 - [Tropical geometry / 热带几何](/concepts/tropical-geometry)
-- [Wu's method of characteristic set / 吴消元法](/concepts/wu-s-method-of-characteristic-set)
+- [Wu's method of characteristic set / Wu消元法](/concepts/wu-s-method-of-characteristic-set)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

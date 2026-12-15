@@ -1,15 +1,16 @@
 ---
-title: 高斯有理数 / Gaussian rational
-description: 高斯有理数 — Gaussian rational。中英文名称、参考来源与关联词条。
+title: Gauss有理数 / Gaussian rational
+description: Gauss有理数 — Gaussian rational。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-rational
-  zh: 高斯有理数
+  zh: Gauss有理数
   en: Gaussian rational
   variants:
     - Gaussian number
     - 高斯有理數
+    - 高斯有理数
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯有理数** · **Gaussian rational**
+**Gauss有理数** · **Gaussian rational**
 
 代数 / Algebra · 分析学 / Analysis · 数论 / Number theory
 

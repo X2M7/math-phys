@@ -1,15 +1,16 @@
 ---
-title: 塞伯格-维腾映射 / Seiberg–Witten map
-description: 塞伯格-维腾映射 — Seiberg–Witten map。中英文名称、参考来源与关联词条。
+title: Seiberg–Witten映射 / Seiberg–Witten map
+description: Seiberg–Witten映射 — Seiberg–Witten map。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: seibergwitten-map
-  zh: 塞伯格-维腾映射
+  zh: Seiberg–Witten映射
   en: Seiberg–Witten map
   variants:
     - Seiberg-Witten map
     - 塞伯格-維騰映射
+    - 塞伯格-维腾映射
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**塞伯格-维腾映射** · **Seiberg–Witten map**
+**Seiberg–Witten映射** · **Seiberg–Witten map**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,14 +1,15 @@
 ---
-title: 莱特希尔八次方律 / Lighthill's eighth power law
-description: 莱特希尔八次方律 — Lighthill's eighth power law。中英文名称、参考来源与关联词条。
+title: Lighthill八次方律 / Lighthill's eighth power law
+description: Lighthill八次方律 — Lighthill's eighth power law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lighthill-s-eighth-power-law
-  zh: 莱特希尔八次方律
+  zh: Lighthill八次方律
   en: Lighthill's eighth power law
   variants:
     - 萊特希爾八次方律
+    - 莱特希尔八次方律
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莱特希尔八次方律** · **Lighthill's eighth power law**
+**Lighthill八次方律** · **Lighthill's eighth power law**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

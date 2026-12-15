@@ -1,11 +1,11 @@
 ---
-title: 马克士威方程组 / Maxwell's equations
-description: 马克士威方程组 — Maxwell's equations。中英文名称、参考来源与关联词条。
+title: Maxwell方程组 / Maxwell's equations
+description: Maxwell方程组 — Maxwell's equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maxwell-s-equations
-  zh: 马克士威方程组
+  zh: Maxwell方程组
   en: Maxwell's equations
   variants:
     - 麦克斯韦方程组
@@ -13,6 +13,7 @@ concept:
     - Maxwell equations
     - Maxwell's laws
     - 馬克士威方程組
+    - 马克士威方程组
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 电磁学与光学 / Electromagnetism and optics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马克士威方程组** · **Maxwell's equations**
+**Maxwell方程组** · **Maxwell's equations**
 
 微分方程与动力系统 / Differential equations and dynamics · 电磁学与光学 / Electromagnetism and optics
 

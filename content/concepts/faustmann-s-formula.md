@@ -1,13 +1,14 @@
 ---
-title: 福斯特曼模型 / Faustmann's formula
-description: 福斯特曼模型 — Faustmann's formula。中英文名称、参考来源与关联词条。
+title: Faustmann模型 / Faustmann's formula
+description: Faustmann模型 — Faustmann's formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: faustmann-s-formula
-  zh: 福斯特曼模型
+  zh: Faustmann模型
   en: Faustmann's formula
-  variants: []
+  variants:
+    - 福斯特曼模型
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**福斯特曼模型** · **Faustmann's formula**
+**Faustmann模型** · **Faustmann's formula**
 
 数值分析与优化 / Numerical analysis and optimization
 

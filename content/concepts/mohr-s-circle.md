@@ -1,16 +1,17 @@
 ---
-title: 莫尔圆 / Mohr's circle
-description: 莫尔圆 — Mohr's circle。中英文名称、参考来源与关联词条。
+title: Mohr圆 / Mohr's circle
+description: Mohr圆 — Mohr's circle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mohr-s-circle
-  zh: 莫尔圆
+  zh: Mohr圆
   en: Mohr's circle
   variants:
     - 摩爾圓
     - Mohr circle
     - 莫爾圓
+    - 莫尔圆
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫尔圆** · **Mohr's circle**
+**Mohr圆** · **Mohr's circle**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

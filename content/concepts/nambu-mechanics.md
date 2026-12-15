@@ -1,16 +1,17 @@
 ---
-title: 南部力学 / Nambu mechanics
-description: 南部力学 — Nambu mechanics。中英文名称、参考来源与关联词条。
+title: Nambu力学 / Nambu mechanics
+description: Nambu力学 — Nambu mechanics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nambu-mechanics
-  zh: 南部力学
+  zh: Nambu力学
   en: Nambu mechanics
   variants:
     - 南部-泊松流形
     - 南部力學
     - 南部-泊鬆流形
+    - 南部力学
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**南部力学** · **Nambu mechanics**
+**Nambu力学** · **Nambu mechanics**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

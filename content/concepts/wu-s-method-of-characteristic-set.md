@@ -1,15 +1,16 @@
 ---
-title: 吴消元法 / Wu's method of characteristic set
-description: 吴消元法 — Wu's method of characteristic set。中英文名称、参考来源与关联词条。
+title: Wu消元法 / Wu's method of characteristic set
+description: Wu消元法 — Wu's method of characteristic set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wu-s-method-of-characteristic-set
-  zh: 吴消元法
+  zh: Wu消元法
   en: Wu's method of characteristic set
   variants:
     - 吴特征列方法
     - 吳消元法
+    - 吴消元法
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吴消元法** · **Wu's method of characteristic set**
+**Wu消元法** · **Wu's method of characteristic set**
 
 代数 / Algebra · 几何学 / Geometry
 

@@ -1,17 +1,18 @@
 ---
-title: 权方和不等式 / Titu's lemma
-description: 权方和不等式 — Titu's lemma。中英文名称、参考来源与关联词条。
+title: Titu引理 / Titu's lemma
+description: Titu引理 — Titu's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: titu-s-lemma
-  zh: 权方和不等式
+  zh: Titu引理
   en: Titu's lemma
   variants:
     - Bergström's inequality
     - Engel's form
     - Sedrakyan's inequality
     - 權方和不等式
+    - 权方和不等式
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**权方和不等式** · **Titu's lemma**
+**Titu引理** · **Titu's lemma**
 
 代数 / Algebra · 分析学 / Analysis
 

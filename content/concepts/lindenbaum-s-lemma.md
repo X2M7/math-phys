@@ -1,14 +1,15 @@
 ---
-title: 林登鲍姆引理 / Lindenbaum's lemma
-description: 林登鲍姆引理 — Lindenbaum's lemma。中英文名称、参考来源与关联词条。
+title: Lindenbaum引理 / Lindenbaum's lemma
+description: Lindenbaum引理 — Lindenbaum's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lindenbaum-s-lemma
-  zh: 林登鲍姆引理
+  zh: Lindenbaum引理
   en: Lindenbaum's lemma
   variants:
     - 林登鮑姆引理
+    - 林登鲍姆引理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**林登鲍姆引理** · **Lindenbaum's lemma**
+**Lindenbaum引理** · **Lindenbaum's lemma**
 
 数学基础与逻辑 / Foundations and logic
 

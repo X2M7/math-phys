@@ -1,14 +1,15 @@
 ---
-title: 高斯曲率 / Gaussian curvature
-description: 高斯曲率 — Gaussian curvature。中英文名称、参考来源与关联词条。
+title: Gauss曲率 / Gaussian curvature
+description: Gauss曲率 — Gaussian curvature。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-curvature
-  zh: 高斯曲率
+  zh: Gauss曲率
   en: Gaussian curvature
   variants:
     - Gauss curvature
+    - 高斯曲率
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯曲率** · **Gaussian curvature**
+**Gauss曲率** · **Gaussian curvature**
 
 几何学 / Geometry
 

@@ -1,14 +1,15 @@
 ---
-title: 迈尔矩阵法 / Maier's matrix method
-description: 迈尔矩阵法 — Maier's matrix method。中英文名称、参考来源与关联词条。
+title: Maier矩阵法 / Maier's matrix method
+description: Maier矩阵法 — Maier's matrix method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maier-s-matrix-method
-  zh: 迈尔矩阵法
+  zh: Maier矩阵法
   en: Maier's matrix method
   variants:
     - 邁爾矩陣法
+    - 迈尔矩阵法
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**迈尔矩阵法** · **Maier's matrix method**
+**Maier矩阵法** · **Maier's matrix method**
 
 数论 / Number theory
 

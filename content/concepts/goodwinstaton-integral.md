@@ -1,15 +1,16 @@
 ---
-title: 古德温 - 斯塔顿积分 / Goodwin–Staton integral
-description: 古德温 - 斯塔顿积分 — Goodwin–Staton integral。中英文名称、参考来源与关联词条。
+title: Goodwin–Staton积分 / Goodwin–Staton integral
+description: Goodwin–Staton积分 — Goodwin–Staton integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: goodwinstaton-integral
-  zh: 古德温 - 斯塔顿积分
+  zh: Goodwin–Staton积分
   en: Goodwin–Staton integral
   variants:
     - Goodwin-Staton Integral
     - 古德溫 - 斯塔頓積分
+    - 古德温 - 斯塔顿积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**古德温 - 斯塔顿积分** · **Goodwin–Staton integral**
+**Goodwin–Staton积分** · **Goodwin–Staton integral**
 
 分析学 / Analysis
 

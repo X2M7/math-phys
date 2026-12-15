@@ -1,11 +1,11 @@
 ---
-title: 克莱因-戈尔登方程 / Klein–Gordon equation
-description: 克莱因-戈尔登方程 — Klein–Gordon equation。中英文名称、参考来源与关联词条。
+title: Klein–Gordon方程 / Klein–Gordon equation
+description: Klein–Gordon方程 — Klein–Gordon equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kleingordon-equation
-  zh: 克莱因-戈尔登方程
+  zh: Klein–Gordon方程
   en: Klein–Gordon equation
   variants:
     - 克莱因-高登方程
@@ -20,6 +20,7 @@ concept:
     - K-G equation
     - KG equation
     - Klein-Gordon Equation
+    - 克莱因-戈尔登方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -31,7 +32,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱因-戈尔登方程** · **Klein–Gordon equation**
+**Klein–Gordon方程** · **Klein–Gordon equation**
 
 微分方程与动力系统 / Differential equations and dynamics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles · 相对论与引力 / Relativity and gravitation
 

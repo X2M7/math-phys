@@ -42,10 +42,10 @@ This branch and its subdivisions contain **8 concepts**.
 - [Random matrix / 随机矩阵](/concepts/random-matrix)
 - [Random measure / 随机测度](/concepts/random-measure)
 - [Stochastic geometry / 随机几何学](/concepts/stochastic-geometry)
-- [Gaussian free field / 高斯自由场](/concepts/gaussian-free-field)
+- [Gaussian free field / Gauss自由场](/concepts/gaussian-free-field)
 - [Graphon / 图极限](/concepts/graphon)
 - [Probabilistic metric space / 概率度量空间](/concepts/probabilistic-metric-space)
-- [Schramm–Loewner evolution / 施拉姆-勒夫纳演进](/concepts/schrammloewner-evolution)
+- [Schramm–Loewner evolution / Schramm–Loewner演进](/concepts/schrammloewner-evolution)
 - [Stochastic quantization / 随机量子化](/concepts/stochastic-quantization)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

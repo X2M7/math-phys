@@ -1,11 +1,11 @@
 ---
-title: 柯西序列 / Cauchy sequence
-description: 柯西序列 — Cauchy sequence。中英文名称、参考来源与关联词条。
+title: Cauchy序列 / Cauchy sequence
+description: Cauchy序列 — Cauchy sequence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-sequence
-  zh: 柯西序列
+  zh: Cauchy序列
   en: Cauchy sequence
   variants:
     - 基本列
@@ -15,6 +15,7 @@ concept:
     - 柯西數列
     - 柯西准则
     - cauchy sequence
+    - 柯西序列
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西序列** · **Cauchy sequence**
+**Cauchy序列** · **Cauchy sequence**
 
 代数 / Algebra
 

@@ -1,14 +1,15 @@
 ---
-title: 琼斯多项式 / Jones polynomial
-description: 琼斯多项式 — Jones polynomial。中英文名称、参考来源与关联词条。
+title: Jones多项式 / Jones polynomial
+description: Jones多项式 — Jones polynomial。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jones-polynomial
-  zh: 琼斯多项式
+  zh: Jones多项式
   en: Jones polynomial
   variants:
     - 瓊斯多項式
+    - 琼斯多项式
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**琼斯多项式** · **Jones polynomial**
+**Jones多项式** · **Jones polynomial**
 
 拓扑学 / Topology
 

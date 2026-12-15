@@ -1,16 +1,16 @@
 ---
-title: 巴拿赫空间 / Banach space
-description: 巴拿赫空间 — Banach space。中英文名称、参考来源与关联词条。
+title: Banach空间 / Banach space
+description: Banach空间 — Banach space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: banach-space
-  zh: 巴拿赫空间
+  zh: Banach空间
   en: Banach space
   variants:
-    - Banach空间
     - 巴拿赫空間
     - 巴那赫空間
+    - 巴拿赫空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴拿赫空间** · **Banach space**
+**Banach空间** · **Banach space**
 
 分析学 / Analysis
 

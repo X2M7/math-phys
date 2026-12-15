@@ -1,5 +1,5 @@
 ---
-title: 随机游动、马尔可夫过程与时间序列
+title: 随机游动、Markov过程与时间序列
 description: 转移、平稳性、跳跃和随时间变化的随机序列。
 lang: zh
 alt: /en/probability_statistics/processes/markov-processes/
@@ -13,7 +13,7 @@ treeNode: probability_statistics-processes-markov-processes
 treePathZh:
   - 概率与统计
   - 随机过程与随机分析
-  - 随机游动、马尔可夫过程与时间序列
+  - 随机游动、Markov过程与时间序列
 treePathEn:
   - Probability and statistics
   - Stochastic processes and stochastic analysis
@@ -54,23 +54,23 @@ treeConcepts:
 ## 概念词条
 
 - [随机过程 / Stochastic process](/concepts/stochastic-process)
-- [马尔可夫链 / Markov chain](/concepts/markov-chain)
+- [Markov链 / Markov chain](/concepts/markov-chain)
 - [随机漫步 / Random walk](/concepts/random-walk)
-- [布朗运动 / Brownian motion](/concepts/brownian-motion)
+- [Brown运动 / Brownian motion](/concepts/brownian-motion)
 - [平稳过程 / Stationary process](/concepts/stationary-process)
 - [自协方差 / Autocovariance](/concepts/autocovariance)
-- [伯努利过程 / Bernoulli process](/concepts/bernoulli-process)
-- [贝塞尔过程 / Bessel process](/concepts/bessel-process)
+- [Bernoulli过程 / Bernoulli process](/concepts/bernoulli-process)
+- [Bessel过程 / Bessel process](/concepts/bessel-process)
 - [中餐馆过程 / Chinese restaurant process](/concepts/chinese-restaurant-process)
 - [连续时间随机过程 / Continuous-time stochastic process](/concepts/continuous-time-stochastic-process)
 - [计数过程 / Counting process](/concepts/counting-process)
-- [高斯噪声 / Gaussian noise](/concepts/gaussian-noise)
-- [高斯过程 / Gaussian process](/concepts/gaussian-process)
+- [Gauss噪声 / Gaussian noise](/concepts/gaussian-noise)
+- [Gauss过程 / Gaussian process](/concepts/gaussian-process)
 - [击中时 / Hitting time](/concepts/hitting-time)
 - [不变测度 / Invariant measure](/concepts/invariant-measure)
 - [跳跃过程 / Jump process](/concepts/jump-process)
-- [奥恩斯坦-乌伦贝克过程 / Ornstein–Uhlenbeck process](/concepts/ornsteinuhlenbeck-process)
-- [乱数斐波那契数列 / Random Fibonacci sequence](/concepts/random-fibonacci-sequence)
+- [Ornstein–Uhlenbeck过程 / Ornstein–Uhlenbeck process](/concepts/ornsteinuhlenbeck-process)
+- [乱数Fibonacci数列 / Random Fibonacci sequence](/concepts/random-fibonacci-sequence)
 - [随机漫步假说 / Random walk hypothesis](/concepts/random-walk-hypothesis)
 - [谱密度 / Spectral density](/concepts/spectral-density)
 - [时间序列 / Time series](/concepts/time-series)

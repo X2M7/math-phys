@@ -1,14 +1,15 @@
 ---
-title: 伽罗瓦群 / Galois group
-description: 伽罗瓦群 — Galois group。中英文名称、参考来源与关联词条。
+title: Galois群 / Galois group
+description: Galois群 — Galois group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galois-group
-  zh: 伽罗瓦群
+  zh: Galois群
   en: Galois group
   variants:
     - 伽羅瓦群
+    - 伽罗瓦群
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽罗瓦群** · **Galois group**
+**Galois群** · **Galois group**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic · 数论 / Number theory · 拓扑学 / Topology
 

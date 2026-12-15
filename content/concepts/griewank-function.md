@@ -1,14 +1,15 @@
 ---
-title: 格里旺克函数 / Griewank function
-description: 格里旺克函数 — Griewank function。中英文名称、参考来源与关联词条。
+title: Griewank函数 / Griewank function
+description: Griewank函数 — Griewank function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: griewank-function
-  zh: 格里旺克函数
+  zh: Griewank函数
   en: Griewank function
   variants:
     - 格里旺克函數
+    - 格里旺克函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格里旺克函数** · **Griewank function**
+**Griewank函数** · **Griewank function**
 
 分析学 / Analysis
 

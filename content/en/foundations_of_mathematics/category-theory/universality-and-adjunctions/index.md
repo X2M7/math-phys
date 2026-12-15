@@ -56,7 +56,7 @@ This branch and its subdivisions contain **19 concepts**.
 - [Product (category theory) / 积 (范畴论)](/concepts/product-category-theory)
 - [Adjoint functors / 伴随函子](/concepts/adjoint-functors)
 - [Representable functor / 可表函子](/concepts/representable-functor)
-- [Yoneda lemma / 米田引理](/concepts/yoneda-lemma)
+- [Yoneda lemma / Yoneda引理](/concepts/yoneda-lemma)
 - [Monad (category theory) / 单子 (范畴论)](/concepts/monad-category-theory)
 - [Cone (category theory) / 锥 (范畴论)](/concepts/cone-category-theory)
 - [Duality (mathematics) / 对偶 (数学)](/concepts/duality-mathematics)

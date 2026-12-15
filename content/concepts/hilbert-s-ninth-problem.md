@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第九问题 / Hilbert's ninth problem
-description: 希尔伯特第九问题 — Hilbert's ninth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第九问题 / Hilbert's ninth problem
+description: Hilbert第九问题 — Hilbert's ninth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-ninth-problem
-  zh: 希尔伯特第九问题
+  zh: Hilbert第九问题
   en: Hilbert's ninth problem
   variants:
     - 希爾伯特第九問題
+    - 希尔伯特第九问题
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第九问题** · **Hilbert's ninth problem**
+**Hilbert第九问题** · **Hilbert's ninth problem**
 
 数论 / Number theory
 

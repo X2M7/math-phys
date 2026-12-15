@@ -1,16 +1,16 @@
 ---
-title: 舒尔引理 / Schur's lemma
-description: 舒尔引理 — Schur's lemma。中英文名称、参考来源与关联词条。
+title: Schur引理 / Schur's lemma
+description: Schur引理 — Schur's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schur-s-lemma
-  zh: 舒尔引理
+  zh: Schur引理
   en: Schur's lemma
   variants:
     - Schur 引理
-    - Schur引理
     - 舒爾引理
+    - 舒尔引理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**舒尔引理** · **Schur's lemma**
+**Schur引理** · **Schur's lemma**
 
 代数 / Algebra
 

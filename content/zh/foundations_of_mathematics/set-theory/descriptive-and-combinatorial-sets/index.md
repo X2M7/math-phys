@@ -41,14 +41,14 @@ treeConcepts:
 ## 概念词条
 
 - [描述集合论 / Descriptive set theory](/concepts/descriptive-set-theory)
-- [博雷尔集 / Borel set](/concepts/borel-set)
+- [Borel集 / Borel set](/concepts/borel-set)
 - [完美集合 / Perfect set](/concepts/perfect-set)
 - [不可测集 / Non-measurable set](/concepts/non-measurable-set)
-- [巴拿赫-塔斯基定理 / Banach–Tarski paradox](/concepts/banachtarski-paradox)
+- [Banach–Tarski定理 / Banach–Tarski paradox](/concepts/banachtarski-paradox)
 - [闭无界集 / Club set](/concepts/club-set)
 - [无穷元组合学 / Infinitary combinatorics](/concepts/infinitary-combinatorics)
 - [可数链条件 / Countable chain condition](/concepts/countable-chain-condition)
-- [苏斯林问题 / Suslin's problem](/concepts/suslin-s-problem)
+- [Suslin问题 / Suslin's problem](/concepts/suslin-s-problem)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

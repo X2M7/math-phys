@@ -1,11 +1,11 @@
 ---
-title: 欧几里得整环 / Euclidean domain
-description: 欧几里得整环 — Euclidean domain。中英文名称、参考来源与关联词条。
+title: Euclid整环 / Euclidean domain
+description: Euclid整环 — Euclidean domain。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euclidean-domain
-  zh: 欧几里得整环
+  zh: Euclid整环
   en: Euclidean domain
   variants:
     - 歐幾里德環
@@ -13,6 +13,7 @@ concept:
     - 歐幾里德域
     - 歐幾里得環
     - 歐幾里得整環
+    - 欧几里得整环
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧几里得整环** · **Euclidean domain**
+**Euclid整环** · **Euclidean domain**
 
 代数 / Algebra
 

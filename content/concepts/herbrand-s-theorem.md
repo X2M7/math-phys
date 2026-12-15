@@ -1,17 +1,18 @@
 ---
-title: 埃尔布朗定理 / Herbrand's theorem
-description: 埃尔布朗定理 — Herbrand's theorem。中英文名称、参考来源与关联词条。
+title: Herbrand定理 / Herbrand's theorem
+description: Herbrand定理 — Herbrand's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: herbrand-s-theorem
-  zh: 埃尔布朗定理
+  zh: Herbrand定理
   en: Herbrand's theorem
   variants:
     - 赫尔不兰特
     - 赫尔不兰特定理
     - 赫爾不蘭特定理
     - 埃爾布朗定理
+    - 埃尔布朗定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃尔布朗定理** · **Herbrand's theorem**
+**Herbrand定理** · **Herbrand's theorem**
 
 数学基础与逻辑 / Foundations and logic
 

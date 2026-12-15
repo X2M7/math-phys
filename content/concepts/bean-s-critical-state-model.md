@@ -1,13 +1,14 @@
 ---
-title: 比恩模型 / Bean's critical state model
-description: 比恩模型 — Bean's critical state model。中英文名称、参考来源与关联词条。
+title: Bean模型 / Bean's critical state model
+description: Bean模型 — Bean's critical state model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bean-s-critical-state-model
-  zh: 比恩模型
+  zh: Bean模型
   en: Bean's critical state model
-  variants: []
+  variants:
+    - 比恩模型
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**比恩模型** · **Bean's critical state model**
+**Bean模型** · **Bean's critical state model**
 
 凝聚态物理 / Condensed matter physics
 

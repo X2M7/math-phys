@@ -1,15 +1,16 @@
 ---
-title: 庞加莱对偶性 / Poincaré duality
-description: 庞加莱对偶性 — Poincaré duality。中英文名称、参考来源与关联词条。
+title: Poincaré对偶性 / Poincaré duality
+description: Poincaré对偶性 — Poincaré duality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-duality
-  zh: 庞加莱对偶性
+  zh: Poincaré对偶性
   en: Poincaré duality
   variants:
     - Poincare duality
     - 龐加萊對偶性
+    - 庞加莱对偶性
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱对偶性** · **Poincaré duality**
+**Poincaré对偶性** · **Poincaré duality**
 
 代数 / Algebra · 几何学 / Geometry · 拓扑学 / Topology
 

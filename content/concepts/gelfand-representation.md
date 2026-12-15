@@ -1,13 +1,14 @@
 ---
-title: 盖尔范德表示 / Gelfand representation
-description: 盖尔范德表示 — Gelfand representation。中英文名称、参考来源与关联词条。
+title: Gelfand表示 / Gelfand representation
+description: Gelfand表示 — Gelfand representation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gelfand-representation
-  zh: 盖尔范德表示
+  zh: Gelfand表示
   en: Gelfand representation
-  variants: []
+  variants:
+    - 盖尔范德表示
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**盖尔范德表示** · **Gelfand representation**
+**Gelfand表示** · **Gelfand representation**
 
 分析学 / Analysis
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**盖尔范德表示**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**盖尔范德表示**。
 
 - [术语在线：《数学名词》（1993，第一版）—盖尔范德表示](https://www.termonline.cn/wordDetail?base=1&subject=c23595ca26a911eea70db068e6519520&termName=%E7%9B%96%E5%B0%94%E8%8C%83%E5%BE%B7%E8%A1%A8%E7%A4%BA)（全国科学技术名词审定委员会）。来源原译名：盖尔范德表示；原文英文：Gelfand representation。定位：术语编码 07\.0295；数学\_泛函分析\_巴拿赫代数；公布年度 1993；记录 ID c23595ca26a911eea70db068e6519520。
 

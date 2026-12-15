@@ -1,14 +1,15 @@
 ---
-title: 布拉格平面 / Bragg plane
-description: 布拉格平面 — Bragg plane。中英文名称、参考来源与关联词条。
+title: Bragg平面 / Bragg plane
+description: Bragg平面 — Bragg plane。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bragg-plane
-  zh: 布拉格平面
+  zh: Bragg平面
   en: Bragg plane
   variants:
     - 布拉格面
+    - 布拉格平面
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布拉格平面** · **Bragg plane**
+**Bragg平面** · **Bragg plane**
 
 分析学 / Analysis
 

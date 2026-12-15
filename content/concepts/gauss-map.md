@@ -1,14 +1,15 @@
 ---
-title: 高斯映射 / Gauss map
-description: 高斯映射 — Gauss map。中英文名称、参考来源与关联词条。
+title: Gauss映射 / Gauss map
+description: Gauss映射 — Gauss map。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gauss-map
-  zh: 高斯映射
+  zh: Gauss映射
   en: Gauss map
   variants:
     - 高斯對映
+    - 高斯映射
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯映射** · **Gauss map**
+**Gauss映射** · **Gauss map**
 
 几何学 / Geometry
 

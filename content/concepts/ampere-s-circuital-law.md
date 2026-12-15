@@ -1,15 +1,16 @@
 ---
-title: 安培环路定律 / Ampère's circuital law
-description: 安培环路定律 — Ampère's circuital law。中英文名称、参考来源与关联词条。
+title: Ampère环路定律 / Ampère's circuital law
+description: Ampère环路定律 — Ampère's circuital law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ampere-s-circuital-law
-  zh: 安培环路定律
+  zh: Ampère环路定律
   en: Ampère's circuital law
   variants:
     - 安培定律
     - 安培環路定律
+    - 安培环路定律
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**安培环路定律** · **Ampère's circuital law**
+**Ampère环路定律** · **Ampère's circuital law**
 
 电磁学与光学 / Electromagnetism and optics
 

@@ -1,16 +1,17 @@
 ---
-title: 勃格留波夫变换 / Bogoliubov transformation
-description: 勃格留波夫变换 — Bogoliubov transformation。中英文名称、参考来源与关联词条。
+title: Bogoliubov变换 / Bogoliubov transformation
+description: Bogoliubov变换 — Bogoliubov transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bogoliubov-transformation
-  zh: 勃格留波夫变换
+  zh: Bogoliubov变换
   en: Bogoliubov transformation
   variants:
     - 粒子-空穴变换
     - 粒子-空穴變換
     - 勃格留波夫變換
+    - 勃格留波夫变换
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勃格留波夫变换** · **Bogoliubov transformation**
+**Bogoliubov变换** · **Bogoliubov transformation**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

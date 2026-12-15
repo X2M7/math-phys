@@ -1,11 +1,11 @@
 ---
-title: 普朗克黑体辐射定律 / Planck's law
-description: 普朗克黑体辐射定律 — Planck's law。中英文名称、参考来源与关联词条。
+title: Planck黑体辐射定律 / Planck's law
+description: Planck黑体辐射定律 — Planck's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: planck-s-law
-  zh: 普朗克黑体辐射定律
+  zh: Planck黑体辐射定律
   en: Planck's law
   variants:
     - 黑体辐射定律
@@ -18,6 +18,7 @@ concept:
     - 黑體輻射定律
     - 普朗克黑體公式
     - Planck radiation law
+    - 普朗克黑体辐射定律
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗克黑体辐射定律** · **Planck's law**
+**Planck黑体辐射定律** · **Planck's law**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

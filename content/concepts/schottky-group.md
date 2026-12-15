@@ -1,13 +1,14 @@
 ---
-title: 肖特基群 / Schottky group
-description: 肖特基群 — Schottky group。中英文名称、参考来源与关联词条。
+title: Schottky群 / Schottky group
+description: Schottky群 — Schottky group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schottky-group
-  zh: 肖特基群
+  zh: Schottky群
   en: Schottky group
-  variants: []
+  variants:
+    - 肖特基群
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**肖特基群** · **Schottky group**
+**Schottky群** · **Schottky group**
 
 代数 / Algebra · 分析学 / Analysis · 几何学 / Geometry
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**肖特基群**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**肖特基群**。
 
 - [术语在线：《数学名词》（1993，第一版）—肖特基群](https://www.termonline.cn/wordDetail?base=1&subject=96f4954826a911ee8edbb068e6519520&termName=%E8%82%96%E7%89%B9%E5%9F%BA%E7%BE%A4)（全国科学技术名词审定委员会）。来源原译名：肖特基群；原文英文：Schottky group。定位：术语编码 05\.0481；数学\_分析学\_复分析；公布年度 1993；记录 ID 96f4954826a911ee8edbb068e6519520。
 

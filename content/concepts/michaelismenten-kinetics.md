@@ -1,11 +1,11 @@
 ---
-title: 米-门二氏动力学 / Michaelis–Menten kinetics
-description: 米-门二氏动力学 — Michaelis–Menten kinetics。中英文名称、参考来源与关联词条。
+title: Michaelis–Menten动力学 / Michaelis–Menten kinetics
+description: Michaelis–Menten动力学 — Michaelis–Menten kinetics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: michaelismenten-kinetics
-  zh: 米-门二氏动力学
+  zh: Michaelis–Menten动力学
   en: Michaelis–Menten kinetics
   variants:
     - 米氏方程
@@ -13,6 +13,7 @@ concept:
     - Michaelis-Menten equation
     - Michaelis–Menten equation
     - 米-門二氏動力學
+    - 米-门二氏动力学
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**米-门二氏动力学** · **Michaelis–Menten kinetics**
+**Michaelis–Menten动力学** · **Michaelis–Menten kinetics**
 
 微分方程与动力系统 / Differential equations and dynamics
 

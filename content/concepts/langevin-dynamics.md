@@ -1,14 +1,15 @@
 ---
-title: 朗之万动力学 / Langevin dynamics
-description: 朗之万动力学 — Langevin dynamics。中英文名称、参考来源与关联词条。
+title: Langevin动力学 / Langevin dynamics
+description: Langevin动力学 — Langevin dynamics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: langevin-dynamics
-  zh: 朗之万动力学
+  zh: Langevin动力学
   en: Langevin dynamics
   variants:
     - 朗之萬動力學
+    - 朗之万动力学
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗之万动力学** · **Langevin dynamics**
+**Langevin动力学** · **Langevin dynamics**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 几何学 / Geometry · 热力学与统计物理 / Thermodynamics and statistical physics
 

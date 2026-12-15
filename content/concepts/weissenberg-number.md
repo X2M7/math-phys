@@ -1,14 +1,15 @@
 ---
-title: 魏森贝格数 / Weissenberg number
-description: 魏森贝格数 — Weissenberg number。中英文名称、参考来源与关联词条。
+title: Weissenberg数 / Weissenberg number
+description: Weissenberg数 — Weissenberg number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weissenberg-number
-  zh: 魏森贝格数
+  zh: Weissenberg数
   en: Weissenberg number
   variants:
     - 魏森貝格數
+    - 魏森贝格数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏森贝格数** · **Weissenberg number**
+**Weissenberg数** · **Weissenberg number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

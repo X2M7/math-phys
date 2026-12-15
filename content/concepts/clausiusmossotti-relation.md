@@ -1,11 +1,11 @@
 ---
-title: 克劳修斯-莫索提方程式 / Clausius–Mossotti relation
-description: 克劳修斯-莫索提方程式 — Clausius–Mossotti relation。中英文名称、参考来源与关联词条。
+title: Clausius–Mossotti方程式 / Clausius–Mossotti relation
+description: Clausius–Mossotti方程式 — Clausius–Mossotti relation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clausiusmossotti-relation
-  zh: 克劳修斯-莫索提方程式
+  zh: Clausius–Mossotti方程式
   en: Clausius–Mossotti relation
   variants:
     - 洛倫茲-洛倫茲關係
@@ -13,6 +13,7 @@ concept:
     - 克勞修斯-莫索提方程式
     - Clausius-Mossotti equation
     - Clausius-Mossotti formula
+    - 克劳修斯-莫索提方程式
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克劳修斯-莫索提方程式** · **Clausius–Mossotti relation**
+**Clausius–Mossotti方程式** · **Clausius–Mossotti relation**
 
 电磁学与光学 / Electromagnetism and optics
 

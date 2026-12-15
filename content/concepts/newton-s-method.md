@@ -1,16 +1,17 @@
 ---
-title: 牛顿法 / Newton's method
-description: 牛顿法 — Newton's method。中英文名称、参考来源与关联词条。
+title: Newton法 / Newton's method
+description: Newton法 — Newton's method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newton-s-method
-  zh: 牛顿法
+  zh: Newton法
   en: Newton's method
   variants:
     - 牛顿迭代法
     - 牛頓法
     - Newton–Raphson method
+    - 牛顿法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿法** · **Newton's method**
+**Newton法** · **Newton's method**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,15 +1,16 @@
 ---
-title: 卡鲁扎-克莱因理论 / Kaluza–Klein theory
-description: 卡鲁扎-克莱因理论 — Kaluza–Klein theory。中英文名称、参考来源与关联词条。
+title: Kaluza–Klein理论 / Kaluza–Klein theory
+description: Kaluza–Klein理论 — Kaluza–Klein theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kaluzaklein-theory
-  zh: 卡鲁扎-克莱因理论
+  zh: Kaluza–Klein理论
   en: Kaluza–Klein theory
   variants:
     - Kaluza-Klein theory
     - 卡魯扎-克萊因理論
+    - 卡鲁扎-克莱因理论
   subjects:
     - 宇宙学 / Cosmology
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡鲁扎-克莱因理论** · **Kaluza–Klein theory**
+**Kaluza–Klein理论** · **Kaluza–Klein theory**
 
 宇宙学 / Cosmology · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

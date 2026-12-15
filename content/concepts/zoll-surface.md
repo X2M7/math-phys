@@ -1,14 +1,15 @@
 ---
-title: 措尔曲面 / Zoll surface
-description: 措尔曲面 — Zoll surface。中英文名称、参考来源与关联词条。
+title: Zoll曲面 / Zoll surface
+description: Zoll曲面 — Zoll surface。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zoll-surface
-  zh: 措尔曲面
+  zh: Zoll曲面
   en: Zoll surface
   variants:
     - 措爾曲面
+    - 措尔曲面
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**措尔曲面** · **Zoll surface**
+**Zoll曲面** · **Zoll surface**
 
 几何学 / Geometry
 

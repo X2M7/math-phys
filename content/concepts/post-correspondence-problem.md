@@ -1,15 +1,16 @@
 ---
-title: 波斯特对应问题 / Post correspondence problem
-description: 波斯特对应问题 — Post correspondence problem。中英文名称、参考来源与关联词条。
+title: Post对应问题 / Post correspondence problem
+description: Post对应问题 — Post correspondence problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: post-correspondence-problem
-  zh: 波斯特对应问题
+  zh: Post对应问题
   en: Post correspondence problem
   variants:
     - Post's correspondence problem
     - 波斯特對應問題
+    - 波斯特对应问题
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**波斯特对应问题** · **Post correspondence problem**
+**Post对应问题** · **Post correspondence problem**
 
 数学基础与逻辑 / Foundations and logic
 

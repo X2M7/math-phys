@@ -1,14 +1,15 @@
 ---
-title: 高斯不动点 / Gaussian fixed point
-description: 高斯不动点 — Gaussian fixed point。中英文名称、参考来源与关联词条。
+title: Gauss不动点 / Gaussian fixed point
+description: Gauss不动点 — Gaussian fixed point。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-fixed-point
-  zh: 高斯不动点
+  zh: Gauss不动点
   en: Gaussian fixed point
   variants:
     - 高斯不動點
+    - 高斯不动点
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯不动点** · **Gaussian fixed point**
+**Gauss不动点** · **Gaussian fixed point**
 
 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

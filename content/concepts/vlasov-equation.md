@@ -1,13 +1,14 @@
 ---
-title: 弗拉索夫方程 / Vlasov equation
-description: 弗拉索夫方程 — Vlasov equation。中英文名称、参考来源与关联词条。
+title: Vlasov方程 / Vlasov equation
+description: Vlasov方程 — Vlasov equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: vlasov-equation
-  zh: 弗拉索夫方程
+  zh: Vlasov方程
   en: Vlasov equation
-  variants: []
+  variants:
+    - 弗拉索夫方程
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**弗拉索夫方程** · **Vlasov equation**
+**Vlasov方程** · **Vlasov equation**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**弗拉索夫方程**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**弗拉索夫方程**。
 
 - [术语在线：《核科学技术名词》（2024，第一版）—弗拉索夫方程](https://www.termonline.cn/wordDetail?base=1&subject=f1840d7e1e4411efbb160242ac110002&termName=%E5%BC%97%E6%8B%89%E7%B4%A2%E5%A4%AB%E6%96%B9%E7%A8%8B)（全国科学技术名词审定委员会）。来源原译名：弗拉索夫方程；原文英文：Vlasov equation。定位：术语编码 3\.026；核科学技术\_核聚变\_核聚变基础；公布年度 2024；记录 ID f1840d7e1e4411efbb160242ac110002。
 

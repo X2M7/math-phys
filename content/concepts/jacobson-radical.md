@@ -1,14 +1,14 @@
 ---
-title: 雅各布森根 / Jacobson radical
-description: 雅各布森根 — Jacobson radical。中英文名称、参考来源与关联词条。
+title: Jacobson根 / Jacobson radical
+description: Jacobson根 — Jacobson radical。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobson-radical
-  zh: 雅各布森根
+  zh: Jacobson根
   en: Jacobson radical
   variants:
-    - Jacobson根
+    - 雅各布森根
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅各布森根** · **Jacobson radical**
+**Jacobson根** · **Jacobson radical**
 
 代数 / Algebra
 

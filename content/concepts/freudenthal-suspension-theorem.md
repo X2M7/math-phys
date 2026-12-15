@@ -1,15 +1,16 @@
 ---
-title: 弗勒登塔尔悬垂定理 / Freudenthal suspension theorem
-description: 弗勒登塔尔悬垂定理 — Freudenthal suspension theorem。中英文名称、参考来源与关联词条。
+title: Freudenthal悬垂定理 / Freudenthal suspension theorem
+description: Freudenthal悬垂定理 — Freudenthal suspension theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: freudenthal-suspension-theorem
-  zh: 弗勒登塔尔悬垂定理
+  zh: Freudenthal悬垂定理
   en: Freudenthal suspension theorem
   variants:
     - Freudenthal theorem
     - 弗勒登塔爾懸垂定理
+    - 弗勒登塔尔悬垂定理
   subjects:
     - 代数 / Algebra
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗勒登塔尔悬垂定理** · **Freudenthal suspension theorem**
+**Freudenthal悬垂定理** · **Freudenthal suspension theorem**
 
 代数 / Algebra · 拓扑学 / Topology
 

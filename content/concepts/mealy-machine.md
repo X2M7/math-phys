@@ -1,11 +1,11 @@
 ---
-title: 米利型有限状态机 / Mealy machine
-description: 米利型有限状态机 — Mealy machine。中英文名称、参考来源与关联词条。
+title: Mealy型有限状态机 / Mealy machine
+description: Mealy型有限状态机 — Mealy machine。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mealy-machine
-  zh: 米利型有限状态机
+  zh: Mealy型有限状态机
   en: Mealy machine
   variants:
     - Mealy有限状态机
@@ -14,6 +14,7 @@ concept:
     - 米利有限状态机
     - Mealy機
     - 米利型有限狀態機
+    - 米利型有限状态机
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**米利型有限状态机** · **Mealy machine**
+**Mealy型有限状态机** · **Mealy machine**
 
 数学基础与逻辑 / Foundations and logic
 

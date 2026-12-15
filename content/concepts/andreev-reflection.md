@@ -1,14 +1,15 @@
 ---
-title: 安德烈夫反射 / Andreev reflection
-description: 安德烈夫反射 — Andreev reflection。中英文名称、参考来源与关联词条。
+title: Andreev反射 / Andreev reflection
+description: Andreev反射 — Andreev reflection。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: andreev-reflection
-  zh: 安德烈夫反射
+  zh: Andreev反射
   en: Andreev reflection
   variants:
     - 安得綴夫反射
+    - 安德烈夫反射
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**安德烈夫反射** · **Andreev reflection**
+**Andreev反射** · **Andreev reflection**
 
 凝聚态物理 / Condensed matter physics
 

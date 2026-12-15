@@ -1,15 +1,15 @@
 ---
-title: 伯努利微分方程 / Bernoulli differential equation
-description: 伯努利微分方程 — Bernoulli differential equation。中英文名称、参考来源与关联词条。
+title: Bernoulli微分方程 / Bernoulli differential equation
+description: Bernoulli微分方程 — Bernoulli differential equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bernoulli-differential-equation
-  zh: 伯努利微分方程
+  zh: Bernoulli微分方程
   en: Bernoulli differential equation
   variants:
-    - Bernoulli微分方程
     - Bernoulli equation
+    - 伯努利微分方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯努利微分方程** · **Bernoulli differential equation**
+**Bernoulli微分方程** · **Bernoulli differential equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,17 +1,18 @@
 ---
-title: 马尔可夫链 / Markov chain
-description: 马尔可夫链 — Markov chain。中英文名称、参考来源与关联词条。
+title: Markov链 / Markov chain
+description: Markov链 — Markov chain。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: markov-chain
-  zh: 马尔可夫链
+  zh: Markov链
   en: Markov chain
   variants:
     - 馬爾可夫鏈
     - 馬爾可夫過程
     - Markov process
     - Markov chains
+    - 马尔可夫链
   subjects:
     - 离散数学 / Discrete mathematics
     - 概率与统计 / Probability and statistics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马尔可夫链** · **Markov chain**
+**Markov链** · **Markov chain**
 
 离散数学 / Discrete mathematics · 概率与统计 / Probability and statistics
 

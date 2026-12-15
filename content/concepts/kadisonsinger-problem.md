@@ -1,14 +1,15 @@
 ---
-title: 卡迪森-辛格问题 / Kadison–Singer problem
-description: 卡迪森-辛格问题 — Kadison–Singer problem。中英文名称、参考来源与关联词条。
+title: Kadison–Singer问题 / Kadison–Singer problem
+description: Kadison–Singer问题 — Kadison–Singer problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kadisonsinger-problem
-  zh: 卡迪森-辛格问题
+  zh: Kadison–Singer问题
   en: Kadison–Singer problem
   variants:
     - 卡迪森-辛格問題
+    - 卡迪森-辛格问题
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡迪森-辛格问题** · **Kadison–Singer problem**
+**Kadison–Singer问题** · **Kadison–Singer problem**
 
 量子力学与量子信息 / Quantum mechanics and information
 

@@ -1,17 +1,18 @@
 ---
-title: 拉普拉斯-龙格-冷次向量 / Laplace–Runge–Lenz vector
-description: 拉普拉斯-龙格-冷次向量 — Laplace–Runge–Lenz vector。中英文名称、参考来源与关联词条。
+title: Laplace–Runge–Lenz向量 / Laplace–Runge–Lenz vector
+description: Laplace–Runge–Lenz向量 — Laplace–Runge–Lenz vector。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplacerungelenz-vector
-  zh: 拉普拉斯-龙格-冷次向量
+  zh: Laplace–Runge–Lenz向量
   en: Laplace–Runge–Lenz vector
   variants:
     - 拉普拉斯-龙格-楞次矢量
     - 拉普拉斯-龍格-楞次向量
     - LRL vector
     - 拉普拉斯-龍格-冷次向量
+    - 拉普拉斯-龙格-冷次向量
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯-龙格-冷次向量** · **Laplace–Runge–Lenz vector**
+**Laplace–Runge–Lenz向量** · **Laplace–Runge–Lenz vector**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

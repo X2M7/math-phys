@@ -1,14 +1,15 @@
 ---
-title: 柯西视界 / Cauchy horizon
-description: 柯西视界 — Cauchy horizon。中英文名称、参考来源与关联词条。
+title: Cauchy视界 / Cauchy horizon
+description: Cauchy视界 — Cauchy horizon。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-horizon
-  zh: 柯西视界
+  zh: Cauchy视界
   en: Cauchy horizon
   variants:
     - 柯西視界
+    - 柯西视界
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西视界** · **Cauchy horizon**
+**Cauchy视界** · **Cauchy horizon**
 
 相对论与引力 / Relativity and gravitation
 

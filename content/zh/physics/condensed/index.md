@@ -37,7 +37,7 @@ treeConcepts:
 
 - [晶体、结构与晶格振动](/zh/physics/condensed/crystals/) · 47 个概念
 - [磁有序、自旋与共振](/zh/physics/condensed/magnetism/) · 55 个概念
-- [能带、费米面与电子输运](/zh/physics/condensed/electrons/) · 45 个概念
+- [能带、Fermi面与电子输运](/zh/physics/condensed/electrons/) · 45 个概念
 - [超导、超流与凝聚](/zh/physics/condensed/superconductivity/) · 37 个概念
 - [准粒子与关联模型](/zh/physics/condensed/quasiparticles/) · 26 个概念
 - [软物质、表面与流变](/zh/physics/condensed/soft-matter/) · 23 个概念

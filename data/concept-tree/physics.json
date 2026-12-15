@@ -80,7 +80,7 @@
             },
             {
               "id": "physics-mechanics-newtonian",
-              "zh": "牛顿动力学与守恒定律",
+              "zh": "Newton动力学与守恒定律",
               "en": "Newtonian dynamics and conservation laws",
               "descriptionZh": "力、动量、能量、碰撞和刚体的运动定律。",
               "descriptionEn": "Forces, momentum, energy, collisions and laws of rigid-body motion.",
@@ -223,7 +223,7 @@
             },
             {
               "id": "physics-mechanics-analytical",
-              "zh": "拉格朗日、哈密顿与几何力学",
+              "zh": "Lagrange、Hamilton与几何力学",
               "en": "Lagrangian, Hamiltonian and geometric mechanics",
               "descriptionZh": "以作用量、约束、相空间与辛结构重述经典动力学。",
               "descriptionEn": "Classical dynamics in terms of actions, constraints, phase spaces and symplectic structures.",
@@ -1310,7 +1310,7 @@
             },
             {
               "id": "physics-electromagnetism-maxwell",
-              "zh": "麦克斯韦理论、相对论与辐射",
+              "zh": "Maxwell理论、相对论与辐射",
               "en": "Maxwell theory, relativity and radiation",
               "descriptionZh": "统一场方程、势、能动张量、电磁波与辐射。",
               "descriptionEn": "Unified field equations, potentials, stress–energy, electromagnetic waves and radiation.",
@@ -1364,7 +1364,7 @@
                 "wave-impedance"
               ],
               "children": [],
-              "periodZh": "19世纪场的统一；麦克斯韦1865年论文是重要节点",
+              "periodZh": "19世纪场的统一；Maxwell于1865年发表的论文是重要节点",
               "periodEn": "Nineteenth-century field unification, including Maxwell’s 1865 paper",
               "sources": [
                 {
@@ -1415,7 +1415,7 @@
           "children": [
             {
               "id": "physics-relativity-special",
-              "zh": "狭义相对论与洛伦兹运动学",
+              "zh": "狭义相对论与Lorentz运动学",
               "en": "Special relativity and Lorentzian kinematics",
               "descriptionZh": "同时性、四维运动学、质能关系与狭义理论的检验。",
               "descriptionEn": "Simultaneity, four-dimensional kinematics, mass–energy relations and tests of special relativity.",
@@ -1467,7 +1467,7 @@
               "id": "physics-relativity-geometry",
               "zh": "时空几何与引力场方程",
               "en": "Spacetime geometry and gravitational equations",
-              "descriptionZh": "度规、曲率、因果结构与爱因斯坦方程的几何形式。",
+              "descriptionZh": "度规、曲率、因果结构与Einstein方程的几何形式。",
               "descriptionEn": "Metrics, curvature, causal structure and the geometrical form of Einstein’s equations.",
               "concepts": [
                 "general-relativity",
@@ -2613,9 +2613,9 @@
             },
             {
               "id": "physics-condensed-electrons",
-              "zh": "能带、费米面与电子输运",
+              "zh": "能带、Fermi面与电子输运",
               "en": "Bands, Fermi surfaces and electronic transport",
-              "descriptionZh": "固体能带、费米液体、局域化、输运与半导体响应。",
+              "descriptionZh": "固体能带、Fermi液体、局域化、输运与半导体响应。",
               "descriptionEn": "Electronic bands, Fermi liquids, localization, transport and semiconductor response.",
               "concepts": [
                 "electronic-band-structure",
@@ -2818,7 +2818,7 @@
               "id": "physics-condensed-topological",
               "zh": "拓扑相与量子临界现象",
               "en": "Topological phases and quantum criticality",
-              "descriptionZh": "量子霍尔效应、拓扑绝缘体、拓扑序及量子临界点。",
+              "descriptionZh": "量子Hall效应、拓扑绝缘体、拓扑序及量子临界点。",
               "descriptionEn": "Quantum Hall effects, topological insulators, topological order and quantum critical points.",
               "concepts": [
                 "quantum-hall-effect",
@@ -3175,7 +3175,7 @@
               "id": "physics-mathematical-physics-geometry",
               "zh": "辛几何、变分与几何量子化",
               "en": "Symplectic geometry, variation and geometric quantization",
-              "descriptionZh": "相空间、辛与 Poisson 结构、作用量及经典到量子理论的几何联系。",
+              "descriptionZh": "相空间、辛与Poisson结构、作用量及经典到量子理论的几何联系。",
               "descriptionEn": "Phase spaces, symplectic and Poisson structures, actions and geometrical links between classical and quantum theories.",
               "concepts": [
                 "symplectic-geometry",
@@ -3213,7 +3213,7 @@
               "id": "physics-mathematical-physics-symmetry",
               "zh": "对称群、表示与代数",
               "en": "Symmetry groups, representations and algebras",
-              "descriptionZh": "Lie 群、表示、旋量与算符代数在对称性和量子理论中的作用。",
+              "descriptionZh": "Lie群、表示、旋量与算符代数在对称性和量子理论中的作用。",
               "descriptionEn": "Lie groups, representations, spinors and operator algebras in symmetry and quantum theory.",
               "concepts": [
                 "lie-group",

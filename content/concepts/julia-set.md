@@ -1,20 +1,20 @@
 ---
-title: 朱利亚集合 / Julia set
-description: 朱利亚集合 — Julia set。中英文名称、参考来源与关联词条。
+title: Julia集合 / Julia set
+description: Julia集合 — Julia set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: julia-set
-  zh: 朱利亚集合
+  zh: Julia集合
   en: Julia set
   variants:
-    - Julia集合
     - Julia集
     - 茹利亚集合
     - 茹利亚集
     - 朱利亚集
     - 朱利亞集合
     - Julia sets
+    - 朱利亚集合
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -25,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朱利亚集合** · **Julia set**
+**Julia集合** · **Julia set**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 数学基础与逻辑 / Foundations and logic
 

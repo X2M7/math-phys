@@ -1,11 +1,11 @@
 ---
-title: 泰勒级数 / Taylor series
-description: 泰勒级数 — Taylor series。中英文名称、参考来源与关联词条。
+title: Taylor级数 / Taylor series
+description: Taylor级数 — Taylor series。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: taylor-series
-  zh: 泰勒级数
+  zh: Taylor级数
   en: Taylor series
   variants:
     - 泰勒展开
@@ -13,6 +13,7 @@ concept:
     - 泰勒展開式
     - 泰勒級數
     - Taylor's series
+    - 泰勒级数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泰勒级数** · **Taylor series**
+**Taylor级数** · **Taylor series**
 
 分析学 / Analysis
 

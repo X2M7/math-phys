@@ -1,14 +1,15 @@
 ---
-title: 米田引理 / Yoneda lemma
-description: 米田引理 — Yoneda lemma。中英文名称、参考来源与关联词条。
+title: Yoneda引理 / Yoneda lemma
+description: Yoneda引理 — Yoneda lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yoneda-lemma
-  zh: 米田引理
+  zh: Yoneda引理
   en: Yoneda lemma
   variants:
     - Yoneda embedding
+    - 米田引理
   subjects:
     - 范畴论 / Category theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**米田引理** · **Yoneda lemma**
+**Yoneda引理** · **Yoneda lemma**
 
 范畴论 / Category theory
 

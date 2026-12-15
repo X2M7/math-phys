@@ -1,14 +1,15 @@
 ---
-title: 杰勒西群 / Geroch group
-description: 杰勒西群 — Geroch group。中英文名称、参考来源与关联词条。
+title: Geroch群 / Geroch group
+description: Geroch群 — Geroch group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: geroch-group
-  zh: 杰勒西群
+  zh: Geroch群
   en: Geroch group
   variants:
     - 傑勒西群
+    - 杰勒西群
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杰勒西群** · **Geroch group**
+**Geroch群** · **Geroch group**
 
 相对论与引力 / Relativity and gravitation
 

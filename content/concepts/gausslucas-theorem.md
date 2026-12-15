@@ -1,14 +1,15 @@
 ---
-title: 高斯-卢卡斯定理 / Gauss–Lucas theorem
-description: 高斯-卢卡斯定理 — Gauss–Lucas theorem。中英文名称、参考来源与关联词条。
+title: Gauss–Lucas定理 / Gauss–Lucas theorem
+description: Gauss–Lucas定理 — Gauss–Lucas theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gausslucas-theorem
-  zh: 高斯-卢卡斯定理
+  zh: Gauss–Lucas定理
   en: Gauss–Lucas theorem
   variants:
     - 高斯-盧卡斯定理
+    - 高斯-卢卡斯定理
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯-卢卡斯定理** · **Gauss–Lucas theorem**
+**Gauss–Lucas定理** · **Gauss–Lucas theorem**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,14 +1,14 @@
 ---
-title: 斯科特域 / Scott domain
-description: 斯科特域 — Scott domain。中英文名称、参考来源与关联词条。
+title: Scott域 / Scott domain
+description: Scott域 — Scott domain。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: scott-domain
-  zh: 斯科特域
+  zh: Scott域
   en: Scott domain
   variants:
-    - Scott域
+    - 斯科特域
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯科特域** · **Scott domain**
+**Scott域** · **Scott domain**
 
 离散数学 / Discrete mathematics
 

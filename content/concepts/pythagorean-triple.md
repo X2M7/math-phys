@@ -1,17 +1,18 @@
 ---
-title: 勾股数 / Pythagorean triple
-description: 勾股数 — Pythagorean triple。中英文名称、参考来源与关联词条。
+title: Pythagoras三元组 / Pythagorean triple
+description: Pythagoras三元组 — Pythagorean triple。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pythagorean-triple
-  zh: 勾股数
+  zh: Pythagoras三元组
   en: Pythagorean triple
   variants:
     - 畢氏三元數
     - 畢達哥拉斯三元數
     - 勾股數
     - Pythagorean triples
+    - 勾股数
   subjects:
     - 几何学 / Geometry
     - 数论 / Number theory
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勾股数** · **Pythagorean triple**
+**Pythagoras三元组** · **Pythagorean triple**
 
 几何学 / Geometry · 数论 / Number theory
 

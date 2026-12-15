@@ -1,11 +1,11 @@
 ---
-title: 马约拉纳费米子 / Majorana fermion
-description: 马约拉纳费米子 — Majorana fermion。中英文名称、参考来源与关联词条。
+title: Majorana Fermi子 / Majorana fermion
+description: Majorana Fermi子 — Majorana fermion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: majorana-fermion
-  zh: 马约拉纳费米子
+  zh: Majorana Fermi子
   en: Majorana fermion
   variants:
     - 马约拉那费米子
@@ -15,6 +15,7 @@ concept:
     - 馬約拉納粒子
     - 馬約拉納費米子
     - Majorana particle
+    - 马约拉纳费米子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马约拉纳费米子** · **Majorana fermion**
+**Majorana Fermi子** · **Majorana fermion**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

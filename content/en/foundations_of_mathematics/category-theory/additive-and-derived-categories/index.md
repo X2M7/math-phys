@@ -13,7 +13,7 @@ treeNode: foundations_of_mathematics-category-theory-additive-and-derived-catego
 treePathZh:
   - 数学基础
   - 范畴论
-  - 加性、阿贝尔与导出范畴
+  - 加性、Abel与导出范畴
 treePathEn:
   - Foundations of mathematics
   - Category theory
@@ -44,7 +44,7 @@ This branch and its subdivisions contain **11 concepts**.
 
 - [Preadditive category / 预可加范畴](/concepts/preadditive-category)
 - [Additive category / 可加范畴](/concepts/additive-category)
-- [Abelian category / 阿贝尔范畴](/concepts/abelian-category)
+- [Abelian category / Abel范畴](/concepts/abelian-category)
 - [Biproduct / 双积](/concepts/biproduct)
 - [Coimage / 余象](/concepts/coimage)
 - [Cokernel / 余核](/concepts/cokernel)

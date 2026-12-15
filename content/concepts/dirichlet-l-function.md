@@ -1,15 +1,16 @@
 ---
-title: 狄利克雷L函数 / Dirichlet L-function
-description: 狄利克雷L函数 — Dirichlet L-function。中英文名称、参考来源与关联词条。
+title: Dirichlet L函数 / Dirichlet L-function
+description: Dirichlet L函数 — Dirichlet L-function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-l-function
-  zh: 狄利克雷L函数
+  zh: Dirichlet L函数
   en: Dirichlet L-function
   variants:
     - Dirichlet L-series
     - 狄利克雷L函數
+    - 狄利克雷L函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷L函数** · **Dirichlet L-function**
+**Dirichlet L函数** · **Dirichlet L-function**
 
 分析学 / Analysis
 

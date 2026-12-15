@@ -1,14 +1,15 @@
 ---
-title: 雅克比zeta函数 / Jacobi zeta function
-description: 雅克比zeta函数 — Jacobi zeta function。中英文名称、参考来源与关联词条。
+title: Jacobi zeta函数 / Jacobi zeta function
+description: Jacobi zeta函数 — Jacobi zeta function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobi-zeta-function
-  zh: 雅克比zeta函数
+  zh: Jacobi zeta函数
   en: Jacobi zeta function
   variants:
     - 雅克比zeta函數
+    - 雅克比zeta函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅克比zeta函数** · **Jacobi zeta function**
+**Jacobi zeta函数** · **Jacobi zeta function**
 
 分析学 / Analysis
 

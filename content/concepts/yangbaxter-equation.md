@@ -1,17 +1,18 @@
 ---
-title: 杨-巴克斯特方程 / Yang–Baxter equation
-description: 杨-巴克斯特方程 — Yang–Baxter equation。中英文名称、参考来源与关联词条。
+title: Yang–Baxter方程 / Yang–Baxter equation
+description: Yang–Baxter方程 — Yang–Baxter equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yangbaxter-equation
-  zh: 杨-巴克斯特方程
+  zh: Yang–Baxter方程
   en: Yang–Baxter equation
   variants:
     - 杨一巴克斯特方程
     - 楊一巴克斯特方程
     - R-matrix
     - 楊-巴克斯特方程
+    - 杨-巴克斯特方程
   subjects:
     - 范畴论 / Category theory
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨-巴克斯特方程** · **Yang–Baxter equation**
+**Yang–Baxter方程** · **Yang–Baxter equation**
 
 范畴论 / Category theory · 热力学与统计物理 / Thermodynamics and statistical physics
 

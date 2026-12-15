@@ -47,15 +47,15 @@ treeConcepts:
   - [无限群与几何群论](/zh/algebra/groups/infinite-and-geometric-groups/) · 22 个概念
 - [非结合与一般代数结构](/zh/algebra/nonassociative-and-general-structures/) · 19世纪超复数起源；20世纪一般化 · 31 个概念
   - [一般运算结构](/zh/algebra/nonassociative-and-general-structures/general-algebras/) · 14 个概念
-  - [超复数与克利福德代数](/zh/algebra/nonassociative-and-general-structures/composition-and-clifford-algebras/) · 16 个概念
+  - [超复数与Clifford代数](/zh/algebra/nonassociative-and-general-structures/composition-and-clifford-algebras/) · 16 个概念
 - [环、模与域](/zh/algebra/rings-and-fields/) · 19世纪算术起源；20世纪初公理化 · 120 个概念
   - [环与理想](/zh/algebra/rings-and-fields/rings-and-ideals/) · 35 个概念
   - [局部与交换代数](/zh/algebra/rings-and-fields/local-and-commutative-algebra/) · 23 个概念
   - [模与结合代数](/zh/algebra/rings-and-fields/modules-and-associative-algebras/) · 32 个概念
-  - [域与伽罗瓦理论](/zh/algebra/rings-and-fields/fields-and-galois-theory/) · 29 个概念
-- [表示与李理论](/zh/algebra/representations-and-lie-theory/) · 19世纪后半叶形成，持续发展 · 100 个概念
+  - [域与Galois理论](/zh/algebra/rings-and-fields/fields-and-galois-theory/) · 29 个概念
+- [表示与Lie理论](/zh/algebra/representations-and-lie-theory/) · 19世纪后半叶形成，持续发展 · 100 个概念
   - [连续群与经典群](/zh/algebra/representations-and-lie-theory/continuous-groups/) · 25 个概念
-  - [李群与李代数](/zh/algebra/representations-and-lie-theory/lie-groups-and-algebras/) · 39 个概念
+  - [Lie群与Lie代数](/zh/algebra/representations-and-lie-theory/lie-groups-and-algebras/) · 39 个概念
   - [群表示与特征标](/zh/algebra/representations-and-lie-theory/representation-and-character-theory/) · 18 个概念
   - [量子、超与无限维对称性](/zh/algebra/representations-and-lie-theory/quantum-and-infinite-symmetry/) · 20世纪发展，持续拓展 · 19 个概念
 - [同调与几何代数结构](/zh/algebra/homological-and-geometric-algebra/) · 20世纪中叶系统化，持续发展 · 65 个概念

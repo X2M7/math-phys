@@ -1,11 +1,11 @@
 ---
-title: 霍普夫纤维化 / Hopf fibration
-description: 霍普夫纤维化 — Hopf fibration。中英文名称、参考来源与关联词条。
+title: Hopf纤维化 / Hopf fibration
+description: Hopf纤维化 — Hopf fibration。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hopf-fibration
-  zh: 霍普夫纤维化
+  zh: Hopf纤维化
   en: Hopf fibration
   variants:
     - 霍普夫纖維叢
@@ -13,6 +13,7 @@ concept:
     - 霍普夫丛
     - 霍普夫映射
     - 霍普夫纖維化
+    - 霍普夫纤维化
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍普夫纤维化** · **Hopf fibration**
+**Hopf纤维化** · **Hopf fibration**
 
 几何学 / Geometry · 拓扑学 / Topology
 

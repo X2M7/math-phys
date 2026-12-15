@@ -1,11 +1,11 @@
 ---
-title: 格朗沃尔不等式 / Grönwall's inequality
-description: 格朗沃尔不等式 — Grönwall's inequality。中英文名称、参考来源与关联词条。
+title: Grönwall不等式 / Grönwall's inequality
+description: Grönwall不等式 — Grönwall's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gronwall-s-inequality
-  zh: 格朗沃尔不等式
+  zh: Grönwall不等式
   en: Grönwall's inequality
   variants:
     - Gronwall's inequality
@@ -15,6 +15,7 @@ concept:
     - Grönwall lemma
     - Gronwall lemma
     - 格朗沃爾不等式
+    - 格朗沃尔不等式
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 概率与统计 / Probability and statistics
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格朗沃尔不等式** · **Grönwall's inequality**
+**Grönwall不等式** · **Grönwall's inequality**
 
 微分方程与动力系统 / Differential equations and dynamics · 概率与统计 / Probability and statistics
 

@@ -55,9 +55,9 @@ treeConcepts:
 - [元数 / Arity](/concepts/arity)
 - [反交换律 / Anticommutative property](/concepts/anticommutative-property)
 - [结合律 / Associative property](/concepts/associative-property)
-- [布尔代数 / Boolean algebra (structure)](/concepts/boolean-algebra-structure)
-- [海廷代数 / Heyting algebra](/concepts/heyting-algebra)
-- [克莱尼代数 / Kleene algebra](/concepts/kleene-algebra)
+- [Boole代数 / Boolean algebra (structure)](/concepts/boolean-algebra-structure)
+- [Heyting代数 / Heyting algebra](/concepts/heyting-algebra)
+- [Kleene代数 / Kleene algebra](/concepts/kleene-algebra)
 - [半环 / Semiring](/concepts/semiring)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。

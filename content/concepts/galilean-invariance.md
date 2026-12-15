@@ -1,15 +1,16 @@
 ---
-title: 伽利略不变性 / Galilean invariance
-description: 伽利略不变性 — Galilean invariance。中英文名称、参考来源与关联词条。
+title: Galileo不变性 / Galilean invariance
+description: Galileo不变性 — Galilean invariance。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galilean-invariance
-  zh: 伽利略不变性
+  zh: Galileo不变性
   en: Galilean invariance
   variants:
     - 伽利略不變性
     - Galilean relativity
+    - 伽利略不变性
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽利略不变性** · **Galilean invariance**
+**Galileo不变性** · **Galilean invariance**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

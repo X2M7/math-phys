@@ -1,16 +1,17 @@
 ---
-title: 贝塞尔过程 / Bessel process
-description: 贝塞尔过程 — Bessel process。中英文名称、参考来源与关联词条。
+title: Bessel过程 / Bessel process
+description: Bessel过程 — Bessel process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bessel-process
-  zh: 贝塞尔过程
+  zh: Bessel过程
   en: Bessel process
   variants:
     - 贝塞尔流程
     - 貝塞爾流程
     - 貝塞爾過程
+    - 贝塞尔过程
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝塞尔过程** · **Bessel process**
+**Bessel过程** · **Bessel process**
 
 概率与统计 / Probability and statistics
 

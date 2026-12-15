@@ -1,14 +1,15 @@
 ---
-title: 汉勒效应 / Hanle effect
-description: 汉勒效应 — Hanle effect。中英文名称、参考来源与关联词条。
+title: Hanle效应 / Hanle effect
+description: Hanle效应 — Hanle effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hanle-effect
-  zh: 汉勒效应
+  zh: Hanle效应
   en: Hanle effect
   variants:
     - 漢勒效應
+    - 汉勒效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汉勒效应** · **Hanle effect**
+**Hanle效应** · **Hanle effect**
 
 凝聚态物理 / Condensed matter physics
 

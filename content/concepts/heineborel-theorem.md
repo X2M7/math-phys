@@ -1,11 +1,11 @@
 ---
-title: 海涅-博雷尔定理 / Heine–Borel theorem
-description: 海涅-博雷尔定理 — Heine–Borel theorem。中英文名称、参考来源与关联词条。
+title: Heine–Borel定理 / Heine–Borel theorem
+description: Heine–Borel定理 — Heine–Borel theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heineborel-theorem
-  zh: 海涅-博雷尔定理
+  zh: Heine–Borel定理
   en: Heine–Borel theorem
   variants:
     - 海涅－博雷尔定理
@@ -19,6 +19,7 @@ concept:
     - Heine-Borel theorem
     - Heine–Pincherle–Borel theorem
     - 海涅-博雷爾定理
+    - 海涅-博雷尔定理
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**海涅-博雷尔定理** · **Heine–Borel theorem**
+**Heine–Borel定理** · **Heine–Borel theorem**
 
 拓扑学 / Topology
 

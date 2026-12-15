@@ -39,14 +39,14 @@ treeConcepts:
 
 ## 概念词条
 
-- [纳什均衡 / Nash equilibrium](/concepts/nash-equilibrium)
+- [Nash均衡 / Nash equilibrium](/concepts/nash-equilibrium)
 - [最小最大值定理 / Minimax theorem](/concepts/minimax-theorem)
-- [帕累托效率 / Pareto efficiency](/concepts/pareto-efficiency)
-- [福斯特曼模型 / Faustmann's formula](/concepts/faustmann-s-formula)
+- [Pareto效率 / Pareto efficiency](/concepts/pareto-efficiency)
+- [Faustmann模型 / Faustmann's formula](/concepts/faustmann-s-formula)
 - [无名氏定理 / Folk theorem (game theory)](/concepts/folk-theorem-game-theory)
-- [凯恩斯-拉姆齐规则 / Keynes–Ramsey rule](/concepts/keynesramsey-rule)
+- [Keynes–Ramsey规则 / Keynes–Ramsey rule](/concepts/keynesramsey-rule)
 - [效用最大化 / Utility maximization problem](/concepts/utility-maximization-problem)
-- [瓦尔拉斯拍卖 / Walrasian auction](/concepts/walrasian-auction)
+- [Walras拍卖 / Walrasian auction](/concepts/walrasian-auction)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

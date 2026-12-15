@@ -1,15 +1,16 @@
 ---
-title: 庞加莱群 / Poincaré group
-description: 庞加莱群 — Poincaré group。中英文名称、参考来源与关联词条。
+title: Poincaré群 / Poincaré group
+description: Poincaré群 — Poincaré group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-group
-  zh: 庞加莱群
+  zh: Poincaré群
   en: Poincaré group
   variants:
     - Poincare group
     - 龐加萊群
+    - 庞加莱群
   subjects:
     - 几何学 / Geometry
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱群** · **Poincaré group**
+**Poincaré群** · **Poincaré group**
 
 几何学 / Geometry · 量子场论与粒子物理 / Quantum field theory and particles
 

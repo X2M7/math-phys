@@ -1,14 +1,15 @@
 ---
-title: 志村簇 / Shimura variety
-description: 志村簇 — Shimura variety。中英文名称、参考来源与关联词条。
+title: Shimura簇 / Shimura variety
+description: Shimura簇 — Shimura variety。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: shimura-variety
-  zh: 志村簇
+  zh: Shimura簇
   en: Shimura variety
   variants:
     - Shimura Varieties
+    - 志村簇
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**志村簇** · **Shimura variety**
+**Shimura簇** · **Shimura variety**
 
 几何学 / Geometry
 

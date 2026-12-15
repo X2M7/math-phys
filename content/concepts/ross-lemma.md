@@ -1,15 +1,16 @@
 ---
-title: 罗斯π引理 / Ross' π lemma
-description: 罗斯π引理 — Ross' π lemma。中英文名称、参考来源与关联词条。
+title: Ross π引理 / Ross' π lemma
+description: Ross π引理 — Ross' π lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ross-lemma
-  zh: 罗斯π引理
+  zh: Ross π引理
   en: Ross' π lemma
   variants:
     - Ross' π-lemma
     - 羅斯π引理
+    - 罗斯π引理
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**罗斯π引理** · **Ross' π lemma**
+**Ross π引理** · **Ross' π lemma**
 
 数值分析与优化 / Numerical analysis and optimization
 

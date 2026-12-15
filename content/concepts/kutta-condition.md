@@ -1,14 +1,15 @@
 ---
-title: 库塔条件 / Kutta condition
-description: 库塔条件 — Kutta condition。中英文名称、参考来源与关联词条。
+title: Kutta条件 / Kutta condition
+description: Kutta条件 — Kutta condition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kutta-condition
-  zh: 库塔条件
+  zh: Kutta条件
   en: Kutta condition
   variants:
     - 庫塔條件
+    - 库塔条件
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**库塔条件** · **Kutta condition**
+**Kutta条件** · **Kutta condition**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

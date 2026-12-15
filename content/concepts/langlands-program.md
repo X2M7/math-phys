@@ -1,18 +1,18 @@
 ---
-title: 朗兰兹纲领 / Langlands program
-description: 朗兰兹纲领 — Langlands program。中英文名称、参考来源与关联词条。
+title: Langlands纲领 / Langlands program
+description: Langlands纲领 — Langlands program。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: langlands-program
-  zh: 朗兰兹纲领
+  zh: Langlands纲领
   en: Langlands program
   variants:
-    - Langlands纲领
     - 郎蘭茲綱領
     - 郎蘭茲猜想
     - 郎兰兹纲领
     - 朗蘭茲綱領
+    - 朗兰兹纲领
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -24,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗兰兹纲领** · **Langlands program**
+**Langlands纲领** · **Langlands program**
 
 代数 / Algebra · 分析学 / Analysis · 几何学 / Geometry · 数论 / Number theory
 

@@ -42,10 +42,10 @@ treeConcepts:
 - [随机矩阵 / Random matrix](/concepts/random-matrix)
 - [随机测度 / Random measure](/concepts/random-measure)
 - [随机几何学 / Stochastic geometry](/concepts/stochastic-geometry)
-- [高斯自由场 / Gaussian free field](/concepts/gaussian-free-field)
+- [Gauss自由场 / Gaussian free field](/concepts/gaussian-free-field)
 - [图极限 / Graphon](/concepts/graphon)
 - [概率度量空间 / Probabilistic metric space](/concepts/probabilistic-metric-space)
-- [施拉姆-勒夫纳演进 / Schramm–Loewner evolution](/concepts/schrammloewner-evolution)
+- [Schramm–Loewner演进 / Schramm–Loewner evolution](/concepts/schrammloewner-evolution)
 - [随机量子化 / Stochastic quantization](/concepts/stochastic-quantization)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。

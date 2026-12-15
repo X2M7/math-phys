@@ -1,16 +1,17 @@
 ---
-title: 朗伯W函数 / Lambert W function
-description: 朗伯W函数 — Lambert W function。中英文名称、参考来源与关联词条。
+title: Lambert W函数 / Lambert W function
+description: Lambert W函数 — Lambert W function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lambert-w-function
-  zh: 朗伯W函数
+  zh: Lambert W函数
   en: Lambert W function
   variants:
     - product logarithm
     - omega function
     - 朗伯W函數
+    - 朗伯W函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗伯W函数** · **Lambert W function**
+**Lambert W函数** · **Lambert W function**
 
 分析学 / Analysis
 

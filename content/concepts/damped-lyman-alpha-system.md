@@ -1,15 +1,16 @@
 ---
-title: 阻尼莱曼α系 / Damped Lyman-alpha system
-description: 阻尼莱曼α系 — Damped Lyman-alpha system。中英文名称、参考来源与关联词条。
+title: 阻尼Lymanα系 / Damped Lyman-alpha system
+description: 阻尼Lymanα系 — Damped Lyman-alpha system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: damped-lyman-alpha-system
-  zh: 阻尼莱曼α系
+  zh: 阻尼Lymanα系
   en: Damped Lyman-alpha system
   variants:
     - damped Lyman-alpha system
     - 阻尼萊曼α系
+    - 阻尼莱曼α系
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阻尼莱曼α系** · **Damped Lyman-alpha system**
+**阻尼Lymanα系** · **Damped Lyman-alpha system**
 
 宇宙学 / Cosmology
 

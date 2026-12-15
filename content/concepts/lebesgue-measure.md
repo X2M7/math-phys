@@ -1,16 +1,17 @@
 ---
-title: 勒贝格测度 / Lebesgue measure
-description: 勒贝格测度 — Lebesgue measure。中英文名称、参考来源与关联词条。
+title: Lebesgue测度 / Lebesgue measure
+description: Lebesgue测度 — Lebesgue measure。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lebesgue-measure
-  zh: 勒贝格测度
+  zh: Lebesgue测度
   en: Lebesgue measure
   variants:
     - 勒贝格可测
     - 勒貝格測度
     - hypervolume
+    - 勒贝格测度
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒贝格测度** · **Lebesgue measure**
+**Lebesgue测度** · **Lebesgue measure**
 
 分析学 / Analysis
 

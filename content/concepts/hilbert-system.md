@@ -1,17 +1,18 @@
 ---
-title: 希尔伯特演绎系统 / Hilbert system
-description: 希尔伯特演绎系统 — Hilbert system。中英文名称、参考来源与关联词条。
+title: Hilbert演绎系统 / Hilbert system
+description: Hilbert演绎系统 — Hilbert system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-system
-  zh: 希尔伯特演绎系统
+  zh: Hilbert演绎系统
   en: Hilbert system
   variants:
     - Hilbert calculus
     - Hilbert-style deductive system
     - Hilbert–Ackermann system
     - 希爾伯特演繹系統
+    - 希尔伯特演绎系统
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特演绎系统** · **Hilbert system**
+**Hilbert演绎系统** · **Hilbert system**
 
 数学基础与逻辑 / Foundations and logic
 

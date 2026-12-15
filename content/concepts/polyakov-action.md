@@ -1,13 +1,14 @@
 ---
-title: 泊里雅科夫作用量 / Polyakov action
-description: 泊里雅科夫作用量 — Polyakov action。中英文名称、参考来源与关联词条。
+title: Polyakov作用量 / Polyakov action
+description: Polyakov作用量 — Polyakov action。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: polyakov-action
-  zh: 泊里雅科夫作用量
+  zh: Polyakov作用量
   en: Polyakov action
-  variants: []
+  variants:
+    - 泊里雅科夫作用量
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊里雅科夫作用量** · **Polyakov action**
+**Polyakov作用量** · **Polyakov action**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

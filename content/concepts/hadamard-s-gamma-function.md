@@ -1,14 +1,15 @@
 ---
-title: 阿达马伽玛函数 / Hadamard's gamma function
-description: 阿达马伽玛函数 — Hadamard's gamma function。中英文名称、参考来源与关联词条。
+title: Hadamard伽玛函数 / Hadamard's gamma function
+description: Hadamard伽玛函数 — Hadamard's gamma function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hadamard-s-gamma-function
-  zh: 阿达马伽玛函数
+  zh: Hadamard伽玛函数
   en: Hadamard's gamma function
   variants:
     - 阿達馬伽瑪函數
+    - 阿达马伽玛函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿达马伽玛函数** · **Hadamard's gamma function**
+**Hadamard伽玛函数** · **Hadamard's gamma function**
 
 分析学 / Analysis
 

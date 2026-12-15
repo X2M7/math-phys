@@ -1,11 +1,11 @@
 ---
-title: 史瓦西度规 / Schwarzschild metric
-description: 史瓦西度规 — Schwarzschild metric。中英文名称、参考来源与关联词条。
+title: Schwarzschild度规 / Schwarzschild metric
+description: Schwarzschild度规 — Schwarzschild metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schwarzschild-metric
-  zh: 史瓦西度规
+  zh: Schwarzschild度规
   en: Schwarzschild metric
   variants:
     - 史瓦茲旭爾得解
@@ -17,6 +17,7 @@ concept:
     - 史瓦西旭爾得度規
     - Schwarzschild solution
     - 史瓦西度規
+    - 史瓦西度规
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**史瓦西度规** · **Schwarzschild metric**
+**Schwarzschild度规** · **Schwarzschild metric**
 
 相对论与引力 / Relativity and gravitation
 

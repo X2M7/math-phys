@@ -1,16 +1,17 @@
 ---
-title: 弗洛尔同调 / Floer homology
-description: 弗洛尔同调 — Floer homology。中英文名称、参考来源与关联词条。
+title: Floer同调 / Floer homology
+description: Floer同调 — Floer homology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: floer-homology
-  zh: 弗洛尔同调
+  zh: Floer同调
   en: Floer homology
   variants:
     - Floer同调论
     - 弗洛爾同調
     - Floer同調論
+    - 弗洛尔同调
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗洛尔同调** · **Floer homology**
+**Floer同调** · **Floer homology**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

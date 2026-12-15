@@ -22,7 +22,8 @@ Browse all titles, filter by subject, or search Chinese and English names and va
 
 ## 名称与来源
 
-- 有中英文 Wikipedia 对应页的概念，两个页面必须对应同一 Wikidata 实体；中文主名称使用经核验的简体标题，原始页面标题与采集时版本保留在来源记录中。
+- 中文词条中的人名沿用英文词条的拼写，人名派生词还原为姓氏，如 Einstein张量、Hamilton量、Bose子和 Fermi子。多人联名用短横线连接，如 Yang–Mills理论和 Chern–Simons理论。原中文译名仍可用于检索。
+- 有中英文 Wikipedia 对应页的概念，两个页面必须对应同一 Wikidata 实体。本站以经核验的简体标题为基础，来源记录保留原始页面标题和采集时版本。
 - 没有找到关联中文 Wikipedia 页面的概念，也可依据可靠中文资料收录。译名优先采用[全国科学技术名词审定委员会](https://cnterm.cn/)公布的名词及[术语在线](https://www.termonline.cn/)记录；没有适用审定词条时，参考高校、研究机构和学术期刊的中英文用法，并标明“学术文献用法”。每项保留原文词对、发布机构、文献或术语编码、公布年份与核验日期。
 - 新增译名逐项核对概念含义和学科语境，主名称采用简体。学术用法不等于唯一标准译名；仅有 Wikidata 中文标签或未经核对的直译不作为收录依据。正式名词中方括号内的字可省略，主名采用完整形式，来源写法及简称保留为别名。
 - nLab 对应关系使用 Wikidata 的 [nLab 标识 P4215](https://www.wikidata.org/wiki/Property:P4215)，并与 [nLab 官方源码快照](https://github.com/ncatlab/nlab-content/tree/c35cfa6ed9b33a9d2455ff294b78df6c37ac2f4f)核对。没有明确对应时不猜测链接。

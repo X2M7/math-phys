@@ -13,7 +13,7 @@ treeNode: algebra-nonassociative-and-general-structures-composition-and-clifford
 treePathZh:
   - 代数
   - 非结合与一般代数结构
-  - 超复数与克利福德代数
+  - 超复数与Clifford代数
 treePathEn:
   - Algebra
   - Nonassociative and general algebraic structures
@@ -50,14 +50,14 @@ This branch and its subdivisions contain **16 concepts**.
 - [Quaternion / 四元数](/concepts/quaternion)
 - [Octonion / 八元数](/concepts/octonion)
 - [Hypercomplex number / 超复数](/concepts/hypercomplex-number)
-- [Clifford algebra / 克利福德代数](/concepts/clifford-algebra)
+- [Clifford algebra / Clifford代数](/concepts/clifford-algebra)
 - [Alternative algebra / 交错代数](/concepts/alternative-algebra)
 - [Non-associative algebra / 非结合代数](/concepts/non-associative-algebra)
-- [Hurwitz's theorem (composition algebras) / 胡尔维兹定理](/concepts/hurwitz-s-theorem-composition-algebras)
+- [Hurwitz's theorem (composition algebras) / Hurwitz定理](/concepts/hurwitz-s-theorem-composition-algebras)
 - [Pure spinor / 纯旋量](/concepts/pure-spinor)
 - [Algebra of physical space / 物理空间代数](/concepts/algebra-of-physical-space)
 - [Biquaternion / 复四元数](/concepts/biquaternion)
-- [Dirac spinor / 狄拉克旋量](/concepts/dirac-spinor)
+- [Dirac spinor / Dirac旋量](/concepts/dirac-spinor)
 - [Dual number / 二元数](/concepts/dual-number)
 - [Sedenion / 十六元数](/concepts/sedenion)
 - [Spacetime algebra / 时空代数](/concepts/spacetime-algebra)

@@ -1,15 +1,16 @@
 ---
-title: 非阿贝尔代数拓扑 / Nonabelian algebraic topology
-description: 非阿贝尔代数拓扑 — Nonabelian algebraic topology。中英文名称、参考来源与关联词条。
+title: 非Abel代数拓扑 / Nonabelian algebraic topology
+description: 非Abel代数拓扑 — Nonabelian algebraic topology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nonabelian-algebraic-topology
-  zh: 非阿贝尔代数拓扑
+  zh: 非Abel代数拓扑
   en: Nonabelian algebraic topology
   variants:
     - nonabelian algebraic topology
     - 非阿貝爾代數拓撲
+    - 非阿贝尔代数拓扑
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**非阿贝尔代数拓扑** · **Nonabelian algebraic topology**
+**非Abel代数拓扑** · **Nonabelian algebraic topology**
 
 拓扑学 / Topology
 

@@ -1,14 +1,14 @@
 ---
-title: 波斯尼科夫塔 / Postnikov system
-description: 波斯尼科夫塔 — Postnikov system。中英文名称、参考来源与关联词条。
+title: Postnikov塔 / Postnikov system
+description: Postnikov塔 — Postnikov system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: postnikov-system
-  zh: 波斯尼科夫塔
+  zh: Postnikov塔
   en: Postnikov system
   variants:
-    - Postnikov塔
+    - 波斯尼科夫塔
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**波斯尼科夫塔** · **Postnikov system**
+**Postnikov塔** · **Postnikov system**
 
 拓扑学 / Topology
 

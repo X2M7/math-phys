@@ -1,14 +1,15 @@
 ---
-title: 菲克定律 / Fick's laws of diffusion
-description: 菲克定律 — Fick's laws of diffusion。中英文名称、参考来源与关联词条。
+title: Fick定律 / Fick's laws of diffusion
+description: Fick定律 — Fick's laws of diffusion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fick-s-laws-of-diffusion
-  zh: 菲克定律
+  zh: Fick定律
   en: Fick's laws of diffusion
   variants:
     - 菲克擴散定律
+    - 菲克定律
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**菲克定律** · **Fick's laws of diffusion**
+**Fick定律** · **Fick's laws of diffusion**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

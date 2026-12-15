@@ -102,13 +102,13 @@ treeConcepts:
 - [带基点的空间 / Pointed space](/concepts/pointed-space)
 - [积空间 / Product topology](/concepts/product-topology)
 - [商空间 / Quotient space (topology)](/concepts/quotient-space-topology)
-- [谢尔宾斯基空间 / Sierpiński space](/concepts/sierpinski-space)
+- [Sierpiński空间 / Sierpiński space](/concepts/sierpinski-space)
 - [子基 / Subbase](/concepts/subbase)
 - [相对化拓扑 / Subspace topology](/concepts/subspace-topology)
 - [拓扑不可区分性 / Topological indistinguishability](/concepts/topological-indistinguishability)
 - [拓扑不变量 / Topological property](/concepts/topological-property)
 - [密着拓扑 / Trivial topology](/concepts/trivial-topology)
-- [扎里斯基拓扑 / Zariski topology](/concepts/zariski-topology)
+- [Zariski拓扑 / Zariski topology](/concepts/zariski-topology)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

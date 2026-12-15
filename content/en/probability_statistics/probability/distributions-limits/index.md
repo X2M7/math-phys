@@ -66,15 +66,15 @@ This branch and its subdivisions contain **22 concepts**.
 - [Cumulative distribution function / 累积分布函数](/concepts/cumulative-distribution-function)
 - [Exponential distribution / 指数分布](/concepts/exponential-distribution)
 - [Extreme value theory / 极值理论](/concepts/extreme-value-theory)
-- [Kolmogorov's inequality / 柯尔莫哥洛夫不等式](/concepts/kolmogorov-s-inequality)
+- [Kolmogorov's inequality / Kolmogorov不等式](/concepts/kolmogorov-s-inequality)
 - [Law of the iterated logarithm / 重对数律](/concepts/law-of-the-iterated-logarithm)
 - [Logistic distribution / 逻辑斯谛分布](/concepts/logistic-distribution)
 - [Moment (mathematics) / 矩 (数学)](/concepts/moment-mathematics)
 - [Moment generating function / 矩生成函数](/concepts/moment-generating-function)
-- [Poisson distribution / 卜瓦松分布](/concepts/poisson-distribution)
-- [Student's t-distribution / 司徒顿t分布](/concepts/student-s-t-distribution)
+- [Poisson distribution / Poisson分布](/concepts/poisson-distribution)
+- [Student's t-distribution / Student t分布](/concepts/student-s-t-distribution)
 - [Total variation distance of probability measures / 全变差距离](/concepts/total-variation-distance-of-probability-measures)
-- [Wasserstein metric / 沃瑟斯坦度量](/concepts/wasserstein-metric)
+- [Wasserstein metric / Wasserstein度量](/concepts/wasserstein-metric)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

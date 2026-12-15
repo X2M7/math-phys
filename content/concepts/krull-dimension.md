@@ -1,11 +1,11 @@
 ---
-title: 克鲁尔维数 / Krull dimension
-description: 克鲁尔维数 — Krull dimension。中英文名称、参考来源与关联词条。
+title: Krull维数 / Krull dimension
+description: Krull维数 — Krull dimension。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: krull-dimension
-  zh: 克鲁尔维数
+  zh: Krull维数
   en: Krull dimension
   variants:
     - 克魯爾維度
@@ -15,6 +15,7 @@ concept:
     - combinatorial dimension
     - dimension (Krull)
     - 克魯爾維數
+    - 克鲁尔维数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克鲁尔维数** · **Krull dimension**
+**Krull维数** · **Krull dimension**
 
 代数 / Algebra
 

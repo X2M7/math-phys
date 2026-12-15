@@ -1,13 +1,14 @@
 ---
-title: 傅里叶光学 / Fourier optics
-description: 傅里叶光学 — Fourier optics。中英文名称、参考来源与关联词条。
+title: Fourier光学 / Fourier optics
+description: Fourier光学 — Fourier optics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fourier-optics
-  zh: 傅里叶光学
+  zh: Fourier光学
   en: Fourier optics
-  variants: []
+  variants:
+    - 傅里叶光学
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**傅里叶光学** · **Fourier optics**
+**Fourier光学** · **Fourier optics**
 
 分析学 / Analysis
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**傅里叶光学**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**傅里叶光学**。
 
 - [术语在线：《光学名词》（2021，第一版）—傅里叶光学](https://www.termonline.cn/wordDetail?base=1&subject=3ed3214926a711ee81c8b068e6519520&termName=%E5%82%85%E9%87%8C%E5%8F%B6%E5%85%89%E5%AD%A6)（全国科学技术名词审定委员会）。来源原译名：傅里叶光学；原文英文：Fourier optics。定位：术语编码 13\.001；光学\_一般光学系统与光学设计；公布年度 2021；记录 ID 3ed3214926a711ee81c8b068e6519520。
 

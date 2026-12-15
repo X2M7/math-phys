@@ -1,15 +1,16 @@
 ---
-title: 随机存取图灵机 / Random-access Turing machine
-description: 随机存取图灵机 — Random-access Turing machine。中英文名称、参考来源与关联词条。
+title: 随机存取Turing机 / Random-access Turing machine
+description: 随机存取Turing机 — Random-access Turing machine。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: random-access-turing-machine
-  zh: 随机存取图灵机
+  zh: 随机存取Turing机
   en: Random-access Turing machine
   variants:
     - random-access Turing machine
     - 隨機存取圖靈機
+    - 随机存取图灵机
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**随机存取图灵机** · **Random-access Turing machine**
+**随机存取Turing机** · **Random-access Turing machine**
 
 数学基础与逻辑 / Foundations and logic
 

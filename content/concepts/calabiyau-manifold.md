@@ -1,11 +1,11 @@
 ---
-title: 卡拉比-丘流形 / Calabi–Yau manifold
-description: 卡拉比-丘流形 — Calabi–Yau manifold。中英文名称、参考来源与关联词条。
+title: Calabi–Yau流形 / Calabi–Yau manifold
+description: Calabi–Yau流形 — Calabi–Yau manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: calabiyau-manifold
-  zh: 卡拉比-丘流形
+  zh: Calabi–Yau流形
   en: Calabi–Yau manifold
   variants:
     - 卡拉比－丘流形
@@ -13,6 +13,7 @@ concept:
     - Calabi–Yau space
     - Calabi-Yau manifold
     - Calabi-Yau space
+    - 卡拉比-丘流形
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡拉比-丘流形** · **Calabi–Yau manifold**
+**Calabi–Yau流形** · **Calabi–Yau manifold**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

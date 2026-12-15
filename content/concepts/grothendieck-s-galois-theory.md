@@ -1,14 +1,15 @@
 ---
-title: 格罗滕迪克伽罗瓦理论 / Grothendieck's Galois theory
-description: 格罗滕迪克伽罗瓦理论 — Grothendieck's Galois theory。中英文名称、参考来源与关联词条。
+title: Grothendieck的Galois理论 / Grothendieck's Galois theory
+description: Grothendieck的Galois理论 — Grothendieck's Galois theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grothendieck-s-galois-theory
-  zh: 格罗滕迪克伽罗瓦理论
+  zh: Grothendieck的Galois理论
   en: Grothendieck's Galois theory
   variants:
     - 格羅滕迪克伽羅瓦理論
+    - 格罗滕迪克伽罗瓦理论
   subjects:
     - 范畴论 / Category theory
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格罗滕迪克伽罗瓦理论** · **Grothendieck's Galois theory**
+**Grothendieck的Galois理论** · **Grothendieck's Galois theory**
 
 范畴论 / Category theory · 几何学 / Geometry
 

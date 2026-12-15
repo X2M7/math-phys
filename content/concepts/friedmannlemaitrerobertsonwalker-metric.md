@@ -1,11 +1,11 @@
 ---
-title: 弗里德曼-勒梅特-罗伯逊-沃尔克度规 / Friedmann–Lemaître–Robertson–Walker metric
-description: 弗里德曼-勒梅特-罗伯逊-沃尔克度规 — Friedmann–Lemaître–Robertson–Walker metric。中英文名称、参考来源与关联词条。
+title: Friedmann–Lemaître–Robertson–Walker度规 / Friedmann–Lemaître–Robertson–Walker metric
+description: Friedmann–Lemaître–Robertson–Walker度规 — Friedmann–Lemaître–Robertson–Walker metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: friedmannlemaitrerobertsonwalker-metric
-  zh: 弗里德曼-勒梅特-罗伯逊-沃尔克度规
+  zh: Friedmann–Lemaître–Robertson–Walker度规
   en: Friedmann–Lemaître–Robertson–Walker metric
   variants:
     - 弗里德曼－勒梅特－罗伯逊－沃尔克度规
@@ -20,6 +20,7 @@ concept:
     - FLRW metric
     - FLRW
     - 弗里德曼-勒梅特-羅伯遜-沃爾克度規
+    - 弗里德曼-勒梅特-罗伯逊-沃尔克度规
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗里德曼-勒梅特-罗伯逊-沃尔克度规** · **Friedmann–Lemaître–Robertson–Walker metric**
+**Friedmann–Lemaître–Robertson–Walker度规** · **Friedmann–Lemaître–Robertson–Walker metric**
 
 宇宙学 / Cosmology
 

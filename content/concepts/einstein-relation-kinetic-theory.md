@@ -1,11 +1,11 @@
 ---
-title: 爱因斯坦关系 / Einstein relation (kinetic theory)
-description: 爱因斯坦关系 — Einstein relation (kinetic theory)。中英文名称、参考来源与关联词条。
+title: Einstein关系 / Einstein relation (kinetic theory)
+description: Einstein关系 — Einstein relation (kinetic theory)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einstein-relation-kinetic-theory
-  zh: 爱因斯坦关系
+  zh: Einstein关系
   en: Einstein relation (kinetic theory)
   variants:
     - 愛因斯坦關係
@@ -13,6 +13,7 @@ concept:
     - Einstein–Smoluchowski equation
     - Einstein-Smoluchowski equation
     - Stokes–Einstein–Sutherland equation
+    - 爱因斯坦关系
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦关系** · **Einstein relation \(kinetic theory\)**
+**Einstein关系** · **Einstein relation \(kinetic theory\)**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

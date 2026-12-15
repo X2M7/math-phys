@@ -1,11 +1,11 @@
 ---
-title: 雅卡尔指数 / Jaccard index
-description: 雅卡尔指数 — Jaccard index。中英文名称、参考来源与关联词条。
+title: Jaccard指数 / Jaccard index
+description: Jaccard指数 — Jaccard index。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jaccard-index
-  zh: 雅卡尔指数
+  zh: Jaccard指数
   en: Jaccard index
   variants:
     - 傑卡德係數
@@ -19,6 +19,7 @@ concept:
     - intersection over union
     - IoU
     - 雅卡爾指數
+    - 雅卡尔指数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅卡尔指数** · **Jaccard index**
+**Jaccard指数** · **Jaccard index**
 
 分析学 / Analysis
 

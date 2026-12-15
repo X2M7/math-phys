@@ -13,7 +13,7 @@ treeNode: geometry-classical-analytic-projective
 treePathZh:
   - 几何学
   - 古典几何与坐标方法
-  - 解析、射影与非欧几何
+  - 解析、射影与非Euclid几何
 treePathEn:
   - Geometry
   - Classical geometry and coordinate methods

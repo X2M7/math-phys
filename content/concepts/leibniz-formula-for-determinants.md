@@ -1,15 +1,16 @@
 ---
-title: 行列式的莱布尼茨公式 / Leibniz formula for determinants
-description: 行列式的莱布尼茨公式 — Leibniz formula for determinants。中英文名称、参考来源与关联词条。
+title: 行列式的Leibniz公式 / Leibniz formula for determinants
+description: 行列式的Leibniz公式 — Leibniz formula for determinants。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: leibniz-formula-for-determinants
-  zh: 行列式的莱布尼茨公式
+  zh: 行列式的Leibniz公式
   en: Leibniz formula for determinants
   variants:
     - 萊布尼茨行列式公式
     - 行列式的萊布尼茨公式
+    - 行列式的莱布尼茨公式
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**行列式的莱布尼茨公式** · **Leibniz formula for determinants**
+**行列式的Leibniz公式** · **Leibniz formula for determinants**
 
 代数 / Algebra
 

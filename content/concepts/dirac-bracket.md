@@ -1,13 +1,14 @@
 ---
-title: 狄拉克括号 / Dirac bracket
-description: 狄拉克括号 — Dirac bracket。中英文名称、参考来源与关联词条。
+title: Dirac括号 / Dirac bracket
+description: Dirac括号 — Dirac bracket。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-bracket
-  zh: 狄拉克括号
+  zh: Dirac括号
   en: Dirac bracket
-  variants: []
+  variants:
+    - 狄拉克括号
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 几何学 / Geometry
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**狄拉克括号** · **Dirac bracket**
+**Dirac括号** · **Dirac bracket**
 
 经典力学与连续介质 / Classical and continuum mechanics · 几何学 / Geometry · 量子力学与量子信息 / Quantum mechanics and information
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**狄拉克括号**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**狄拉克括号**。
 
 - [术语在线：《物理学名词》（2019，第三版）—狄拉克括号](https://www.termonline.cn/wordDetail?base=1&subject=72c28ac426ac11ee812ab068e6519520&termName=%E7%8B%84%E6%8B%89%E5%85%8B%E6%8B%AC%E5%8F%B7)（全国科学技术名词审定委员会）。来源原译名：狄拉克括号；原文英文：Dirac bracket。定位：术语编码 06\.0565；物理学\_相对论、量子理论\_量子理论；公布年度 2019；记录 ID 72c28ac426ac11ee812ab068e6519520。
 

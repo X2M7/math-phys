@@ -1,14 +1,15 @@
 ---
-title: 史密斯标准形 / Smith normal form
-description: 史密斯标准形 — Smith normal form。中英文名称、参考来源与关联词条。
+title: Smith标准形 / Smith normal form
+description: Smith标准形 — Smith normal form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: smith-normal-form
-  zh: 史密斯标准形
+  zh: Smith标准形
   en: Smith normal form
   variants:
     - 史密斯標準形
+    - 史密斯标准形
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**史密斯标准形** · **Smith normal form**
+**Smith标准形** · **Smith normal form**
 
 代数 / Algebra
 

@@ -1,17 +1,18 @@
 ---
-title: 斯坦斯普林扩张定理 / Stinespring dilation theorem
-description: 斯坦斯普林扩张定理 — Stinespring dilation theorem。中英文名称、参考来源与关联词条。
+title: Stinespring扩张定理 / Stinespring dilation theorem
+description: Stinespring扩张定理 — Stinespring dilation theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stinespring-dilation-theorem
-  zh: 斯坦斯普林扩张定理
+  zh: Stinespring扩张定理
   en: Stinespring dilation theorem
   variants:
     - 斯坦斯普林分解定理
     - 最小斯坦斯普林表示
     - Stinespring factorization theorem
     - 斯坦斯普林擴張定理
+    - 斯坦斯普林扩张定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯坦斯普林扩张定理** · **Stinespring dilation theorem**
+**Stinespring扩张定理** · **Stinespring dilation theorem**
 
 分析学 / Analysis
 

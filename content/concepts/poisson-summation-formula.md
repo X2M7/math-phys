@@ -1,17 +1,18 @@
 ---
-title: 泊松求和公式 / Poisson summation formula
-description: 泊松求和公式 — Poisson summation formula。中英文名称、参考来源与关联词条。
+title: Poisson求和公式 / Poisson summation formula
+description: Poisson求和公式 — Poisson summation formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-summation-formula
-  zh: 泊松求和公式
+  zh: Poisson求和公式
   en: Poisson summation formula
   variants:
     - 泊松和公式
     - 泊鬆求和公式
     - 泊鬆和公式
     - Poisson’s summation formula
+    - 泊松求和公式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松求和公式** · **Poisson summation formula**
+**Poisson求和公式** · **Poisson summation formula**
 
 分析学 / Analysis
 

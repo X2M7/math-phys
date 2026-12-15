@@ -1,15 +1,16 @@
 ---
-title: 雅可比恒等式 / Jacobi identity
-description: 雅可比恒等式 — Jacobi identity。中英文名称、参考来源与关联词条。
+title: Jacobi恒等式 / Jacobi identity
+description: Jacobi恒等式 — Jacobi identity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobi-identity
-  zh: 雅可比恒等式
+  zh: Jacobi恒等式
   en: Jacobi identity
   variants:
     - 雅戈比恒等式
     - 雅可比恆等式
+    - 雅可比恒等式
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比恒等式** · **Jacobi identity**
+**Jacobi恒等式** · **Jacobi identity**
 
 代数 / Algebra
 

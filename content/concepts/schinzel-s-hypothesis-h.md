@@ -1,14 +1,15 @@
 ---
-title: 欣策尔假设H / Schinzel's hypothesis H
-description: 欣策尔假设H — Schinzel's hypothesis H。中英文名称、参考来源与关联词条。
+title: Schinzel假设H / Schinzel's hypothesis H
+description: Schinzel假设H — Schinzel's hypothesis H。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schinzel-s-hypothesis-h
-  zh: 欣策尔假设H
+  zh: Schinzel假设H
   en: Schinzel's hypothesis H
   variants:
     - 欣策爾假設H
+    - 欣策尔假设H
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欣策尔假设H** · **Schinzel's hypothesis H**
+**Schinzel假设H** · **Schinzel's hypothesis H**
 
 数论 / Number theory
 

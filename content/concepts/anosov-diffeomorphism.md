@@ -1,14 +1,15 @@
 ---
-title: 阿诺索夫微分同胚 / Anosov diffeomorphism
-description: 阿诺索夫微分同胚 — Anosov diffeomorphism。中英文名称、参考来源与关联词条。
+title: Anosov微分同胚 / Anosov diffeomorphism
+description: Anosov微分同胚 — Anosov diffeomorphism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: anosov-diffeomorphism
-  zh: 阿诺索夫微分同胚
+  zh: Anosov微分同胚
   en: Anosov diffeomorphism
   variants:
     - 阿諾索夫微分同胚
+    - 阿诺索夫微分同胚
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿诺索夫微分同胚** · **Anosov diffeomorphism**
+**Anosov微分同胚** · **Anosov diffeomorphism**
 
 微分方程与动力系统 / Differential equations and dynamics
 

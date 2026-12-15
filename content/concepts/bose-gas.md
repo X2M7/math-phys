@@ -1,16 +1,17 @@
 ---
-title: 玻色气体 / Bose gas
-description: 玻色气体 — Bose gas。中英文名称、参考来源与关联词条。
+title: Bose气体 / Bose gas
+description: Bose气体 — Bose gas。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bose-gas
-  zh: 玻色气体
+  zh: Bose气体
   en: Bose gas
   variants:
     - boson gas
     - bosonic gas
     - 玻色氣體
+    - 玻色气体
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻色气体** · **Bose gas**
+**Bose气体** · **Bose gas**
 
 量子力学与量子信息 / Quantum mechanics and information · 热力学与统计物理 / Thermodynamics and statistical physics
 

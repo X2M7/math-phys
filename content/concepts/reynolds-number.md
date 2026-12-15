@@ -1,15 +1,16 @@
 ---
-title: 雷诺数 / Reynolds number
-description: 雷诺数 — Reynolds number。中英文名称、参考来源与关联词条。
+title: Reynolds数 / Reynolds number
+description: Reynolds数 — Reynolds number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: reynolds-number
-  zh: 雷诺数
+  zh: Reynolds数
   en: Reynolds number
   variants:
     - 雷諾茲數
     - 雷諾數
+    - 雷诺数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雷诺数** · **Reynolds number**
+**Reynolds数** · **Reynolds number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

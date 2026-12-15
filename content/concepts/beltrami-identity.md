@@ -1,14 +1,15 @@
 ---
-title: 贝尔特拉米等式 / Beltrami identity
-description: 贝尔特拉米等式 — Beltrami identity。中英文名称、参考来源与关联词条。
+title: Beltrami等式 / Beltrami identity
+description: Beltrami等式 — Beltrami identity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: beltrami-identity
-  zh: 贝尔特拉米等式
+  zh: Beltrami等式
   en: Beltrami identity
   variants:
     - 貝爾特拉米等式
+    - 贝尔特拉米等式
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔特拉米等式** · **Beltrami identity**
+**Beltrami等式** · **Beltrami identity**
 
 微分方程与动力系统 / Differential equations and dynamics
 

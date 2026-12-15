@@ -1,11 +1,11 @@
 ---
-title: 洛伦茨规范 / Lorenz gauge condition
-description: 洛伦茨规范 — Lorenz gauge condition。中英文名称、参考来源与关联词条。
+title: Lorenz规范 / Lorenz gauge condition
+description: Lorenz规范 — Lorenz gauge condition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorenz-gauge-condition
-  zh: 洛伦茨规范
+  zh: Lorenz规范
   en: Lorenz gauge condition
   variants:
     - 朗道规范
@@ -18,6 +18,7 @@ concept:
     - Lorenz gauge
     - Lorentz gauge
     - Landau gauge
+    - 洛伦茨规范
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛伦茨规范** · **Lorenz gauge condition**
+**Lorenz规范** · **Lorenz gauge condition**
 
 电磁学与光学 / Electromagnetism and optics
 

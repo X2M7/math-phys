@@ -12,7 +12,7 @@ navOrder: 5
 treeNode: algebra-representations-and-lie-theory
 treePathZh:
   - 代数
-  - 表示与李理论
+  - 表示与Lie理论
 treePathEn:
   - Algebra
   - Representations and Lie theory
@@ -43,6 +43,6 @@ Branches follow the historical formation and subsequent development of each subj
 ## Concepts at this level
 
 - [Representation theory / 表示论](/concepts/representation-theory)
-- [Lie algebra / 李代数](/concepts/lie-algebra)
+- [Lie algebra / Lie代数](/concepts/lie-algebra)
 
 <!-- concept-tree:end -->

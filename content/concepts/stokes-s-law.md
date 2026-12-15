@@ -1,14 +1,15 @@
 ---
-title: 斯托克斯定律 / Stokes's law
-description: 斯托克斯定律 — Stokes's law。中英文名称、参考来源与关联词条。
+title: Stokes定律 / Stokes's law
+description: Stokes定律 — Stokes's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stokes-s-law
-  zh: 斯托克斯定律
+  zh: Stokes定律
   en: Stokes's law
   variants:
     - Stokes' law
+    - 斯托克斯定律
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯托克斯定律** · **Stokes's law**
+**Stokes定律** · **Stokes's law**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

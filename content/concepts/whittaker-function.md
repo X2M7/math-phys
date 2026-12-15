@@ -1,14 +1,15 @@
 ---
-title: 惠泰克函数 / Whittaker function
-description: 惠泰克函数 — Whittaker function。中英文名称、参考来源与关联词条。
+title: Whittaker函数 / Whittaker function
+description: Whittaker函数 — Whittaker function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: whittaker-function
-  zh: 惠泰克函数
+  zh: Whittaker函数
   en: Whittaker function
   variants:
     - 惠泰克函數
+    - 惠泰克函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**惠泰克函数** · **Whittaker function**
+**Whittaker函数** · **Whittaker function**
 
 分析学 / Analysis
 

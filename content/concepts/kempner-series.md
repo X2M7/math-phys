@@ -1,14 +1,15 @@
 ---
-title: 肯普纳级数 / Kempner series
-description: 肯普纳级数 — Kempner series。中英文名称、参考来源与关联词条。
+title: Kempner级数 / Kempner series
+description: Kempner级数 — Kempner series。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kempner-series
-  zh: 肯普纳级数
+  zh: Kempner级数
   en: Kempner series
   variants:
     - 肯普納級數
+    - 肯普纳级数
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**肯普纳级数** · **Kempner series**
+**Kempner级数** · **Kempner series**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,18 +1,18 @@
 ---
-title: 费曼-卡茨公式 / Feynman–Kac formula
-description: 费曼-卡茨公式 — Feynman–Kac formula。中英文名称、参考来源与关联词条。
+title: Feynman–Kac公式 / Feynman–Kac formula
+description: Feynman–Kac公式 — Feynman–Kac formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: feynmankac-formula
-  zh: 费曼-卡茨公式
+  zh: Feynman–Kac公式
   en: Feynman–Kac formula
   variants:
     - 费曼－卡茨公式
     - 费曼-卡克公式
-    - Feynman–Kac公式
     - 費曼－卡茨公式
     - 費曼-卡茨公式
+    - 费曼-卡茨公式
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费曼-卡茨公式** · **Feynman–Kac formula**
+**Feynman–Kac公式** · **Feynman–Kac formula**
 
 概率与统计 / Probability and statistics
 

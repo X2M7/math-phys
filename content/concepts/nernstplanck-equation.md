@@ -1,14 +1,15 @@
 ---
-title: 能斯特-普朗克方程 / Nernst–Planck equation
-description: 能斯特-普朗克方程 — Nernst–Planck equation。中英文名称、参考来源与关联词条。
+title: Nernst–Planck方程 / Nernst–Planck equation
+description: Nernst–Planck方程 — Nernst–Planck equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nernstplanck-equation
-  zh: 能斯特-普朗克方程
+  zh: Nernst–Planck方程
   en: Nernst–Planck equation
   variants:
     - 能斯特–普朗克方程
+    - 能斯特-普朗克方程
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**能斯特-普朗克方程** · **Nernst–Planck equation**
+**Nernst–Planck方程** · **Nernst–Planck equation**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

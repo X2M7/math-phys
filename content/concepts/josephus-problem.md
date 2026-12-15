@@ -1,14 +1,15 @@
 ---
-title: 约瑟夫斯问题 / Josephus problem
-description: 约瑟夫斯问题 — Josephus problem。中英文名称、参考来源与关联词条。
+title: Josephus问题 / Josephus problem
+description: Josephus问题 — Josephus problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: josephus-problem
-  zh: 约瑟夫斯问题
+  zh: Josephus问题
   en: Josephus problem
   variants:
     - 約瑟夫斯問題
+    - 约瑟夫斯问题
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**约瑟夫斯问题** · **Josephus problem**
+**Josephus问题** · **Josephus problem**
 
 离散数学 / Discrete mathematics
 

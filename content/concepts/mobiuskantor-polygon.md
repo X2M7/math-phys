@@ -1,15 +1,16 @@
 ---
-title: 莫比乌斯-坎特八边形 / Möbius–Kantor polygon
-description: 莫比乌斯-坎特八边形 — Möbius–Kantor polygon。中英文名称、参考来源与关联词条。
+title: Möbius–Kantor八边形 / Möbius–Kantor polygon
+description: Möbius–Kantor八边形 — Möbius–Kantor polygon。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mobiuskantor-polygon
-  zh: 莫比乌斯-坎特八边形
+  zh: Möbius–Kantor八边形
   en: Möbius–Kantor polygon
   variants:
     - 莫比烏斯－坎特八邊形
     - 莫比烏斯-坎特八邊形
+    - 莫比乌斯-坎特八边形
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫比乌斯-坎特八边形** · **Möbius–Kantor polygon**
+**Möbius–Kantor八边形** · **Möbius–Kantor polygon**
 
 分析学 / Analysis
 

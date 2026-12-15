@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第十九问题 / Hilbert's nineteenth problem
-description: 希尔伯特第十九问题 — Hilbert's nineteenth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第十九问题 / Hilbert's nineteenth problem
+description: Hilbert第十九问题 — Hilbert's nineteenth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-nineteenth-problem
-  zh: 希尔伯特第十九问题
+  zh: Hilbert第十九问题
   en: Hilbert's nineteenth problem
   variants:
     - 希爾伯特第十九問題
+    - 希尔伯特第十九问题
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第十九问题** · **Hilbert's nineteenth problem**
+**Hilbert第十九问题** · **Hilbert's nineteenth problem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

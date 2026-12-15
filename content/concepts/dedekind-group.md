@@ -1,14 +1,15 @@
 ---
-title: 戴德金群 / Dedekind group
-description: 戴德金群 — Dedekind group。中英文名称、参考来源与关联词条。
+title: Dedekind群 / Dedekind group
+description: Dedekind群 — Dedekind group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dedekind-group
-  zh: 戴德金群
+  zh: Dedekind群
   en: Dedekind group
   variants:
     - 哈密頓群
+    - 戴德金群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**戴德金群** · **Dedekind group**
+**Dedekind群** · **Dedekind group**
 
 代数 / Algebra
 

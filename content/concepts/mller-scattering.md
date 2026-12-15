@@ -1,13 +1,14 @@
 ---
-title: 穆勒散射 / Møller scattering
-description: 穆勒散射 — Møller scattering。中英文名称、参考来源与关联词条。
+title: Møller散射 / Møller scattering
+description: Møller散射 — Møller scattering。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mller-scattering
-  zh: 穆勒散射
+  zh: Møller散射
   en: Møller scattering
-  variants: []
+  variants:
+    - 穆勒散射
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**穆勒散射** · **Møller scattering**
+**Møller散射** · **Møller scattering**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

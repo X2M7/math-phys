@@ -1,11 +1,11 @@
 ---
-title: 里奇曲率张量 / Ricci curvature
-description: 里奇曲率张量 — Ricci curvature。中英文名称、参考来源与关联词条。
+title: Ricci曲率张量 / Ricci curvature
+description: Ricci曲率张量 — Ricci curvature。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ricci-curvature
-  zh: 里奇曲率张量
+  zh: Ricci曲率张量
   en: Ricci curvature
   variants:
     - 里奇曲率
@@ -18,6 +18,7 @@ concept:
     - Ricci curvature tensor
     - Ricci tensor
     - 里奇曲率張量
+    - 里奇曲率张量
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里奇曲率张量** · **Ricci curvature**
+**Ricci曲率张量** · **Ricci curvature**
 
 几何学 / Geometry
 

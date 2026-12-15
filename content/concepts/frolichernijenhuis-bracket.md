@@ -1,18 +1,18 @@
 ---
-title: 弗勒利歇尔-奈恩黑斯括号 / Frölicher–Nijenhuis bracket
-description: 弗勒利歇尔-奈恩黑斯括号 — Frölicher–Nijenhuis bracket。中英文名称、参考来源与关联词条。
+title: Frölicher–Nijenhuis括号 / Frölicher–Nijenhuis bracket
+description: Frölicher–Nijenhuis括号 — Frölicher–Nijenhuis bracket。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frolichernijenhuis-bracket
-  zh: 弗勒利歇尔-奈恩黑斯括号
+  zh: Frölicher–Nijenhuis括号
   en: Frölicher–Nijenhuis bracket
   variants:
     - 弗勒利歇尔－奈恩黑斯括号
     - Frölicher-Nijenhuis括号
-    - Frölicher–Nijenhuis括号
     - 弗勒利歇尔－尼延黑斯括号
     - 弗勒利歇爾-奈恩黑斯括號
+    - 弗勒利歇尔-奈恩黑斯括号
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗勒利歇尔-奈恩黑斯括号** · **Frölicher–Nijenhuis bracket**
+**Frölicher–Nijenhuis括号** · **Frölicher–Nijenhuis bracket**
 
 几何学 / Geometry
 

@@ -1,14 +1,15 @@
 ---
-title: 拖曳流动 / Couette flow
-description: 拖曳流动 — Couette flow。中英文名称、参考来源与关联词条。
+title: Couette流 / Couette flow
+description: Couette流 — Couette flow。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: couette-flow
-  zh: 拖曳流动
+  zh: Couette流
   en: Couette flow
   variants:
     - 拖曳流動
+    - 拖曳流动
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拖曳流动** · **Couette flow**
+**Couette流** · **Couette flow**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

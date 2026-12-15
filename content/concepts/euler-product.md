@@ -1,16 +1,17 @@
 ---
-title: 欧拉乘积 / Euler product
-description: 欧拉乘积 — Euler product。中英文名称、参考来源与关联词条。
+title: Euler乘积 / Euler product
+description: Euler乘积 — Euler product。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-product
-  zh: 欧拉乘积
+  zh: Euler乘积
   en: Euler product
   variants:
     - 欧拉积
     - 欧拉乘积公式
     - 歐拉乘積
+    - 欧拉乘积
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉乘积** · **Euler product**
+**Euler乘积** · **Euler product**
 
 数论 / Number theory
 

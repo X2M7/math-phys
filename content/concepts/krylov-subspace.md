@@ -1,14 +1,15 @@
 ---
-title: 克雷洛夫子空间 / Krylov subspace
-description: 克雷洛夫子空间 — Krylov subspace。中英文名称、参考来源与关联词条。
+title: Krylov子空间 / Krylov subspace
+description: Krylov子空间 — Krylov subspace。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: krylov-subspace
-  zh: 克雷洛夫子空间
+  zh: Krylov子空间
   en: Krylov subspace
   variants:
     - 克雷洛夫子空間
+    - 克雷洛夫子空间
   subjects:
     - 分析学 / Analysis
     - 数值分析与优化 / Numerical analysis and optimization
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克雷洛夫子空间** · **Krylov subspace**
+**Krylov子空间** · **Krylov subspace**
 
 分析学 / Analysis · 数值分析与优化 / Numerical analysis and optimization
 

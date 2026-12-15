@@ -1,14 +1,15 @@
 ---
-title: 贝尔函数 / Baire function
-description: 贝尔函数 — Baire function。中英文名称、参考来源与关联词条。
+title: Baire函数 / Baire function
+description: Baire函数 — Baire function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: baire-function
-  zh: 贝尔函数
+  zh: Baire函数
   en: Baire function
   variants:
     - 貝爾函數
+    - 贝尔函数
   subjects:
     - 分析学 / Analysis
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔函数** · **Baire function**
+**Baire函数** · **Baire function**
 
 分析学 / Analysis · 拓扑学 / Topology
 

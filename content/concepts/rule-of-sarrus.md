@@ -1,14 +1,15 @@
 ---
-title: 萨吕法则 / Rule of Sarrus
-description: 萨吕法则 — Rule of Sarrus。中英文名称、参考来源与关联词条。
+title: Sarrus法则 / Rule of Sarrus
+description: Sarrus法则 — Rule of Sarrus。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rule-of-sarrus
-  zh: 萨吕法则
+  zh: Sarrus法则
   en: Rule of Sarrus
   variants:
     - 薩呂法則
+    - 萨吕法则
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**萨吕法则** · **Rule of Sarrus**
+**Sarrus法则** · **Rule of Sarrus**
 
 代数 / Algebra
 

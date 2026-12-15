@@ -1,14 +1,15 @@
 ---
-title: Drell-Yan过程 / Drell–Yan process
-description: Drell-Yan过程 — Drell–Yan process。中英文名称、参考来源与关联词条。
+title: Drell–Yan过程 / Drell–Yan process
+description: Drell–Yan过程 — Drell–Yan process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: drellyan-process
-  zh: Drell-Yan过程
+  zh: Drell–Yan过程
   en: Drell–Yan process
   variants:
     - Drell-Yan過程
+    - Drell-Yan过程
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Drell-Yan过程** · **Drell–Yan process**
+**Drell–Yan过程** · **Drell–Yan process**
 
 量子力学与量子信息 / Quantum mechanics and information
 

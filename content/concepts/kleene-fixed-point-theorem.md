@@ -1,15 +1,15 @@
 ---
-title: 克莱尼不动点定理 / Kleene fixed-point theorem
-description: 克莱尼不动点定理 — Kleene fixed-point theorem。中英文名称、参考来源与关联词条。
+title: Kleene不动点定理 / Kleene fixed-point theorem
+description: Kleene不动点定理 — Kleene fixed-point theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kleene-fixed-point-theorem
-  zh: 克莱尼不动点定理
+  zh: Kleene不动点定理
   en: Kleene fixed-point theorem
   variants:
-    - Kleene不动点定理
     - 克萊尼不動點定理
+    - 克莱尼不动点定理
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱尼不动点定理** · **Kleene fixed-point theorem**
+**Kleene不动点定理** · **Kleene fixed-point theorem**
 
 离散数学 / Discrete mathematics
 

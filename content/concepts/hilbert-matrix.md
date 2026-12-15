@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特矩阵 / Hilbert matrix
-description: 希尔伯特矩阵 — Hilbert matrix。中英文名称、参考来源与关联词条。
+title: Hilbert矩阵 / Hilbert matrix
+description: Hilbert矩阵 — Hilbert matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-matrix
-  zh: 希尔伯特矩阵
+  zh: Hilbert矩阵
   en: Hilbert matrix
   variants:
     - 希爾伯特矩陣
+    - 希尔伯特矩阵
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特矩阵** · **Hilbert matrix**
+**Hilbert矩阵** · **Hilbert matrix**
 
 数值分析与优化 / Numerical analysis and optimization
 

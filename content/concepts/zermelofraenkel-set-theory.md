@@ -1,11 +1,11 @@
 ---
-title: 策梅洛-弗兰克尔集合论 / Zermelo–Fraenkel set theory
-description: 策梅洛-弗兰克尔集合论 — Zermelo–Fraenkel set theory。中英文名称、参考来源与关联词条。
+title: Zermelo–Fraenkel集合论 / Zermelo–Fraenkel set theory
+description: Zermelo–Fraenkel集合论 — Zermelo–Fraenkel set theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zermelofraenkel-set-theory
-  zh: 策梅洛-弗兰克尔集合论
+  zh: Zermelo–Fraenkel集合论
   en: Zermelo–Fraenkel set theory
   variants:
     - ZF theory
@@ -14,6 +14,7 @@ concept:
     - Zermelo-Fraenkel set theory
     - Zermelo-Fraenkel axioms
     - 策梅洛-弗蘭克爾集合論
+    - 策梅洛-弗兰克尔集合论
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**策梅洛-弗兰克尔集合论** · **Zermelo–Fraenkel set theory**
+**Zermelo–Fraenkel集合论** · **Zermelo–Fraenkel set theory**
 
 数学基础与逻辑 / Foundations and logic
 

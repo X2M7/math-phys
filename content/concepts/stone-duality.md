@@ -1,13 +1,14 @@
 ---
-title: 斯通对偶 / Stone duality
-description: 斯通对偶 — Stone duality。中英文名称、参考来源与关联词条。
+title: Stone对偶 / Stone duality
+description: Stone对偶 — Stone duality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stone-duality
-  zh: 斯通对偶
+  zh: Stone对偶
   en: Stone duality
-  variants: []
+  variants:
+    - 斯通对偶
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**斯通对偶** · **Stone duality**
+**Stone对偶** · **Stone duality**
 
 离散数学 / Discrete mathematics
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**斯通对偶**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**斯通对偶**。
 
 - [术语在线：《数学名词》（1993，第一版）—斯通对偶](https://www.termonline.cn/wordDetail?base=1&subject=857bcf8026a911ee9515b068e6519520&termName=%E6%96%AF%E9%80%9A%E5%AF%B9%E5%81%B6)（全国科学技术名词审定委员会）。来源原译名：斯通对偶；原文英文：Stone duality。定位：术语编码 03\.0302；数学\_组合学·一般数学系统\_序·格·一般数学系统；公布年度 1993；记录 ID 857bcf8026a911ee9515b068e6519520。
 

@@ -1,15 +1,16 @@
 ---
-title: 薛定谔-牛顿方程 / Schrödinger–Newton equation
-description: 薛定谔-牛顿方程 — Schrödinger–Newton equation。中英文名称、参考来源与关联词条。
+title: Schrödinger–Newton方程 / Schrödinger–Newton equation
+description: Schrödinger–Newton方程 — Schrödinger–Newton equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schrodingernewton-equation
-  zh: 薛定谔-牛顿方程
+  zh: Schrödinger–Newton方程
   en: Schrödinger–Newton equation
   variants:
     - Schrödinger–Newton equations
     - 薛定諤-牛頓方程
+    - 薛定谔-牛顿方程
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**薛定谔-牛顿方程** · **Schrödinger–Newton equation**
+**Schrödinger–Newton方程** · **Schrödinger–Newton equation**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

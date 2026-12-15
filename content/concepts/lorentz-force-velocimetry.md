@@ -1,15 +1,16 @@
 ---
-title: 洛伦兹力测速仪 / Lorentz force velocimetry
-description: 洛伦兹力测速仪 — Lorentz force velocimetry。中英文名称、参考来源与关联词条。
+title: Lorentz力测速仪 / Lorentz force velocimetry
+description: Lorentz力测速仪 — Lorentz force velocimetry。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorentz-force-velocimetry
-  zh: 洛伦兹力测速仪
+  zh: Lorentz力测速仪
   en: Lorentz force velocimetry
   variants:
     - 洛倫茲力測速儀
     - LFV
+    - 洛伦兹力测速仪
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛伦兹力测速仪** · **Lorentz force velocimetry**
+**Lorentz力测速仪** · **Lorentz force velocimetry**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

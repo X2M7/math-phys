@@ -1,17 +1,18 @@
 ---
-title: 胡尔维兹定理 / Hurwitz's theorem (composition algebras)
-description: 胡尔维兹定理 — Hurwitz's theorem (composition algebras)。中英文名称、参考来源与关联词条。
+title: Hurwitz定理 / Hurwitz's theorem (composition algebras)
+description: Hurwitz定理 — Hurwitz's theorem (composition algebras)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hurwitz-s-theorem-composition-algebras
-  zh: 胡尔维兹定理
+  zh: Hurwitz定理
   en: Hurwitz's theorem (composition algebras)
   variants:
     - 赫维茨定理
     - 胡爾維茲定理
     - 赫維茨定理
     - Hurwitz's theorem
+    - 胡尔维兹定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**胡尔维兹定理** · **Hurwitz's theorem \(composition algebras\)**
+**Hurwitz定理** · **Hurwitz's theorem \(composition algebras\)**
 
 代数 / Algebra
 

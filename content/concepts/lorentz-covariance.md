@@ -1,11 +1,11 @@
 ---
-title: 劳仑兹协变性 / Lorentz covariance
-description: 劳仑兹协变性 — Lorentz covariance。中英文名称、参考来源与关联词条。
+title: Lorentz协变性 / Lorentz covariance
+description: Lorentz协变性 — Lorentz covariance。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorentz-covariance
-  zh: 劳仑兹协变性
+  zh: Lorentz协变性
   en: Lorentz covariance
   variants:
     - 洛伦兹共变性
@@ -19,6 +19,7 @@ concept:
     - 洛伦兹不变性
     - Lorentz Invariance
     - 勞侖茲協變性
+    - 劳仑兹协变性
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**劳仑兹协变性** · **Lorentz covariance**
+**Lorentz协变性** · **Lorentz covariance**
 
 相对论与引力 / Relativity and gravitation
 

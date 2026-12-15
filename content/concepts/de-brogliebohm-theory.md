@@ -1,11 +1,11 @@
 ---
-title: 德布罗意-玻姆理论 / De Broglie–Bohm theory
-description: 德布罗意-玻姆理论 — De Broglie–Bohm theory。中英文名称、参考来源与关联词条。
+title: De Broglie–Bohm理论 / De Broglie–Bohm theory
+description: De Broglie–Bohm理论 — De Broglie–Bohm theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-brogliebohm-theory
-  zh: 德布罗意-玻姆理论
+  zh: De Broglie–Bohm理论
   en: De Broglie–Bohm theory
   variants:
     - 玻姆詮釋
@@ -13,6 +13,7 @@ concept:
     - Bohmian mechanics
     - Bohm's interpretation
     - causal interpretation
+    - 德布罗意-玻姆理论
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德布罗意-玻姆理论** · **De Broglie–Bohm theory**
+**De Broglie–Bohm理论** · **De Broglie–Bohm theory**
 
 量子力学与量子信息 / Quantum mechanics and information
 

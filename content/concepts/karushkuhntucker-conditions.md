@@ -1,11 +1,11 @@
 ---
-title: 卡鲁什-库恩-塔克条件 / Karush–Kuhn–Tucker conditions
-description: 卡鲁什-库恩-塔克条件 — Karush–Kuhn–Tucker conditions。中英文名称、参考来源与关联词条。
+title: Karush–Kuhn–Tucker条件 / Karush–Kuhn–Tucker conditions
+description: Karush–Kuhn–Tucker条件 — Karush–Kuhn–Tucker conditions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: karushkuhntucker-conditions
-  zh: 卡鲁什-库恩-塔克条件
+  zh: Karush–Kuhn–Tucker条件
   en: Karush–Kuhn–Tucker conditions
   variants:
     - 卡罗需－库恩－塔克条件
@@ -20,6 +20,7 @@ concept:
     - Karush-Kuhn-Tucker condition
     - KKT conditions
     - 卡魯什-庫恩-塔克條件
+    - 卡鲁什-库恩-塔克条件
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡鲁什-库恩-塔克条件** · **Karush–Kuhn–Tucker conditions**
+**Karush–Kuhn–Tucker条件** · **Karush–Kuhn–Tucker conditions**
 
 数值分析与优化 / Numerical analysis and optimization
 

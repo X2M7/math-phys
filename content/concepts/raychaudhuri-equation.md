@@ -1,11 +1,11 @@
 ---
-title: 雷乔杜里方程 / Raychaudhuri equation
-description: 雷乔杜里方程 — Raychaudhuri equation。中英文名称、参考来源与关联词条。
+title: Raychaudhuri方程 / Raychaudhuri equation
+description: Raychaudhuri方程 — Raychaudhuri equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: raychaudhuri-equation
-  zh: 雷乔杜里方程
+  zh: Raychaudhuri方程
   en: Raychaudhuri equation
   variants:
     - 雷喬杜瑞方程
@@ -13,6 +13,7 @@ concept:
     - 雷查得胡裏方程
     - Landau–Raychaudhuri equation
     - 雷喬杜里方程
+    - 雷乔杜里方程
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雷乔杜里方程** · **Raychaudhuri equation**
+**Raychaudhuri方程** · **Raychaudhuri equation**
 
 相对论与引力 / Relativity and gravitation
 

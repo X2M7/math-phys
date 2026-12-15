@@ -1,13 +1,14 @@
 ---
-title: 塞尔默群 / Selmer group
-description: 塞尔默群 — Selmer group。中英文名称、参考来源与关联词条。
+title: Selmer群 / Selmer group
+description: Selmer群 — Selmer group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: selmer-group
-  zh: 塞尔默群
+  zh: Selmer群
   en: Selmer group
-  variants: []
+  variants:
+    - 塞尔默群
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**塞尔默群** · **Selmer group**
+**Selmer群** · **Selmer group**
 
 数论 / Number theory
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**塞尔默群**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**塞尔默群**。
 
 - [术语在线：《数学名词》（1993，第一版）—塞尔默群](https://www.termonline.cn/wordDetail?base=1&subject=ba411aed26a911eebe39b068e6519520&termName=%E5%A1%9E%E5%B0%94%E9%BB%98%E7%BE%A4)（全国科学技术名词审定委员会）。来源原译名：塞尔默群；原文英文：Selmer group。定位：术语编码 04\.0377；数学\_代数学\_代数几何学\_算术；公布年度 1993；记录 ID ba411aed26a911eebe39b068e6519520。
 

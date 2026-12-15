@@ -1,15 +1,16 @@
 ---
-title: Artin群 / Artin–Tits group
-description: Artin群 — Artin–Tits group。中英文名称、参考来源与关联词条。
+title: Artin–Tits群 / Artin–Tits group
+description: Artin–Tits群 — Artin–Tits group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: artintits-group
-  zh: Artin群
+  zh: Artin–Tits群
   en: Artin–Tits group
   variants:
     - Artin group
     - generalized braid group
+    - Artin群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Artin群** · **Artin–Tits group**
+**Artin–Tits群** · **Artin–Tits group**
 
 代数 / Algebra
 

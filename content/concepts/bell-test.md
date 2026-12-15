@@ -1,11 +1,11 @@
 ---
-title: 贝尔定理的实验验证 / Bell test
-description: 贝尔定理的实验验证 — Bell test。中英文名称、参考来源与关联词条。
+title: Bell定理的实验验证 / Bell test
+description: Bell定理的实验验证 — Bell test。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bell-test
-  zh: 贝尔定理的实验验证
+  zh: Bell定理的实验验证
   en: Bell test
   variants:
     - 貝爾實驗檢驗
@@ -14,6 +14,7 @@ concept:
     - Bell’s inequality experiments
     - Bell experiment
     - 貝爾定理的實驗驗證
+    - 贝尔定理的实验验证
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔定理的实验验证** · **Bell test**
+**Bell定理的实验验证** · **Bell test**
 
 量子力学与量子信息 / Quantum mechanics and information
 

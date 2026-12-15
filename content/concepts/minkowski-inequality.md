@@ -1,18 +1,18 @@
 ---
-title: 闵可夫斯基不等式 / Minkowski inequality
-description: 闵可夫斯基不等式 — Minkowski inequality。中英文名称、参考来源与关联词条。
+title: Minkowski不等式 / Minkowski inequality
+description: Minkowski不等式 — Minkowski inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: minkowski-inequality
-  zh: 闵可夫斯基不等式
+  zh: Minkowski不等式
   en: Minkowski inequality
   variants:
     - 闵可夫斯基定理
     - 闵科夫斯基不等式
     - 閔可夫斯基不等式
     - Минковского不等式
-    - Minkowski不等式
+    - 闵可夫斯基不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**闵可夫斯基不等式** · **Minkowski inequality**
+**Minkowski不等式** · **Minkowski inequality**
 
 分析学 / Analysis
 

@@ -1,16 +1,17 @@
 ---
-title: 洛施密特悖论 / Loschmidt's paradox
-description: 洛施密特悖论 — Loschmidt's paradox。中英文名称、参考来源与关联词条。
+title: Loschmidt悖论 / Loschmidt's paradox
+description: Loschmidt悖论 — Loschmidt's paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: loschmidt-s-paradox
-  zh: 洛施密特悖论
+  zh: Loschmidt悖论
   en: Loschmidt's paradox
   variants:
     - reversibility paradox
     - irreversibility paradox
     - 洛施密特悖論
+    - 洛施密特悖论
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛施密特悖论** · **Loschmidt's paradox**
+**Loschmidt悖论** · **Loschmidt's paradox**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

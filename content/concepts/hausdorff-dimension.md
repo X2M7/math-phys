@@ -1,11 +1,11 @@
 ---
-title: 豪斯多夫维数 / Hausdorff dimension
-description: 豪斯多夫维数 — Hausdorff dimension。中英文名称、参考来源与关联词条。
+title: Hausdorff维数 / Hausdorff dimension
+description: Hausdorff维数 — Hausdorff dimension。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hausdorff-dimension
-  zh: 豪斯多夫维数
+  zh: Hausdorff维数
   en: Hausdorff dimension
   variants:
     - 开集条件
@@ -17,6 +17,7 @@ concept:
     - 豪斯多夫維數
     - 開集條件
     - Hausdroff dimension
+    - 豪斯多夫维数
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**豪斯多夫维数** · **Hausdorff dimension**
+**Hausdorff维数** · **Hausdorff dimension**
 
 几何学 / Geometry
 

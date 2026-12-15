@@ -63,16 +63,16 @@ treeConcepts:
 - [二项式定理 / Binomial theorem](/concepts/binomial-theorem)
 - [平方差 / Difference of two squares](/concepts/difference-of-two-squares)
 - [判别式 / Discriminant](/concepts/discriminant)
-- [艾森斯坦判别法 / Eisenstein's criterion](/concepts/eisenstein-s-criterion)
+- [Eisenstein判别法 / Eisenstein's criterion](/concepts/eisenstein-s-criterion)
 - [形式幂级数 / Formal power series](/concepts/formal-power-series)
 - [中一新生之梦 / Freshman's dream](/concepts/freshman-s-dream)
 - [齐次多项式 / Homogeneous polynomial](/concepts/homogeneous-polynomial)
 - [不可约多项式 / Irreducible polynomial](/concepts/irreducible-polynomial)
 - [重复度 / Multiplicity (mathematics)](/concepts/multiplicity-mathematics)
-- [牛顿恒等式 / Newton's identities](/concepts/newton-s-identities)
+- [Newton恒等式 / Newton's identities](/concepts/newton-s-identities)
 - [有理函数 / Rational function](/concepts/rational-function)
 - [可分多项式 / Separable polynomial](/concepts/separable-polynomial)
-- [吴消元法 / Wu's method of characteristic set](/concepts/wu-s-method-of-characteristic-set)
+- [Wu消元法 / Wu's method of characteristic set](/concepts/wu-s-method-of-characteristic-set)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

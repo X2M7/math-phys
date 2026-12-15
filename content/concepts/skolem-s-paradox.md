@@ -1,16 +1,16 @@
 ---
-title: 斯科伦悖论 / Skolem's paradox
-description: 斯科伦悖论 — Skolem's paradox。中英文名称、参考来源与关联词条。
+title: Skolem悖论 / Skolem's paradox
+description: Skolem悖论 — Skolem's paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: skolem-s-paradox
-  zh: 斯科伦悖论
+  zh: Skolem悖论
   en: Skolem's paradox
   variants:
-    - Skolem悖论
     - Skolem佯谬
     - 斯科倫悖論
+    - 斯科伦悖论
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯科伦悖论** · **Skolem's paradox**
+**Skolem悖论** · **Skolem's paradox**
 
 数学基础与逻辑 / Foundations and logic
 

@@ -86,7 +86,7 @@ treeConcepts:
 - [逻辑等价 / Logical equivalence](/concepts/logical-equivalence)
 - [元语言 / Metalanguage](/concepts/metalanguage)
 - [肯定前件 / Modus ponens](/concepts/modus-ponens)
-- [皮尔士定律 / Peirce's law](/concepts/peirce-s-law)
+- [Peirce定律 / Peirce's law](/concepts/peirce-s-law)
 - [二阶逻辑 / Second-order logic](/concepts/second-order-logic)
 - [句子 (数理逻辑) / Sentence (mathematical logic)](/concepts/sentence-mathematical-logic)
 - [字元集 (数理逻辑) / Signature (logic)](/concepts/signature-logic)

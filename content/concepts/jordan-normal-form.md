@@ -1,20 +1,20 @@
 ---
-title: 若尔当标准型 / Jordan normal form
-description: 若尔当标准型 — Jordan normal form。中英文名称、参考来源与关联词条。
+title: Jordan标准型 / Jordan normal form
+description: Jordan标准型 — Jordan normal form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jordan-normal-form
-  zh: 若尔当标准型
+  zh: Jordan标准型
   en: Jordan normal form
   variants:
-    - Jordan标准型
     - 若尔当标准形
     - Jordan形
     - 若尔当形矩阵
     - 若爾當標準型
     - Jordan Canonical Form
     - JCF
+    - 若尔当标准型
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -23,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**若尔当标准型** · **Jordan normal form**
+**Jordan标准型** · **Jordan normal form**
 
 代数 / Algebra
 

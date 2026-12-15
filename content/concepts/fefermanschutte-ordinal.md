@@ -1,17 +1,18 @@
 ---
-title: 菲弗曼-舒特序数 / Feferman–Schütte ordinal
-description: 菲弗曼-舒特序数 — Feferman–Schütte ordinal。中英文名称、参考来源与关联词条。
+title: Feferman–Schütte序数 / Feferman–Schütte ordinal
+description: Feferman–Schütte序数 — Feferman–Schütte ordinal。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fefermanschutte-ordinal
-  zh: 菲弗曼-舒特序数
+  zh: Feferman–Schütte序数
   en: Feferman–Schütte ordinal
   variants:
     - Γ_0
     - Γ0
     - The first impredicative ordinal
     - 菲弗曼-舒特序數
+    - 菲弗曼-舒特序数
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**菲弗曼-舒特序数** · **Feferman–Schütte ordinal**
+**Feferman–Schütte序数** · **Feferman–Schütte ordinal**
 
 数学基础与逻辑 / Foundations and logic
 

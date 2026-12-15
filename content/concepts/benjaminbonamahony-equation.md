@@ -1,11 +1,11 @@
 ---
-title: 本杰明-博纳-马奥尼方程 / Benjamin–Bona–Mahony equation
-description: 本杰明-博纳-马奥尼方程 — Benjamin–Bona–Mahony equation。中英文名称、参考来源与关联词条。
+title: Benjamin–Bona–Mahony方程 / Benjamin–Bona–Mahony equation
+description: Benjamin–Bona–Mahony方程 — Benjamin–Bona–Mahony equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: benjaminbonamahony-equation
-  zh: 本杰明-博纳-马奥尼方程
+  zh: Benjamin–Bona–Mahony方程
   en: Benjamin–Bona–Mahony equation
   variants:
     - BBM 方程
@@ -13,6 +13,7 @@ concept:
     - regularized long-wave equation
     - RLWE
     - 本傑明-博納-馬奧尼方程
+    - 本杰明-博纳-马奥尼方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**本杰明-博纳-马奥尼方程** · **Benjamin–Bona–Mahony equation**
+**Benjamin–Bona–Mahony方程** · **Benjamin–Bona–Mahony equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

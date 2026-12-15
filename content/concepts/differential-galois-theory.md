@@ -1,17 +1,18 @@
 ---
-title: 微分伽罗瓦理论 / Differential Galois theory
-description: 微分伽罗瓦理论 — Differential Galois theory。中英文名称、参考来源与关联词条。
+title: 微分Galois理论 / Differential Galois theory
+description: 微分Galois理论 — Differential Galois theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: differential-galois-theory
-  zh: 微分伽罗瓦理论
+  zh: 微分Galois理论
   en: Differential Galois theory
   variants:
     - 微分伽罗瓦定理
     - 微分伽羅瓦定理
     - differential Galois theory
     - 微分伽羅瓦理論
+    - 微分伽罗瓦理论
   subjects:
     - 代数 / Algebra
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**微分伽罗瓦理论** · **Differential Galois theory**
+**微分Galois理论** · **Differential Galois theory**
 
 代数 / Algebra · 微分方程与动力系统 / Differential equations and dynamics
 

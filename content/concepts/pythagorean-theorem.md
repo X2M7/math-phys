@@ -1,11 +1,11 @@
 ---
-title: 勾股定理 / Pythagorean theorem
-description: 勾股定理 — Pythagorean theorem。中英文名称、参考来源与关联词条。
+title: Pythagoras定理 / Pythagorean theorem
+description: Pythagoras定理 — Pythagorean theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pythagorean-theorem
-  zh: 勾股定理
+  zh: Pythagoras定理
   en: Pythagorean theorem
   variants:
     - 毕达哥拉斯定理
@@ -16,6 +16,7 @@ concept:
     - Pythagorean proposition
     - a² + b² = c²
     - a²+b²=c²
+    - 勾股定理
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勾股定理** · **Pythagorean theorem**
+**Pythagoras定理** · **Pythagorean theorem**
 
 几何学 / Geometry
 

@@ -1,15 +1,16 @@
 ---
-title: 简森不等式 / Jensen's inequality
-description: 简森不等式 — Jensen's inequality。中英文名称、参考来源与关联词条。
+title: Jensen不等式 / Jensen's inequality
+description: Jensen不等式 — Jensen's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jensen-s-inequality
-  zh: 简森不等式
+  zh: Jensen不等式
   en: Jensen's inequality
   variants:
     - 延森不等式
     - 簡森不等式
+    - 简森不等式
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**简森不等式** · **Jensen's inequality**
+**Jensen不等式** · **Jensen's inequality**
 
 数值分析与优化 / Numerical analysis and optimization
 

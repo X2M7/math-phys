@@ -1,15 +1,16 @@
 ---
-title: 希尔伯特-施密特算子 / Hilbert–Schmidt operator
-description: 希尔伯特-施密特算子 — Hilbert–Schmidt operator。中英文名称、参考来源与关联词条。
+title: Hilbert–Schmidt算子 / Hilbert–Schmidt operator
+description: Hilbert–Schmidt算子 — Hilbert–Schmidt operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbertschmidt-operator
-  zh: 希尔伯特-施密特算子
+  zh: Hilbert–Schmidt算子
   en: Hilbert–Schmidt operator
   variants:
     - Hilbert-Schmidt operator
     - 希爾伯特-施密特算子
+    - 希尔伯特-施密特算子
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特-施密特算子** · **Hilbert–Schmidt operator**
+**Hilbert–Schmidt算子** · **Hilbert–Schmidt operator**
 
 分析学 / Analysis
 

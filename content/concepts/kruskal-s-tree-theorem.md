@@ -1,15 +1,16 @@
 ---
-title: 克鲁斯卡尔树定理 / Kruskal's tree theorem
-description: 克鲁斯卡尔树定理 — Kruskal's tree theorem。中英文名称、参考来源与关联词条。
+title: Kruskal树定理 / Kruskal's tree theorem
+description: Kruskal树定理 — Kruskal's tree theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kruskal-s-tree-theorem
-  zh: 克鲁斯卡尔树定理
+  zh: Kruskal树定理
   en: Kruskal's tree theorem
   variants:
     - 克魯斯克爾樹定理
     - 克魯斯卡爾樹定理
+    - 克鲁斯卡尔树定理
   subjects:
     - 离散数学 / Discrete mathematics
     - 数学基础与逻辑 / Foundations and logic
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克鲁斯卡尔树定理** · **Kruskal's tree theorem**
+**Kruskal树定理** · **Kruskal's tree theorem**
 
 离散数学 / Discrete mathematics · 数学基础与逻辑 / Foundations and logic
 

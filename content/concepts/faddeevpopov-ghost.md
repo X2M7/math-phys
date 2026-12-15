@@ -1,14 +1,15 @@
 ---
-title: 法捷耶夫-波波夫鬼粒子 / Faddeev–Popov ghost
-description: 法捷耶夫-波波夫鬼粒子 — Faddeev–Popov ghost。中英文名称、参考来源与关联词条。
+title: Faddeev–Popov鬼粒子 / Faddeev–Popov ghost
+description: Faddeev–Popov鬼粒子 — Faddeev–Popov ghost。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: faddeevpopov-ghost
-  zh: 法捷耶夫-波波夫鬼粒子
+  zh: Faddeev–Popov鬼粒子
   en: Faddeev–Popov ghost
   variants:
     - Faddeev-Popov ghost
+    - 法捷耶夫-波波夫鬼粒子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**法捷耶夫-波波夫鬼粒子** · **Faddeev–Popov ghost**
+**Faddeev–Popov鬼粒子** · **Faddeev–Popov ghost**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

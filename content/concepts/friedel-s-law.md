@@ -1,13 +1,14 @@
 ---
-title: 弗里德定律 / Friedel's law
-description: 弗里德定律 — Friedel's law。中英文名称、参考来源与关联词条。
+title: Friedel定律 / Friedel's law
+description: Friedel定律 — Friedel's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: friedel-s-law
-  zh: 弗里德定律
+  zh: Friedel定律
   en: Friedel's law
-  variants: []
+  variants:
+    - 弗里德定律
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗里德定律** · **Friedel's law**
+**Friedel定律** · **Friedel's law**
 
 分析学 / Analysis
 

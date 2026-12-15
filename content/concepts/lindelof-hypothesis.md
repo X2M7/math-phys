@@ -1,13 +1,14 @@
 ---
-title: 林德勒夫猜想 / Lindelöf hypothesis
-description: 林德勒夫猜想 — Lindelöf hypothesis。中英文名称、参考来源与关联词条。
+title: Lindelöf猜想 / Lindelöf hypothesis
+description: Lindelöf猜想 — Lindelöf hypothesis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lindelof-hypothesis
-  zh: 林德勒夫猜想
+  zh: Lindelöf猜想
   en: Lindelöf hypothesis
-  variants: []
+  variants:
+    - 林德勒夫猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**林德勒夫猜想** · **Lindelöf hypothesis**
+**Lindelöf猜想** · **Lindelöf hypothesis**
 
 数论 / Number theory
 

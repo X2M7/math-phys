@@ -1,14 +1,15 @@
 ---
-title: 巴拿赫极限 / Banach limit
-description: 巴拿赫极限 — Banach limit。中英文名称、参考来源与关联词条。
+title: Banach极限 / Banach limit
+description: Banach极限 — Banach limit。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: banach-limit
-  zh: 巴拿赫极限
+  zh: Banach极限
   en: Banach limit
   variants:
     - 巴拿赫極限
+    - 巴拿赫极限
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴拿赫极限** · **Banach limit**
+**Banach极限** · **Banach limit**
 
 分析学 / Analysis
 

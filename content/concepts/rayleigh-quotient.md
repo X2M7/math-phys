@@ -1,14 +1,15 @@
 ---
-title: 瑞利商 / Rayleigh quotient
-description: 瑞利商 — Rayleigh quotient。中英文名称、参考来源与关联词条。
+title: Rayleigh商 / Rayleigh quotient
+description: Rayleigh商 — Rayleigh quotient。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rayleigh-quotient
-  zh: 瑞利商
+  zh: Rayleigh商
   en: Rayleigh quotient
   variants:
     - 雷利商數
+    - 瑞利商
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瑞利商** · **Rayleigh quotient**
+**Rayleigh商** · **Rayleigh quotient**
 
 代数 / Algebra
 

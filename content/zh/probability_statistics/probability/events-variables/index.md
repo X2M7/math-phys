@@ -57,7 +57,7 @@ treeConcepts:
 - [随机变量 / Random variable](/concepts/random-variable)
 - [期望值 / Expected value](/concepts/expected-value)
 - [几乎必然 / Almost surely](/concepts/almost-surely)
-- [贝叶斯定理 / Bayes' theorem](/concepts/bayes-theorem)
+- [Bayes定理 / Bayes' theorem](/concepts/bayes-theorem)
 - [互补事件 / Collectively exhaustive events](/concepts/collectively-exhaustive-events)
 - [条件期望 / Conditional expectation](/concepts/conditional-expectation)
 - [条件概率 / Conditional probability](/concepts/conditional-probability)

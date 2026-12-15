@@ -1,16 +1,17 @@
 ---
-title: 标量玻色子 / Scalar boson
-description: 标量玻色子 — Scalar boson。中英文名称、参考来源与关联词条。
+title: 标量Bose子 / Scalar boson
+description: 标量Bose子 — Scalar boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: scalar-boson
-  zh: 标量玻色子
+  zh: 标量Bose子
   en: Scalar boson
   variants:
     - 標量粒子
     - scalar boson
     - 標量玻色子
+    - 标量玻色子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**标量玻色子** · **Scalar boson**
+**标量Bose子** · **Scalar boson**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,14 +1,15 @@
 ---
-title: 利奇格 / Leech lattice
-description: 利奇格 — Leech lattice。中英文名称、参考来源与关联词条。
+title: Leech格 / Leech lattice
+description: Leech格 — Leech lattice。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: leech-lattice
-  zh: 利奇格
+  zh: Leech格
   en: Leech lattice
   variants:
     - Leech晶格
+    - 利奇格
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**利奇格** · **Leech lattice**
+**Leech格** · **Leech lattice**
 
 代数 / Algebra · 几何学 / Geometry
 

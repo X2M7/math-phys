@@ -1,14 +1,15 @@
 ---
-title: 史密斯-沃尔泰拉-康托尔集 / Smith–Volterra–Cantor set
-description: 史密斯-沃尔泰拉-康托尔集 — Smith–Volterra–Cantor set。中英文名称、参考来源与关联词条。
+title: Smith–Volterra–Cantor集 / Smith–Volterra–Cantor set
+description: Smith–Volterra–Cantor集 — Smith–Volterra–Cantor set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: smithvolterracantor-set
-  zh: 史密斯-沃尔泰拉-康托尔集
+  zh: Smith–Volterra–Cantor集
   en: Smith–Volterra–Cantor set
   variants:
     - 史密斯-沃爾泰拉-康托爾集
+    - 史密斯-沃尔泰拉-康托尔集
   subjects:
     - 分析学 / Analysis
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**史密斯-沃尔泰拉-康托尔集** · **Smith–Volterra–Cantor set**
+**Smith–Volterra–Cantor集** · **Smith–Volterra–Cantor set**
 
 分析学 / Analysis · 拓扑学 / Topology
 

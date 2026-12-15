@@ -1,14 +1,15 @@
 ---
-title: 狄拉克算子 / Dirac operator
-description: 狄拉克算子 — Dirac operator。中英文名称、参考来源与关联词条。
+title: Dirac算子 / Dirac operator
+description: Dirac算子 — Dirac operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-operator
-  zh: 狄拉克算子
+  zh: Dirac算子
   en: Dirac operator
   variants:
     - 狄拉克運算元
+    - 狄拉克算子
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克算子** · **Dirac operator**
+**Dirac算子** · **Dirac operator**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

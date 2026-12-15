@@ -1,14 +1,15 @@
 ---
-title: 博赫纳公式 / Bochner's formula
-description: 博赫纳公式 — Bochner's formula。中英文名称、参考来源与关联词条。
+title: Bochner公式 / Bochner's formula
+description: Bochner公式 — Bochner's formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bochner-s-formula
-  zh: 博赫纳公式
+  zh: Bochner公式
   en: Bochner's formula
   variants:
     - 博赫納公式
+    - 博赫纳公式
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博赫纳公式** · **Bochner's formula**
+**Bochner公式** · **Bochner's formula**
 
 几何学 / Geometry
 

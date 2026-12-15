@@ -1,16 +1,17 @@
 ---
-title: 肖尔代码 / Shor code
-description: 肖尔代码 — Shor code。中英文名称、参考来源与关联词条。
+title: Shor代码 / Shor code
+description: Shor代码 — Shor code。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: shor-code
-  zh: 肖尔代码
+  zh: Shor代码
   en: Shor code
   variants:
     - nine-qubit Shor code
     - 肖尔码
     - 肖尔[代]码
+    - 肖尔代码
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**肖尔代码** · **Shor code**
+**Shor代码** · **Shor code**
 
 量子力学与量子信息 / Quantum mechanics and information
 
@@ -32,7 +33,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**肖尔代码**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**肖尔代码**。
 
 - [术语在线：《物理学名词》（2019，第三版）—肖尔\[代\]码](https://www.termonline.cn/wordDetail?base=1&subject=a407dac226ac11ee824db068e6519520&termName=%E8%82%96%E5%B0%94%5B%E4%BB%A3%5D%E7%A0%81)（全国科学技术名词审定委员会）。来源原译名：肖尔\[代\]码；原文英文：Shor code。定位：术语编码 06\.0837；物理学\_相对论、量子理论\_量子信息；公布年度 2019；记录 ID a407dac226ac11ee824db068e6519520。
 

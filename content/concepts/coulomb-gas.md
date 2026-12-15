@@ -1,13 +1,14 @@
 ---
-title: 库仑气 / Coulomb gas
-description: 库仑气 — Coulomb gas。中英文名称、参考来源与关联词条。
+title: Coulomb气 / Coulomb gas
+description: Coulomb气 — Coulomb gas。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: coulomb-gas
-  zh: 库仑气
+  zh: Coulomb气
   en: Coulomb gas
-  variants: []
+  variants:
+    - 库仑气
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**库仑气** · **Coulomb gas**
+**Coulomb气** · **Coulomb gas**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**库仑气**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**库仑气**。
 
 - [术语在线：《物理学名词》（2019，第三版）—库仑气](https://www.termonline.cn/wordDetail?base=1&subject=c6e9124926ac11eeaf7eb068e6519520&termName=%E5%BA%93%E4%BB%91%E6%B0%94)（全国科学技术名词审定委员会）。来源原译名：库仑气；原文英文：Coulomb gas。定位：术语编码 08\.3457；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID c6e9124926ac11eeaf7eb068e6519520。
 

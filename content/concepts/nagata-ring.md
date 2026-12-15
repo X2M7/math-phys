@@ -1,15 +1,16 @@
 ---
-title: 永田环 / Nagata ring
-description: 永田环 — Nagata ring。中英文名称、参考来源与关联词条。
+title: Nagata环 / Nagata ring
+description: Nagata环 — Nagata ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nagata-ring
-  zh: 永田环
+  zh: Nagata环
   en: Nagata ring
   variants:
     - 永田雅宜環
     - 永田環
+    - 永田环
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**永田环** · **Nagata ring**
+**Nagata环** · **Nagata ring**
 
 代数 / Algebra · 几何学 / Geometry
 

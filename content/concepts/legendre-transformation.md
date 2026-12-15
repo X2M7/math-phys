@@ -1,16 +1,17 @@
 ---
-title: 勒壤得转换 / Legendre transformation
-description: 勒壤得转换 — Legendre transformation。中英文名称、参考来源与关联词条。
+title: Legendre转换 / Legendre transformation
+description: Legendre转换 — Legendre transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: legendre-transformation
-  zh: 勒壤得转换
+  zh: Legendre转换
   en: Legendre transformation
   variants:
     - 勒让德变换
     - Legendre transform
     - 勒壤得轉換
+    - 勒壤得转换
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒壤得转换** · **Legendre transformation**
+**Legendre转换** · **Legendre transformation**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 数值分析与优化 / Numerical analysis and optimization
 

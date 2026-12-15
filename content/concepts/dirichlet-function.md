@@ -1,17 +1,18 @@
 ---
-title: 狄利克雷函数 / Dirichlet function
-description: 狄利克雷函数 — Dirichlet function。中英文名称、参考来源与关联词条。
+title: Dirichlet函数 / Dirichlet function
+description: Dirichlet函数 — Dirichlet function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-function
-  zh: 狄利克雷函数
+  zh: Dirichlet函数
   en: Dirichlet function
   variants:
     - 處處不連續函數
     - 狄里克雷函数
     - 不连续函数
     - 狄利克雷函數
+    - 狄利克雷函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷函数** · **Dirichlet function**
+**Dirichlet函数** · **Dirichlet function**
 
 分析学 / Analysis
 

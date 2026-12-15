@@ -1,14 +1,15 @@
 ---
-title: 西尔斯比效应 / Silsbee effect
-description: 西尔斯比效应 — Silsbee effect。中英文名称、参考来源与关联词条。
+title: Silsbee效应 / Silsbee effect
+description: Silsbee效应 — Silsbee effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: silsbee-effect
-  zh: 西尔斯比效应
+  zh: Silsbee效应
   en: Silsbee effect
   variants:
     - 西爾斯比效應
+    - 西尔斯比效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**西尔斯比效应** · **Silsbee effect**
+**Silsbee效应** · **Silsbee effect**
 
 凝聚态物理 / Condensed matter physics
 

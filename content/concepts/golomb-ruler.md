@@ -1,15 +1,16 @@
 ---
-title: 哥隆尺问题 / Golomb ruler
-description: 哥隆尺问题 — Golomb ruler。中英文名称、参考来源与关联词条。
+title: Golomb尺问题 / Golomb ruler
+description: Golomb尺问题 — Golomb ruler。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: golomb-ruler
-  zh: 哥隆尺问题
+  zh: Golomb尺问题
   en: Golomb ruler
   variants:
     - 哥隆尺問題
     - OGR
+    - 哥隆尺问题
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哥隆尺问题** · **Golomb ruler**
+**Golomb尺问题** · **Golomb ruler**
 
 数论 / Number theory
 

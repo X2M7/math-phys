@@ -1,15 +1,16 @@
 ---
-title: 贝尔态 / Bell state
-description: 贝尔态 — Bell state。中英文名称、参考来源与关联词条。
+title: Bell态 / Bell state
+description: Bell态 — Bell state。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bell-state
-  zh: 贝尔态
+  zh: Bell态
   en: Bell state
   variants:
     - Bell basis
     - 貝爾態
+    - 贝尔态
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔态** · **Bell state**
+**Bell态** · **Bell state**
 
 量子力学与量子信息 / Quantum mechanics and information
 

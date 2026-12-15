@@ -1,15 +1,16 @@
 ---
-title: 博欣内斯克方程 / Boussinesq approximation (water waves)
-description: 博欣内斯克方程 — Boussinesq approximation (water waves)。中英文名称、参考来源与关联词条。
+title: Boussinesq方程 / Boussinesq approximation (water waves)
+description: Boussinesq方程 — Boussinesq approximation (water waves)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boussinesq-approximation-water-waves
-  zh: 博欣内斯克方程
+  zh: Boussinesq方程
   en: Boussinesq approximation (water waves)
   variants:
     - Boussinesq approximation
     - 博欣內斯克方程
+    - 博欣内斯克方程
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博欣内斯克方程** · **Boussinesq approximation \(water waves\)**
+**Boussinesq方程** · **Boussinesq approximation \(water waves\)**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

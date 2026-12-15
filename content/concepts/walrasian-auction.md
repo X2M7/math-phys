@@ -1,16 +1,17 @@
 ---
-title: 瓦尔拉斯拍卖 / Walrasian auction
-description: 瓦尔拉斯拍卖 — Walrasian auction。中英文名称、参考来源与关联词条。
+title: Walras拍卖 / Walrasian auction
+description: Walras拍卖 — Walrasian auction。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: walrasian-auction
-  zh: 瓦尔拉斯拍卖
+  zh: Walras拍卖
   en: Walrasian auction
   variants:
     - Walrasian拍卖
     - 瓦爾拉斯拍賣
     - Walras拍賣
+    - 瓦尔拉斯拍卖
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瓦尔拉斯拍卖** · **Walrasian auction**
+**Walras拍卖** · **Walrasian auction**
 
 数值分析与优化 / Numerical analysis and optimization
 

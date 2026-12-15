@@ -1,11 +1,11 @@
 ---
-title: 冯·诺伊曼全集 / Von Neumann universe
-description: 冯·诺伊曼全集 — Von Neumann universe。中英文名称、参考来源与关联词条。
+title: Von Neumann全集 / Von Neumann universe
+description: Von Neumann全集 — Von Neumann universe。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: von-neumann-universe
-  zh: 冯·诺伊曼全集
+  zh: Von Neumann全集
   en: Von Neumann universe
   variants:
     - von Neumann universe
@@ -14,6 +14,7 @@ concept:
     - von Neumann hierarchy
     - V
     - 馮·諾伊曼全集
+    - 冯·诺伊曼全集
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**冯·诺伊曼全集** · **Von Neumann universe**
+**Von Neumann全集** · **Von Neumann universe**
 
 数学基础与逻辑 / Foundations and logic
 

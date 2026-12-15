@@ -1,13 +1,14 @@
 ---
-title: 格里森定理 / Gleason's theorem
-description: 格里森定理 — Gleason's theorem。中英文名称、参考来源与关联词条。
+title: Gleason定理 / Gleason's theorem
+description: Gleason定理 — Gleason's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gleason-s-theorem
-  zh: 格里森定理
+  zh: Gleason定理
   en: Gleason's theorem
-  variants: []
+  variants:
+    - 格里森定理
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格里森定理** · **Gleason's theorem**
+**Gleason定理** · **Gleason's theorem**
 
 量子力学与量子信息 / Quantum mechanics and information
 

@@ -64,19 +64,19 @@ treeConcepts:
 - [耗散粒子动力学 / Dissipative particle dynamics](/concepts/dissipative-particle-dynamics)
 - [机电耦合系数 / Electromechanical coupling coefficient](/concepts/electromechanical-coupling-coefficient)
 - [铁磁流体 / Ferrofluid](/concepts/ferrofluid)
-- [弗洛里-哈金斯溶液理论 / Flory–Huggins solution theory](/concepts/floryhuggins-solution-theory)
+- [Flory–Huggins溶液理论 / Flory–Huggins solution theory](/concepts/floryhuggins-solution-theory)
 - [堵塞 (物理) / Jamming (physics)](/concepts/jamming-physics)
 - [相 (物质) / Phase (matter)](/concepts/phase-matter)
 - [相分离 / Phase separation](/concepts/phase-separation)
-- [皮克林乳液 / Pickering emulsion](/concepts/pickering-emulsion)
+- [Pickering乳液 / Pickering emulsion](/concepts/pickering-emulsion)
 - [压电效应 / Piezoelectricity](/concepts/piezoelectricity)
 - [压电光电子学 / Piezophototronics](/concepts/piezophototronics)
 - [热释电性 / Pyroelectricity](/concepts/pyroelectricity)
-- [列平杰效应 / Rehbinder effect](/concepts/rehbinder-effect)
+- [Rehbinder效应 / Rehbinder effect](/concepts/rehbinder-effect)
 - [物质状态 / State of matter](/concepts/state-of-matter)
 - [超润滑 / Superlubricity](/concepts/superlubricity)
 - [表面能 / Surface energy](/concepts/surface-energy)
-- [协同学 / Synergetics (Haken)](/concepts/synergetics-haken)
+- [协同学 (Haken) / Synergetics (Haken)](/concepts/synergetics-haken)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

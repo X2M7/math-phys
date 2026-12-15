@@ -1,17 +1,18 @@
 ---
-title: 劳仑兹因子 / Lorentz factor
-description: 劳仑兹因子 — Lorentz factor。中英文名称、参考来源与关联词条。
+title: Lorentz因子 / Lorentz factor
+description: Lorentz因子 — Lorentz factor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorentz-factor
-  zh: 劳仑兹因子
+  zh: Lorentz因子
   en: Lorentz factor
   variants:
     - Lorentz term
     - relativistic gamma
     - gamma factor
     - 勞侖茲因子
+    - 劳仑兹因子
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**劳仑兹因子** · **Lorentz factor**
+**Lorentz因子** · **Lorentz factor**
 
 相对论与引力 / Relativity and gravitation
 

@@ -1,17 +1,18 @@
 ---
-title: 泊松括号 / Poisson bracket
-description: 泊松括号 — Poisson bracket。中英文名称、参考来源与关联词条。
+title: Poisson括号 / Poisson bracket
+description: Poisson括号 — Poisson bracket。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-bracket
-  zh: 泊松括号
+  zh: Poisson括号
   en: Poisson bracket
   variants:
     - 泊とまり松まつ括くく号ごう
     - 帕松*括くく號*
     - 帕松括號
     - 泊松括號
+    - 泊松括号
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 几何学 / Geometry
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松括号** · **Poisson bracket**
+**Poisson括号** · **Poisson bracket**
 
 经典力学与连续介质 / Classical and continuum mechanics · 几何学 / Geometry
 

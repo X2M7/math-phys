@@ -1,11 +1,11 @@
 ---
-title: 巴塔林-维尔可维斯基代数 / Batalin–Vilkovisky formalism
-description: 巴塔林-维尔可维斯基代数 — Batalin–Vilkovisky formalism。中英文名称、参考来源与关联词条。
+title: Batalin–Vilkovisky代数 / Batalin–Vilkovisky formalism
+description: Batalin–Vilkovisky代数 — Batalin–Vilkovisky formalism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: batalinvilkovisky-formalism
-  zh: 巴塔林-维尔可维斯基代数
+  zh: Batalin–Vilkovisky代数
   en: Batalin–Vilkovisky formalism
   variants:
     - Batalin-Vilkovisky代數
@@ -13,6 +13,7 @@ concept:
     - Batalin–Vilkovisky algebra
     - BV-algebra
     - 巴塔林-維爾可維斯基代數
+    - 巴塔林-维尔可维斯基代数
   subjects:
     - 几何学 / Geometry
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴塔林-维尔可维斯基代数** · **Batalin–Vilkovisky formalism**
+**Batalin–Vilkovisky代数** · **Batalin–Vilkovisky formalism**
 
 几何学 / Geometry · 量子场论与粒子物理 / Quantum field theory and particles
 

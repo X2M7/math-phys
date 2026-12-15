@@ -1,22 +1,22 @@
 ---
-title: 埃尔米特矩阵 / Hermitian matrix
-description: 埃尔米特矩阵 — Hermitian matrix。中英文名称、参考来源与关联词条。
+title: Hermite矩阵 / Hermitian matrix
+description: Hermite矩阵 — Hermitian matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hermitian-matrix
-  zh: 埃尔米特矩阵
+  zh: Hermite矩阵
   en: Hermitian matrix
   variants:
     - Hermitian矩阵
     - 厄米特矩阵
-    - Hermite矩阵
     - 厄米矩阵
     - Hermite阵
     - 厄尔密矩阵
     - 埃爾米特矩陣
     - hermitian matrix
     - self-adjoint matrix
+    - 埃尔米特矩阵
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -25,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃尔米特矩阵** · **Hermitian matrix**
+**Hermite矩阵** · **Hermitian matrix**
 
 代数 / Algebra
 

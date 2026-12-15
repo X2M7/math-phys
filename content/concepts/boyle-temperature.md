@@ -1,14 +1,15 @@
 ---
-title: 波义耳温度 / Boyle temperature
-description: 波义耳温度 — Boyle temperature。中英文名称、参考来源与关联词条。
+title: Boyle温度 / Boyle temperature
+description: Boyle温度 — Boyle temperature。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boyle-temperature
-  zh: 波义耳温度
+  zh: Boyle温度
   en: Boyle temperature
   variants:
     - 波義耳溫度
+    - 波义耳温度
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**波义耳温度** · **Boyle temperature**
+**Boyle温度** · **Boyle temperature**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

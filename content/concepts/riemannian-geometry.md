@@ -1,15 +1,16 @@
 ---
-title: 黎曼几何 / Riemannian geometry
-description: 黎曼几何 — Riemannian geometry。中英文名称、参考来源与关联词条。
+title: Riemann几何 / Riemannian geometry
+description: Riemann几何 — Riemannian geometry。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemannian-geometry
-  zh: 黎曼几何
+  zh: Riemann几何
   en: Riemannian geometry
   variants:
     - 黎曼几何学
     - 黎曼幾何
+    - 黎曼几何
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼几何** · **Riemannian geometry**
+**Riemann几何** · **Riemannian geometry**
 
 几何学 / Geometry
 

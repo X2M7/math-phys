@@ -1,15 +1,16 @@
 ---
-title: 斯特劳哈尔数 / Strouhal number
-description: 斯特劳哈尔数 — Strouhal number。中英文名称、参考来源与关联词条。
+title: Strouhal数 / Strouhal number
+description: Strouhal数 — Strouhal number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: strouhal-number
-  zh: 斯特劳哈尔数
+  zh: Strouhal数
   en: Strouhal number
   variants:
     - 斯特勞哈爾數
     - Thomson number
+    - 斯特劳哈尔数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯特劳哈尔数** · **Strouhal number**
+**Strouhal数** · **Strouhal number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

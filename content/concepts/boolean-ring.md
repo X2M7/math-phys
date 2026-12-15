@@ -1,14 +1,15 @@
 ---
-title: 布尔环 / Boolean ring
-description: 布尔环 — Boolean ring。中英文名称、参考来源与关联词条。
+title: Boole环 / Boolean ring
+description: Boole环 — Boolean ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-ring
-  zh: 布尔环
+  zh: Boole环
   en: Boolean ring
   variants:
     - 布爾環
+    - 布尔环
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布尔环** · **Boolean ring**
+**Boole环** · **Boolean ring**
 
 代数 / Algebra
 

@@ -1,14 +1,15 @@
 ---
-title: 欧德里兹科-肖恩哈格算法 / Odlyzko–Schönhage algorithm
-description: 欧德里兹科-肖恩哈格算法 — Odlyzko–Schönhage algorithm。中英文名称、参考来源与关联词条。
+title: Odlyzko–Schönhage算法 / Odlyzko–Schönhage algorithm
+description: Odlyzko–Schönhage算法 — Odlyzko–Schönhage algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: odlyzkoschonhage-algorithm
-  zh: 欧德里兹科-肖恩哈格算法
+  zh: Odlyzko–Schönhage算法
   en: Odlyzko–Schönhage algorithm
   variants:
     - 歐德里茲科-肖恩哈格算法
+    - 欧德里兹科-肖恩哈格算法
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧德里兹科-肖恩哈格算法** · **Odlyzko–Schönhage algorithm**
+**Odlyzko–Schönhage算法** · **Odlyzko–Schönhage algorithm**
 
 数论 / Number theory
 

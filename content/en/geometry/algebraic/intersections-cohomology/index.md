@@ -45,13 +45,13 @@ This branch and its subdivisions contain **11 concepts**.
 - [Algebraic cycle / 代数闭链](/concepts/algebraic-cycle)
 - [Divisor (algebraic geometry) / 除子](/concepts/divisor-algebraic-geometry)
 - [Intersection theory / 相交理论](/concepts/intersection-theory)
-- [Chow group / 周环](/concepts/chow-group)
+- [Chow group / Chow环](/concepts/chow-group)
 - [Algebraic K-theory / 代数K理论](/concepts/algebraic-k-theory)
-- [Chern class / 陈类](/concepts/chern-class)
+- [Chern class / Chern类](/concepts/chern-class)
 - [Crystalline cohomology / 晶体上同调](/concepts/crystalline-cohomology)
-- [Hodge conjecture / 霍奇猜想](/concepts/hodge-conjecture)
-- [Kodaira vanishing theorem / 小平消没定理](/concepts/kodaira-vanishing-theorem)
-- [Picard group / 皮卡德群](/concepts/picard-group)
+- [Hodge conjecture / Hodge猜想](/concepts/hodge-conjecture)
+- [Kodaira vanishing theorem / Kodaira消没定理](/concepts/kodaira-vanishing-theorem)
+- [Picard group / Picard群](/concepts/picard-group)
 - [Prismatic cohomology / 棱镜上同调](/concepts/prismatic-cohomology)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

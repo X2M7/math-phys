@@ -1,11 +1,11 @@
 ---
-title: 戴德金分割 / Dedekind cut
-description: 戴德金分割 — Dedekind cut。中英文名称、参考来源与关联词条。
+title: Dedekind分割 / Dedekind cut
+description: Dedekind分割 — Dedekind cut。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dedekind-cut
-  zh: 戴德金分割
+  zh: Dedekind分割
   en: Dedekind cut
   variants:
     - 分划
@@ -13,6 +13,7 @@ concept:
     - 戴特金分割
     - 分劃
     - Dedekind cuts
+    - 戴德金分割
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**戴德金分割** · **Dedekind cut**
+**Dedekind分割** · **Dedekind cut**
 
 离散数学 / Discrete mathematics
 

@@ -1,11 +1,11 @@
 ---
-title: 安鲁效应 / Unruh effect
-description: 安鲁效应 — Unruh effect。中英文名称、参考来源与关联词条。
+title: Unruh效应 / Unruh effect
+description: Unruh效应 — Unruh effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: unruh-effect
-  zh: 安鲁效应
+  zh: Unruh效应
   en: Unruh effect
   variants:
     - 盎鲁效应
@@ -13,6 +13,7 @@ concept:
     - 盎鲁斯效应
     - Fulling–Davies–Unruh effect
     - 安魯效應
+    - 安鲁效应
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**安鲁效应** · **Unruh effect**
+**Unruh效应** · **Unruh effect**
 
 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

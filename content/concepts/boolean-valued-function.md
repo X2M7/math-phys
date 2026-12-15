@@ -1,17 +1,18 @@
 ---
-title: 布尔值函数 / Boolean-valued function
-description: 布尔值函数 — Boolean-valued function。中英文名称、参考来源与关联词条。
+title: Boole值函数 / Boolean-valued function
+description: Boole值函数 — Boolean-valued function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-valued-function
-  zh: 布尔值函数
+  zh: Boole值函数
   en: Boolean-valued function
   variants:
     - 布林值函數
     - Boolean-valued functions
     - predicate function
     - 布爾值函數
+    - 布尔值函数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布尔值函数** · **Boolean-valued function**
+**Boole值函数** · **Boolean-valued function**
 
 代数 / Algebra
 

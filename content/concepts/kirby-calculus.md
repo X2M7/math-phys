@@ -1,16 +1,17 @@
 ---
-title: 卡比演算 / Kirby calculus
-description: 卡比演算 — Kirby calculus。中英文名称、参考来源与关联词条。
+title: Kirby演算 / Kirby calculus
+description: Kirby演算 — Kirby calculus。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kirby-calculus
-  zh: 卡比演算
+  zh: Kirby演算
   en: Kirby calculus
   variants:
     - 卡比微积分
     - 卡比微積分
     - Kirby Calculus
+    - 卡比演算
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡比演算** · **Kirby calculus**
+**Kirby演算** · **Kirby calculus**
 
 拓扑学 / Topology
 

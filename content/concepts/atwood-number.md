@@ -1,14 +1,15 @@
 ---
-title: 阿特伍德数 / Atwood number
-description: 阿特伍德数 — Atwood number。中英文名称、参考来源与关联词条。
+title: Atwood数 / Atwood number
+description: Atwood数 — Atwood number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: atwood-number
-  zh: 阿特伍德数
+  zh: Atwood数
   en: Atwood number
   variants:
     - 阿特伍德數
+    - 阿特伍德数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿特伍德数** · **Atwood number**
+**Atwood数** · **Atwood number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

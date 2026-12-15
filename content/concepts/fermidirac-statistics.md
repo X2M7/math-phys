@@ -1,11 +1,11 @@
 ---
-title: 费米-狄拉克统计 / Fermi–Dirac statistics
-description: 费米-狄拉克统计 — Fermi–Dirac statistics。中英文名称、参考来源与关联词条。
+title: Fermi–Dirac统计 / Fermi–Dirac statistics
+description: Fermi–Dirac统计 — Fermi–Dirac statistics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermidirac-statistics
-  zh: 费米-狄拉克统计
+  zh: Fermi–Dirac统计
   en: Fermi–Dirac statistics
   variants:
     - 费米–狄拉克统计
@@ -18,6 +18,7 @@ concept:
     - 費米–狄拉克統計
     - Fermi distribution function
     - Fermi-Dirac statistics
+    - 费米-狄拉克统计
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米-狄拉克统计** · **Fermi–Dirac statistics**
+**Fermi–Dirac统计** · **Fermi–Dirac statistics**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

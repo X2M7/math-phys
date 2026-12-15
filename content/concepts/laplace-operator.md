@@ -1,17 +1,18 @@
 ---
-title: 拉普拉斯算子 / Laplace operator
-description: 拉普拉斯算子 — Laplace operator。中英文名称、参考来源与关联词条。
+title: Laplace算子 / Laplace operator
+description: Laplace算子 — Laplace operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplace-operator
-  zh: 拉普拉斯算子
+  zh: Laplace算子
   en: Laplace operator
   variants:
     - 拉普拉斯-德拉姆算子
     - 拉普拉斯算符
     - Laplacian
     - Laplacian operator
+    - 拉普拉斯算子
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯算子** · **Laplace operator**
+**Laplace算子** · **Laplace operator**
 
 分析学 / Analysis
 

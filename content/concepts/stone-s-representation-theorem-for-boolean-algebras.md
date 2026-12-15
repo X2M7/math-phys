@@ -1,15 +1,16 @@
 ---
-title: Stone布尔代数表示定理 / Stone's representation theorem for Boolean algebras
-description: Stone布尔代数表示定理 — Stone's representation theorem for Boolean algebras。中英文名称、参考来源与关联词条。
+title: Stone的Boole代数表示定理 / Stone's representation theorem for Boolean algebras
+description: Stone的Boole代数表示定理 — Stone's representation theorem for Boolean algebras。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stone-s-representation-theorem-for-boolean-algebras
-  zh: Stone布尔代数表示定理
+  zh: Stone的Boole代数表示定理
   en: Stone's representation theorem for Boolean algebras
   variants:
     - Stone表示定理
     - Stone布爾代數表示定理
+    - Stone布尔代数表示定理
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Stone布尔代数表示定理** · **Stone's representation theorem for Boolean algebras**
+**Stone的Boole代数表示定理** · **Stone's representation theorem for Boolean algebras**
 
 拓扑学 / Topology
 

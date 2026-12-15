@@ -1,16 +1,16 @@
 ---
-title: 博特周期性定理 / Bott periodicity theorem
-description: 博特周期性定理 — Bott periodicity theorem。中英文名称、参考来源与关联词条。
+title: Bott周期性定理 / Bott periodicity theorem
+description: Bott周期性定理 — Bott periodicity theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bott-periodicity-theorem
-  zh: 博特周期性定理
+  zh: Bott周期性定理
   en: Bott periodicity theorem
   variants:
-    - Bott周期性定理
     - Bott周期性
     - 博特周期性
+    - 博特周期性定理
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博特周期性定理** · **Bott periodicity theorem**
+**Bott周期性定理** · **Bott periodicity theorem**
 
 代数 / Algebra · 几何学 / Geometry · 拓扑学 / Topology
 

@@ -1,11 +1,11 @@
 ---
-title: 博雷尔集 / Borel set
-description: 博雷尔集 — Borel set。中英文名称、参考来源与关联词条。
+title: Borel集 / Borel set
+description: Borel集 — Borel set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: borel-set
-  zh: 博雷尔集
+  zh: Borel集
   en: Borel set
   variants:
     - Borel-measurable set
@@ -13,6 +13,7 @@ concept:
     - Borel measurable set
     - Borel Set
     - 博雷爾集
+    - 博雷尔集
   subjects:
     - 数学基础与逻辑 / Foundations and logic
     - 拓扑学 / Topology
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博雷尔集** · **Borel set**
+**Borel集** · **Borel set**
 
 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

@@ -1,14 +1,15 @@
 ---
-title: 埃尔德什等差数列猜想 / Erdős conjecture on arithmetic progressions
-description: 埃尔德什等差数列猜想 — Erdős conjecture on arithmetic progressions。中英文名称、参考来源与关联词条。
+title: Erdős等差数列猜想 / Erdős conjecture on arithmetic progressions
+description: Erdős等差数列猜想 — Erdős conjecture on arithmetic progressions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: erdos-conjecture-on-arithmetic-progressions
-  zh: 埃尔德什等差数列猜想
+  zh: Erdős等差数列猜想
   en: Erdős conjecture on arithmetic progressions
   variants:
     - 埃爾德什等差數列猜想
+    - 埃尔德什等差数列猜想
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃尔德什等差数列猜想** · **Erdős conjecture on arithmetic progressions**
+**Erdős等差数列猜想** · **Erdős conjecture on arithmetic progressions**
 
 离散数学 / Discrete mathematics
 

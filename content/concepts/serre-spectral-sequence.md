@@ -1,11 +1,11 @@
 ---
-title: 塞尔谱序列 / Serre spectral sequence
-description: 塞尔谱序列 — Serre spectral sequence。中英文名称、参考来源与关联词条。
+title: Serre谱序列 / Serre spectral sequence
+description: Serre谱序列 — Serre spectral sequence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: serre-spectral-sequence
-  zh: 塞尔谱序列
+  zh: Serre谱序列
   en: Serre spectral sequence
   variants:
     - 勒雷-塞尔谱序列
@@ -13,6 +13,7 @@ concept:
     - 勒雷-塞爾譜序列
     - Leray–Serre spectral sequence
     - Leray-Serre spectral sequence
+    - 塞尔谱序列
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**塞尔谱序列** · **Serre spectral sequence**
+**Serre谱序列** · **Serre spectral sequence**
 
 拓扑学 / Topology
 

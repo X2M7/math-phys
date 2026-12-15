@@ -1,6 +1,6 @@
 ---
-title: 超复数与克利福德代数
-description: 四元数、八元数和克利福德代数等数系与几何代数。
+title: 超复数与Clifford代数
+description: 四元数、八元数和Clifford代数等数系与几何代数。
 lang: zh
 alt: /en/algebra/nonassociative-and-general-structures/composition-and-clifford-algebras/
 pageType: concept-tree
@@ -13,7 +13,7 @@ treeNode: algebra-nonassociative-and-general-structures-composition-and-clifford
 treePathZh:
   - 代数
   - 非结合与一般代数结构
-  - 超复数与克利福德代数
+  - 超复数与Clifford代数
 treePathEn:
   - Algebra
   - Nonassociative and general algebraic structures
@@ -41,7 +41,7 @@ treeConcepts:
 
 [数学物理 Wiki](/zh/) → [代数](/zh/algebra/) → [非结合与一般代数结构](/zh/algebra/nonassociative-and-general-structures/)
 
-四元数、八元数和克利福德代数等数系与几何代数。
+四元数、八元数和Clifford代数等数系与几何代数。
 
 本分支及下级分类收录 **16 个概念**。
 
@@ -50,14 +50,14 @@ treeConcepts:
 - [四元数 / Quaternion](/concepts/quaternion)
 - [八元数 / Octonion](/concepts/octonion)
 - [超复数 / Hypercomplex number](/concepts/hypercomplex-number)
-- [克利福德代数 / Clifford algebra](/concepts/clifford-algebra)
+- [Clifford代数 / Clifford algebra](/concepts/clifford-algebra)
 - [交错代数 / Alternative algebra](/concepts/alternative-algebra)
 - [非结合代数 / Non-associative algebra](/concepts/non-associative-algebra)
-- [胡尔维兹定理 / Hurwitz's theorem (composition algebras)](/concepts/hurwitz-s-theorem-composition-algebras)
+- [Hurwitz定理 / Hurwitz's theorem (composition algebras)](/concepts/hurwitz-s-theorem-composition-algebras)
 - [纯旋量 / Pure spinor](/concepts/pure-spinor)
 - [物理空间代数 / Algebra of physical space](/concepts/algebra-of-physical-space)
 - [复四元数 / Biquaternion](/concepts/biquaternion)
-- [狄拉克旋量 / Dirac spinor](/concepts/dirac-spinor)
+- [Dirac旋量 / Dirac spinor](/concepts/dirac-spinor)
 - [二元数 / Dual number](/concepts/dual-number)
 - [十六元数 / Sedenion](/concepts/sedenion)
 - [时空代数 / Spacetime algebra](/concepts/spacetime-algebra)

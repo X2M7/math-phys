@@ -1,11 +1,11 @@
 ---
-title: 牛顿秒 / Newton-second
-description: 牛顿秒 — Newton-second。中英文名称、参考来源与关联词条。
+title: Newton秒 / Newton-second
+description: Newton秒 — Newton-second。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newton-second
-  zh: 牛顿秒
+  zh: Newton秒
   en: Newton-second
   variants:
     - newton second
@@ -13,6 +13,7 @@ concept:
     - N s
     - newton-second
     - 牛頓秒
+    - 牛顿秒
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿秒** · **Newton-second**
+**Newton秒** · **Newton-second**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

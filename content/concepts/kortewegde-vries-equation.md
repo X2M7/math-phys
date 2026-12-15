@@ -1,14 +1,15 @@
 ---
-title: KdV方程 / Korteweg–De Vries equation
-description: KdV方程 — Korteweg–De Vries equation。中英文名称、参考来源与关联词条。
+title: Korteweg–De Vries方程 / Korteweg–De Vries equation
+description: Korteweg–De Vries方程 — Korteweg–De Vries equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kortewegde-vries-equation
-  zh: KdV方程
+  zh: Korteweg–De Vries方程
   en: Korteweg–De Vries equation
   variants:
     - KdV equation
+    - KdV方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**KdV方程** · **Korteweg–De Vries equation**
+**Korteweg–De Vries方程** · **Korteweg–De Vries equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

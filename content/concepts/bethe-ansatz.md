@@ -1,13 +1,14 @@
 ---
-title: 贝特拟设 / Bethe ansatz
-description: 贝特拟设 — Bethe ansatz。中英文名称、参考来源与关联词条。
+title: Bethe拟设 / Bethe ansatz
+description: Bethe拟设 — Bethe ansatz。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bethe-ansatz
-  zh: 贝特拟设
+  zh: Bethe拟设
   en: Bethe ansatz
-  variants: []
+  variants:
+    - 贝特拟设
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**贝特拟设** · **Bethe ansatz**
+**Bethe拟设** · **Bethe ansatz**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**贝特拟设**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**贝特拟设**。
 
 - [术语在线：《物理学名词》（2019，第三版）—贝特拟设](https://www.termonline.cn/wordDetail?base=1&subject=d1c67b8526ac11ee9492b068e6519520&termName=%E8%B4%9D%E7%89%B9%E6%8B%9F%E8%AE%BE)（全国科学技术名词审定委员会）。来源原译名：贝特拟设；原文英文：Bethe ansatz。定位：术语编码 05\.1054；物理学\_热学、统计物理学\_统计物理学；公布年度 2019；记录 ID d1c67b8526ac11ee9492b068e6519520。
 - [李政道研究所学者吴建达课题组对禁闭贝特弦的研究取得重要进展](https://news.sjtu.edu.cn/jdzh/20230724/186460.html)（上海交通大学）。来源原译名：贝特拟设；原文英文：Bethe ansatz。定位：2023年7月24日，正文“理论方面”段落的中英文术语对照。

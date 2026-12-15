@@ -1,13 +1,14 @@
 ---
-title: 赫克算子 / Hecke operator
-description: 赫克算子 — Hecke operator。中英文名称、参考来源与关联词条。
+title: Hecke算子 / Hecke operator
+description: Hecke算子 — Hecke operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hecke-operator
-  zh: 赫克算子
+  zh: Hecke算子
   en: Hecke operator
-  variants: []
+  variants:
+    - 赫克算子
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**赫克算子** · **Hecke operator**
+**Hecke算子** · **Hecke operator**
 
 数论 / Number theory
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**赫克算子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**赫克算子**。
 
 - [术语在线：《数学名词》（1993，第一版）—赫克算子](https://www.termonline.cn/wordDetail?base=1&subject=8532e90126a911ee811db068e6519520&termName=%E8%B5%AB%E5%85%8B%E7%AE%97%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：赫克算子；原文英文：Hecke operator。定位：术语编码 04\.0333；数学\_代数学\_代数几何学\_算术；公布年度 1993；记录 ID 8532e90126a911ee811db068e6519520。
 

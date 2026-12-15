@@ -1,14 +1,15 @@
 ---
-title: 梅尔德实验 / Melde's experiment
-description: 梅尔德实验 — Melde's experiment。中英文名称、参考来源与关联词条。
+title: Melde实验 / Melde's experiment
+description: Melde实验 — Melde's experiment。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: melde-s-experiment
-  zh: 梅尔德实验
+  zh: Melde实验
   en: Melde's experiment
   variants:
     - 梅爾德實驗
+    - 梅尔德实验
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**梅尔德实验** · **Melde's experiment**
+**Melde实验** · **Melde's experiment**
 
 电磁学与光学 / Electromagnetism and optics
 

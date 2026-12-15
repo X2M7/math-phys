@@ -1,14 +1,15 @@
 ---
-title: 莱曼断裂星系 / Lyman-break galaxy
-description: 莱曼断裂星系 — Lyman-break galaxy。中英文名称、参考来源与关联词条。
+title: Lyman断裂星系 / Lyman-break galaxy
+description: Lyman断裂星系 — Lyman-break galaxy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lyman-break-galaxy
-  zh: 莱曼断裂星系
+  zh: Lyman断裂星系
   en: Lyman-break galaxy
   variants:
     - 萊曼斷裂星系
+    - 莱曼断裂星系
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莱曼断裂星系** · **Lyman-break galaxy**
+**Lyman断裂星系** · **Lyman-break galaxy**
 
 宇宙学 / Cosmology
 

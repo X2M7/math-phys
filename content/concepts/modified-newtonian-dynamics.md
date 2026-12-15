@@ -1,11 +1,11 @@
 ---
-title: 修正牛顿动力学 / Modified Newtonian dynamics
-description: 修正牛顿动力学 — Modified Newtonian dynamics。中英文名称、参考来源与关联词条。
+title: 修正Newton动力学 / Modified Newtonian dynamics
+description: 修正Newton动力学 — Modified Newtonian dynamics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: modified-newtonian-dynamics
-  zh: 修正牛顿动力学
+  zh: 修正Newton动力学
   en: Modified Newtonian dynamics
   variants:
     - 改良牛顿力学
@@ -15,6 +15,7 @@ concept:
     - 改良牛頓力學
     - MOND
     - 修正牛頓動力學
+    - 修正牛顿动力学
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 宇宙学 / Cosmology
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**修正牛顿动力学** · **Modified Newtonian dynamics**
+**修正Newton动力学** · **Modified Newtonian dynamics**
 
 经典力学与连续介质 / Classical and continuum mechanics · 宇宙学 / Cosmology
 

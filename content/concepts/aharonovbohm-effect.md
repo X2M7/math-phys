@@ -1,11 +1,11 @@
 ---
-title: 阿哈罗诺夫-玻姆效应 / Aharonov–Bohm effect
-description: 阿哈罗诺夫-玻姆效应 — Aharonov–Bohm effect。中英文名称、参考来源与关联词条。
+title: Aharonov–Bohm效应 / Aharonov–Bohm effect
+description: Aharonov–Bohm效应 — Aharonov–Bohm effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: aharonovbohm-effect
-  zh: 阿哈罗诺夫-玻姆效应
+  zh: Aharonov–Bohm效应
   en: Aharonov–Bohm effect
   variants:
     - 阿哈罗诺夫－玻姆效应
@@ -15,6 +15,7 @@ concept:
     - 阿哈诺夫－波姆效应
     - Aharonov-Bohm effect
     - 阿哈羅諾夫-玻姆效應
+    - 阿哈罗诺夫-玻姆效应
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿哈罗诺夫-玻姆效应** · **Aharonov–Bohm effect**
+**Aharonov–Bohm效应** · **Aharonov–Bohm effect**
 
 量子力学与量子信息 / Quantum mechanics and information
 

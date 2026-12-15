@@ -1,14 +1,15 @@
 ---
-title: 列维-奇维塔符号 / Levi-Civita symbol
-description: 列维-奇维塔符号 — Levi-Civita symbol。中英文名称、参考来源与关联词条。
+title: Levi-Civita符号 / Levi-Civita symbol
+description: Levi-Civita符号 — Levi-Civita symbol。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: levi-civita-symbol
-  zh: 列维-奇维塔符号
+  zh: Levi-Civita符号
   en: Levi-Civita symbol
   variants:
     - 列維-奇維塔符號
+    - 列维-奇维塔符号
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**列维-奇维塔符号** · **Levi-Civita symbol**
+**Levi-Civita符号** · **Levi-Civita symbol**
 
 代数 / Algebra
 

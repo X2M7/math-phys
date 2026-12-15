@@ -1,14 +1,15 @@
 ---
-title: 布里渊函数和郎之万函数 / Brillouin and Langevin functions
-description: 布里渊函数和郎之万函数 — Brillouin and Langevin functions。中英文名称、参考来源与关联词条。
+title: Brillouin函数和Langevin函数 / Brillouin and Langevin functions
+description: Brillouin函数和Langevin函数 — Brillouin and Langevin functions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brillouin-and-langevin-functions
-  zh: 布里渊函数和郎之万函数
+  zh: Brillouin函数和Langevin函数
   en: Brillouin and Langevin functions
   variants:
     - 布里淵函數和郎之萬函數
+    - 布里渊函数和郎之万函数
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布里渊函数和郎之万函数** · **Brillouin and Langevin functions**
+**Brillouin函数和Langevin函数** · **Brillouin and Langevin functions**
 
 凝聚态物理 / Condensed matter physics
 

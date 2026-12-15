@@ -1,14 +1,15 @@
 ---
-title: 爱因斯坦-布里渊-克勒方法 / Einstein–Brillouin–Keller method
-description: 爱因斯坦-布里渊-克勒方法 — Einstein–Brillouin–Keller method。中英文名称、参考来源与关联词条。
+title: Einstein–Brillouin–Keller方法 / Einstein–Brillouin–Keller method
+description: Einstein–Brillouin–Keller方法 — Einstein–Brillouin–Keller method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einsteinbrillouinkeller-method
-  zh: 爱因斯坦-布里渊-克勒方法
+  zh: Einstein–Brillouin–Keller方法
   en: Einstein–Brillouin–Keller method
   variants:
     - 愛因斯坦-布里淵-克勒方法
+    - 爱因斯坦-布里渊-克勒方法
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦-布里渊-克勒方法** · **Einstein–Brillouin–Keller method**
+**Einstein–Brillouin–Keller方法** · **Einstein–Brillouin–Keller method**
 
 量子力学与量子信息 / Quantum mechanics and information
 

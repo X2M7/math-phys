@@ -1,17 +1,18 @@
 ---
-title: 陈-西蒙斯理论 / Chern–Simons theory
-description: 陈-西蒙斯理论 — Chern–Simons theory。中英文名称、参考来源与关联词条。
+title: Chern–Simons理论 / Chern–Simons theory
+description: Chern–Simons理论 — Chern–Simons theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chernsimons-theory
-  zh: 陈-西蒙斯理论
+  zh: Chern–Simons理论
   en: Chern–Simons theory
   variants:
     - 陈省身數
     - Chern-Simons theory
     - CS theory
     - 陳-西蒙斯理論
+    - 陈-西蒙斯理论
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**陈-西蒙斯理论** · **Chern–Simons theory**
+**Chern–Simons理论** · **Chern–Simons theory**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

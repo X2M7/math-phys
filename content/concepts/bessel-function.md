@@ -1,11 +1,11 @@
 ---
-title: 贝塞尔函数 / Bessel function
-description: 贝塞尔函数 — Bessel function。中英文名称、参考来源与关联词条。
+title: Bessel函数 / Bessel function
+description: Bessel函数 — Bessel function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bessel-function
-  zh: 贝塞尔函数
+  zh: Bessel函数
   en: Bessel function
   variants:
     - 貝塞爾函數
@@ -16,9 +16,9 @@ concept:
     - 贝赛尔函数
     - 贝塞尔方程
     - 貝索方程
-    - Bessel函数
     - 貝索函式
     - Bessel functions
+    - 贝塞尔函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -27,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝塞尔函数** · **Bessel function**
+**Bessel函数** · **Bessel function**
 
 分析学 / Analysis
 

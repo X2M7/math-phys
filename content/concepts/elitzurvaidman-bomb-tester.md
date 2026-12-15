@@ -1,14 +1,15 @@
 ---
-title: 伊利泽-威德曼炸弹测试问题 / Elitzur–Vaidman bomb tester
-description: 伊利泽-威德曼炸弹测试问题 — Elitzur–Vaidman bomb tester。中英文名称、参考来源与关联词条。
+title: Elitzur–Vaidman炸弹测试问题 / Elitzur–Vaidman bomb tester
+description: Elitzur–Vaidman炸弹测试问题 — Elitzur–Vaidman bomb tester。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: elitzurvaidman-bomb-tester
-  zh: 伊利泽-威德曼炸弹测试问题
+  zh: Elitzur–Vaidman炸弹测试问题
   en: Elitzur–Vaidman bomb tester
   variants:
     - 伊利澤-威德曼炸彈測試問題
+    - 伊利泽-威德曼炸弹测试问题
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伊利泽-威德曼炸弹测试问题** · **Elitzur–Vaidman bomb tester**
+**Elitzur–Vaidman炸弹测试问题** · **Elitzur–Vaidman bomb tester**
 
 量子力学与量子信息 / Quantum mechanics and information
 

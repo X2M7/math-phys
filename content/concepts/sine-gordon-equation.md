@@ -1,17 +1,18 @@
 ---
-title: 正弦-戈尔登方程 / Sine-Gordon equation
-description: 正弦-戈尔登方程 — Sine-Gordon equation。中英文名称、参考来源与关联词条。
+title: 正弦–Gordon方程 / Sine-Gordon equation
+description: 正弦–Gordon方程 — Sine-Gordon equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sine-gordon-equation
-  zh: 正弦-戈尔登方程
+  zh: 正弦–Gordon方程
   en: Sine-Gordon equation
   variants:
     - sine-Gordon方程
     - 正弦-戈爾登方程
     - sine–Gordon equation
     - Sine Gordon equation
+    - 正弦-戈尔登方程
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**正弦-戈尔登方程** · **Sine-Gordon equation**
+**正弦–Gordon方程** · **Sine-Gordon equation**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

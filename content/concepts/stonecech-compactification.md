@@ -1,11 +1,11 @@
 ---
-title: 斯通-切赫紧化 / Stone–Čech compactification
-description: 斯通-切赫紧化 — Stone–Čech compactification。中英文名称、参考来源与关联词条。
+title: Stone–Čech紧化 / Stone–Čech compactification
+description: Stone–Čech紧化 — Stone–Čech compactification。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stonecech-compactification
-  zh: 斯通-切赫紧化
+  zh: Stone–Čech紧化
   en: Stone–Čech compactification
   variants:
     - 斯通－切赫緊化
@@ -13,6 +13,7 @@ concept:
     - Stone-Cech compactification
     - Cech-Stone compactification
     - 斯通-切赫緊化
+    - 斯通-切赫紧化
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯通-切赫紧化** · **Stone–Čech compactification**
+**Stone–Čech紧化** · **Stone–Čech compactification**
 
 拓扑学 / Topology
 

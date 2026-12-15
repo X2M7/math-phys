@@ -1,16 +1,17 @@
 ---
-title: 欧拉角 / Euler angles
-description: 欧拉角 — Euler angles。中英文名称、参考来源与关联词条。
+title: Euler角 / Euler angles
+description: Euler角 — Euler angles。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-angles
-  zh: 欧拉角
+  zh: Euler角
   en: Euler angles
   variants:
     - 尤拉角
     - 泰特-布萊恩角
     - 歐拉角
+    - 欧拉角
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉角** · **Euler angles**
+**Euler角** · **Euler angles**
 
 几何学 / Geometry
 

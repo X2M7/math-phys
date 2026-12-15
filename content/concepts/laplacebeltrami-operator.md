@@ -1,17 +1,18 @@
 ---
-title: 拉普拉斯-贝尔特拉米算子 / Laplace–Beltrami operator
-description: 拉普拉斯-贝尔特拉米算子 — Laplace–Beltrami operator。中英文名称、参考来源与关联词条。
+title: Laplace–Beltrami算子 / Laplace–Beltrami operator
+description: Laplace–Beltrami算子 — Laplace–Beltrami operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplacebeltrami-operator
-  zh: 拉普拉斯-贝尔特拉米算子
+  zh: Laplace–Beltrami算子
   en: Laplace–Beltrami operator
   variants:
     - 拉普拉斯－贝尔特拉米算子
     - 拉普拉斯–贝尔特拉米算子
     - 拉普拉斯－貝爾特拉米算子
     - 拉普拉斯-貝爾特拉米算子
+    - 拉普拉斯-贝尔特拉米算子
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯-贝尔特拉米算子** · **Laplace–Beltrami operator**
+**Laplace–Beltrami算子** · **Laplace–Beltrami operator**
 
 几何学 / Geometry
 

@@ -1,14 +1,15 @@
 ---
-title: 贝祖定理 / Bézout's theorem
-description: 贝祖定理 — Bézout's theorem。中英文名称、参考来源与关联词条。
+title: Bézout定理 / Bézout's theorem
+description: Bézout定理 — Bézout's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bezout-s-theorem
-  zh: 贝祖定理
+  zh: Bézout定理
   en: Bézout's theorem
   variants:
     - 貝祖定理
+    - 贝祖定理
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝祖定理** · **Bézout's theorem**
+**Bézout定理** · **Bézout's theorem**
 
 代数 / Algebra · 几何学 / Geometry
 

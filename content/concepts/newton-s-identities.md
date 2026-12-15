@@ -1,14 +1,15 @@
 ---
-title: 牛顿恒等式 / Newton's identities
-description: 牛顿恒等式 — Newton's identities。中英文名称、参考来源与关联词条。
+title: Newton恒等式 / Newton's identities
+description: Newton恒等式 — Newton's identities。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newton-s-identities
-  zh: 牛顿恒等式
+  zh: Newton恒等式
   en: Newton's identities
   variants:
     - 牛頓恆等式
+    - 牛顿恒等式
   subjects:
     - 代数 / Algebra
     - 离散数学 / Discrete mathematics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿恒等式** · **Newton's identities**
+**Newton恒等式** · **Newton's identities**
 
 代数 / Algebra · 离散数学 / Discrete mathematics
 

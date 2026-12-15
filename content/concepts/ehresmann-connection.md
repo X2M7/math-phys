@@ -1,15 +1,15 @@
 ---
-title: 埃雷斯曼联络 / Ehresmann connection
-description: 埃雷斯曼联络 — Ehresmann connection。中英文名称、参考来源与关联词条。
+title: Ehresmann联络 / Ehresmann connection
+description: Ehresmann联络 — Ehresmann connection。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ehresmann-connection
-  zh: 埃雷斯曼联络
+  zh: Ehresmann联络
   en: Ehresmann connection
   variants:
-    - Ehresmann联络
     - 埃雷斯曼聯絡
+    - 埃雷斯曼联络
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃雷斯曼联络** · **Ehresmann connection**
+**Ehresmann联络** · **Ehresmann connection**
 
 几何学 / Geometry
 

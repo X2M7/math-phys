@@ -1,11 +1,11 @@
 ---
-title: 闵考斯基时空 / Minkowski spacetime
-description: 闵考斯基时空 — Minkowski spacetime。中英文名称、参考来源与关联词条。
+title: Minkowski时空 / Minkowski spacetime
+description: Minkowski时空 — Minkowski spacetime。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: minkowski-spacetime
-  zh: 闵考斯基时空
+  zh: Minkowski时空
   en: Minkowski spacetime
   variants:
     - 闵可夫斯基時空
@@ -24,6 +24,7 @@ concept:
     - Minkowski space
     - Minkowski geometry
     - 閔考斯基時空
+    - 闵考斯基时空
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -32,7 +33,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**闵考斯基时空** · **Minkowski spacetime**
+**Minkowski时空** · **Minkowski spacetime**
 
 相对论与引力 / Relativity and gravitation
 

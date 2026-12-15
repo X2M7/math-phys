@@ -1,14 +1,15 @@
 ---
-title: 朱林定律 / Jurin's law
-description: 朱林定律 — Jurin's law。中英文名称、参考来源与关联词条。
+title: Jurin定律 / Jurin's law
+description: Jurin定律 — Jurin's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jurin-s-law
-  zh: 朱林定律
+  zh: Jurin定律
   en: Jurin's law
   variants:
     - capillary rise
+    - 朱林定律
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朱林定律** · **Jurin's law**
+**Jurin定律** · **Jurin's law**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,16 +1,17 @@
 ---
-title: 唐纳森-托马斯理论 / Donaldson–Thomas theory
-description: 唐纳森-托马斯理论 — Donaldson–Thomas theory。中英文名称、参考来源与关联词条。
+title: Donaldson–Thomas理论 / Donaldson–Thomas theory
+description: Donaldson–Thomas理论 — Donaldson–Thomas theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: donaldsonthomas-theory
-  zh: 唐纳森-托马斯理论
+  zh: Donaldson–Thomas理论
   en: Donaldson–Thomas theory
   variants:
     - 唐纳森–托马斯理论
     - 唐納森–托馬斯理論
     - 唐納森-托馬斯理論
+    - 唐纳森-托马斯理论
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**唐纳森-托马斯理论** · **Donaldson–Thomas theory**
+**Donaldson–Thomas理论** · **Donaldson–Thomas theory**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

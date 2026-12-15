@@ -1,16 +1,17 @@
 ---
-title: 斯奎斯数 / Skewes's number
-description: 斯奎斯数 — Skewes's number。中英文名称、参考来源与关联词条。
+title: Skewes数 / Skewes's number
+description: Skewes数 — Skewes's number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: skewes-s-number
-  zh: 斯奎斯数
+  zh: Skewes数
   en: Skewes's number
   variants:
     - Skewes' number
     - number of Skewes
     - 斯奎斯數
+    - 斯奎斯数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯奎斯数** · **Skewes's number**
+**Skewes数** · **Skewes's number**
 
 数论 / Number theory
 

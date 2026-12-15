@@ -1,11 +1,11 @@
 ---
-title: 曼德博集合 / Mandelbrot set
-description: 曼德博集合 — Mandelbrot set。中英文名称、参考来源与关联词条。
+title: Mandelbrot集合 / Mandelbrot set
+description: Mandelbrot集合 — Mandelbrot set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mandelbrot-set
-  zh: 曼德博集合
+  zh: Mandelbrot集合
   en: Mandelbrot set
   variants:
     - 芒德布罗集
@@ -13,6 +13,7 @@ concept:
     - M-set
     - Benoit Mandelbrot set
     - Mandelbrot fractal
+    - 曼德博集合
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**曼德博集合** · **Mandelbrot set**
+**Mandelbrot集合** · **Mandelbrot set**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics
 

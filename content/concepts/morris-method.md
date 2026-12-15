@@ -1,13 +1,14 @@
 ---
-title: 莫里斯方法 / Morris method
-description: 莫里斯方法 — Morris method。中英文名称、参考来源与关联词条。
+title: Morris方法 / Morris method
+description: Morris方法 — Morris method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morris-method
-  zh: 莫里斯方法
+  zh: Morris方法
   en: Morris method
-  variants: []
+  variants:
+    - 莫里斯方法
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫里斯方法** · **Morris method**
+**Morris方法** · **Morris method**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

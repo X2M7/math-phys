@@ -1,14 +1,15 @@
 ---
-title: 吴-杨磁单极子 / Wu–Yang monopole
-description: 吴-杨磁单极子 — Wu–Yang monopole。中英文名称、参考来源与关联词条。
+title: Wu–Yang磁单极子 / Wu–Yang monopole
+description: Wu–Yang磁单极子 — Wu–Yang monopole。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wuyang-monopole
-  zh: 吴-杨磁单极子
+  zh: Wu–Yang磁单极子
   en: Wu–Yang monopole
   variants:
     - 吳-楊磁單極子
+    - 吴-杨磁单极子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吴-杨磁单极子** · **Wu–Yang monopole**
+**Wu–Yang磁单极子** · **Wu–Yang monopole**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

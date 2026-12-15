@@ -1,17 +1,18 @@
 ---
-title: 黎曼–希尔伯特问题 / Riemann–Hilbert problem
-description: 黎曼–希尔伯特问题 — Riemann–Hilbert problem。中英文名称、参考来源与关联词条。
+title: Riemann–Hilbert问题 / Riemann–Hilbert problem
+description: Riemann–Hilbert问题 — Riemann–Hilbert problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemannhilbert-problem
-  zh: 黎曼–希尔伯特问题
+  zh: Riemann–Hilbert问题
   en: Riemann–Hilbert problem
   variants:
     - 黎曼–希爾伯特問題
     - Riemann–Hilbert problems
     - Hilbert–Riemann problems
     - Riemann problems
+    - 黎曼–希尔伯特问题
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼–希尔伯特问题** · **Riemann–Hilbert problem**
+**Riemann–Hilbert问题** · **Riemann–Hilbert problem**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,17 +1,18 @@
 ---
-title: 科列斯基分解 / Cholesky decomposition
-description: 科列斯基分解 — Cholesky decomposition。中英文名称、参考来源与关联词条。
+title: Cholesky分解 / Cholesky decomposition
+description: Cholesky分解 — Cholesky decomposition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cholesky-decomposition
-  zh: 科列斯基分解
+  zh: Cholesky分解
   en: Cholesky decomposition
   variants:
     - 喬萊斯基分解
     - 乔里斯基分解
     - 喬列斯基分解
     - Cholesky factorization
+    - 科列斯基分解
   subjects:
     - 分析学 / Analysis
     - 数值分析与优化 / Numerical analysis and optimization
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科列斯基分解** · **Cholesky decomposition**
+**Cholesky分解** · **Cholesky decomposition**
 
 分析学 / Analysis · 数值分析与优化 / Numerical analysis and optimization
 

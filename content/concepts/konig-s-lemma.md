@@ -1,16 +1,17 @@
 ---
-title: 柯尼格引理 / Kőnig's lemma
-description: 柯尼格引理 — Kőnig's lemma。中英文名称、参考来源与关联词条。
+title: Kőnig引理 / Kőnig's lemma
+description: Kőnig引理 — Kőnig's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: konig-s-lemma
-  zh: 柯尼格引理
+  zh: Kőnig引理
   en: Kőnig's lemma
   variants:
     - König引理
     - Konig引理
     - König's lemma
+    - 柯尼格引理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯尼格引理** · **Kőnig's lemma**
+**Kőnig引理** · **Kőnig's lemma**
 
 数学基础与逻辑 / Foundations and logic
 

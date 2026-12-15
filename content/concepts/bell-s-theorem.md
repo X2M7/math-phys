@@ -1,11 +1,11 @@
 ---
-title: 贝尔定理 / Bell's theorem
-description: 贝尔定理 — Bell's theorem。中英文名称、参考来源与关联词条。
+title: Bell定理 / Bell's theorem
+description: Bell定理 — Bell's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bell-s-theorem
-  zh: 贝尔定理
+  zh: Bell定理
   en: Bell's theorem
   variants:
     - 貝爾定理
@@ -13,6 +13,7 @@ concept:
     - Bell inequality
     - Bell theorem
     - Bell's inequality
+    - 贝尔定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔定理** · **Bell's theorem**
+**Bell定理** · **Bell's theorem**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子力学与量子信息 / Quantum mechanics and information
 

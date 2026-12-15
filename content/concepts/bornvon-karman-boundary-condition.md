@@ -1,16 +1,17 @@
 ---
-title: 玻恩-冯·卡门边界条件 / Born–von Karman boundary condition
-description: 玻恩-冯·卡门边界条件 — Born–von Karman boundary condition。中英文名称、参考来源与关联词条。
+title: Born–von Karman边界条件 / Born–von Karman boundary condition
+description: Born–von Karman边界条件 — Born–von Karman boundary condition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bornvon-karman-boundary-condition
-  zh: 玻恩-冯·卡门边界条件
+  zh: Born–von Karman边界条件
   en: Born–von Karman boundary condition
   variants:
     - 玻恩-卡曼边界条件
     - 玻恩-冯卡门边界条件
     - 玻恩-馮·卡門邊界條件
+    - 玻恩-冯·卡门边界条件
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻恩-冯·卡门边界条件** · **Born–von Karman boundary condition**
+**Born–von Karman边界条件** · **Born–von Karman boundary condition**
 
 凝聚态物理 / Condensed matter physics
 

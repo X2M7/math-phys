@@ -1,13 +1,14 @@
 ---
-title: 拉廷格定理 / Luttinger's theorem
-description: 拉廷格定理 — Luttinger's theorem。中英文名称、参考来源与关联词条。
+title: Luttinger定理 / Luttinger's theorem
+description: Luttinger定理 — Luttinger's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: luttinger-s-theorem
-  zh: 拉廷格定理
+  zh: Luttinger定理
   en: Luttinger's theorem
-  variants: []
+  variants:
+    - 拉廷格定理
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉廷格定理** · **Luttinger's theorem**
+**Luttinger定理** · **Luttinger's theorem**
 
 凝聚态物理 / Condensed matter physics
 

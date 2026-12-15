@@ -1,15 +1,15 @@
 ---
-title: 卡皮查-狄拉克效应 / Kapitsa–Dirac effect
-description: 卡皮查-狄拉克效应 — Kapitsa–Dirac effect。中英文名称、参考来源与关联词条。
+title: Kapitsa–Dirac效应 / Kapitsa–Dirac effect
+description: Kapitsa–Dirac效应 — Kapitsa–Dirac effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kapitsadirac-effect
-  zh: 卡皮查-狄拉克效应
+  zh: Kapitsa–Dirac效应
   en: Kapitsa–Dirac effect
   variants:
-    - Kapitsa–Dirac效应
     - 卡皮查-狄拉克效應
+    - 卡皮查-狄拉克效应
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡皮查-狄拉克效应** · **Kapitsa–Dirac effect**
+**Kapitsa–Dirac效应** · **Kapitsa–Dirac effect**
 
 量子力学与量子信息 / Quantum mechanics and information
 

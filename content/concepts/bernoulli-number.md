@@ -1,16 +1,16 @@
 ---
-title: 伯努利数 / Bernoulli number
-description: 伯努利数 — Bernoulli number。中英文名称、参考来源与关联词条。
+title: Bernoulli数 / Bernoulli number
+description: Bernoulli数 — Bernoulli number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bernoulli-number
-  zh: 伯努利数
+  zh: Bernoulli数
   en: Bernoulli number
   variants:
-    - Bernoulli数
     - 伯努利數
     - Bernoulli numbers
+    - 伯努利数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯努利数** · **Bernoulli number**
+**Bernoulli数** · **Bernoulli number**
 
 数论 / Number theory
 

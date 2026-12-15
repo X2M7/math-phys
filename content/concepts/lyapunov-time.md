@@ -1,15 +1,16 @@
 ---
-title: 李雅普诺夫时间 / Lyapunov time
-description: 李雅普诺夫时间 — Lyapunov time。中英文名称、参考来源与关联词条。
+title: Lyapunov时间 / Lyapunov time
+description: Lyapunov时间 — Lyapunov time。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lyapunov-time
-  zh: 李雅普诺夫时间
+  zh: Lyapunov时间
   en: Lyapunov time
   variants:
     - 李亚普诺夫时间
     - 李雅普諾夫時間
+    - 李雅普诺夫时间
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李雅普诺夫时间** · **Lyapunov time**
+**Lyapunov时间** · **Lyapunov time**
 
 微分方程与动力系统 / Differential equations and dynamics
 

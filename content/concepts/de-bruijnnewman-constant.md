@@ -1,16 +1,17 @@
 ---
-title: 德布鲁因-纽曼常数 / De Bruijn–Newman constant
-description: 德布鲁因-纽曼常数 — De Bruijn–Newman constant。中英文名称、参考来源与关联词条。
+title: De Bruijn–Newman常数 / De Bruijn–Newman constant
+description: De Bruijn–Newman常数 — De Bruijn–Newman constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-bruijnnewman-constant
-  zh: 德布鲁因-纽曼常数
+  zh: De Bruijn–Newman常数
   en: De Bruijn–Newman constant
   variants:
     - 德布魯因-紐曼常數
     - de Bruijn-Newman constant
     - Λ
+    - 德布鲁因-纽曼常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德布鲁因-纽曼常数** · **De Bruijn–Newman constant**
+**De Bruijn–Newman常数** · **De Bruijn–Newman constant**
 
 数论 / Number theory
 

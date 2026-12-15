@@ -1,16 +1,17 @@
 ---
-title: 维格纳效应 / Wigner effect
-description: 维格纳效应 — Wigner effect。中英文名称、参考来源与关联词条。
+title: Wigner效应 / Wigner effect
+description: Wigner效应 — Wigner effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wigner-effect
-  zh: 维格纳效应
+  zh: Wigner效应
   en: Wigner effect
   variants:
     - 維格納效應
     - Wigner's release
     - discomposition effect
+    - 维格纳效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维格纳效应** · **Wigner effect**
+**Wigner效应** · **Wigner effect**
 
 凝聚态物理 / Condensed matter physics
 

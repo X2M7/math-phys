@@ -1,17 +1,17 @@
 ---
-title: 贝克隆德变换 / Bäcklund transform
-description: 贝克隆德变换 — Bäcklund transform。中英文名称、参考来源与关联词条。
+title: Bäcklund变换 / Bäcklund transform
+description: Bäcklund变换 — Bäcklund transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: backlund-transform
-  zh: 贝克隆德变换
+  zh: Bäcklund变换
   en: Bäcklund transform
   variants:
-    - Bäcklund变换
     - 巴克隆德变换
     - Bäcklund transformation
     - 貝克隆德變換
+    - 贝克隆德变换
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝克隆德变换** · **Bäcklund transform**
+**Bäcklund变换** · **Bäcklund transform**
 
 几何学 / Geometry
 

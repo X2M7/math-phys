@@ -1,14 +1,15 @@
 ---
-title: 贝赫和斯维讷通-戴尔猜想 / Birch and Swinnerton-Dyer conjecture
-description: 贝赫和斯维讷通-戴尔猜想 — Birch and Swinnerton-Dyer conjecture。中英文名称、参考来源与关联词条。
+title: Birch–Swinnerton-Dyer猜想 / Birch and Swinnerton-Dyer conjecture
+description: Birch–Swinnerton-Dyer猜想 — Birch and Swinnerton-Dyer conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: birch-and-swinnerton-dyer-conjecture
-  zh: 贝赫和斯维讷通-戴尔猜想
+  zh: Birch–Swinnerton-Dyer猜想
   en: Birch and Swinnerton-Dyer conjecture
   variants:
     - 貝赫和斯維訥通-戴爾猜想
+    - 贝赫和斯维讷通-戴尔猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝赫和斯维讷通-戴尔猜想** · **Birch and Swinnerton-Dyer conjecture**
+**Birch–Swinnerton-Dyer猜想** · **Birch and Swinnerton-Dyer conjecture**
 
 数论 / Number theory
 

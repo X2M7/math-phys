@@ -1,15 +1,16 @@
 ---
-title: 速降函数空间 / Schwartz space
-description: 速降函数空间 — Schwartz space。中英文名称、参考来源与关联词条。
+title: Schwartz空间 / Schwartz space
+description: Schwartz空间 — Schwartz space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schwartz-space
-  zh: 速降函数空间
+  zh: Schwartz空间
   en: Schwartz space
   variants:
     - 施瓦茨空间
     - 速降函數空間
+    - 速降函数空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**速降函数空间** · **Schwartz space**
+**Schwartz空间** · **Schwartz space**
 
 分析学 / Analysis
 

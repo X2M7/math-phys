@@ -1,11 +1,11 @@
 ---
-title: 雅可比矩阵 / Jacobian matrix and determinant
-description: 雅可比矩阵 — Jacobian matrix and determinant。中英文名称、参考来源与关联词条。
+title: Jacobi矩阵 / Jacobian matrix and determinant
+description: Jacobi矩阵 — Jacobian matrix and determinant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobian-matrix-and-determinant
-  zh: 雅可比矩阵
+  zh: Jacobi矩阵
   en: Jacobian matrix and determinant
   variants:
     - 雅戈比矩阵
@@ -14,6 +14,7 @@ concept:
     - Jacobi matrix
     - Jacobi system
     - Jacobian
+    - 雅可比矩阵
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比矩阵** · **Jacobian matrix and determinant**
+**Jacobi矩阵** · **Jacobian matrix and determinant**
 
 代数 / Algebra · 分析学 / Analysis
 

@@ -1,14 +1,15 @@
 ---
-title: 皮亚诺存在性定理 / Peano existence theorem
-description: 皮亚诺存在性定理 — Peano existence theorem。中英文名称、参考来源与关联词条。
+title: Peano存在性定理 / Peano existence theorem
+description: Peano存在性定理 — Peano existence theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: peano-existence-theorem
-  zh: 皮亚诺存在性定理
+  zh: Peano存在性定理
   en: Peano existence theorem
   variants:
     - 皮亞諾存在性定理
+    - 皮亚诺存在性定理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**皮亚诺存在性定理** · **Peano existence theorem**
+**Peano存在性定理** · **Peano existence theorem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

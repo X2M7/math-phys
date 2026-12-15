@@ -1,5 +1,5 @@
 ---
-title: 牛顿动力学与守恒定律
+title: Newton动力学与守恒定律
 description: 力、动量、能量、碰撞和刚体的运动定律。
 lang: zh
 alt: /en/physics/mechanics/newtonian/
@@ -13,7 +13,7 @@ treeNode: physics-mechanics-newtonian
 treePathZh:
   - 物理学
   - 经典力学与连续介质
-  - 牛顿动力学与守恒定律
+  - Newton动力学与守恒定律
 treePathEn:
   - Physics
   - Classical and continuum mechanics
@@ -75,7 +75,7 @@ treeConcepts:
 
 ## 概念词条
 
-- [牛顿运动定律 / Newton's laws of motion](/concepts/newton-s-laws-of-motion)
+- [Newton运动定律 / Newton's laws of motion](/concepts/newton-s-laws-of-motion)
 - [质量 / Mass](/concepts/mass)
 - [力 / Force](/concepts/force)
 - [动量 / Momentum](/concepts/momentum)
@@ -89,7 +89,7 @@ treeConcepts:
 - [运动常数 / Constant of motion](/concepts/constant-of-motion)
 - [弹性碰撞 / Elastic collision](/concepts/elastic-collision)
 - [运动方程 / Equations of motion](/concepts/equations-of-motion)
-- [欧拉盘 / Euler's Disk](/concepts/euler-s-disk)
+- [Euler盘 / Euler's Disk](/concepts/euler-s-disk)
 - [自由粒子 / Free particle](/concepts/free-particle)
 - [摩擦力 / Friction](/concepts/friction)
 - [冲量 / Impulse (physics)](/concepts/impulse-physics)
@@ -98,9 +98,9 @@ treeConcepts:
 - [动能 / Kinetic energy](/concepts/kinetic-energy)
 - [转动惯量 / Moment of inertia](/concepts/moment-of-inertia)
 - [多体系统 / Multibody system](/concepts/multibody-system)
-- [牛顿旋转轨道定理 / Newton's theorem of revolving orbits](/concepts/newton-s-theorem-of-revolving-orbits)
-- [牛顿秒 / Newton-second](/concepts/newton-second)
-- [诺顿穹顶 / Norton's dome](/concepts/norton-s-dome)
+- [Newton旋转轨道定理 / Newton's theorem of revolving orbits](/concepts/newton-s-theorem-of-revolving-orbits)
+- [Newton秒 / Newton-second](/concepts/newton-second)
+- [Norton穹顶 / Norton's dome](/concepts/norton-s-dome)
 - [垂直轴定理 / Perpendicular axis theorem](/concepts/perpendicular-axis-theorem)
 - [点粒子 / Point particle](/concepts/point-particle)
 - [势能 / Potential energy](/concepts/potential-energy)
@@ -114,7 +114,7 @@ treeConcepts:
 - [倒立陀螺 / Tippe top](/concepts/tippe-top)
 - [力矩 / Torque](/concepts/torque)
 - [变质量系 / Variable-mass system](/concepts/variable-mass-system)
-- [伐里农定理 (力学) / Varignon's theorem (mechanics)](/concepts/varignon-s-theorem-mechanics)
+- [Varignon定理 (力学) / Varignon's theorem (mechanics)](/concepts/varignon-s-theorem-mechanics)
 - [活力 / Vis viva](/concepts/vis-viva)
 - [功 / Work (physics)](/concepts/work-physics)
 

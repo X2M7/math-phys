@@ -1,11 +1,11 @@
 ---
-title: 向量 / Euclidean vector
-description: 向量 — Euclidean vector。中英文名称、参考来源与关联词条。
+title: Euclid向量 / Euclidean vector
+description: Euclid向量 — Euclidean vector。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euclidean-vector
-  zh: 向量
+  zh: Euclid向量
   en: Euclidean vector
   variants:
     - 歐幾里得向量
@@ -15,6 +15,7 @@ concept:
     - geometric vector
     - spatial vector
     - vector
+    - 向量
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**向量** · **Euclidean vector**
+**Euclid向量** · **Euclidean vector**
 
 代数 / Algebra
 

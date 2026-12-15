@@ -1,15 +1,16 @@
 ---
-title: 康普顿波长 / Compton wavelength
-description: 康普顿波长 — Compton wavelength。中英文名称、参考来源与关联词条。
+title: Compton波长 / Compton wavelength
+description: Compton波长 — Compton wavelength。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: compton-wavelength
-  zh: 康普顿波长
+  zh: Compton波长
   en: Compton wavelength
   variants:
     - 約化康普頓波長
     - 康普頓波長
+    - 康普顿波长
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 电磁学与光学 / Electromagnetism and optics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康普顿波长** · **Compton wavelength**
+**Compton波长** · **Compton wavelength**
 
 经典力学与连续介质 / Classical and continuum mechanics · 电磁学与光学 / Electromagnetism and optics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子力学与量子信息 / Quantum mechanics and information
 

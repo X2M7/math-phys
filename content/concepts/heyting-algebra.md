@@ -1,16 +1,16 @@
 ---
-title: 海廷代数 / Heyting algebra
-description: 海廷代数 — Heyting algebra。中英文名称、参考来源与关联词条。
+title: Heyting代数 / Heyting algebra
+description: Heyting代数 — Heyting algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heyting-algebra
-  zh: 海廷代数
+  zh: Heyting代数
   en: Heyting algebra
   variants:
     - Heyting代數
-    - Heyting代数
     - 海廷代數
+    - 海廷代数
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**海廷代数** · **Heyting algebra**
+**Heyting代数** · **Heyting algebra**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic
 

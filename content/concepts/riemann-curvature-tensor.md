@@ -1,17 +1,18 @@
 ---
-title: 黎曼曲率张量 / Riemann curvature tensor
-description: 黎曼曲率张量 — Riemann curvature tensor。中英文名称、参考来源与关联词条。
+title: Riemann曲率张量 / Riemann curvature tensor
+description: Riemann曲率张量 — Riemann curvature tensor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemann-curvature-tensor
-  zh: 黎曼曲率张量
+  zh: Riemann曲率张量
   en: Riemann curvature tensor
   variants:
     - 黎曼張量
     - 畢安其恆等式
     - Riemann–Christoffel tensor
     - 黎曼曲率張量
+    - 黎曼曲率张量
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼曲率张量** · **Riemann curvature tensor**
+**Riemann曲率张量** · **Riemann curvature tensor**
 
 几何学 / Geometry
 

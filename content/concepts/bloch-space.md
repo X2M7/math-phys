@@ -1,13 +1,14 @@
 ---
-title: 布洛赫空间 / Bloch space
-description: 布洛赫空间 — Bloch space。中英文名称、参考来源与关联词条。
+title: Bloch空间 / Bloch space
+description: Bloch空间 — Bloch space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bloch-space
-  zh: 布洛赫空间
+  zh: Bloch空间
   en: Bloch space
-  variants: []
+  variants:
+    - 布洛赫空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**布洛赫空间** · **Bloch space**
+**Bloch空间** · **Bloch space**
 
 分析学 / Analysis
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**布洛赫空间**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**布洛赫空间**。
 
 - [术语在线：《数学名词》（1993，第一版）—布洛赫空间](https://www.termonline.cn/wordDetail?base=1&subject=9735b79e26a911ee865eb068e6519520&termName=%E5%B8%83%E6%B4%9B%E8%B5%AB%E7%A9%BA%E9%97%B4)（全国科学技术名词审定委员会）。来源原译名：布洛赫空间；原文英文：Bloch space。定位：术语编码 05\.0510；数学\_分析学\_复分析；公布年度 1993；记录 ID 9735b79e26a911ee865eb068e6519520。
 

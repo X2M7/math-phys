@@ -1,16 +1,17 @@
 ---
-title: 瓦尼尔函数 / Wannier function
-description: 瓦尼尔函数 — Wannier function。中英文名称、参考来源与关联词条。
+title: Wannier函数 / Wannier function
+description: Wannier函数 — Wannier function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wannier-function
-  zh: 瓦尼尔函数
+  zh: Wannier函数
   en: Wannier function
   variants:
     - 瓦尼爾函式
     - Wannier state
     - 瓦尼爾函數
+    - 瓦尼尔函数
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瓦尼尔函数** · **Wannier function**
+**Wannier函数** · **Wannier function**
 
 凝聚态物理 / Condensed matter physics
 

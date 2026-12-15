@@ -1,15 +1,16 @@
 ---
-title: 庞加莱度量 / Poincaré metric
-description: 庞加莱度量 — Poincaré metric。中英文名称、参考来源与关联词条。
+title: Poincaré度量 / Poincaré metric
+description: Poincaré度量 — Poincaré metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-metric
-  zh: 庞加莱度量
+  zh: Poincaré度量
   en: Poincaré metric
   variants:
     - Poincare metric
     - 龐加萊度量
+    - 庞加莱度量
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱度量** · **Poincaré metric**
+**Poincaré度量** · **Poincaré metric**
 
 几何学 / Geometry
 

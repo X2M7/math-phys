@@ -1,14 +1,15 @@
 ---
-title: 马施克定理 / Maschke's theorem
-description: 马施克定理 — Maschke's theorem。中英文名称、参考来源与关联词条。
+title: Maschke定理 / Maschke's theorem
+description: Maschke定理 — Maschke's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maschke-s-theorem
-  zh: 马施克定理
+  zh: Maschke定理
   en: Maschke's theorem
   variants:
     - 馬施克定理
+    - 马施克定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马施克定理** · **Maschke's theorem**
+**Maschke定理** · **Maschke's theorem**
 
 代数 / Algebra
 

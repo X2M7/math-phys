@@ -1,14 +1,15 @@
 ---
-title: 凯恩斯-拉姆齐规则 / Keynes–Ramsey rule
-description: 凯恩斯-拉姆齐规则 — Keynes–Ramsey rule。中英文名称、参考来源与关联词条。
+title: Keynes–Ramsey规则 / Keynes–Ramsey rule
+description: Keynes–Ramsey规则 — Keynes–Ramsey rule。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: keynesramsey-rule
-  zh: 凯恩斯-拉姆齐规则
+  zh: Keynes–Ramsey规则
   en: Keynes–Ramsey rule
   variants:
     - 凱恩斯-拉姆齊規則
+    - 凯恩斯-拉姆齐规则
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**凯恩斯-拉姆齐规则** · **Keynes–Ramsey rule**
+**Keynes–Ramsey规则** · **Keynes–Ramsey rule**
 
 数值分析与优化 / Numerical analysis and optimization
 

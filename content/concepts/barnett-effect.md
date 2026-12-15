@@ -1,14 +1,15 @@
 ---
-title: 巴尼特效应 / Barnett effect
-description: 巴尼特效应 — Barnett effect。中英文名称、参考来源与关联词条。
+title: Barnett效应 / Barnett effect
+description: Barnett效应 — Barnett effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: barnett-effect
-  zh: 巴尼特效应
+  zh: Barnett效应
   en: Barnett effect
   variants:
     - 巴尼特效應
+    - 巴尼特效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴尼特效应** · **Barnett effect**
+**Barnett效应** · **Barnett effect**
 
 凝聚态物理 / Condensed matter physics
 

@@ -1,6 +1,6 @@
 ---
 title: 全纯函数与复几何方法
-description: 全纯性、留数、奇点、共形映射与黎曼曲面。
+description: 全纯性、留数、奇点、共形映射与Riemann曲面。
 lang: zh
 alt: /en/analysis/complex/holomorphic/
 pageType: concept-tree
@@ -64,7 +64,7 @@ treeConcepts:
 
 [数学物理 Wiki](/zh/) → [分析学](/zh/analysis/) → [复分析与特殊函数](/zh/analysis/complex/)
 
-全纯性、留数、奇点、共形映射与黎曼曲面。
+全纯性、留数、奇点、共形映射与Riemann曲面。
 
 本分支及下级分类收录 **39 个概念**。
 
@@ -74,37 +74,37 @@ treeConcepts:
 - [复平面 / Complex plane](/concepts/complex-plane)
 - [全纯函数 / Holomorphic function](/concepts/holomorphic-function)
 - [解析函数 / Analytic function](/concepts/analytic-function)
-- [柯西积分定理 / Cauchy's integral theorem](/concepts/cauchy-s-integral-theorem)
+- [Cauchy积分定理 / Cauchy's integral theorem](/concepts/cauchy-s-integral-theorem)
 - [解析延拓 / Analytic continuation](/concepts/analytic-continuation)
 - [辐角 / Argument (complex analysis)](/concepts/argument-complex-analysis)
-- [柯西积分公式 / Cauchy's integral formula](/concepts/cauchy-s-integral-formula)
-- [柯西-黎曼方程 / Cauchy–Riemann equations](/concepts/cauchyriemann-equations)
+- [Cauchy积分公式 / Cauchy's integral formula](/concepts/cauchy-s-integral-formula)
+- [Cauchy–Riemann方程 / Cauchy–Riemann equations](/concepts/cauchyriemann-equations)
 - [共形映射 / Conformal map](/concepts/conformal-map)
 - [定义域著色 / Domain coloring](/concepts/domain-coloring)
 - [全纯域 / Domain of holomorphy](/concepts/domain-of-holomorphy)
 - [整函数 / Entire function](/concepts/entire-function)
 - [本质奇点 / Essential singularity](/concepts/essential-singularity)
-- [欧拉公式 / Euler's formula](/concepts/euler-s-formula)
+- [Euler公式 / Euler's formula](/concepts/euler-s-formula)
 - [指数型 / Exponential type](/concepts/exponential-type)
-- [高斯-卢卡斯定理 / Gauss–Lucas theorem](/concepts/gausslucas-theorem)
+- [Gauss–Lucas定理 / Gauss–Lucas theorem](/concepts/gausslucas-theorem)
 - [调和共轭 / Harmonic conjugate](/concepts/harmonic-conjugate)
 - [孤立奇点 / Isolated singularity](/concepts/isolated-singularity)
-- [柯尼格斯函数 / Koenigs function](/concepts/koenigs-function)
-- [洛朗级数 / Laurent series](/concepts/laurent-series)
+- [Koenigs函数 / Koenigs function](/concepts/koenigs-function)
+- [Laurent级数 / Laurent series](/concepts/laurent-series)
 - [亚纯函数 / Meromorphic function](/concepts/meromorphic-function)
 - [单值性 / Monodromy](/concepts/monodromy)
-- [莫比乌斯变换 / Möbius transformation](/concepts/mobius-transformation)
+- [Möbius变换 / Möbius transformation](/concepts/mobius-transformation)
 - [正规族 / Normal family](/concepts/normal-family)
 - [多圆盘 / Polydisc](/concepts/polydisc)
 - [伪解析函数 / Pseudoanalytic function](/concepts/pseudoanalytic-function)
 - [拟共形映射 / Quasiconformal mapping](/concepts/quasiconformal-mapping)
 - [留数 / Residue (complex analysis)](/concepts/residue-complex-analysis)
 - [留数定理 / Residue theorem](/concepts/residue-theorem)
-- [黎曼球面 / Riemann sphere](/concepts/riemann-sphere)
-- [黎曼曲面 / Riemann surface](/concepts/riemann-surface)
-- [黎曼–希尔伯特问题 / Riemann–Hilbert problem](/concepts/riemannhilbert-problem)
-- [肖特基群 / Schottky group](/concepts/schottky-group)
-- [施瓦茨导数 / Schwarzian derivative](/concepts/schwarzian-derivative)
+- [Riemann球面 / Riemann sphere](/concepts/riemann-sphere)
+- [Riemann曲面 / Riemann surface](/concepts/riemann-surface)
+- [Riemann–Hilbert问题 / Riemann–Hilbert problem](/concepts/riemannhilbert-problem)
+- [Schottky群 / Schottky group](/concepts/schottky-group)
+- [Schwarz导数 / Schwarzian derivative](/concepts/schwarzian-derivative)
 - [次调和函数 / Subharmonic function](/concepts/subharmonic-function)
 - [上半平面 / Upper half-plane](/concepts/upper-half-plane)
 - [卷绕数 / Winding number](/concepts/winding-number)

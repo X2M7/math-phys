@@ -1,15 +1,16 @@
 ---
-title: 德西特空间 / De Sitter space
-description: 德西特空间 — De Sitter space。中英文名称、参考来源与关联词条。
+title: De Sitter空间 / De Sitter space
+description: De Sitter空间 — De Sitter space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-sitter-space
-  zh: 德西特空间
+  zh: De Sitter空间
   en: De Sitter space
   variants:
     - de Sitter space
     - 德西特空間
+    - 德西特空间
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德西特空间** · **De Sitter space**
+**De Sitter空间** · **De Sitter space**
 
 几何学 / Geometry
 

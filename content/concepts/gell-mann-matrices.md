@@ -1,14 +1,15 @@
 ---
-title: 盖尔曼矩阵 / Gell-Mann matrices
-description: 盖尔曼矩阵 — Gell-Mann matrices。中英文名称、参考来源与关联词条。
+title: Gell-Mann矩阵 / Gell-Mann matrices
+description: Gell-Mann矩阵 — Gell-Mann matrices。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gell-mann-matrices
-  zh: 盖尔曼矩阵
+  zh: Gell-Mann矩阵
   en: Gell-Mann matrices
   variants:
     - 蓋爾曼矩陣
+    - 盖尔曼矩阵
   subjects:
     - 代数 / Algebra
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**盖尔曼矩阵** · **Gell-Mann matrices**
+**Gell-Mann矩阵** · **Gell-Mann matrices**
 
 代数 / Algebra · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

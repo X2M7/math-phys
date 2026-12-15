@@ -1,16 +1,17 @@
 ---
-title: 对角论证法 / Cantor's diagonal argument
-description: 对角论证法 — Cantor's diagonal argument。中英文名称、参考来源与关联词条。
+title: Cantor对角论证法 / Cantor's diagonal argument
+description: Cantor对角论证法 — Cantor's diagonal argument。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cantor-s-diagonal-argument
-  zh: 对角论证法
+  zh: Cantor对角论证法
   en: Cantor's diagonal argument
   variants:
     - 对角线证明
     - 康托爾對角線方法
     - 對角論證法
+    - 对角论证法
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**对角论证法** · **Cantor's diagonal argument**
+**Cantor对角论证法** · **Cantor's diagonal argument**
 
 数学基础与逻辑 / Foundations and logic
 

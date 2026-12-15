@@ -1,11 +1,11 @@
 ---
-title: 一笔画问题 / Eulerian path
-description: 一笔画问题 — Eulerian path。中英文名称、参考来源与关联词条。
+title: Euler路径 / Eulerian path
+description: Euler路径 — Eulerian path。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eulerian-path
-  zh: 一笔画问题
+  zh: Euler路径
   en: Eulerian path
   variants:
     - 欧拉回路
@@ -19,6 +19,7 @@ concept:
     - Euler path
     - Euler trail
     - Euler walk
+    - 一笔画问题
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**一笔画问题** · **Eulerian path**
+**Euler路径** · **Eulerian path**
 
 离散数学 / Discrete mathematics
 

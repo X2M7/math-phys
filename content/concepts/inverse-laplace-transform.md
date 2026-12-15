@@ -1,16 +1,17 @@
 ---
-title: 拉普拉斯逆变换 / Inverse Laplace transform
-description: 拉普拉斯逆变换 — Inverse Laplace transform。中英文名称、参考来源与关联词条。
+title: Laplace逆变换 / Inverse Laplace transform
+description: Laplace逆变换 — Inverse Laplace transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: inverse-laplace-transform
-  zh: 拉普拉斯逆变换
+  zh: Laplace逆变换
   en: Inverse Laplace transform
   variants:
     - 拉普拉斯逆變換
     - inverse Laplace transform
     - Bromwich integral
+    - 拉普拉斯逆变换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯逆变换** · **Inverse Laplace transform**
+**Laplace逆变换** · **Inverse Laplace transform**
 
 分析学 / Analysis
 

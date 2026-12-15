@@ -1,13 +1,14 @@
 ---
-title: 罗兰环 / Rowland ring
-description: 罗兰环 — Rowland ring。中英文名称、参考来源与关联词条。
+title: Rowland环 / Rowland ring
+description: Rowland环 — Rowland ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rowland-ring
-  zh: 罗兰环
+  zh: Rowland环
   en: Rowland ring
-  variants: []
+  variants:
+    - 罗兰环
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**罗兰环** · **Rowland ring**
+**Rowland环** · **Rowland ring**
 
 电磁学与光学 / Electromagnetism and optics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**罗兰环**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**罗兰环**。
 
 - [术语在线：《物理学名词》（2019，第三版）—罗兰环](https://www.termonline.cn/wordDetail?base=1&subject=f84f9f4c26ac11ee90bab068e6519520&termName=%E7%BD%97%E5%85%B0%E7%8E%AF)（全国科学技术名词审定委员会）。来源原译名：罗兰环；原文英文：Rowland ring。定位：术语编码 03\.0385；物理学\_电磁学；公布年度 2019；记录 ID f84f9f4c26ac11ee90bab068e6519520。
 

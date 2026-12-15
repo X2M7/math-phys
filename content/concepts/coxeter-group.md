@@ -1,13 +1,14 @@
 ---
-title: 考克斯特群 / Coxeter group
-description: 考克斯特群 — Coxeter group。中英文名称、参考来源与关联词条。
+title: Coxeter群 / Coxeter group
+description: Coxeter群 — Coxeter group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: coxeter-group
-  zh: 考克斯特群
+  zh: Coxeter群
   en: Coxeter group
-  variants: []
+  variants:
+    - 考克斯特群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**考克斯特群** · **Coxeter group**
+**Coxeter群** · **Coxeter group**
 
 代数 / Algebra
 

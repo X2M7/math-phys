@@ -1,20 +1,20 @@
 ---
-title: 布劳威尔不动点定理 / Brouwer fixed-point theorem
-description: 布劳威尔不动点定理 — Brouwer fixed-point theorem。中英文名称、参考来源与关联词条。
+title: Brouwer不动点定理 / Brouwer fixed-point theorem
+description: Brouwer不动点定理 — Brouwer fixed-point theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brouwer-fixed-point-theorem
-  zh: 布劳威尔不动点定理
+  zh: Brouwer不动点定理
   en: Brouwer fixed-point theorem
   variants:
-    - Brouwer不动点定理
     - 布劳尔不动点定理
     - Brouwer's fixed-point theorem
     - Brouwer theorem
     - Brouwer's theorem
     - Brouwer's fixed point theorem
     - 布勞威爾不動點定理
+    - 布劳威尔不动点定理
   subjects:
     - 分析学 / Analysis
     - 几何学 / Geometry
@@ -25,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布劳威尔不动点定理** · **Brouwer fixed-point theorem**
+**Brouwer不动点定理** · **Brouwer fixed-point theorem**
 
 分析学 / Analysis · 几何学 / Geometry · 拓扑学 / Topology
 

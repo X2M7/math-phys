@@ -1,14 +1,15 @@
 ---
-title: 瑞利数 / Rayleigh number
-description: 瑞利数 — Rayleigh number。中英文名称、参考来源与关联词条。
+title: Rayleigh数 / Rayleigh number
+description: Rayleigh数 — Rayleigh number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rayleigh-number
-  zh: 瑞利数
+  zh: Rayleigh数
   en: Rayleigh number
   variants:
     - 瑞利數
+    - 瑞利数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瑞利数** · **Rayleigh number**
+**Rayleigh数** · **Rayleigh number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

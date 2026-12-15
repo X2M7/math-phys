@@ -1,17 +1,18 @@
 ---
-title: 弱哥德巴赫猜想 / Goldbach's weak conjecture
-description: 弱哥德巴赫猜想 — Goldbach's weak conjecture。中英文名称、参考来源与关联词条。
+title: 弱Goldbach猜想 / Goldbach's weak conjecture
+description: 弱Goldbach猜想 — Goldbach's weak conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: goldbach-s-weak-conjecture
-  zh: 弱哥德巴赫猜想
+  zh: 弱Goldbach猜想
   en: Goldbach's weak conjecture
   variants:
     - 哥德巴赫弱猜想
     - weak Goldbach conjecture
     - weak Goldbach theorem
     - Goldbach's weak theorem
+    - 弱哥德巴赫猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弱哥德巴赫猜想** · **Goldbach's weak conjecture**
+**弱Goldbach猜想** · **Goldbach's weak conjecture**
 
 数论 / Number theory
 

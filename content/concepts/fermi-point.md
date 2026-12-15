@@ -1,13 +1,14 @@
 ---
-title: 费米点 / Fermi point
-description: 费米点 — Fermi point。中英文名称、参考来源与关联词条。
+title: Fermi点 / Fermi point
+description: Fermi点 — Fermi point。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermi-point
-  zh: 费米点
+  zh: Fermi点
   en: Fermi point
-  variants: []
+  variants:
+    - 费米点
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**费米点** · **Fermi point**
+**Fermi点** · **Fermi point**
 
 凝聚态物理 / Condensed matter physics · 量子场论与粒子物理 / Quantum field theory and particles · 相对论与引力 / Relativity and gravitation
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**费米点**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**费米点**。
 
 - [术语在线：《物理学名词》（2019，第三版）—费米点](https://www.termonline.cn/wordDetail?base=1&subject=e019bd2826ac11ee8818b068e6519520&termName=%E8%B4%B9%E7%B1%B3%E7%82%B9)（全国科学技术名词审定委员会）。来源原译名：费米点；原文英文：Fermi point。定位：术语编码 05\.0597；物理学\_热学、统计物理学\_统计物理学；公布年度 2019；记录 ID e019bd2826ac11ee8818b068e6519520。
 

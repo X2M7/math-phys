@@ -1,17 +1,18 @@
 ---
-title: 李群表示 / Representation of a Lie group
-description: 李群表示 — Representation of a Lie group。中英文名称、参考来源与关联词条。
+title: Lie群表示 / Representation of a Lie group
+description: Lie群表示 — Representation of a Lie group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: representation-of-a-lie-group
-  zh: 李群表示
+  zh: Lie群表示
   en: Representation of a Lie group
   variants:
     - representation of a Lie group
     - Lie group representation
     - representations of a Lie group
     - representation of Lie groups
+    - 李群表示
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李群表示** · **Representation of a Lie group**
+**Lie群表示** · **Representation of a Lie group**
 
 几何学 / Geometry
 

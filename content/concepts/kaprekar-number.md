@@ -1,14 +1,15 @@
 ---
-title: 卡布列克数 / Kaprekar number
-description: 卡布列克数 — Kaprekar number。中英文名称、参考来源与关联词条。
+title: Kaprekar数 / Kaprekar number
+description: Kaprekar数 — Kaprekar number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kaprekar-number
-  zh: 卡布列克数
+  zh: Kaprekar数
   en: Kaprekar number
   variants:
     - 卡布列克數
+    - 卡布列克数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡布列克数** · **Kaprekar number**
+**Kaprekar数** · **Kaprekar number**
 
 数论 / Number theory
 

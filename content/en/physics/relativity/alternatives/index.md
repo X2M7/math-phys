@@ -51,7 +51,7 @@ This branch and its subdivisions contain **18 concepts**.
 
 - [Scalar–tensor theory / 标量-张量理论](/concepts/scalartensor-theory)
 - [Bimetric gravity / 双度量引力](/concepts/bimetric-gravity)
-- [Modified Newtonian dynamics / 修正牛顿动力学](/concepts/modified-newtonian-dynamics)
+- [Modified Newtonian dynamics / 修正Newton动力学](/concepts/modified-newtonian-dynamics)
 - [Quantum gravity / 量子引力](/concepts/quantum-gravity)
 - [Conformal gravity / 共形引力](/concepts/conformal-gravity)
 - [Degenerate Higher-Order Scalar-Tensor theories / 简并高阶标量-张量理论](/concepts/degenerate-higher-order-scalar-tensor-theories)

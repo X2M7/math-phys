@@ -1,15 +1,16 @@
 ---
-title: 弗莱纳公式 / Frenet–Serret formulas
-description: 弗莱纳公式 — Frenet–Serret formulas。中英文名称、参考来源与关联词条。
+title: Frenet–Serret公式 / Frenet–Serret formulas
+description: Frenet–Serret公式 — Frenet–Serret formulas。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frenetserret-formulas
-  zh: 弗莱纳公式
+  zh: Frenet–Serret公式
   en: Frenet–Serret formulas
   variants:
     - Frenet formulas
     - 弗萊納公式
+    - 弗莱纳公式
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗莱纳公式** · **Frenet–Serret formulas**
+**Frenet–Serret公式** · **Frenet–Serret formulas**
 
 几何学 / Geometry
 

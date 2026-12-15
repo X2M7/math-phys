@@ -1,11 +1,11 @@
 ---
-title: 契忍可夫辐射 / Cherenkov radiation
-description: 契忍可夫辐射 — Cherenkov radiation。中英文名称、参考来源与关联词条。
+title: Cherenkov辐射 / Cherenkov radiation
+description: Cherenkov辐射 — Cherenkov radiation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cherenkov-radiation
-  zh: 契忍可夫辐射
+  zh: Cherenkov辐射
   en: Cherenkov radiation
   variants:
     - 切仑柯夫辐射
@@ -16,6 +16,7 @@ concept:
     - Čerenkov radiation
     - Vavilov–Cherenkov radiation
     - 契忍可夫輻射
+    - 契忍可夫辐射
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 相对论与引力 / Relativity and gravitation
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**契忍可夫辐射** · **Cherenkov radiation**
+**Cherenkov辐射** · **Cherenkov radiation**
 
 量子场论与粒子物理 / Quantum field theory and particles · 相对论与引力 / Relativity and gravitation
 

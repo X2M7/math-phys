@@ -1,5 +1,5 @@
 ---
-title: 拉格朗日、哈密顿与几何力学
+title: Lagrange、Hamilton与几何力学
 description: 以作用量、约束、相空间与辛结构重述经典动力学。
 lang: zh
 alt: /en/physics/mechanics/analytical/
@@ -13,7 +13,7 @@ treeNode: physics-mechanics-analytical
 treePathZh:
   - 物理学
   - 经典力学与连续介质
-  - 拉格朗日、哈密顿与几何力学
+  - Lagrange、Hamilton与几何力学
 treePathEn:
   - Physics
   - Classical and continuum mechanics
@@ -82,43 +82,43 @@ treeConcepts:
 - [分析力学 / Analytical mechanics](/concepts/analytical-mechanics)
 - [广义座标 / Generalized coordinates](/concepts/generalized-coordinates)
 - [作用量 / Action (physics)](/concepts/action-physics)
-- [拉格朗日力学 / Lagrangian mechanics](/concepts/lagrangian-mechanics)
-- [哈密顿力学 / Hamiltonian mechanics](/concepts/hamiltonian-mechanics)
+- [Lagrange力学 / Lagrangian mechanics](/concepts/lagrangian-mechanics)
+- [Hamilton力学 / Hamiltonian mechanics](/concepts/hamiltonian-mechanics)
 - [相空间 / Phase space](/concepts/phase-space)
-- [泊松括号 / Poisson bracket](/concepts/poisson-bracket)
+- [Poisson括号 / Poisson bracket](/concepts/poisson-bracket)
 - [最小作用量原理 / Action principles](/concepts/action-principles)
 - [作用量-角度坐标 / Action-angle coordinates](/concepts/action-angle-coordinates)
-- [阿佩尔方程 / Appell's equation of motion](/concepts/appell-s-equation-of-motion)
+- [Appell方程 / Appell's equation of motion](/concepts/appell-s-equation-of-motion)
 - [正则座标 / Canonical coordinates](/concepts/canonical-coordinates)
 - [正则变换 / Canonical transformation](/concepts/canonical-transformation)
 - [位形空间 / Configuration space (physics)](/concepts/configuration-space-physics)
 - [共轭物理量 / Conjugate variables](/concepts/conjugate-variables)
 - [约束 (经典力学) / Constraint (mechanics)](/concepts/constraint-mechanics)
 - [余切丛 / Cotangent bundle](/concepts/cotangent-bundle)
-- [达朗贝尔原理 / D'Alembert's principle](/concepts/d-alembert-s-principle)
+- [D'Alembert原理 / D'Alembert's principle](/concepts/d-alembert-s-principle)
 - [自由度 (物理学) / Degrees of freedom (physics and chemistry)](/concepts/degrees-of-freedom-physics-and-chemistry)
-- [狄拉克括号 / Dirac bracket](/concepts/dirac-bracket)
+- [Dirac括号 / Dirac bracket](/concepts/dirac-bracket)
 - [广义力 / Generalized forces](/concepts/generalized-forces)
 - [正则变换生成函数 / Generating function (physics)](/concepts/generating-function-physics)
 - [几何力学 / Geometric mechanics](/concepts/geometric-mechanics)
-- [哈密顿原理 / Hamilton's principle](/concepts/hamilton-s-principle)
-- [哈密顿算符 / Hamiltonian (quantum mechanics)](/concepts/hamiltonian-quantum-mechanics)
-- [哈密顿系统 / Hamiltonian system](/concepts/hamiltonian-system)
-- [哈密顿向量场 / Hamiltonian vector field](/concepts/hamiltonian-vector-field)
-- [哈密顿-雅可比方程式 / Hamilton–Jacobi equation](/concepts/hamiltonjacobi-equation)
-- [哈密顿-雅可比-爱因斯坦方程 / Hamilton–Jacobi–Einstein equation](/concepts/hamiltonjacobieinstein-equation)
-- [拉格朗日力学的逆问题 / Inverse problem for Lagrangian mechanics](/concepts/inverse-problem-for-lagrangian-mechanics)
-- [雅可比坐标 / Jacobi coordinates](/concepts/jacobi-coordinates)
-- [拉格朗日括号 / Lagrange bracket](/concepts/lagrange-bracket)
-- [勒壤得转换 / Legendre transformation](/concepts/legendre-transformation)
+- [Hamilton原理 / Hamilton's principle](/concepts/hamilton-s-principle)
+- [Hamilton量 / Hamiltonian (quantum mechanics)](/concepts/hamiltonian-quantum-mechanics)
+- [Hamilton系统 / Hamiltonian system](/concepts/hamiltonian-system)
+- [Hamilton向量场 / Hamiltonian vector field](/concepts/hamiltonian-vector-field)
+- [Hamilton–Jacobi方程式 / Hamilton–Jacobi equation](/concepts/hamiltonjacobi-equation)
+- [Hamilton–Jacobi–Einstein方程 / Hamilton–Jacobi–Einstein equation](/concepts/hamiltonjacobieinstein-equation)
+- [Lagrange力学的逆问题 / Inverse problem for Lagrangian mechanics](/concepts/inverse-problem-for-lagrangian-mechanics)
+- [Jacobi坐标 / Jacobi coordinates](/concepts/jacobi-coordinates)
+- [Lagrange括号 / Lagrange bracket](/concepts/lagrange-bracket)
+- [Legendre转换 / Legendre transformation](/concepts/legendre-transformation)
 - [线性标准转换 / Linear canonical transformation](/concepts/linear-canonical-transformation)
-- [刘维尔定理 (哈密顿力学) / Liouville's theorem (Hamiltonian)](/concepts/liouville-s-theorem-hamiltonian)
-- [刘维尔–阿诺德定理 / Liouville–Arnold theorem](/concepts/liouvillearnold-theorem)
+- [Liouville定理 (Hamilton力学) / Liouville's theorem (Hamiltonian)](/concepts/liouville-s-theorem-hamiltonian)
+- [Liouville–Arnold定理 / Liouville–Arnold theorem](/concepts/liouvillearnold-theorem)
 - [动量映射 / Momentum map](/concepts/momentum-map)
 - [单演系统 / Monogenic system](/concepts/monogenic-system)
-- [南部力学 / Nambu mechanics](/concepts/nambu-mechanics)
-- [诺特定理 / Noether's theorem](/concepts/noether-s-theorem)
-- [泊松流形 / Poisson manifold](/concepts/poisson-manifold)
+- [Nambu力学 / Nambu mechanics](/concepts/nambu-mechanics)
+- [Noether定理 / Noether's theorem](/concepts/noether-s-theorem)
+- [Poisson流形 / Poisson manifold](/concepts/poisson-manifold)
 - [非定常系统 / Rheonomous](/concepts/rheonomous)
 - [定常系统 / Scleronomous](/concepts/scleronomous)
 - [辛几何 / Symplectic geometry](/concepts/symplectic-geometry)

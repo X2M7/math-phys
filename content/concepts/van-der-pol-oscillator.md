@@ -1,14 +1,15 @@
 ---
-title: 范德波尔振荡器 / Van der Pol oscillator
-description: 范德波尔振荡器 — Van der Pol oscillator。中英文名称、参考来源与关联词条。
+title: Van der Pol振荡器 / Van der Pol oscillator
+description: Van der Pol振荡器 — Van der Pol oscillator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: van-der-pol-oscillator
-  zh: 范德波尔振荡器
+  zh: Van der Pol振荡器
   en: Van der Pol oscillator
   variants:
     - 范德波爾振盪器
+    - 范德波尔振荡器
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**范德波尔振荡器** · **Van der Pol oscillator**
+**Van der Pol振荡器** · **Van der Pol oscillator**
 
 微分方程与动力系统 / Differential equations and dynamics
 

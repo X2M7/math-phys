@@ -1,14 +1,15 @@
 ---
-title: 列维-奇维塔联络 / Levi-Civita connection
-description: 列维-奇维塔联络 — Levi-Civita connection。中英文名称、参考来源与关联词条。
+title: Levi-Civita联络 / Levi-Civita connection
+description: Levi-Civita联络 — Levi-Civita connection。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: levi-civita-connection
-  zh: 列维-奇维塔联络
+  zh: Levi-Civita联络
   en: Levi-Civita connection
   variants:
     - 列維-奇維塔聯絡
+    - 列维-奇维塔联络
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**列维-奇维塔联络** · **Levi-Civita connection**
+**Levi-Civita联络** · **Levi-Civita connection**
 
 几何学 / Geometry
 

@@ -1,15 +1,16 @@
 ---
-title: 琼斯运算 / Jones calculus
-description: 琼斯运算 — Jones calculus。中英文名称、参考来源与关联词条。
+title: Jones运算 / Jones calculus
+description: Jones运算 — Jones calculus。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jones-calculus
-  zh: 琼斯运算
+  zh: Jones运算
   en: Jones calculus
   variants:
     - Jones Matrix
     - 瓊斯運算
+    - 琼斯运算
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**琼斯运算** · **Jones calculus**
+**Jones运算** · **Jones calculus**
 
 电磁学与光学 / Electromagnetism and optics
 

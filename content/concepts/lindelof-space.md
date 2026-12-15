@@ -1,15 +1,16 @@
 ---
-title: 林德勒夫空间 / Lindelöf space
-description: 林德勒夫空间 — Lindelöf space。中英文名称、参考来源与关联词条。
+title: Lindelöf空间 / Lindelöf space
+description: Lindelöf空间 — Lindelöf space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lindelof-space
-  zh: 林德勒夫空间
+  zh: Lindelöf空间
   en: Lindelöf space
   variants:
     - 林德洛夫空間
     - 林德勒夫空間
+    - 林德勒夫空间
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**林德勒夫空间** · **Lindelöf space**
+**Lindelöf空间** · **Lindelöf space**
 
 拓扑学 / Topology
 

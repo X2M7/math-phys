@@ -1,14 +1,15 @@
 ---
-title: 莫特绝缘体 / Mott insulator
-description: 莫特绝缘体 — Mott insulator。中英文名称、参考来源与关联词条。
+title: Mott绝缘体 / Mott insulator
+description: Mott绝缘体 — Mott insulator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mott-insulator
-  zh: 莫特绝缘体
+  zh: Mott绝缘体
   en: Mott insulator
   variants:
     - 莫特絕緣體
+    - 莫特绝缘体
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫特绝缘体** · **Mott insulator**
+**Mott绝缘体** · **Mott insulator**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

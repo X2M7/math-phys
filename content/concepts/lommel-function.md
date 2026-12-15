@@ -1,14 +1,15 @@
 ---
-title: 隆梅尔函数 / Lommel function
-description: 隆梅尔函数 — Lommel function。中英文名称、参考来源与关联词条。
+title: Lommel函数 / Lommel function
+description: Lommel函数 — Lommel function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lommel-function
-  zh: 隆梅尔函数
+  zh: Lommel函数
   en: Lommel function
   variants:
     - 隆梅爾函數
+    - 隆梅尔函数
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**隆梅尔函数** · **Lommel function**
+**Lommel函数** · **Lommel function**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,15 +1,16 @@
 ---
-title: 冷泽-提尔苓进动 / Lense–Thirring precession
-description: 冷泽-提尔苓进动 — Lense–Thirring precession。中英文名称、参考来源与关联词条。
+title: Lense–Thirring进动 / Lense–Thirring precession
+description: Lense–Thirring进动 — Lense–Thirring precession。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lensethirring-precession
-  zh: 冷泽-提尔苓进动
+  zh: Lense–Thirring进动
   en: Lense–Thirring precession
   variants:
     - Lense-Thirring Precession
     - 冷澤-提爾苓進動
+    - 冷泽-提尔苓进动
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**冷泽-提尔苓进动** · **Lense–Thirring precession**
+**Lense–Thirring进动** · **Lense–Thirring precession**
 
 相对论与引力 / Relativity and gravitation
 

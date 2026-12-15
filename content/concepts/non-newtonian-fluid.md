@@ -1,16 +1,17 @@
 ---
-title: 非牛顿流体 / Non-Newtonian fluid
-description: 非牛顿流体 — Non-Newtonian fluid。中英文名称、参考来源与关联词条。
+title: 非Newton流体 / Non-Newtonian fluid
+description: 非Newton流体 — Non-Newtonian fluid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: non-newtonian-fluid
-  zh: 非牛顿流体
+  zh: 非Newton流体
   en: Non-Newtonian fluid
   variants:
     - 非牛頓式流體
     - non-Newtonian fluid
     - 非牛頓流體
+    - 非牛顿流体
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**非牛顿流体** · **Non-Newtonian fluid**
+**非Newton流体** · **Non-Newtonian fluid**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

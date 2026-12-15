@@ -1,14 +1,15 @@
 ---
-title: 伯努利多项式 / Bernoulli polynomials
-description: 伯努利多项式 — Bernoulli polynomials。中英文名称、参考来源与关联词条。
+title: Bernoulli多项式 / Bernoulli polynomials
+description: Bernoulli多项式 — Bernoulli polynomials。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bernoulli-polynomials
-  zh: 伯努利多项式
+  zh: Bernoulli多项式
   en: Bernoulli polynomials
   variants:
     - 伯努利多項式
+    - 伯努利多项式
   subjects:
     - 分析学 / Analysis
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯努利多项式** · **Bernoulli polynomials**
+**Bernoulli多项式** · **Bernoulli polynomials**
 
 分析学 / Analysis · 数论 / Number theory
 

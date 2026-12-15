@@ -1,14 +1,15 @@
 ---
-title: 量子马尔可夫链 / Quantum Markov chain
-description: 量子马尔可夫链 — Quantum Markov chain。中英文名称、参考来源与关联词条。
+title: 量子Markov链 / Quantum Markov chain
+description: 量子Markov链 — Quantum Markov chain。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quantum-markov-chain
-  zh: 量子马尔可夫链
+  zh: 量子Markov链
   en: Quantum Markov chain
   variants:
     - 量子馬爾可夫鏈
+    - 量子马尔可夫链
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**量子马尔可夫链** · **Quantum Markov chain**
+**量子Markov链** · **Quantum Markov chain**
 
 量子力学与量子信息 / Quantum mechanics and information
 

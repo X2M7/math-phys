@@ -1,11 +1,11 @@
 ---
-title: 洛特卡-沃尔泰拉方程 / Lotka–Volterra equations
-description: 洛特卡-沃尔泰拉方程 — Lotka–Volterra equations。中英文名称、参考来源与关联词条。
+title: Lotka–Volterra方程 / Lotka–Volterra equations
+description: Lotka–Volterra方程 — Lotka–Volterra equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lotkavolterra-equations
-  zh: 洛特卡-沃尔泰拉方程
+  zh: Lotka–Volterra方程
   en: Lotka–Volterra equations
   variants:
     - 洛特卡－沃尔泰拉方程
@@ -17,6 +17,7 @@ concept:
     - predator–prey equation
     - Volterra principle
     - 洛特卡-沃爾泰拉方程
+    - 洛特卡-沃尔泰拉方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛特卡-沃尔泰拉方程** · **Lotka–Volterra equations**
+**Lotka–Volterra方程** · **Lotka–Volterra equations**
 
 微分方程与动力系统 / Differential equations and dynamics
 

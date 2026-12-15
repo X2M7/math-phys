@@ -1,20 +1,20 @@
 ---
-title: 图灵机 / Turing machine
-description: 图灵机 — Turing machine。中英文名称、参考来源与关联词条。
+title: Turing机 / Turing machine
+description: Turing机 — Turing machine。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: turing-machine
-  zh: 图灵机
+  zh: Turing机
   en: Turing machine
   variants:
     - 通用计算
     - 圖靈機
     - 图林机
-    - Turing机
     - 确定型图灵机
     - 杜林機
     - deterministic Turing machine
+    - 图灵机
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -23,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**图灵机** · **Turing machine**
+**Turing机** · **Turing machine**
 
 数学基础与逻辑 / Foundations and logic
 

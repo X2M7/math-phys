@@ -1,16 +1,17 @@
 ---
-title: 乘子 / Multiplier (Fourier analysis)
-description: 乘子 — Multiplier (Fourier analysis)。中英文名称、参考来源与关联词条。
+title: 乘子 (Fourier分析) / Multiplier (Fourier analysis)
+description: 乘子 (Fourier分析) — Multiplier (Fourier analysis)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: multiplier-fourier-analysis
-  zh: 乘子
+  zh: 乘子 (Fourier分析)
   en: Multiplier (Fourier analysis)
   variants:
     - multiplier
     - multiplier operator
     - symbol
+    - 乘子
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**乘子** · **Multiplier \(Fourier analysis\)**
+**乘子 \(Fourier分析\)** · **Multiplier \(Fourier analysis\)**
 
 分析学 / Analysis
 

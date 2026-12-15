@@ -1,14 +1,15 @@
 ---
-title: 哈特曼数 / Hartmann number
-description: 哈特曼数 — Hartmann number。中英文名称、参考来源与关联词条。
+title: Hartmann数 / Hartmann number
+description: Hartmann数 — Hartmann number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hartmann-number
-  zh: 哈特曼数
+  zh: Hartmann数
   en: Hartmann number
   variants:
     - 哈特曼數
+    - 哈特曼数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈特曼数** · **Hartmann number**
+**Hartmann数** · **Hartmann number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

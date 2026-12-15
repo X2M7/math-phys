@@ -1,19 +1,19 @@
 ---
-title: 施拉姆-勒夫纳演进 / Schramm–Loewner evolution
-description: 施拉姆-勒夫纳演进 — Schramm–Loewner evolution。中英文名称、参考来源与关联词条。
+title: Schramm–Loewner演进 / Schramm–Loewner evolution
+description: Schramm–Loewner演进 — Schramm–Loewner evolution。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schrammloewner-evolution
-  zh: 施拉姆-勒夫纳演进
+  zh: Schramm–Loewner演进
   en: Schramm–Loewner evolution
   variants:
     - Schramm-Loewner演变
-    - Schramm–Loewner演进
     - Schramm-Loewner演變
     - SLE
     - stochastic Loewner evolution
     - 施拉姆-勒夫納演進
+    - 施拉姆-勒夫纳演进
   subjects:
     - 分析学 / Analysis
     - 概率与统计 / Probability and statistics
@@ -23,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**施拉姆-勒夫纳演进** · **Schramm–Loewner evolution**
+**Schramm–Loewner演进** · **Schramm–Loewner evolution**
 
 分析学 / Analysis · 概率与统计 / Probability and statistics
 

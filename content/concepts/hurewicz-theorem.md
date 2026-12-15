@@ -1,14 +1,15 @@
 ---
-title: 胡列维茨定理 / Hurewicz theorem
-description: 胡列维茨定理 — Hurewicz theorem。中英文名称、参考来源与关联词条。
+title: Hurewicz定理 / Hurewicz theorem
+description: Hurewicz定理 — Hurewicz theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hurewicz-theorem
-  zh: 胡列维茨定理
+  zh: Hurewicz定理
   en: Hurewicz theorem
   variants:
     - 胡列維茨定理
+    - 胡列维茨定理
   subjects:
     - 代数 / Algebra
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**胡列维茨定理** · **Hurewicz theorem**
+**Hurewicz定理** · **Hurewicz theorem**
 
 代数 / Algebra · 拓扑学 / Topology
 

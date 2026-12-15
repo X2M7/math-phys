@@ -1,14 +1,15 @@
 ---
-title: 斯格明子 / Skyrmion
-description: 斯格明子 — Skyrmion。中英文名称、参考来源与关联词条。
+title: Skyrme子 / Skyrmion
+description: Skyrme子 — Skyrmion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: skyrmion
-  zh: 斯格明子
+  zh: Skyrme子
   en: Skyrmion
   variants:
     - skyrmion
+    - 斯格明子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯格明子** · **Skyrmion**
+**Skyrme子** · **Skyrmion**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

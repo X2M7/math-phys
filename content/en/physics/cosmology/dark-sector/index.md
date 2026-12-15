@@ -91,7 +91,7 @@ This branch and its subdivisions contain **34 concepts**.
 - [Mirror matter / 镜像物质](/concepts/mirror-matter)
 - [Missing baryon problem / 重子缺失](/concepts/missing-baryon-problem)
 - [Mixed dark matter / 混合暗物质](/concepts/mixed-dark-matter)
-- [Modified Newtonian dynamics / 修正牛顿动力学](/concepts/modified-newtonian-dynamics)
+- [Modified Newtonian dynamics / 修正Newton动力学](/concepts/modified-newtonian-dynamics)
 - [Neutralino / 超中性子](/concepts/neutralino)
 - [Pressuron / 压力子](/concepts/pressuron)
 - [Scalar field dark matter / 标量场暗物质](/concepts/scalar-field-dark-matter)

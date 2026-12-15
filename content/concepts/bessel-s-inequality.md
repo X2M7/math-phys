@@ -1,15 +1,15 @@
 ---
-title: 贝塞尔不等式 / Bessel's inequality
-description: 贝塞尔不等式 — Bessel's inequality。中英文名称、参考来源与关联词条。
+title: Bessel不等式 / Bessel's inequality
+description: Bessel不等式 — Bessel's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bessel-s-inequality
-  zh: 贝塞尔不等式
+  zh: Bessel不等式
   en: Bessel's inequality
   variants:
-    - Bessel不等式
     - 貝塞爾不等式
+    - 贝塞尔不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝塞尔不等式** · **Bessel's inequality**
+**Bessel不等式** · **Bessel's inequality**
 
 分析学 / Analysis
 

@@ -1,13 +1,14 @@
 ---
-title: 古德斯坦定理 / Goodstein's theorem
-description: 古德斯坦定理 — Goodstein's theorem。中英文名称、参考来源与关联词条。
+title: Goodstein定理 / Goodstein's theorem
+description: Goodstein定理 — Goodstein's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: goodstein-s-theorem
-  zh: 古德斯坦定理
+  zh: Goodstein定理
   en: Goodstein's theorem
-  variants: []
+  variants:
+    - 古德斯坦定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**古德斯坦定理** · **Goodstein's theorem**
+**Goodstein定理** · **Goodstein's theorem**
 
 数学基础与逻辑 / Foundations and logic
 

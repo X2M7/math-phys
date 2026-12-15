@@ -1,14 +1,15 @@
 ---
-title: 狄利克雷积分 / Dirichlet integral
-description: 狄利克雷积分 — Dirichlet integral。中英文名称、参考来源与关联词条。
+title: Dirichlet积分 / Dirichlet integral
+description: Dirichlet积分 — Dirichlet integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-integral
-  zh: 狄利克雷积分
+  zh: Dirichlet积分
   en: Dirichlet integral
   variants:
     - 狄利克雷積分
+    - 狄利克雷积分
   subjects:
     - 分析学 / Analysis
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷积分** · **Dirichlet integral**
+**Dirichlet积分** · **Dirichlet integral**
 
 分析学 / Analysis · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

@@ -1,14 +1,15 @@
 ---
-title: 费米黄金定则 / Fermi's golden rule
-description: 费米黄金定则 — Fermi's golden rule。中英文名称、参考来源与关联词条。
+title: Fermi黄金定则 / Fermi's golden rule
+description: Fermi黄金定则 — Fermi's golden rule。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermi-s-golden-rule
-  zh: 费米黄金定则
+  zh: Fermi黄金定则
   en: Fermi's golden rule
   variants:
     - 費米黃金定則
+    - 费米黄金定则
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米黄金定则** · **Fermi's golden rule**
+**Fermi黄金定则** · **Fermi's golden rule**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

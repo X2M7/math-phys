@@ -1,15 +1,16 @@
 ---
-title: 格林函数 / Green's function
-description: 格林函数 — Green's function。中英文名称、参考来源与关联词条。
+title: Green函数 / Green's function
+description: Green函数 — Green's function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: green-s-function
-  zh: 格林函数
+  zh: Green函数
   en: Green's function
   variants:
     - Green's functions
     - 格林函數
+    - 格林函数
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格林函数** · **Green's function**
+**Green函数** · **Green's function**
 
 微分方程与动力系统 / Differential equations and dynamics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

@@ -1,17 +1,18 @@
 ---
-title: 理查森数 / Richardson number
-description: 理查森数 — Richardson number。中英文名称、参考来源与关联词条。
+title: Richardson数 / Richardson number
+description: Richardson数 — Richardson number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: richardson-number
-  zh: 理查森数
+  zh: Richardson数
   en: Richardson number
   variants:
     - 理查逊数
     - 里查森数
     - 理查孙数
     - 理查森數
+    - 理查森数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**理查森数** · **Richardson number**
+**Richardson数** · **Richardson number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

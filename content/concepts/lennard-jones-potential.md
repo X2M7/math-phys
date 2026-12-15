@@ -1,18 +1,18 @@
 ---
-title: 兰纳-琼斯势 / Lennard-Jones potential
-description: 兰纳-琼斯势 — Lennard-Jones potential。中英文名称、参考来源与关联词条。
+title: Lennard-Jones势 / Lennard-Jones potential
+description: Lennard-Jones势 — Lennard-Jones potential。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lennard-jones-potential
-  zh: 兰纳-琼斯势
+  zh: Lennard-Jones势
   en: Lennard-Jones potential
   variants:
-    - Lennard-Jones势
     - 蘭納-瓊斯勢
     - L-J potential
     - 12-6 potential
     - 6-12 potential
+    - 兰纳-琼斯势
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**兰纳-琼斯势** · **Lennard-Jones potential**
+**Lennard-Jones势** · **Lennard-Jones potential**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,11 +1,11 @@
 ---
-title: 格拉姆-施密特正交化 / Gram–Schmidt process
-description: 格拉姆-施密特正交化 — Gram–Schmidt process。中英文名称、参考来源与关联词条。
+title: Gram–Schmidt正交化 / Gram–Schmidt process
+description: Gram–Schmidt正交化 — Gram–Schmidt process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gramschmidt-process
-  zh: 格拉姆-施密特正交化
+  zh: Gram–Schmidt正交化
   en: Gram–Schmidt process
   variants:
     - 格拉姆－施密特正交化
@@ -17,6 +17,7 @@ concept:
     - Gram–Schmidt orthonormalization
     - Gram–Schmidt method
     - Gram-Schmidt
+    - 格拉姆-施密特正交化
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格拉姆-施密特正交化** · **Gram–Schmidt process**
+**Gram–Schmidt正交化** · **Gram–Schmidt process**
 
 代数 / Algebra · 分析学 / Analysis
 

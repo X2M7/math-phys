@@ -1,16 +1,17 @@
 ---
-title: 梅林变换 / Mellin transform
-description: 梅林变换 — Mellin transform。中英文名称、参考来源与关联词条。
+title: Mellin变换 / Mellin transform
+description: Mellin变换 — Mellin transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mellin-transform
-  zh: 梅林变换
+  zh: Mellin变换
   en: Mellin transform
   variants:
     - Mellin 变换
     - Mellin變換
     - 梅林變換
+    - 梅林变换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**梅林变换** · **Mellin transform**
+**Mellin变换** · **Mellin transform**
 
 分析学 / Analysis
 

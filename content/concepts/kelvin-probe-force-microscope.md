@@ -1,11 +1,11 @@
 ---
-title: 开尔文探针力显微镜 / Kelvin probe force microscope
-description: 开尔文探针力显微镜 — Kelvin probe force microscope。中英文名称、参考来源与关联词条。
+title: Kelvin探针力显微镜 / Kelvin probe force microscope
+description: Kelvin探针力显微镜 — Kelvin probe force microscope。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kelvin-probe-force-microscope
-  zh: 开尔文探针力显微镜
+  zh: Kelvin探针力显微镜
   en: Kelvin probe force microscope
   variants:
     - Kelvin Probe Force Microscopy
@@ -16,6 +16,7 @@ concept:
     - Scanning Kelvin Probe Microscopy
     - 開爾文探針力顯微鏡
     - 开尔文探针力显微鏡
+    - 开尔文探针力显微镜
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**开尔文探针力显微镜** · **Kelvin probe force microscope**
+**Kelvin探针力显微镜** · **Kelvin probe force microscope**
 
 凝聚态物理 / Condensed matter physics
 

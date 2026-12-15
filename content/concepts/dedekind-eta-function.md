@@ -1,14 +1,15 @@
 ---
-title: 戴德金η函数 / Dedekind eta function
-description: 戴德金η函数 — Dedekind eta function。中英文名称、参考来源与关联词条。
+title: Dedekindη函数 / Dedekind eta function
+description: Dedekindη函数 — Dedekind eta function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dedekind-eta-function
-  zh: 戴德金η函数
+  zh: Dedekindη函数
   en: Dedekind eta function
   variants:
     - 戴德金η函數
+    - 戴德金η函数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**戴德金η函数** · **Dedekind eta function**
+**Dedekindη函数** · **Dedekind eta function**
 
 数论 / Number theory
 

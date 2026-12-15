@@ -1,14 +1,15 @@
 ---
-title: 沃默斯利数 / Womersley number
-description: 沃默斯利数 — Womersley number。中英文名称、参考来源与关联词条。
+title: Womersley数 / Womersley number
+description: Womersley数 — Womersley number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: womersley-number
-  zh: 沃默斯利数
+  zh: Womersley数
   en: Womersley number
   variants:
     - 沃默斯利數
+    - 沃默斯利数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**沃默斯利数** · **Womersley number**
+**Womersley数** · **Womersley number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

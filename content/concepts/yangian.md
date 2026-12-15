@@ -1,16 +1,17 @@
 ---
-title: 杨代数 / Yangian
-description: 杨代数 — Yangian。中英文名称、参考来源与关联词条。
+title: Yang代数 / Yangian
+description: Yang代数 — Yangian。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yangian
-  zh: 杨代数
+  zh: Yang代数
   en: Yangian
   variants:
     - 杨子
     - 楊子
     - 楊代數
+    - 杨代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨代数** · **Yangian**
+**Yang代数** · **Yangian**
 
 代数 / Algebra
 

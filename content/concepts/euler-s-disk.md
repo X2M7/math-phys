@@ -1,15 +1,16 @@
 ---
-title: 欧拉盘 / Euler's Disk
-description: 欧拉盘 — Euler's Disk。中英文名称、参考来源与关联词条。
+title: Euler盘 / Euler's Disk
+description: Euler盘 — Euler's Disk。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-s-disk
-  zh: 欧拉盘
+  zh: Euler盘
   en: Euler's Disk
   variants:
     - Euler's disk
     - 歐拉盤
+    - 欧拉盘
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉盘** · **Euler's Disk**
+**Euler盘** · **Euler's Disk**
 
 微分方程与动力系统 / Differential equations and dynamics
 

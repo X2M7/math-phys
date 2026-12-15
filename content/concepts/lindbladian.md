@@ -1,11 +1,11 @@
 ---
-title: 林德布拉德方程 / Lindbladian
-description: 林德布拉德方程 — Lindbladian。中英文名称、参考来源与关联词条。
+title: Lindblad方程 / Lindbladian
+description: Lindblad方程 — Lindbladian。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lindbladian
-  zh: 林德布拉德方程
+  zh: Lindblad方程
   en: Lindbladian
   variants:
     - 林德布劳德方程
@@ -19,6 +19,7 @@ concept:
     - master equation in Lindblad form
     - quantum Liouvillian
     - lindblad master equation
+    - 林德布拉德方程
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**林德布拉德方程** · **Lindbladian**
+**Lindblad方程** · **Lindbladian**
 
 量子力学与量子信息 / Quantum mechanics and information
 

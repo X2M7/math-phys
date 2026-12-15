@@ -1,14 +1,15 @@
 ---
-title: 扎里斯基拓扑 / Zariski topology
-description: 扎里斯基拓扑 — Zariski topology。中英文名称、参考来源与关联词条。
+title: Zariski拓扑 / Zariski topology
+description: Zariski拓扑 — Zariski topology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zariski-topology
-  zh: 扎里斯基拓扑
+  zh: Zariski拓扑
   en: Zariski topology
   variants:
     - 扎里斯基拓撲
+    - 扎里斯基拓扑
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**扎里斯基拓扑** · **Zariski topology**
+**Zariski拓扑** · **Zariski topology**
 
 拓扑学 / Topology
 

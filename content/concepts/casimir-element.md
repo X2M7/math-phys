@@ -1,17 +1,18 @@
 ---
-title: 卡西米尔不变量 / Casimir element
-description: 卡西米尔不变量 — Casimir element。中英文名称、参考来源与关联词条。
+title: Casimir不变量 / Casimir element
+description: Casimir不变量 — Casimir element。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: casimir-element
-  zh: 卡西米尔不变量
+  zh: Casimir不变量
   en: Casimir element
   variants:
     - 卡西米爾算符
     - 卡西尔米不变量
     - Casimir invariant
     - 卡西米爾不變量
+    - 卡西米尔不变量
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡西米尔不变量** · **Casimir element**
+**Casimir不变量** · **Casimir element**
 
 代数 / Algebra
 

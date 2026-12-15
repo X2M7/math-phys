@@ -1,15 +1,16 @@
 ---
-title: 维纳空间 / Abstract Wiener space
-description: 维纳空间 — Abstract Wiener space。中英文名称、参考来源与关联词条。
+title: 抽象Wiener空间 / Abstract Wiener space
+description: 抽象Wiener空间 — Abstract Wiener space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: abstract-wiener-space
-  zh: 维纳空间
+  zh: 抽象Wiener空间
   en: Abstract Wiener space
   variants:
     - abstract Wiener space
     - 維納空間
+    - 维纳空间
   subjects:
     - 分析学 / Analysis
     - 概率与统计 / Probability and statistics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维纳空间** · **Abstract Wiener space**
+**抽象Wiener空间** · **Abstract Wiener space**
 
 分析学 / Analysis · 概率与统计 / Probability and statistics
 

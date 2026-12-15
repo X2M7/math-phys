@@ -1,15 +1,16 @@
 ---
-title: 柯里悖论 / Curry's paradox
-description: 柯里悖论 — Curry's paradox。中英文名称、参考来源与关联词条。
+title: Curry悖论 / Curry's paradox
+description: Curry悖论 — Curry's paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: curry-s-paradox
-  zh: 柯里悖论
+  zh: Curry悖论
   en: Curry's paradox
   variants:
     - 柯里悖論
     - Löb's paradox
+    - 柯里悖论
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯里悖论** · **Curry's paradox**
+**Curry悖论** · **Curry's paradox**
 
 数学基础与逻辑 / Foundations and logic
 

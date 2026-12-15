@@ -1,16 +1,17 @@
 ---
-title: 马约拉纳方程式 / Majorana equation
-description: 马约拉纳方程式 — Majorana equation。中英文名称、参考来源与关联词条。
+title: Majorana方程式 / Majorana equation
+description: Majorana方程式 — Majorana equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: majorana-equation
-  zh: 马约拉纳方程式
+  zh: Majorana方程式
   en: Majorana equation
   variants:
     - 馬悠拉納方程式
     - 馬約拉那粒子
     - 馬約拉納方程式
+    - 马约拉纳方程式
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马约拉纳方程式** · **Majorana equation**
+**Majorana方程式** · **Majorana equation**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

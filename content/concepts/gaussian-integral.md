@@ -1,15 +1,16 @@
 ---
-title: 高斯积分 / Gaussian integral
-description: 高斯积分 — Gaussian integral。中英文名称、参考来源与关联词条。
+title: Gauss积分 / Gaussian integral
+description: Gauss积分 — Gaussian integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-integral
-  zh: 高斯积分
+  zh: Gauss积分
   en: Gaussian integral
   variants:
     - 高斯積分
     - Euler–Poisson integral
+    - 高斯积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯积分** · **Gaussian integral**
+**Gauss积分** · **Gaussian integral**
 
 分析学 / Analysis
 

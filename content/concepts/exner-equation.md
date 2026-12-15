@@ -1,14 +1,15 @@
 ---
-title: 艾克纳方程 / Exner equation
-description: 艾克纳方程 — Exner equation。中英文名称、参考来源与关联词条。
+title: Exner方程 / Exner equation
+description: Exner方程 — Exner equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: exner-equation
-  zh: 艾克纳方程
+  zh: Exner方程
   en: Exner equation
   variants:
     - 艾克納方程
+    - 艾克纳方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**艾克纳方程** · **Exner equation**
+**Exner方程** · **Exner equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

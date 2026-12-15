@@ -1,5 +1,5 @@
 ---
-title: 李群与李代数
+title: Lie群与Lie代数
 description: 连续群、无穷小括号、根系与表示的结构。
 lang: zh
 alt: /en/algebra/representations-and-lie-theory/lie-groups-and-algebras/
@@ -12,8 +12,8 @@ navOrder: 1
 treeNode: algebra-representations-and-lie-theory-lie-groups-and-algebras
 treePathZh:
   - 代数
-  - 表示与李理论
-  - 李群与李代数
+  - 表示与Lie理论
+  - Lie群与Lie代数
 treePathEn:
   - Algebra
   - Representations and Lie theory
@@ -62,7 +62,7 @@ treeConcepts:
 
 <!-- concept-tree:start -->
 
-[数学物理 Wiki](/zh/) → [代数](/zh/algebra/) → [表示与李理论](/zh/algebra/representations-and-lie-theory/)
+[数学物理 Wiki](/zh/) → [代数](/zh/algebra/) → [表示与Lie理论](/zh/algebra/representations-and-lie-theory/)
 
 连续群、无穷小括号、根系与表示的结构。
 
@@ -70,45 +70,45 @@ treeConcepts:
 
 ## 概念词条
 
-- [李代数 / Lie algebra](/concepts/lie-algebra)
-- [雅可比恒等式 / Jacobi identity](/concepts/jacobi-identity)
-- [指数映射 (李群) / Exponential map (Lie theory)](/concepts/exponential-map-lie-theory)
+- [Lie代数 / Lie algebra](/concepts/lie-algebra)
+- [Jacobi恒等式 / Jacobi identity](/concepts/jacobi-identity)
+- [指数映射 (Lie群) / Exponential map (Lie theory)](/concepts/exponential-map-lie-theory)
 - [一般线性群 / General linear group](/concepts/general-linear-group)
 - [正交群 / Orthogonal group](/concepts/orthogonal-group)
 - [辛群 / Symplectic group](/concepts/symplectic-group)
 - [根系 (数学) / Root system](/concepts/root-system)
-- [嘉当子代数 / Cartan subalgebra](/concepts/cartan-subalgebra)
+- [Cartan子代数 / Cartan subalgebra](/concepts/cartan-subalgebra)
 - [Ado定理 / Ado's theorem](/concepts/ado-s-theorem)
 - [仿射群 / Affine group](/concepts/affine-group)
 - [代数群 / Algebraic group](/concepts/algebraic-group)
-- [贝克-坎贝尔-豪斯多夫公式 / Baker–Campbell–Hausdorff formula](/concepts/bakercampbellhausdorff-formula)
-- [比安基分类 / Bianchi classification](/concepts/bianchi-classification)
-- [嘉当矩阵 / Cartan matrix](/concepts/cartan-matrix)
-- [卡西米尔不变量 / Casimir element](/concepts/casimir-element)
-- [盖尔曼矩阵 / Gell-Mann matrices](/concepts/gell-mann-matrices)
-- [李型群 / Group of Lie type](/concepts/group-of-lie-type)
-- [海森伯群 / Heisenberg group](/concepts/heisenberg-group)
-- [基灵型 / Killing form](/concepts/killing-form)
-- [李代数胚 / Lie algebroid](/concepts/lie-algebroid)
-- [李双代数 / Lie bialgebra](/concepts/lie-bialgebra)
-- [李余代数 / Lie coalgebra](/concepts/lie-coalgebra)
+- [Baker–Campbell–Hausdorff公式 / Baker–Campbell–Hausdorff formula](/concepts/bakercampbellhausdorff-formula)
+- [Bianchi分类 / Bianchi classification](/concepts/bianchi-classification)
+- [Cartan矩阵 / Cartan matrix](/concepts/cartan-matrix)
+- [Casimir不变量 / Casimir element](/concepts/casimir-element)
+- [Gell-Mann矩阵 / Gell-Mann matrices](/concepts/gell-mann-matrices)
+- [Lie型群 / Group of Lie type](/concepts/group-of-lie-type)
+- [Heisenberg群 / Heisenberg group](/concepts/heisenberg-group)
+- [Killing型 / Killing form](/concepts/killing-form)
+- [Lie代数胚 / Lie algebroid](/concepts/lie-algebroid)
+- [Lie双代数 / Lie bialgebra](/concepts/lie-bialgebra)
+- [Lie余代数 / Lie coalgebra](/concepts/lie-coalgebra)
 - [矩阵群 / Linear group](/concepts/linear-group)
-- [劳仑兹群 / Lorentz group](/concepts/lorentz-group)
-- [模李代数 / Modular Lie algebra](/concepts/modular-lie-algebra)
-- [奈恩黑斯-理查德森括号 / Nijenhuis–Richardson bracket](/concepts/nijenhuisrichardson-bracket)
+- [Lorentz群 / Lorentz group](/concepts/lorentz-group)
+- [模Lie代数 / Modular Lie algebra](/concepts/modular-lie-algebra)
+- [Nijenhuis–Richardson括号 / Nijenhuis–Richardson bracket](/concepts/nijenhuisrichardson-bracket)
 - [主齐性空间 / Principal homogeneous space](/concepts/principal-homogeneous-space)
 - [射影酉群 / Projective unitary group](/concepts/projective-unitary-group)
 - [根资料 / Root datum](/concepts/root-datum)
-- [半单李代数 / Semisimple Lie algebra](/concepts/semisimple-lie-algebra)
-- [单李代数 / Simple Lie algebra](/concepts/simple-lie-algebra)
-- [单李群 / Simple Lie group](/concepts/simple-lie-group)
+- [半单Lie代数 / Semisimple Lie algebra](/concepts/semisimple-lie-algebra)
+- [单Lie代数 / Simple Lie algebra](/concepts/simple-lie-algebra)
+- [单Lie群 / Simple Lie group](/concepts/simple-lie-group)
 - [SL₂(ℝ) / SL2(R)](/concepts/sl2-r)
-- [分裂李代数 / Split Lie algebra](/concepts/split-lie-algebra)
+- [分裂Lie代数 / Split Lie algebra](/concepts/split-lie-algebra)
 - [结构常数 / Structure constants](/concepts/structure-constants)
 - [泛包络代数 / Universal enveloping algebra](/concepts/universal-enveloping-algebra)
 - [Verma模 / Verma module](/concepts/verma-module)
-- [外尔特征标公式 / Weyl character formula](/concepts/weyl-character-formula)
-- [外尔群 / Weyl group](/concepts/weyl-group)
+- [Weyl特征标公式 / Weyl character formula](/concepts/weyl-character-formula)
+- [Weyl群 / Weyl group](/concepts/weyl-group)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

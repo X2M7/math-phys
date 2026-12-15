@@ -1,17 +1,18 @@
 ---
-title: 乱数斐波那契数列 / Random Fibonacci sequence
-description: 乱数斐波那契数列 — Random Fibonacci sequence。中英文名称、参考来源与关联词条。
+title: 乱数Fibonacci数列 / Random Fibonacci sequence
+description: 乱数Fibonacci数列 — Random Fibonacci sequence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: random-fibonacci-sequence
-  zh: 乱数斐波那契数列
+  zh: 乱数Fibonacci数列
   en: Random Fibonacci sequence
   variants:
     - Viswanath常数
     - 隨機費波那西數列
     - random Fibonacci sequence
     - 亂數斐波那契數列
+    - 乱数斐波那契数列
   subjects:
     - 数论 / Number theory
     - 概率与统计 / Probability and statistics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**乱数斐波那契数列** · **Random Fibonacci sequence**
+**乱数Fibonacci数列** · **Random Fibonacci sequence**
 
 数论 / Number theory · 概率与统计 / Probability and statistics
 

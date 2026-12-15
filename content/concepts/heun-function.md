@@ -1,15 +1,16 @@
 ---
-title: 休恩函数 / Heun function
-description: 休恩函数 — Heun function。中英文名称、参考来源与关联词条。
+title: Heun函数 / Heun function
+description: Heun函数 — Heun function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heun-function
-  zh: 休恩函数
+  zh: Heun函数
   en: Heun function
   variants:
     - Heun polynomial
     - 休恩函數
+    - 休恩函数
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**休恩函数** · **Heun function**
+**Heun函数** · **Heun function**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

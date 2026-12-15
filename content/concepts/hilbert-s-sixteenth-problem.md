@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第十六问题 / Hilbert's sixteenth problem
-description: 希尔伯特第十六问题 — Hilbert's sixteenth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第十六问题 / Hilbert's sixteenth problem
+description: Hilbert第十六问题 — Hilbert's sixteenth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-sixteenth-problem
-  zh: 希尔伯特第十六问题
+  zh: Hilbert第十六问题
   en: Hilbert's sixteenth problem
   variants:
     - 希爾伯特第十六問題
+    - 希尔伯特第十六问题
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第十六问题** · **Hilbert's sixteenth problem**
+**Hilbert第十六问题** · **Hilbert's sixteenth problem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

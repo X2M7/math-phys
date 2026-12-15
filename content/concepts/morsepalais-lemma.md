@@ -1,15 +1,16 @@
 ---
-title: 莫尔斯–帕莱引理 / Morse–Palais lemma
-description: 莫尔斯–帕莱引理 — Morse–Palais lemma。中英文名称、参考来源与关联词条。
+title: Morse–Palais引理 / Morse–Palais lemma
+description: Morse–Palais引理 — Morse–Palais lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morsepalais-lemma
-  zh: 莫尔斯–帕莱引理
+  zh: Morse–Palais引理
   en: Morse–Palais lemma
   variants:
     - Morse lemma
     - 莫爾斯–帕萊引理
+    - 莫尔斯–帕莱引理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫尔斯–帕莱引理** · **Morse–Palais lemma**
+**Morse–Palais引理** · **Morse–Palais lemma**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,13 +1,14 @@
 ---
-title: 库仑隙 / Coulomb gap
-description: 库仑隙 — Coulomb gap。中英文名称、参考来源与关联词条。
+title: Coulomb隙 / Coulomb gap
+description: Coulomb隙 — Coulomb gap。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: coulomb-gap
-  zh: 库仑隙
+  zh: Coulomb隙
   en: Coulomb gap
-  variants: []
+  variants:
+    - 库仑隙
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**库仑隙** · **Coulomb gap**
+**Coulomb隙** · **Coulomb gap**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**库仑隙**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**库仑隙**。
 
 - [术语在线：《物理学名词》（2019，第三版）—库仑隙](https://www.termonline.cn/wordDetail?base=1&subject=cc3aa26626ac11eebc7fb068e6519520&termName=%E5%BA%93%E4%BB%91%E9%9A%99)（全国科学技术名词审定委员会）。来源原译名：库仑隙；原文英文：Coulomb gap。定位：术语编码 08\.3456；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID cc3aa26626ac11eebc7fb068e6519520。
 

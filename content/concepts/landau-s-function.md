@@ -1,14 +1,15 @@
 ---
-title: 兰道函数 / Landau's function
-description: 兰道函数 — Landau's function。中英文名称、参考来源与关联词条。
+title: Landau函数 / Landau's function
+description: Landau函数 — Landau's function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: landau-s-function
-  zh: 兰道函数
+  zh: Landau函数
   en: Landau's function
   variants:
     - 蘭道函數
+    - 兰道函数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**兰道函数** · **Landau's function**
+**Landau函数** · **Landau's function**
 
 代数 / Algebra
 

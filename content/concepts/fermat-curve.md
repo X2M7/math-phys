@@ -1,14 +1,15 @@
 ---
-title: 费马曲线 / Fermat curve
-description: 费马曲线 — Fermat curve。中英文名称、参考来源与关联词条。
+title: Fermat曲线 / Fermat curve
+description: Fermat曲线 — Fermat curve。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermat-curve
-  zh: 费马曲线
+  zh: Fermat曲线
   en: Fermat curve
   variants:
     - 費馬曲線
+    - 费马曲线
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费马曲线** · **Fermat curve**
+**Fermat曲线** · **Fermat curve**
 
 代数 / Algebra · 几何学 / Geometry · 数论 / Number theory
 

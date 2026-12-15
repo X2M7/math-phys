@@ -1,15 +1,16 @@
 ---
-title: Proca 作用量 / Proca action
-description: Proca 作用量 — Proca action。中英文名称、参考来源与关联词条。
+title: Proca作用量 / Proca action
+description: Proca作用量 — Proca action。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: proca-action
-  zh: Proca 作用量
+  zh: Proca作用量
   en: Proca action
   variants:
     - 普羅卡拉格朗日量
     - Proca equation
+    - Proca 作用量
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Proca 作用量** · **Proca action**
+**Proca作用量** · **Proca action**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

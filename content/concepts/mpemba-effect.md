@@ -1,11 +1,11 @@
 ---
-title: 姆潘巴现象 / Mpemba effect
-description: 姆潘巴现象 — Mpemba effect。中英文名称、参考来源与关联词条。
+title: Mpemba现象 / Mpemba effect
+description: Mpemba现象 — Mpemba effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mpemba-effect
-  zh: 姆潘巴现象
+  zh: Mpemba现象
   en: Mpemba effect
   variants:
     - 彭巴現象
@@ -14,6 +14,7 @@ concept:
     - 姆潘巴效應
     - Mpemba paradox
     - 姆潘巴現象
+    - 姆潘巴现象
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**姆潘巴现象** · **Mpemba effect**
+**Mpemba现象** · **Mpemba effect**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

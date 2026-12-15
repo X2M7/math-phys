@@ -1,14 +1,15 @@
 ---
-title: 伽罗瓦理论 / Galois theory
-description: 伽罗瓦理论 — Galois theory。中英文名称、参考来源与关联词条。
+title: Galois理论 / Galois theory
+description: Galois理论 — Galois theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galois-theory
-  zh: 伽罗瓦理论
+  zh: Galois理论
   en: Galois theory
   variants:
     - 伽羅瓦理論
+    - 伽罗瓦理论
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽罗瓦理论** · **Galois theory**
+**Galois理论** · **Galois theory**
 
 代数 / Algebra · 数论 / Number theory
 

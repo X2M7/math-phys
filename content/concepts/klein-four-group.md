@@ -1,11 +1,11 @@
 ---
-title: 克莱因四元群 / Klein four-group
-description: 克莱因四元群 — Klein four-group。中英文名称、参考来源与关联词条。
+title: Klein四元群 / Klein four-group
+description: Klein四元群 — Klein four-group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: klein-four-group
-  zh: 克莱因四元群
+  zh: Klein四元群
   en: Klein four-group
   variants:
     - Z2×Z2
@@ -17,6 +17,7 @@ concept:
     - dihedral group of order 4
     - Klein 4-group
     - 克萊因四元群
+    - 克莱因四元群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱因四元群** · **Klein four-group**
+**Klein四元群** · **Klein four-group**
 
 代数 / Algebra
 

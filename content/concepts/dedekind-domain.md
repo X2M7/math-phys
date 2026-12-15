@@ -1,14 +1,15 @@
 ---
-title: 戴德金整环 / Dedekind domain
-description: 戴德金整环 — Dedekind domain。中英文名称、参考来源与关联词条。
+title: Dedekind整环 / Dedekind domain
+description: Dedekind整环 — Dedekind domain。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dedekind-domain
-  zh: 戴德金整环
+  zh: Dedekind整环
   en: Dedekind domain
   variants:
     - 戴德金整環
+    - 戴德金整环
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**戴德金整环** · **Dedekind domain**
+**Dedekind整环** · **Dedekind domain**
 
 代数 / Algebra · 数论 / Number theory
 

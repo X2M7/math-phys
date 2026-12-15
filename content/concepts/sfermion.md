@@ -1,15 +1,16 @@
 ---
-title: 超费米子 / Sfermion
-description: 超费米子 — Sfermion。中英文名称、参考来源与关联词条。
+title: 超Fermi子 / Sfermion
+description: 超Fermi子 — Sfermion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sfermion
-  zh: 超费米子
+  zh: 超Fermi子
   en: Sfermion
   variants:
     - sfermion
     - 超費米子
+    - 超费米子
   subjects:
     - 代数 / Algebra
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**超费米子** · **Sfermion**
+**超Fermi子** · **Sfermion**
 
 代数 / Algebra · 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,16 +1,17 @@
 ---
-title: 欧尔调和数 / Harmonic divisor number
-description: 欧尔调和数 — Harmonic divisor number。中英文名称、参考来源与关联词条。
+title: Ore调和数 / Harmonic divisor number
+description: Ore调和数 — Harmonic divisor number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: harmonic-divisor-number
-  zh: 欧尔调和数
+  zh: Ore调和数
   en: Harmonic divisor number
   variants:
     - 調和數
     - harmonic divisor number
     - 歐爾調和數
+    - 欧尔调和数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧尔调和数** · **Harmonic divisor number**
+**Ore调和数** · **Harmonic divisor number**
 
 数论 / Number theory
 

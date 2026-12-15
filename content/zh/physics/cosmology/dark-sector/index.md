@@ -91,7 +91,7 @@ treeConcepts:
 - [镜像物质 / Mirror matter](/concepts/mirror-matter)
 - [重子缺失 / Missing baryon problem](/concepts/missing-baryon-problem)
 - [混合暗物质 / Mixed dark matter](/concepts/mixed-dark-matter)
-- [修正牛顿动力学 / Modified Newtonian dynamics](/concepts/modified-newtonian-dynamics)
+- [修正Newton动力学 / Modified Newtonian dynamics](/concepts/modified-newtonian-dynamics)
 - [超中性子 / Neutralino](/concepts/neutralino)
 - [压力子 / Pressuron](/concepts/pressuron)
 - [标量场暗物质 / Scalar field dark matter](/concepts/scalar-field-dark-matter)

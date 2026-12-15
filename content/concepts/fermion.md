@@ -1,16 +1,17 @@
 ---
-title: 费米子 / Fermion
-description: 费米子 — Fermion。中英文名称、参考来源与关联词条。
+title: Fermi子 / Fermion
+description: Fermi子 — Fermion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermion
-  zh: 费米子
+  zh: Fermi子
   en: Fermion
   variants:
     - 費米子
     - 费密子
     - fermion
+    - 费米子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米子** · **Fermion**
+**Fermi子** · **Fermion**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

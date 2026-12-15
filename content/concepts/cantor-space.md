@@ -1,14 +1,15 @@
 ---
-title: 康托尔空间 / Cantor space
-description: 康托尔空间 — Cantor space。中英文名称、参考来源与关联词条。
+title: Cantor空间 / Cantor space
+description: Cantor空间 — Cantor space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cantor-space
-  zh: 康托尔空间
+  zh: Cantor空间
   en: Cantor space
   variants:
     - 康托爾空間
+    - 康托尔空间
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康托尔空间** · **Cantor space**
+**Cantor空间** · **Cantor space**
 
 拓扑学 / Topology
 

@@ -1,15 +1,16 @@
 ---
-title: 德拜模型 / Debye model
-description: 德拜模型 — Debye model。中英文名称、参考来源与关联词条。
+title: Debye模型 / Debye model
+description: Debye模型 — Debye model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: debye-model
-  zh: 德拜模型
+  zh: Debye模型
   en: Debye model
   variants:
     - 德拜溫度
     - Debye theory
+    - 德拜模型
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德拜模型** · **Debye model**
+**Debye模型** · **Debye model**
 
 凝聚态物理 / Condensed matter physics
 

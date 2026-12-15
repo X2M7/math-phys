@@ -1,14 +1,13 @@
 ---
-title: 霍奇对偶 / Hodge star operator
-description: 霍奇对偶 — Hodge star operator。中英文名称、参考来源与关联词条。
+title: Hodge对偶 / Hodge star operator
+description: Hodge对偶 — Hodge star operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hodge-star-operator
-  zh: 霍奇对偶
+  zh: Hodge对偶
   en: Hodge star operator
   variants:
-    - Hodge对偶
     - Hodge 对偶
     - 霍奇对偶性
     - 霍奇星号
@@ -19,6 +18,7 @@ concept:
     - Hodge 對偶
     - Hodge dual
     - Hodge star
+    - 霍奇对偶
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -27,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍奇对偶** · **Hodge star operator**
+**Hodge对偶** · **Hodge star operator**
 
 几何学 / Geometry
 

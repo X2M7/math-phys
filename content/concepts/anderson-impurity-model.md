@@ -1,13 +1,14 @@
 ---
-title: 安德森模型 / Anderson impurity model
-description: 安德森模型 — Anderson impurity model。中英文名称、参考来源与关联词条。
+title: Anderson杂质模型 / Anderson impurity model
+description: Anderson杂质模型 — Anderson impurity model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: anderson-impurity-model
-  zh: 安德森模型
+  zh: Anderson杂质模型
   en: Anderson impurity model
-  variants: []
+  variants:
+    - 安德森模型
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**安德森模型** · **Anderson impurity model**
+**Anderson杂质模型** · **Anderson impurity model**
 
 凝聚态物理 / Condensed matter physics
 

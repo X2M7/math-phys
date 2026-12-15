@@ -1,15 +1,16 @@
 ---
-title: 富比尼–施图迪度量 / Fubini–Study metric
-description: 富比尼–施图迪度量 — Fubini–Study metric。中英文名称、参考来源与关联词条。
+title: Fubini–Study度量 / Fubini–Study metric
+description: Fubini–Study度量 — Fubini–Study metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fubinistudy-metric
-  zh: 富比尼–施图迪度量
+  zh: Fubini–Study度量
   en: Fubini–Study metric
   variants:
     - 富比尼-施图迪度量
     - 富比尼–施圖迪度量
+    - 富比尼–施图迪度量
   subjects:
     - 几何学 / Geometry
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**富比尼–施图迪度量** · **Fubini–Study metric**
+**Fubini–Study度量** · **Fubini–Study metric**
 
 几何学 / Geometry · 量子力学与量子信息 / Quantum mechanics and information
 

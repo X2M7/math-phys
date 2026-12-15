@@ -1,14 +1,15 @@
 ---
-title: 伦敦方程 / London equations
-description: 伦敦方程 — London equations。中英文名称、参考来源与关联词条。
+title: London方程 / London equations
+description: London方程 — London equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: london-equations
-  zh: 伦敦方程
+  zh: London方程
   en: London equations
   variants:
     - 倫敦方程
+    - 伦敦方程
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伦敦方程** · **London equations**
+**London方程** · **London equations**
 
 凝聚态物理 / Condensed matter physics
 

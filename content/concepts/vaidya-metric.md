@@ -1,14 +1,15 @@
 ---
-title: 维迪雅度规 / Vaidya metric
-description: 维迪雅度规 — Vaidya metric。中英文名称、参考来源与关联词条。
+title: Vaidya度规 / Vaidya metric
+description: Vaidya度规 — Vaidya metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: vaidya-metric
-  zh: 维迪雅度规
+  zh: Vaidya度规
   en: Vaidya metric
   variants:
     - 維迪雅度規
+    - 维迪雅度规
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维迪雅度规** · **Vaidya metric**
+**Vaidya度规** · **Vaidya metric**
 
 相对论与引力 / Relativity and gravitation
 

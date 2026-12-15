@@ -1,11 +1,11 @@
 ---
-title: 科里奥利力 / Coriolis force
-description: 科里奥利力 — Coriolis force。中英文名称、参考来源与关联词条。
+title: Coriolis力 / Coriolis force
+description: Coriolis力 — Coriolis force。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: coriolis-force
-  zh: 科里奥利力
+  zh: Coriolis力
   en: Coriolis force
   variants:
     - 地转偏向力
@@ -15,6 +15,7 @@ concept:
     - 柯氏力
     - 地球自轉偏向力
     - Coriolis effect
+    - 科里奥利力
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科里奥利力** · **Coriolis force**
+**Coriolis力** · **Coriolis force**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,15 +1,16 @@
 ---
-title: 康威十三进制函数 / Conway's base 13 function
-description: 康威十三进制函数 — Conway's base 13 function。中英文名称、参考来源与关联词条。
+title: Conway十三进制函数 / Conway's base 13 function
+description: Conway十三进制函数 — Conway's base 13 function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: conway-s-base-13-function
-  zh: 康威十三进制函数
+  zh: Conway十三进制函数
   en: Conway's base 13 function
   variants:
     - Conway base 13 function
     - 康威十三進制函數
+    - 康威十三进制函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康威十三进制函数** · **Conway's base 13 function**
+**Conway十三进制函数** · **Conway's base 13 function**
 
 分析学 / Analysis
 

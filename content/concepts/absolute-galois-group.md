@@ -1,15 +1,16 @@
 ---
-title: 绝对伽罗瓦群 / Absolute Galois group
-description: 绝对伽罗瓦群 — Absolute Galois group。中英文名称、参考来源与关联词条。
+title: 绝对Galois群 / Absolute Galois group
+description: 绝对Galois群 — Absolute Galois group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: absolute-galois-group
-  zh: 绝对伽罗瓦群
+  zh: 绝对Galois群
   en: Absolute Galois group
   variants:
     - absolute Galois group
     - 絕對伽羅瓦群
+    - 绝对伽罗瓦群
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**绝对伽罗瓦群** · **Absolute Galois group**
+**绝对Galois群** · **Absolute Galois group**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

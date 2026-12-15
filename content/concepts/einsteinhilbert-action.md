@@ -1,16 +1,17 @@
 ---
-title: 爱因斯坦-希尔伯特作用量 / Einstein–Hilbert action
-description: 爱因斯坦-希尔伯特作用量 — Einstein–Hilbert action。中英文名称、参考来源与关联词条。
+title: Einstein–Hilbert作用量 / Einstein–Hilbert action
+description: Einstein–Hilbert作用量 — Einstein–Hilbert action。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einsteinhilbert-action
-  zh: 爱因斯坦-希尔伯特作用量
+  zh: Einstein–Hilbert作用量
   en: Einstein–Hilbert action
   variants:
     - Einstein-Hilbert action
     - Hilbert action
     - 愛因斯坦-希爾伯特作用量
+    - 爱因斯坦-希尔伯特作用量
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦-希尔伯特作用量** · **Einstein–Hilbert action**
+**Einstein–Hilbert作用量** · **Einstein–Hilbert action**
 
 相对论与引力 / Relativity and gravitation
 

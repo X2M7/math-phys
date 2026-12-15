@@ -1,16 +1,17 @@
 ---
-title: 阿贝尔范畴 / Abelian category
-description: 阿贝尔范畴 — Abelian category。中英文名称、参考来源与关联词条。
+title: Abel范畴 / Abelian category
+description: Abel范畴 — Abelian category。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: abelian-category
-  zh: 阿贝尔范畴
+  zh: Abel范畴
   en: Abelian category
   variants:
     - 預阿貝爾範疇
     - abelian category
     - 阿貝爾範疇
+    - 阿贝尔范畴
   subjects:
     - 代数 / Algebra
     - 范畴论 / Category theory
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿贝尔范畴** · **Abelian category**
+**Abel范畴** · **Abelian category**
 
 代数 / Algebra · 范畴论 / Category theory
 

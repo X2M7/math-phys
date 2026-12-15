@@ -1,11 +1,11 @@
 ---
-title: 量子傅立叶变换 / Quantum Fourier transform
-description: 量子傅立叶变换 — Quantum Fourier transform。中英文名称、参考来源与关联词条。
+title: 量子Fourier变换 / Quantum Fourier transform
+description: 量子Fourier变换 — Quantum Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quantum-fourier-transform
-  zh: 量子傅立叶变换
+  zh: 量子Fourier变换
   en: Quantum Fourier transform
   variants:
     - 量子傅利葉轉換
@@ -14,6 +14,7 @@ concept:
     - quantum Fourier transform
     - QFT
     - 量子傅立葉變換
+    - 量子傅立叶变换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**量子傅立叶变换** · **Quantum Fourier transform**
+**量子Fourier变换** · **Quantum Fourier transform**
 
 分析学 / Analysis
 

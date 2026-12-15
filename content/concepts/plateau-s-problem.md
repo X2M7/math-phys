@@ -1,14 +1,15 @@
 ---
-title: 普拉托问题 / Plateau's problem
-description: 普拉托问题 — Plateau's problem。中英文名称、参考来源与关联词条。
+title: Plateau问题 / Plateau's problem
+description: Plateau问题 — Plateau's problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: plateau-s-problem
-  zh: 普拉托问题
+  zh: Plateau问题
   en: Plateau's problem
   variants:
     - 普拉托問題
+    - 普拉托问题
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普拉托问题** · **Plateau's problem**
+**Plateau问题** · **Plateau's problem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

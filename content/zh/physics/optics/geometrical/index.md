@@ -60,14 +60,14 @@ treeConcepts:
 ## 概念词条
 
 - [几何光学 / Geometrical optics](/concepts/geometrical-optics)
-- [费马原理 / Fermat's principle](/concepts/fermat-s-principle)
+- [Fermat原理 / Fermat's principle](/concepts/fermat-s-principle)
 - [成像 / Imaging](/concepts/imaging)
 - [放大 / Magnification](/concepts/magnification)
 - [光圈 / Aperture](/concepts/aperture)
 - [角分辨率 / Angular resolution](/concepts/angular-resolution)
 - [反射光学 / Catoptrics](/concepts/catoptrics)
 - [准直束 / Collimated beam](/concepts/collimated-beam)
-- [道斯极限 / Dawes' limit](/concepts/dawes-limit)
+- [Dawes极限 / Dawes' limit](/concepts/dawes-limit)
 - [分离透镜 / Dialyte lens](/concepts/dialyte-lens)
 - [屈光度 / Dioptre](/concepts/dioptre)
 - [屈光学 / Dioptrics](/concepts/dioptrics)

@@ -239,12 +239,22 @@ function link(label: string, url: string): string {
   return `[${plain(label)}](<${url}>)`
 }
 
+// Keep source titles and translation evidence independent of the site's naming style.
+export type EponymTitles = Readonly<Record<string, string>>
+
 export function renderConcept(
   entry: CatalogEntry,
   catalog: Pick<Catalog, "collectedOn" | "nlabSnapshot">,
   subjects: Record<string, string>,
+  eponyms: EponymTitles = {},
 ): string {
-  const chinese = simplifiedChinese(entry)
+  const sourceTitle = simplifiedChinese(entry)
+  const chinese = Object.hasOwn(eponyms, entry.id) ? eponyms[entry.id] : sourceTitle
+  const variants = new Set(entry.variants)
+  if (chinese !== sourceTitle) {
+    variants.add(sourceTitle)
+    variants.delete(chinese)
+  }
   const metadata = {
     title: `${chinese} / ${entry.en}`,
     description: `${chinese} — ${entry.en}。中英文名称、参考来源与关联词条。`,
@@ -254,7 +264,7 @@ export function renderConcept(
       id: entry.id,
       zh: chinese,
       en: entry.en,
-      variants: entry.variants,
+      variants: [...variants],
       subjects: entry.subjects.map((subject) => subjects[subject]),
     },
     dictionarySource: {
@@ -276,7 +286,7 @@ export function renderConcept(
   const sources = wikipedia.flatMap(([label, page, language]) =>
     page
       ? [
-          `- ${link(`${label}：${language === "zh" ? chinese : page.title}`, page.url)}（${link("采集时版本", `https://${language}.wikipedia.org/w/index.php?oldid=${page.revisionId}`)}）`,
+          `- ${link(`${label}：${language === "zh" ? sourceTitle : page.title}`, page.url)}（${link("采集时版本", `https://${language}.wikipedia.org/w/index.php?oldid=${page.revisionId}`)}）`,
         ]
       : [],
   )
@@ -292,7 +302,7 @@ export function renderConcept(
 
 ## 中文译名依据 / Chinese translation references
 
-${translation.basis === "official-terminology" ? "术语来源译名" : "学术文献用法"}。核验日期：${translation.verifiedOn}。采用简体名：**${plain(chinese)}**。
+${translation.basis === "official-terminology" ? "术语来源译名" : "学术文献用法"}。核验日期：${translation.verifiedOn}。${chinese === sourceTitle ? "采用简体名" : "来源简体名"}：**${plain(sourceTitle)}**。
 
 ${translation.sources
   .map(
@@ -322,6 +332,7 @@ export async function generateConcepts(
   root: string,
   catalog: Catalog,
   subjects: Record<string, string>,
+  eponyms: EponymTitles = {},
 ): Promise<{ created: number; preserved: number }> {
   validateCatalog(catalog, subjects)
   const directory = path.join(root, "content", "concepts")
@@ -331,7 +342,7 @@ export async function generateConcepts(
   for (const entry of catalog.entries) {
     const target = path.join(directory, `${entry.id}.md`)
     try {
-      await writeFile(target, renderConcept(entry, catalog, subjects), { flag: "wx" })
+      await writeFile(target, renderConcept(entry, catalog, subjects, eponyms), { flag: "wx" })
       created++
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code !== "EEXIST") throw error
@@ -348,9 +359,21 @@ export async function generateConcepts(
   return { created, preserved }
 }
 
-export async function checkConcepts(root: string, catalog: Catalog): Promise<void> {
+export async function checkConcepts(
+  root: string,
+  catalog: Catalog,
+  eponyms: EponymTitles = {},
+): Promise<void> {
   const directory = path.join(root, "content", "concepts")
   const expected = new Map(catalog.entries.map((entry) => [entry.qid, entry.id]))
+  const entries = new Map(catalog.entries.map((entry) => [entry.id, entry]))
+  for (const [id, title] of Object.entries(eponyms)) {
+    assert(entries.has(id), `unknown eponym ID: ${id}`)
+    assert(
+      typeof title === "string" && title.trim() === title && /[A-Za-z]/.test(title),
+      `invalid eponym: ${id}`,
+    )
+  }
   const byId = new Map<string, string>()
   const byQid = new Map<string, string>()
   for (const filename of await readdir(directory)) {
@@ -358,6 +381,19 @@ export async function checkConcepts(root: string, catalog: Catalog): Promise<voi
     const metadata = matter(await readFile(path.join(directory, filename), "utf8")).data
     if (!metadata.concept) continue
     const id = metadata.concept.id
+    if (Object.hasOwn(eponyms, id)) {
+      const title = eponyms[id]
+      const source = entries.get(id)!
+      assert.equal(metadata.concept.zh, title, `stale eponym: ${filename}`)
+      assert.equal(
+        metadata.title,
+        `${title} / ${metadata.concept.en}`,
+        `stale page title: ${filename}`,
+      )
+      if (title !== source.zh) {
+        assert(metadata.concept.variants?.includes(source.zh), `missing source alias: ${filename}`)
+      }
+    }
     assert(!byId.has(id), `duplicate concept ID in Markdown: ${id}`)
     byId.set(id, filename)
     const qid = metadata.dictionarySource?.qid

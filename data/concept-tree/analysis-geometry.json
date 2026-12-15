@@ -467,7 +467,7 @@
               "id": "analysis-complex-holomorphic",
               "zh": "全纯函数与复几何方法",
               "en": "Holomorphic functions and complex-geometric methods",
-              "descriptionZh": "全纯性、留数、奇点、共形映射与黎曼曲面。",
+              "descriptionZh": "全纯性、留数、奇点、共形映射与Riemann曲面。",
               "descriptionEn": "Holomorphicity, residues, singularities, conformal maps and Riemann surfaces.",
               "concepts": [
                 "complex-analysis",
@@ -576,7 +576,7 @@
               "id": "analysis-complex-number-theoretic-functions",
               "zh": "解析数论与自守函数",
               "en": "Analytic number theory and automorphic functions",
-              "descriptionZh": "狄利克雷级数、L函数、模形式与迹公式把复分析和调和分析连接到数论。",
+              "descriptionZh": "Dirichlet级数、L函数、模形式与迹公式把复分析和调和分析连接到数论。",
               "descriptionEn": "Dirichlet series, L-functions, modular forms and trace formulas connect complex and harmonic analysis to number theory.",
               "concepts": [
                 "dirichlet-l-function",
@@ -606,13 +606,13 @@
           "id": "analysis-harmonic",
           "zh": "调和分析与信号变换",
           "en": "Harmonic analysis and signal transforms",
-          "descriptionZh": "从热方程中的傅里叶方法发展到群上的调和分析与时频表示。",
+          "descriptionZh": "从热方程中的Fourier方法发展到群上的调和分析与时频表示。",
           "descriptionEn": "Fourier methods for heat flow develop into harmonic analysis on groups and time–frequency representations.",
           "concepts": [],
           "children": [
             {
               "id": "analysis-harmonic-fourier",
-              "zh": "傅里叶分析与群上的调和分析",
+              "zh": "Fourier分析与群上的调和分析",
               "en": "Fourier analysis and harmonic analysis on groups",
               "descriptionZh": "频率分解、卷积、对偶性及积分算子。",
               "descriptionEn": "Frequency decompositions, convolution, duality and integral operators.",
@@ -653,7 +653,7 @@
               "id": "analysis-harmonic-transforms-signals",
               "zh": "积分变换与时频分析",
               "en": "Integral transforms and time–frequency analysis",
-              "descriptionZh": "拉普拉斯等积分变换，以及采样、谱估计、小波和信号表示，并交叉链接量子傅里叶变换。",
+              "descriptionZh": "Laplace等积分变换，以及采样、谱估计、小波和信号表示，并交叉链接量子Fourier变换。",
               "descriptionEn": "Integral transforms such as the Laplace transform, sampling, spectral estimation, wavelets and signal representations, with a cross-link to the quantum Fourier transform.",
               "concepts": [
                 "laplace-transform",
@@ -702,7 +702,7 @@
               "children": []
             }
           ],
-          "periodZh": "19世纪傅里叶方法；20世纪抽象与离散推广",
+          "periodZh": "19世纪Fourier方法；20世纪抽象与离散推广",
           "periodEn": "Fourier methods in the 19th century; abstract and discrete extensions in the 20th",
           "sources": [
             {
@@ -755,7 +755,7 @@
             },
             {
               "id": "analysis-real-measure-measure-integration",
-              "zh": "测度与勒贝格积分",
+              "zh": "测度与Lebesgue积分",
               "en": "Measure and Lebesgue integration",
               "descriptionZh": "可测空间、测度、零集、积分收敛与测度的几何应用。",
               "descriptionEn": "Measurable spaces, measures, null sets, convergence of integrals and geometric uses of measure.",
@@ -823,7 +823,7 @@
               "id": "analysis-functional-spaces-duality",
               "zh": "赋范空间、内积与对偶",
               "en": "Normed spaces, inner products and duality",
-              "descriptionZh": "从内积空间到巴拿赫空间、局部凸结构与函数空间的拓扑。",
+              "descriptionZh": "从内积空间到Banach空间、局部凸结构与函数空间的拓扑。",
               "descriptionEn": "From inner-product spaces to Banach spaces, locally convex structures and topologies on function spaces.",
               "concepts": [
                 "functional-analysis",
@@ -945,7 +945,7 @@
               "id": "analysis-functional-operator-algebras",
               "zh": "算子代数与量子结构",
               "en": "Operator algebras and quantum structures",
-              "descriptionZh": "C*代数、冯·诺伊曼代数及其表示和量子态。",
+              "descriptionZh": "C*代数、Von Neumann代数及其表示和量子态。",
               "descriptionEn": "C*-algebras, von Neumann algebras, their representations and quantum states.",
               "concepts": [
                 "operator-algebra",
@@ -971,7 +971,7 @@
               "id": "analysis-functional-distributions-pde",
               "zh": "广义函数与方程分析",
               "en": "Generalized functions and PDE analysis",
-              "descriptionZh": "分布、弱导数、索伯列夫空间及弱解和正则性工具。",
+              "descriptionZh": "分布、弱导数、Sobolev空间及弱解和正则性工具。",
               "descriptionEn": "Distributions, weak derivatives, Sobolev spaces, weak solutions and regularity tools.",
               "concepts": [
                 "distribution-mathematical-analysis",
@@ -1372,7 +1372,7 @@
               "children": []
             }
           ],
-          "periodZh": "19世纪末庞加莱的方法；20世纪系统发展",
+          "periodZh": "19世纪末Poincaré的方法；20世纪系统发展",
           "periodEn": "Poincaré’s methods in the late 19th century; systematic development in the 20th",
           "sources": [
             {
@@ -1471,7 +1471,7 @@
           "children": [
             {
               "id": "geometry-classical-euclidean",
-              "zh": "欧氏几何与度量",
+              "zh": "Euclid几何与度量",
               "en": "Euclidean geometry and measurement",
               "descriptionZh": "角、长度、面积与经典平面和球面构形。",
               "descriptionEn": "Angles, lengths, areas and classical planar and spherical configurations.",
@@ -1498,7 +1498,7 @@
             },
             {
               "id": "geometry-classical-analytic-projective",
-              "zh": "解析、射影与非欧几何",
+              "zh": "解析、射影与非Euclid几何",
               "en": "Analytic, projective and non-Euclidean geometry",
               "descriptionZh": "坐标、代数曲线、射影空间与平行公设的推广。",
               "descriptionEn": "Coordinates, algebraic curves, projective spaces and alternatives to the parallel postulate.",
@@ -1562,7 +1562,7 @@
               "children": []
             }
           ],
-          "periodZh": "古代几何；17世纪坐标方法；19世纪射影与非欧几何",
+          "periodZh": "古代几何；17世纪坐标方法；19世纪射影与非Euclid几何",
           "periodEn": "Ancient geometry; coordinates in the 17th century; projective and non-Euclidean geometry in the 19th",
           "sources": [
             {
@@ -1675,7 +1675,7 @@
               "id": "geometry-differential-metrics-curvature",
               "zh": "度量、测地线与曲率",
               "en": "Metrics, geodesics and curvature",
-              "descriptionZh": "黎曼及伪黎曼度量、内蕴曲率与时空几何。",
+              "descriptionZh": "Riemann及伪Riemann度量、内蕴曲率与时空几何。",
               "descriptionEn": "Riemannian and pseudo-Riemannian metrics, intrinsic curvature and spacetime geometry.",
               "concepts": [
                 "riemannian-geometry",
@@ -1764,7 +1764,7 @@
               "children": []
             }
           ],
-          "periodZh": "18世纪曲线曲面理论；19世纪高斯与黎曼的内蕴观点",
+          "periodZh": "18世纪曲线曲面理论；19世纪Gauss与Riemann的内蕴观点",
           "periodEn": "Curve and surface theory in the 18th century; intrinsic geometry of Gauss and Riemann in the 19th",
           "sources": [
             {
@@ -1900,9 +1900,9 @@
         },
         {
           "id": "geometry-lie-symmetry",
-          "zh": "变换群与李几何",
+          "zh": "变换群与Lie几何",
           "en": "Transformation groups and Lie geometry",
-          "descriptionZh": "几何对称性组织为连续群、李代数及齐性空间。",
+          "descriptionZh": "几何对称性组织为连续群、Lie代数及齐性空间。",
           "descriptionEn": "Geometric symmetries organize into continuous groups, Lie algebras and homogeneous spaces.",
           "concepts": [
             "lie-group",
@@ -1986,9 +1986,9 @@
         },
         {
           "id": "geometry-symplectic-poisson",
-          "zh": "辛、接触与泊松几何",
+          "zh": "辛、接触与Poisson几何",
           "en": "Symplectic, contact and Poisson geometry",
-          "descriptionZh": "从哈密顿力学发展出的相空间结构、括号和动量映射。",
+          "descriptionZh": "从Hamilton力学发展出的相空间结构、括号和动量映射。",
           "descriptionEn": "Phase-space structures, brackets and momentum maps develop from Hamiltonian mechanics.",
           "concepts": [
             "symplectic-geometry",
@@ -2035,9 +2035,9 @@
           "children": [
             {
               "id": "geometry-modern-complex-kaehler",
-              "zh": "复流形与凯勒几何",
+              "zh": "复流形与Kähler几何",
               "en": "Complex manifolds and Kähler geometry",
-              "descriptionZh": "复结构、厄米度量、凯勒流形和霍奇理论。",
+              "descriptionZh": "复结构、Hermite度量、Kähler流形和Hodge理论。",
               "descriptionEn": "Complex structures, Hermitian metrics, Kähler manifolds and Hodge theory.",
               "concepts": [
                 "complex-manifold",
@@ -2294,7 +2294,7 @@
           "children": [
             {
               "id": "probability_statistics-processes-markov-processes",
-              "zh": "随机游动、马尔可夫过程与时间序列",
+              "zh": "随机游动、Markov过程与时间序列",
               "en": "Random walks, Markov processes and time series",
               "descriptionZh": "转移、平稳性、跳跃和随时间变化的随机序列。",
               "descriptionEn": "Transitions, stationarity, jumps and time-dependent random sequences.",

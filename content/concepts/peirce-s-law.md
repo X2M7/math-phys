@@ -1,16 +1,16 @@
 ---
-title: 皮尔士定律 / Peirce's law
-description: 皮尔士定律 — Peirce's law。中英文名称、参考来源与关联词条。
+title: Peirce定律 / Peirce's law
+description: Peirce定律 — Peirce's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: peirce-s-law
-  zh: 皮尔士定律
+  zh: Peirce定律
   en: Peirce's law
   variants:
     - 皮爾士定律
     - Peirce 定律
-    - Peirce定律
+    - 皮尔士定律
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**皮尔士定律** · **Peirce's law**
+**Peirce定律** · **Peirce's law**
 
 数学基础与逻辑 / Foundations and logic
 

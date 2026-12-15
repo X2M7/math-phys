@@ -1,11 +1,11 @@
 ---
-title: 克罗内克δ函数 / Kronecker delta
-description: 克罗内克δ函数 — Kronecker delta。中英文名称、参考来源与关联词条。
+title: Kronecker δ函数 / Kronecker delta
+description: Kronecker δ函数 — Kronecker delta。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kronecker-delta
-  zh: 克罗内克δ函数
+  zh: Kronecker δ函数
   en: Kronecker delta
   variants:
     - 克罗内克函数
@@ -19,6 +19,7 @@ concept:
     - 克罗内克记号
     - 克羅內克函數
     - Kronecker delta symbol
+    - 克罗内克δ函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克罗内克δ函数** · **Kronecker delta**
+**Kronecker δ函数** · **Kronecker delta**
 
 分析学 / Analysis
 

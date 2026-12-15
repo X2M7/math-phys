@@ -12,7 +12,7 @@ navOrder: 0
 treeNode: algebra-representations-and-lie-theory-continuous-groups
 treePathZh:
   - 代数
-  - 表示与李理论
+  - 表示与Lie理论
   - 连续群与经典群
 treePathEn:
   - Algebra
@@ -56,7 +56,7 @@ This branch and its subdivisions contain **25 concepts**.
 
 ## Concept entries
 
-- [Lie group / 李群](/concepts/lie-group)
+- [Lie group / Lie群](/concepts/lie-group)
 - [Topological group / 拓扑群](/concepts/topological-group)
 - [Circle group / 圆群](/concepts/circle-group)
 - [3D rotation group / 旋转群](/concepts/3d-rotation-group)
@@ -65,18 +65,18 @@ This branch and its subdivisions contain **25 concepts**.
 - [Orthogonal group / 正交群](/concepts/orthogonal-group)
 - [Unitary group / 酉群](/concepts/unitary-group)
 - [Compact group / 紧群](/concepts/compact-group)
-- [Complex Lie group / 复李群](/concepts/complex-lie-group)
+- [Complex Lie group / 复Lie群](/concepts/complex-lie-group)
 - [Continuous symmetry / 连续对称](/concepts/continuous-symmetry)
 - [Covering group / 覆叠群](/concepts/covering-group)
-- [Euclidean group / 欧几里得群](/concepts/euclidean-group)
+- [Euclidean group / Euclid群](/concepts/euclidean-group)
 - [Indefinite orthogonal group / 广义正交群](/concepts/indefinite-orthogonal-group)
 - [Isometry group / 等距群](/concepts/isometry-group)
-- [Lie groupoid / 李群胚](/concepts/lie-groupoid)
+- [Lie groupoid / Lie群胚](/concepts/lie-groupoid)
 - [Maximal compact subgroup / 极大紧子群](/concepts/maximal-compact-subgroup)
 - [One-parameter group / 单参数群](/concepts/one-parameter-group)
 - [Pin group / Pin群](/concepts/pin-group)
-- [Poincaré group / 庞加莱群](/concepts/poincare-group)
-- [Poisson–Lie group / 泊松李群](/concepts/poissonlie-group)
+- [Poincaré group / Poincaré群](/concepts/poincare-group)
+- [Poisson–Lie group / Poisson–Lie群](/concepts/poissonlie-group)
 - [Projective linear group / 射影线性群](/concepts/projective-linear-group)
 - [Reductive group / 约化群](/concepts/reductive-group)
 - [Special unitary group / 特殊酉群](/concepts/special-unitary-group)

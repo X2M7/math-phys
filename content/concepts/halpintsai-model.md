@@ -1,15 +1,16 @@
 ---
-title: 哈尔平-蔡模型 / Halpin–Tsai model
-description: 哈尔平-蔡模型 — Halpin–Tsai model。中英文名称、参考来源与关联词条。
+title: Halpin–Tsai模型 / Halpin–Tsai model
+description: Halpin–Tsai模型 — Halpin–Tsai model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: halpintsai-model
-  zh: 哈尔平-蔡模型
+  zh: Halpin–Tsai模型
   en: Halpin–Tsai model
   variants:
     - 哈爾平－蔡模型
     - 哈爾平-蔡模型
+    - 哈尔平-蔡模型
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈尔平-蔡模型** · **Halpin–Tsai model**
+**Halpin–Tsai模型** · **Halpin–Tsai model**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

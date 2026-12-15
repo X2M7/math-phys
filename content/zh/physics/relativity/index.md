@@ -35,7 +35,7 @@ treeConcepts:
 
 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 
-- [狭义相对论与洛伦兹运动学](/zh/physics/relativity/special/) · 40 个概念
+- [狭义相对论与Lorentz运动学](/zh/physics/relativity/special/) · 40 个概念
 - [时空几何与引力场方程](/zh/physics/relativity/geometry/) · 45 个概念
 - [引力检验、波与相对论天体](/zh/physics/relativity/astrophysics/) · 22 个概念
 - [黑洞、奇点与视界](/zh/physics/relativity/black-holes/) · 49 个概念

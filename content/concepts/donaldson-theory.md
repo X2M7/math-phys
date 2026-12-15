@@ -1,14 +1,15 @@
 ---
-title: 唐纳森理论 / Donaldson theory
-description: 唐纳森理论 — Donaldson theory。中英文名称、参考来源与关联词条。
+title: Donaldson理论 / Donaldson theory
+description: Donaldson理论 — Donaldson theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: donaldson-theory
-  zh: 唐纳森理论
+  zh: Donaldson理论
   en: Donaldson theory
   variants:
     - 唐納森理論
+    - 唐纳森理论
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**唐纳森理论** · **Donaldson theory**
+**Donaldson理论** · **Donaldson theory**
 
 几何学 / Geometry · 拓扑学 / Topology
 

@@ -1,16 +1,17 @@
 ---
-title: 玻尔兹曼机 / Boltzmann machine
-description: 玻尔兹曼机 — Boltzmann machine。中英文名称、参考来源与关联词条。
+title: Boltzmann机 / Boltzmann machine
+description: Boltzmann机 — Boltzmann machine。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boltzmann-machine
-  zh: 玻尔兹曼机
+  zh: Boltzmann机
   en: Boltzmann machine
   variants:
     - 波茨曼机
     - 玻爾茲曼機
     - stochastic Hopfield network with hidden units
+    - 玻尔兹曼机
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻尔兹曼机** · **Boltzmann machine**
+**Boltzmann机** · **Boltzmann machine**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

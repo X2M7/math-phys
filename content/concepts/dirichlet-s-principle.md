@@ -1,13 +1,14 @@
 ---
-title: 狄利克雷原理 / Dirichlet's principle
-description: 狄利克雷原理 — Dirichlet's principle。中英文名称、参考来源与关联词条。
+title: Dirichlet原理 / Dirichlet's principle
+description: Dirichlet原理 — Dirichlet's principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-s-principle
-  zh: 狄利克雷原理
+  zh: Dirichlet原理
   en: Dirichlet's principle
-  variants: []
+  variants:
+    - 狄利克雷原理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷原理** · **Dirichlet's principle**
+**Dirichlet原理** · **Dirichlet's principle**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,17 +1,18 @@
 ---
-title: 沃瑟斯坦度量 / Wasserstein metric
-description: 沃瑟斯坦度量 — Wasserstein metric。中英文名称、参考来源与关联词条。
+title: Wasserstein度量 / Wasserstein metric
+description: Wasserstein度量 — Wasserstein metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wasserstein-metric
-  zh: 沃瑟斯坦度量
+  zh: Wasserstein度量
   en: Wasserstein metric
   variants:
     - 瓦塞斯坦度量
     - wasserstein metric
     - Wasserstein distance
     - Kantorovich–Rubinstein metric
+    - 沃瑟斯坦度量
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**沃瑟斯坦度量** · **Wasserstein metric**
+**Wasserstein度量** · **Wasserstein metric**
 
 分析学 / Analysis
 

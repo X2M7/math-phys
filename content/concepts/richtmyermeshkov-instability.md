@@ -1,16 +1,17 @@
 ---
-title: 里克特迈耶-梅什科夫不稳定性 / Richtmyer–Meshkov instability
-description: 里克特迈耶-梅什科夫不稳定性 — Richtmyer–Meshkov instability。中英文名称、参考来源与关联词条。
+title: Richtmyer–Meshkov不稳定性 / Richtmyer–Meshkov instability
+description: Richtmyer–Meshkov不稳定性 — Richtmyer–Meshkov instability。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: richtmyermeshkov-instability
-  zh: 里克特迈耶-梅什科夫不稳定性
+  zh: Richtmyer–Meshkov不稳定性
   en: Richtmyer–Meshkov instability
   variants:
     - Richtmyer-Meshkov不穩定性
     - 瑞奇邁爾－莫西科夫不穩定性
     - 里克特邁耶-梅什科夫不穩定性
+    - 里克特迈耶-梅什科夫不稳定性
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里克特迈耶-梅什科夫不稳定性** · **Richtmyer–Meshkov instability**
+**Richtmyer–Meshkov不稳定性** · **Richtmyer–Meshkov instability**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

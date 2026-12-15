@@ -1,17 +1,18 @@
 ---
-title: 霍赫希尔德同调 / Hochschild homology
-description: 霍赫希尔德同调 — Hochschild homology。中英文名称、参考来源与关联词条。
+title: Hochschild同调 / Hochschild homology
+description: Hochschild同调 — Hochschild homology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hochschild-homology
-  zh: 霍赫希尔德同调
+  zh: Hochschild同调
   en: Hochschild homology
   variants:
     - 霍赫希尔德上同调
     - 霍赫希爾德同調
     - Hochschild cohomology
     - Hochschild homology (and cohomology)
+    - 霍赫希尔德同调
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍赫希尔德同调** · **Hochschild homology**
+**Hochschild同调** · **Hochschild homology**
 
 代数 / Algebra
 

@@ -1,14 +1,15 @@
 ---
-title: 路易斯数 / Lewis number
-description: 路易斯数 — Lewis number。中英文名称、参考来源与关联词条。
+title: Lewis数 / Lewis number
+description: Lewis数 — Lewis number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lewis-number
-  zh: 路易斯数
+  zh: Lewis数
   en: Lewis number
   variants:
     - 路易斯數
+    - 路易斯数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**路易斯数** · **Lewis number**
+**Lewis数** · **Lewis number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,14 +1,15 @@
 ---
-title: 费米能 / Fermi energy
-description: 费米能 — Fermi energy。中英文名称、参考来源与关联词条。
+title: Fermi能 / Fermi energy
+description: Fermi能 — Fermi energy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermi-energy
-  zh: 费米能
+  zh: Fermi能
   en: Fermi energy
   variants:
     - 費米能
+    - 费米能
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米能** · **Fermi energy**
+**Fermi能** · **Fermi energy**
 
 凝聚态物理 / Condensed matter physics
 

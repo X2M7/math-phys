@@ -1,15 +1,16 @@
 ---
-title: 伊藤过程 / Itô diffusion
-description: 伊藤过程 — Itô diffusion。中英文名称、参考来源与关联词条。
+title: Itô过程 / Itô diffusion
+description: Itô过程 — Itô diffusion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ito-diffusion
-  zh: 伊藤过程
+  zh: Itô过程
   en: Itô diffusion
   variants:
     - Itō diffusion
     - 伊藤過程
+    - 伊藤过程
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伊藤过程** · **Itô diffusion**
+**Itô过程** · **Itô diffusion**
 
 概率与统计 / Probability and statistics
 

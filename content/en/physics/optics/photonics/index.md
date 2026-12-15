@@ -71,7 +71,7 @@ This branch and its subdivisions contain **23 concepts**.
 - [Phase response / 相位响应](/concepts/phase-response)
 - [Photonic crystal / 光子晶体](/concepts/photonic-crystal)
 - [Photonic molecule / 光子分子](/concepts/photonic-molecule)
-- [Pockels effect / 泡克耳斯效应](/concepts/pockels-effect)
+- [Pockels effect / Pockels效应](/concepts/pockels-effect)
 - [Propagation constant / 传播常数](/concepts/propagation-constant)
 - [Radiation trapping / 辐射捕获](/concepts/radiation-trapping)
 - [Standing wave ratio / 驻波比](/concepts/standing-wave-ratio)

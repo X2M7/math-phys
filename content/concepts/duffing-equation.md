@@ -1,13 +1,14 @@
 ---
-title: 杜芬振子 / Duffing equation
-description: 杜芬振子 — Duffing equation。中英文名称、参考来源与关联词条。
+title: Duffing振子 / Duffing equation
+description: Duffing振子 — Duffing equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: duffing-equation
-  zh: 杜芬振子
+  zh: Duffing振子
   en: Duffing equation
-  variants: []
+  variants:
+    - 杜芬振子
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杜芬振子** · **Duffing equation**
+**Duffing振子** · **Duffing equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

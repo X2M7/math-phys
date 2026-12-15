@@ -1,15 +1,16 @@
 ---
-title: 谢尔宾斯基地毯 / Sierpiński carpet
-description: 谢尔宾斯基地毯 — Sierpiński carpet。中英文名称、参考来源与关联词条。
+title: Sierpiński地毯 / Sierpiński carpet
+description: Sierpiński地毯 — Sierpiński carpet。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sierpinski-carpet
-  zh: 谢尔宾斯基地毯
+  zh: Sierpiński地毯
   en: Sierpiński carpet
   variants:
     - Sierpinski carpet
     - 謝爾賓斯基地毯
+    - 谢尔宾斯基地毯
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**谢尔宾斯基地毯** · **Sierpiński carpet**
+**Sierpiński地毯** · **Sierpiński carpet**
 
 拓扑学 / Topology
 

@@ -1,11 +1,11 @@
 ---
-title: 泡利-鲁班斯基赝矢量 / Pauli–Lubanski pseudovector
-description: 泡利-鲁班斯基赝矢量 — Pauli–Lubanski pseudovector。中英文名称、参考来源与关联词条。
+title: Pauli–Lubanski赝矢量 / Pauli–Lubanski pseudovector
+description: Pauli–Lubanski赝矢量 — Pauli–Lubanski pseudovector。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: paulilubanski-pseudovector
-  zh: 泡利-鲁班斯基赝矢量
+  zh: Pauli–Lubanski赝矢量
   en: Pauli–Lubanski pseudovector
   variants:
     - 泡利-卢班斯基赝矢
@@ -17,6 +17,7 @@ concept:
     - Pauli–Lubański pseudovector
     - Pauli–Lubański vector
     - 泡利-魯班斯基贗矢量
+    - 泡利-鲁班斯基赝矢量
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泡利-鲁班斯基赝矢量** · **Pauli–Lubanski pseudovector**
+**Pauli–Lubanski赝矢量** · **Pauli–Lubanski pseudovector**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

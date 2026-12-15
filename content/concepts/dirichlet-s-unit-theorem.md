@@ -1,15 +1,16 @@
 ---
-title: 狄利克雷单位定理 / Dirichlet's unit theorem
-description: 狄利克雷单位定理 — Dirichlet's unit theorem。中英文名称、参考来源与关联词条。
+title: Dirichlet单位定理 / Dirichlet's unit theorem
+description: Dirichlet单位定理 — Dirichlet's unit theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-s-unit-theorem
-  zh: 狄利克雷单位定理
+  zh: Dirichlet单位定理
   en: Dirichlet's unit theorem
   variants:
     - 迪利克雷單元定理
     - 狄利克雷單位定理
+    - 狄利克雷单位定理
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷单位定理** · **Dirichlet's unit theorem**
+**Dirichlet单位定理** · **Dirichlet's unit theorem**
 
 代数 / Algebra · 数论 / Number theory
 

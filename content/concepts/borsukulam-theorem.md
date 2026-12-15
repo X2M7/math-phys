@@ -1,15 +1,16 @@
 ---
-title: 博苏克-乌拉姆定理 / Borsuk–Ulam theorem
-description: 博苏克-乌拉姆定理 — Borsuk–Ulam theorem。中英文名称、参考来源与关联词条。
+title: Borsuk–Ulam定理 / Borsuk–Ulam theorem
+description: Borsuk–Ulam定理 — Borsuk–Ulam theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: borsukulam-theorem
-  zh: 博苏克-乌拉姆定理
+  zh: Borsuk–Ulam定理
   en: Borsuk–Ulam theorem
   variants:
     - 博苏克－乌拉姆定理
     - 博蘇克-烏拉姆定理
+    - 博苏克-乌拉姆定理
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博苏克-乌拉姆定理** · **Borsuk–Ulam theorem**
+**Borsuk–Ulam定理** · **Borsuk–Ulam theorem**
 
 离散数学 / Discrete mathematics
 

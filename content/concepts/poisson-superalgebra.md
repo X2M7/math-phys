@@ -1,15 +1,16 @@
 ---
-title: 泊松超代数 / Poisson superalgebra
-description: 泊松超代数 — Poisson superalgebra。中英文名称、参考来源与关联词条。
+title: Poisson超代数 / Poisson superalgebra
+description: Poisson超代数 — Poisson superalgebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-superalgebra
-  zh: 泊松超代数
+  zh: Poisson超代数
   en: Poisson superalgebra
   variants:
     - 泊鬆超代數
     - 泊松超代數
+    - 泊松超代数
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松超代数** · **Poisson superalgebra**
+**Poisson超代数** · **Poisson superalgebra**
 
 几何学 / Geometry
 

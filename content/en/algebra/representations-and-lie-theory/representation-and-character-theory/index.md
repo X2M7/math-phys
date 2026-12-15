@@ -12,7 +12,7 @@ navOrder: 2
 treeNode: algebra-representations-and-lie-theory-representation-and-character-theory
 treePathZh:
   - 代数
-  - 表示与李理论
+  - 表示与Lie理论
   - 群表示与特征标
 treePathEn:
   - Algebra
@@ -53,8 +53,8 @@ This branch and its subdivisions contain **18 concepts**.
 - [Representation theory of finite groups / 有限群表示论](/concepts/representation-theory-of-finite-groups)
 - [Character theory / 特征标理论](/concepts/character-theory)
 - [Character table / 特征标表](/concepts/character-table)
-- [Schur's lemma / 舒尔引理](/concepts/schur-s-lemma)
-- [Maschke's theorem / 马施克定理](/concepts/maschke-s-theorem)
+- [Schur's lemma / Schur引理](/concepts/schur-s-lemma)
+- [Maschke's theorem / Maschke定理](/concepts/maschke-s-theorem)
 - [Induced representation / 诱导表示](/concepts/induced-representation)
 - [Projective representation / 射影表示](/concepts/projective-representation)
 - [Adjoint representation / 伴随表示](/concepts/adjoint-representation)
@@ -63,10 +63,10 @@ This branch and its subdivisions contain **18 concepts**.
 - [Invariant theory / 不变量理论](/concepts/invariant-theory)
 - [McKay graph / McKay对应](/concepts/mckay-graph)
 - [Real representation / 实表示](/concepts/real-representation)
-- [Representation of a Lie group / 李群表示](/concepts/representation-of-a-lie-group)
+- [Representation of a Lie group / Lie群表示](/concepts/representation-of-a-lie-group)
 - [Trivial representation / 平凡表示](/concepts/trivial-representation)
 - [Unipotent representation / 幂幺表示](/concepts/unipotent-representation)
-- [Young tableau / 杨表](/concepts/young-tableau)
+- [Young tableau / Young表](/concepts/young-tableau)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

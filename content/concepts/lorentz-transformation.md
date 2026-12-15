@@ -1,11 +1,11 @@
 ---
-title: 洛伦兹变换 / Lorentz transformation
-description: 洛伦兹变换 — Lorentz transformation。中英文名称、参考来源与关联词条。
+title: Lorentz变换 / Lorentz transformation
+description: Lorentz变换 — Lorentz transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorentz-transformation
-  zh: 洛伦兹变换
+  zh: Lorentz变换
   en: Lorentz transformation
   variants:
     - 相对论性像差
@@ -16,6 +16,7 @@ concept:
     - 洛侖茲轉換
     - 洛侖茲變換
     - 洛倫茲變換
+    - 洛伦兹变换
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 相对论与引力 / Relativity and gravitation
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛伦兹变换** · **Lorentz transformation**
+**Lorentz变换** · **Lorentz transformation**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 相对论与引力 / Relativity and gravitation
 

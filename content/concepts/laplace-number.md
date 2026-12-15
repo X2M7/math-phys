@@ -1,15 +1,16 @@
 ---
-title: 拉普拉斯数 / Laplace number
-description: 拉普拉斯数 — Laplace number。中英文名称、参考来源与关联词条。
+title: Laplace数 / Laplace number
+description: Laplace数 — Laplace number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplace-number
-  zh: 拉普拉斯数
+  zh: Laplace数
   en: Laplace number
   variants:
     - Suratman number
     - 拉普拉斯數
+    - 拉普拉斯数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯数** · **Laplace number**
+**Laplace数** · **Laplace number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

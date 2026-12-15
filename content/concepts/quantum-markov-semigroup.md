@@ -1,16 +1,17 @@
 ---
-title: 量子马尔可夫半群 / Quantum Markov semigroup
-description: 量子马尔可夫半群 — Quantum Markov semigroup。中英文名称、参考来源与关联词条。
+title: 量子Markov半群 / Quantum Markov semigroup
+description: 量子Markov半群 — Quantum Markov semigroup。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quantum-markov-semigroup
-  zh: 量子马尔可夫半群
+  zh: 量子Markov半群
   en: Quantum Markov semigroup
   variants:
     - 量子动态半群
     - QMS
     - 量子馬爾可夫半群
+    - 量子马尔可夫半群
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**量子马尔可夫半群** · **Quantum Markov semigroup**
+**量子Markov半群** · **Quantum Markov semigroup**
 
 量子力学与量子信息 / Quantum mechanics and information
 

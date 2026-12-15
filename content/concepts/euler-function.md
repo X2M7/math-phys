@@ -1,16 +1,17 @@
 ---
-title: 欧拉函数 (复变函数) / Euler function
-description: 欧拉函数 (复变函数) — Euler function。中英文名称、参考来源与关联词条。
+title: Euler函数 (复变函数) / Euler function
+description: Euler函数 (复变函数) — Euler function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-function
-  zh: 欧拉函数 (复变函数)
+  zh: Euler函数 (复变函数)
   en: Euler function
   variants:
     - 欧拉函数
     - 歐拉函數
     - 歐拉函數 (複變函數)
+    - 欧拉函数 (复变函数)
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉函数 \(复变函数\)** · **Euler function**
+**Euler函数 \(复变函数\)** · **Euler function**
 
 数论 / Number theory
 

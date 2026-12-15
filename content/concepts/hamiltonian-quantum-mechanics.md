@@ -1,17 +1,18 @@
 ---
-title: 哈密顿算符 / Hamiltonian (quantum mechanics)
-description: 哈密顿算符 — Hamiltonian (quantum mechanics)。中英文名称、参考来源与关联词条。
+title: Hamilton量 / Hamiltonian (quantum mechanics)
+description: Hamilton量 — Hamiltonian (quantum mechanics)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamiltonian-quantum-mechanics
-  zh: 哈密顿算符
+  zh: Hamilton量
   en: Hamiltonian (quantum mechanics)
   variants:
     - 哈密顿量
     - Hamiltonian operator
     - Hamiltonian
     - 哈密頓算符
+    - 哈密顿算符
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿算符** · **Hamiltonian \(quantum mechanics\)**
+**Hamilton量** · **Hamiltonian \(quantum mechanics\)**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

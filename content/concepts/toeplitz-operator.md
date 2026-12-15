@@ -1,13 +1,14 @@
 ---
-title: 特普利茨算子 / Toeplitz operator
-description: 特普利茨算子 — Toeplitz operator。中英文名称、参考来源与关联词条。
+title: Toeplitz算子 / Toeplitz operator
+description: Toeplitz算子 — Toeplitz operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: toeplitz-operator
-  zh: 特普利茨算子
+  zh: Toeplitz算子
   en: Toeplitz operator
-  variants: []
+  variants:
+    - 特普利茨算子
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**特普利茨算子** · **Toeplitz operator**
+**Toeplitz算子** · **Toeplitz operator**
 
 分析学 / Analysis
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**特普利茨算子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**特普利茨算子**。
 
 - [术语在线：《数学名词》（1993，第一版）—特普利茨算子](https://www.termonline.cn/wordDetail?base=1&subject=9827613e26a911ee83afb068e6519520&termName=%E7%89%B9%E6%99%AE%E5%88%A9%E8%8C%A8%E7%AE%97%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：特普利茨算子；原文英文：Toeplitz operator。定位：术语编码 07\.0219；数学\_泛函分析\_算子；公布年度 1993；记录 ID 9827613e26a911ee83afb068e6519520。
 

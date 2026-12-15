@@ -1,14 +1,15 @@
 ---
-title: 纽曼-彭罗斯形式体系 / Newman–Penrose formalism
-description: 纽曼-彭罗斯形式体系 — Newman–Penrose formalism。中英文名称、参考来源与关联词条。
+title: Newman–Penrose形式体系 / Newman–Penrose formalism
+description: Newman–Penrose形式体系 — Newman–Penrose formalism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newmanpenrose-formalism
-  zh: 纽曼-彭罗斯形式体系
+  zh: Newman–Penrose形式体系
   en: Newman–Penrose formalism
   variants:
     - 紐曼-彭羅斯形式體系
+    - 纽曼-彭罗斯形式体系
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**纽曼-彭罗斯形式体系** · **Newman–Penrose formalism**
+**Newman–Penrose形式体系** · **Newman–Penrose formalism**
 
 相对论与引力 / Relativity and gravitation
 

@@ -1,17 +1,18 @@
 ---
-title: 曼宁公式 / Manning formula
-description: 曼宁公式 — Manning formula。中英文名称、参考来源与关联词条。
+title: Manning公式 / Manning formula
+description: Manning公式 — Manning formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: manning-formula
-  zh: 曼宁公式
+  zh: Manning公式
   en: Manning formula
   variants:
     - Gauckler–Manning formula
     - Gauckler–Manning–Strickler formula
     - Manning's equation
     - 曼寧公式
+    - 曼宁公式
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**曼宁公式** · **Manning formula**
+**Manning公式** · **Manning formula**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

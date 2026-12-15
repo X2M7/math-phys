@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特模形式 / Hilbert modular form
-description: 希尔伯特模形式 — Hilbert modular form。中英文名称、参考来源与关联词条。
+title: Hilbert模形式 / Hilbert modular form
+description: Hilbert模形式 — Hilbert modular form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-modular-form
-  zh: 希尔伯特模形式
+  zh: Hilbert模形式
   en: Hilbert modular form
   variants:
     - 希爾伯特模形式
+    - 希尔伯特模形式
   subjects:
     - 分析学 / Analysis
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特模形式** · **Hilbert modular form**
+**Hilbert模形式** · **Hilbert modular form**
 
 分析学 / Analysis · 数论 / Number theory
 

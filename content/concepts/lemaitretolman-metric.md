@@ -1,15 +1,16 @@
 ---
-title: 托尔曼度规 / Lemaître–Tolman metric
-description: 托尔曼度规 — Lemaître–Tolman metric。中英文名称、参考来源与关联词条。
+title: Lemaître–Tolman度规 / Lemaître–Tolman metric
+description: Lemaître–Tolman度规 — Lemaître–Tolman metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lemaitretolman-metric
-  zh: 托尔曼度规
+  zh: Lemaître–Tolman度规
   en: Lemaître–Tolman metric
   variants:
     - Tolman metric
     - 托爾曼度規
+    - 托尔曼度规
   subjects:
     - 宇宙学 / Cosmology
     - 相对论与引力 / Relativity and gravitation
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**托尔曼度规** · **Lemaître–Tolman metric**
+**Lemaître–Tolman度规** · **Lemaître–Tolman metric**
 
 宇宙学 / Cosmology · 相对论与引力 / Relativity and gravitation
 

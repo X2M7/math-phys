@@ -1,17 +1,18 @@
 ---
-title: 玻尔兹曼大脑 / Boltzmann brain
-description: 玻尔兹曼大脑 — Boltzmann brain。中英文名称、参考来源与关联词条。
+title: Boltzmann大脑 / Boltzmann brain
+description: Boltzmann大脑 — Boltzmann brain。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boltzmann-brain
-  zh: 玻尔兹曼大脑
+  zh: Boltzmann大脑
   en: Boltzmann brain
   variants:
     - 波尔兹曼大脑
     - Boltzmann mind
     - Boltzmann's brain
     - 玻爾茲曼大腦
+    - 玻尔兹曼大脑
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻尔兹曼大脑** · **Boltzmann brain**
+**Boltzmann大脑** · **Boltzmann brain**
 
 宇宙学 / Cosmology
 

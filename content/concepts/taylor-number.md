@@ -1,14 +1,15 @@
 ---
-title: 泰勒数 / Taylor number
-description: 泰勒数 — Taylor number。中英文名称、参考来源与关联词条。
+title: Taylor数 / Taylor number
+description: Taylor数 — Taylor number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: taylor-number
-  zh: 泰勒数
+  zh: Taylor数
   en: Taylor number
   variants:
     - 泰勒數
+    - 泰勒数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泰勒数** · **Taylor number**
+**Taylor数** · **Taylor number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

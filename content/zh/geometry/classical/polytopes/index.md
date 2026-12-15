@@ -50,7 +50,7 @@ treeConcepts:
 
 - [多胞形 / Polytope](/concepts/polytope)
 - [正多面体 / Regular polyhedron](/concepts/regular-polyhedron)
-- [柏拉图立体 / Platonic solid](/concepts/platonic-solid)
+- [Plato立体 / Platonic solid](/concepts/platonic-solid)
 - [四维超正方体 / Tesseract](/concepts/tesseract)
 - [正一百二十胞体 / 120-cell](/concepts/120-cell)
 - [正二十四胞体 / 24-cell](/concepts/24-cell)
@@ -58,11 +58,11 @@ treeConcepts:
 - [正六百胞体 / 600-cell](/concepts/600-cell)
 - [蛋糕数 / Cake number](/concepts/cake-number)
 - [十二面体 / Dodecahedron](/concepts/dodecahedron)
-- [黑塞二十七面体 / Hessian polyhedron](/concepts/hessian-polyhedron)
+- [Hesse二十七面体 / Hessian polyhedron](/concepts/hessian-polyhedron)
 - [多面形 / Hosohedron](/concepts/hosohedron)
 - [二十面体 / Icosahedron](/concepts/icosahedron)
-- [利奇格 / Leech lattice](/concepts/leech-lattice)
-- [莫比乌斯-坎特八边形 / Möbius–Kantor polygon](/concepts/mobiuskantor-polygon)
+- [Leech格 / Leech lattice](/concepts/leech-lattice)
+- [Möbius–Kantor八边形 / Möbius–Kantor polygon](/concepts/mobiuskantor-polygon)
 - [八面体 / Octahedron](/concepts/octahedron)
 - [最密堆积 / Sphere packing](/concepts/sphere-packing)
 

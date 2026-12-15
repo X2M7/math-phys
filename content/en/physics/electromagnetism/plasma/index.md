@@ -46,7 +46,7 @@ This branch and its subdivisions contain **12 concepts**.
 - [Plasma (physics) / 等离子体](/concepts/plasma-physics)
 - [Ionization / 电离](/concepts/ionization)
 - [Magnetohydrodynamics / 磁流体力学](/concepts/magnetohydrodynamics)
-- [Vlasov equation / 弗拉索夫方程](/concepts/vlasov-equation)
+- [Vlasov equation / Vlasov方程](/concepts/vlasov-equation)
 - [Disturbance storm time index / 地磁扰动指数](/concepts/disturbance-storm-time-index)
 - [Electron cyclotron resonance / 电子回旋共振](/concepts/electron-cyclotron-resonance)
 - [Heliospheric current sheet / 太阳圈电流片](/concepts/heliospheric-current-sheet)

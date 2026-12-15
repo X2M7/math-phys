@@ -43,10 +43,10 @@ treeConcepts:
 - [三维点群 / Point groups in three dimensions](/concepts/point-groups-in-three-dimensions)
 - [晶体学限制定理 / Crystallographic restriction theorem](/concepts/crystallographic-restriction-theorem)
 - [磁空间群 / Magnetic space group](/concepts/magnetic-space-group)
-- [布拉菲晶格 / Bravais lattice](/concepts/bravais-lattice)
+- [Bravais晶格 / Bravais lattice](/concepts/bravais-lattice)
 - [倒易点阵 / Reciprocal lattice](/concepts/reciprocal-lattice)
 - [空间对称群 / Symmetry group](/concepts/symmetry-group)
-- [考克斯特群 / Coxeter group](/concepts/coxeter-group)
+- [Coxeter群 / Coxeter group](/concepts/coxeter-group)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

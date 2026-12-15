@@ -38,10 +38,10 @@ treeConcepts:
 
 - [物理量、单位与测量](/zh/physics/mechanics/measurement/) · 15 个概念
 - [运动学与参考系](/zh/physics/mechanics/kinematics/) · 25 个概念
-- [牛顿动力学与守恒定律](/zh/physics/mechanics/newtonian/) · 17世纪定律的综合；1687年《原理》是重要节点 · 42 个概念
+- [Newton动力学与守恒定律](/zh/physics/mechanics/newtonian/) · 17世纪定律的综合；1687年《原理》是重要节点 · 42 个概念
 - [天体力学与引力轨道](/zh/physics/mechanics/celestial/) · 12 个概念
 - [振动、声学与机械波](/zh/physics/mechanics/waves/) · 47 个概念
-- [拉格朗日、哈密顿与几何力学](/zh/physics/mechanics/analytical/) · 48 个概念
+- [Lagrange、Hamilton与几何力学](/zh/physics/mechanics/analytical/) · 48 个概念
 - [弹性、塑性与固体连续介质](/zh/physics/mechanics/solids/) · 45 个概念
 - [流体动力学与界面](/zh/physics/mechanics/fluids/) · 149 个概念
 - [量纲相似与流动尺度](/zh/physics/mechanics/similarity/) · 48 个概念

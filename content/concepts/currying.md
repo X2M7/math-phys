@@ -1,19 +1,19 @@
 ---
-title: 柯里化 / Currying
-description: 柯里化 — Currying。中英文名称、参考来源与关联词条。
+title: Curry化 / Currying
+description: Curry化 — Currying。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: currying
-  zh: 柯里化
+  zh: Curry化
   en: Currying
   variants:
-    - Curry化
     - 部分求值
     - currying
     - schoenfinkeling
     - schönfinkelisation
     - schönfinkelization
+    - 柯里化
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯里化** · **Currying**
+**Curry化** · **Currying**
 
 数学基础与逻辑 / Foundations and logic
 

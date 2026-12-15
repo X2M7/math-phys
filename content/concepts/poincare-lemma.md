@@ -1,14 +1,15 @@
 ---
-title: 庞加莱引理 / Poincaré lemma
-description: 庞加莱引理 — Poincaré lemma。中英文名称、参考来源与关联词条。
+title: Poincaré引理 / Poincaré lemma
+description: Poincaré引理 — Poincaré lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-lemma
-  zh: 庞加莱引理
+  zh: Poincaré引理
   en: Poincaré lemma
   variants:
     - 龐加萊引理
+    - 庞加莱引理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱引理** · **Poincaré lemma**
+**Poincaré引理** · **Poincaré lemma**
 
 分析学 / Analysis
 

@@ -1,14 +1,15 @@
 ---
-title: 阿弗沙尔实验 / Afshar experiment
-description: 阿弗沙尔实验 — Afshar experiment。中英文名称、参考来源与关联词条。
+title: Afshar实验 / Afshar experiment
+description: Afshar实验 — Afshar experiment。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: afshar-experiment
-  zh: 阿弗沙尔实验
+  zh: Afshar实验
   en: Afshar experiment
   variants:
     - 阿弗沙爾實驗
+    - 阿弗沙尔实验
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿弗沙尔实验** · **Afshar experiment**
+**Afshar实验** · **Afshar experiment**
 
 量子力学与量子信息 / Quantum mechanics and information
 

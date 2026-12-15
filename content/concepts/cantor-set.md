@@ -1,11 +1,11 @@
 ---
-title: 康托尔集 / Cantor set
-description: 康托尔集 — Cantor set。中英文名称、参考来源与关联词条。
+title: Cantor集 / Cantor set
+description: Cantor集 — Cantor set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cantor-set
-  zh: 康托尔集
+  zh: Cantor集
   en: Cantor set
   variants:
     - 康托尔集合
@@ -13,6 +13,7 @@ concept:
     - 康托爾集
     - Cantor sets
     - Cantor ternary set
+    - 康托尔集
   subjects:
     - 分析学 / Analysis
     - 拓扑学 / Topology
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康托尔集** · **Cantor set**
+**Cantor集** · **Cantor set**
 
 分析学 / Analysis · 拓扑学 / Topology
 

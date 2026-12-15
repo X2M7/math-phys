@@ -1,15 +1,16 @@
 ---
-title: 柯西乘积 / Cauchy product
-description: 柯西乘积 — Cauchy product。中英文名称、参考来源与关联词条。
+title: Cauchy乘积 / Cauchy product
+description: Cauchy乘积 — Cauchy product。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-product
-  zh: 柯西乘积
+  zh: Cauchy乘积
   en: Cauchy product
   variants:
     - 柯西积
     - 柯西乘積
+    - 柯西乘积
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西乘积** · **Cauchy product**
+**Cauchy乘积** · **Cauchy product**
 
 分析学 / Analysis
 

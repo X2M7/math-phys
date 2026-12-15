@@ -1,15 +1,16 @@
 ---
-title: 坡印亭-罗伯逊效应 / Poynting–Robertson effect
-description: 坡印亭-罗伯逊效应 — Poynting–Robertson effect。中英文名称、参考来源与关联词条。
+title: Poynting–Robertson效应 / Poynting–Robertson effect
+description: Poynting–Robertson效应 — Poynting–Robertson effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poyntingrobertson-effect
-  zh: 坡印亭-罗伯逊效应
+  zh: Poynting–Robertson效应
   en: Poynting–Robertson effect
   variants:
     - Poynting-Robertson effect
     - 坡印亭-羅伯遜效應
+    - 坡印亭-罗伯逊效应
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**坡印亭-罗伯逊效应** · **Poynting–Robertson effect**
+**Poynting–Robertson效应** · **Poynting–Robertson effect**
 
 相对论与引力 / Relativity and gravitation
 

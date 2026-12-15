@@ -1,17 +1,18 @@
 ---
-title: 柯西应力张量 / Cauchy stress tensor
-description: 柯西应力张量 — Cauchy stress tensor。中英文名称、参考来源与关联词条。
+title: Cauchy应力张量 / Cauchy stress tensor
+description: Cauchy应力张量 — Cauchy stress tensor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-stress-tensor
-  zh: 柯西应力张量
+  zh: Cauchy应力张量
   en: Cauchy stress tensor
   variants:
     - 应力张量
     - stress
     - stress tensor
     - 柯西應力張量
+    - 柯西应力张量
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西应力张量** · **Cauchy stress tensor**
+**Cauchy应力张量** · **Cauchy stress tensor**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

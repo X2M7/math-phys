@@ -1,14 +1,15 @@
 ---
-title: 底波拉数 / Deborah number
-description: 底波拉数 — Deborah number。中英文名称、参考来源与关联词条。
+title: Deborah数 / Deborah number
+description: Deborah数 — Deborah number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: deborah-number
-  zh: 底波拉数
+  zh: Deborah数
   en: Deborah number
   variants:
     - 底波拉數
+    - 底波拉数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**底波拉数** · **Deborah number**
+**Deborah数** · **Deborah number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

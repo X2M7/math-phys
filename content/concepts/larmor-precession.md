@@ -1,15 +1,16 @@
 ---
-title: 拉莫尔进动 / Larmor precession
-description: 拉莫尔进动 — Larmor precession。中英文名称、参考来源与关联词条。
+title: Larmor进动 / Larmor precession
+description: Larmor进动 — Larmor precession。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: larmor-precession
-  zh: 拉莫尔进动
+  zh: Larmor进动
   en: Larmor precession
   variants:
     - Larmor's theorem
     - 拉莫爾進動
+    - 拉莫尔进动
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉莫尔进动** · **Larmor precession**
+**Larmor进动** · **Larmor precession**
 
 电磁学与光学 / Electromagnetism and optics
 

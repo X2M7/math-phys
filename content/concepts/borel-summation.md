@@ -1,15 +1,16 @@
 ---
-title: 博雷尔求和 / Borel summation
-description: 博雷尔求和 — Borel summation。中英文名称、参考来源与关联词条。
+title: Borel求和 / Borel summation
+description: Borel求和 — Borel summation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: borel-summation
-  zh: 博雷尔求和
+  zh: Borel求和
   en: Borel summation
   variants:
     - 博雷尔和
     - 博雷爾求和
+    - 博雷尔求和
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博雷尔求和** · **Borel summation**
+**Borel求和** · **Borel summation**
 
 分析学 / Analysis
 

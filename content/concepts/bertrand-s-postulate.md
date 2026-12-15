@@ -1,16 +1,17 @@
 ---
-title: 伯特兰-切比雪夫定理 / Bertrand's postulate
-description: 伯特兰-切比雪夫定理 — Bertrand's postulate。中英文名称、参考来源与关联词条。
+title: Bertrand–Chebyshev定理 / Bertrand's postulate
+description: Bertrand–Chebyshev定理 — Bertrand's postulate。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bertrand-s-postulate
-  zh: 伯特兰-切比雪夫定理
+  zh: Bertrand–Chebyshev定理
   en: Bertrand's postulate
   variants:
     - 伯特兰－切比雪夫定理
     - 伯特蘭－切比雪夫定理
     - 伯特蘭-切比雪夫定理
+    - 伯特兰-切比雪夫定理
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯特兰-切比雪夫定理** · **Bertrand's postulate**
+**Bertrand–Chebyshev定理** · **Bertrand's postulate**
 
 数论 / Number theory
 

@@ -1,14 +1,15 @@
 ---
-title: 伽罗瓦上同调 / Galois cohomology
-description: 伽罗瓦上同调 — Galois cohomology。中英文名称、参考来源与关联词条。
+title: Galois上同调 / Galois cohomology
+description: Galois上同调 — Galois cohomology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galois-cohomology
-  zh: 伽罗瓦上同调
+  zh: Galois上同调
   en: Galois cohomology
   variants:
     - 伽羅瓦上同調
+    - 伽罗瓦上同调
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽罗瓦上同调** · **Galois cohomology**
+**Galois上同调** · **Galois cohomology**
 
 代数 / Algebra · 数论 / Number theory
 

@@ -1,17 +1,18 @@
 ---
-title: 指数映射 (李群) / Exponential map (Lie theory)
-description: 指数映射 (李群) — Exponential map (Lie theory)。中英文名称、参考来源与关联词条。
+title: 指数映射 (Lie群) / Exponential map (Lie theory)
+description: 指数映射 (Lie群) — Exponential map (Lie theory)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: exponential-map-lie-theory
-  zh: 指数映射 (李群)
+  zh: 指数映射 (Lie群)
   en: Exponential map (Lie theory)
   variants:
     - 李群的指數映射
     - 指數映射
     - exponential map
     - 指數映射 (李群)
+    - 指数映射 (李群)
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**指数映射 \(李群\)** · **Exponential map \(Lie theory\)**
+**指数映射 \(Lie群\)** · **Exponential map \(Lie theory\)**
 
 代数 / Algebra · 几何学 / Geometry
 

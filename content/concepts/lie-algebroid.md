@@ -1,14 +1,15 @@
 ---
-title: 李代数胚 / Lie algebroid
-description: 李代数胚 — Lie algebroid。中英文名称、参考来源与关联词条。
+title: Lie代数胚 / Lie algebroid
+description: Lie代数胚 — Lie algebroid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-algebroid
-  zh: 李代数胚
+  zh: Lie代数胚
   en: Lie algebroid
   variants:
     - 李代數胚
+    - 李代数胚
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李代数胚** · **Lie algebroid**
+**Lie代数胚** · **Lie algebroid**
 
 代数 / Algebra · 几何学 / Geometry
 

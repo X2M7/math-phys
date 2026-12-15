@@ -1,17 +1,18 @@
 ---
-title: 协同学 / Synergetics (Haken)
-description: 协同学 — Synergetics (Haken)。中英文名称、参考来源与关联词条。
+title: 协同学 (Haken) / Synergetics (Haken)
+description: 协同学 (Haken) — Synergetics (Haken)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: synergetics-haken
-  zh: 协同学
+  zh: 协同学 (Haken)
   en: Synergetics (Haken)
   variants:
     - 协同学理论
     - 協同學
     - Synergetics
     - Synergetic
+    - 协同学
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**协同学** · **Synergetics \(Haken\)**
+**协同学 \(Haken\)** · **Synergetics \(Haken\)**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

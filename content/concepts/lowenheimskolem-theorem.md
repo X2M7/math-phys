@@ -1,19 +1,19 @@
 ---
-title: 勒文海姆–斯科伦定理 / Löwenheim–Skolem theorem
-description: 勒文海姆–斯科伦定理 — Löwenheim–Skolem theorem。中英文名称、参考来源与关联词条。
+title: Löwenheim–Skolem定理 / Löwenheim–Skolem theorem
+description: Löwenheim–Skolem定理 — Löwenheim–Skolem theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lowenheimskolem-theorem
-  zh: 勒文海姆–斯科伦定理
+  zh: Löwenheim–Skolem定理
   en: Löwenheim–Skolem theorem
   variants:
     - 向上Löwenheim-Skolem定理
     - Löwenheim-Skolem定理
     - 勒文海姆－斯科伦定理
-    - Löwenheim–Skolem定理
     - 勒文海姆-斯科伦定理
     - 勒文海姆–斯科倫定理
+    - 勒文海姆–斯科伦定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒文海姆–斯科伦定理** · **Löwenheim–Skolem theorem**
+**Löwenheim–Skolem定理** · **Löwenheim–Skolem theorem**
 
 数学基础与逻辑 / Foundations and logic
 

@@ -1,15 +1,16 @@
 ---
-title: 索恩-霍金-普雷斯基尔赌局 / Thorne–Hawking–Preskill bet
-description: 索恩-霍金-普雷斯基尔赌局 — Thorne–Hawking–Preskill bet。中英文名称、参考来源与关联词条。
+title: Thorne–Hawking–Preskill赌局 / Thorne–Hawking–Preskill bet
+description: Thorne–Hawking–Preskill赌局 — Thorne–Hawking–Preskill bet。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: thornehawkingpreskill-bet
-  zh: 索恩-霍金-普雷斯基尔赌局
+  zh: Thorne–Hawking–Preskill赌局
   en: Thorne–Hawking–Preskill bet
   variants:
     - Thorne-Hawking-Preskill bet
     - 索恩-霍金-普雷斯基爾賭局
+    - 索恩-霍金-普雷斯基尔赌局
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**索恩-霍金-普雷斯基尔赌局** · **Thorne–Hawking–Preskill bet**
+**Thorne–Hawking–Preskill赌局** · **Thorne–Hawking–Preskill bet**
 
 相对论与引力 / Relativity and gravitation
 

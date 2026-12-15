@@ -1,11 +1,11 @@
 ---
-title: B-Z反应 / Belousov–Zhabotinsky reaction
-description: B-Z反应 — Belousov–Zhabotinsky reaction。中英文名称、参考来源与关联词条。
+title: Belousov–Zhabotinsky反应 / Belousov–Zhabotinsky reaction
+description: Belousov–Zhabotinsky反应 — Belousov–Zhabotinsky reaction。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: belousovzhabotinsky-reaction
-  zh: B-Z反应
+  zh: Belousov–Zhabotinsky反应
   en: Belousov–Zhabotinsky reaction
   variants:
     - Belousov-Zhabotinsky振荡反应
@@ -15,6 +15,7 @@ concept:
     - Belousov-Zhabotinsky reaction
     - BZ reaction
     - B-Z反應
+    - B-Z反应
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**B-Z反应** · **Belousov–Zhabotinsky reaction**
+**Belousov–Zhabotinsky反应** · **Belousov–Zhabotinsky reaction**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

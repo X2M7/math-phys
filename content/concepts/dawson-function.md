@@ -1,14 +1,15 @@
 ---
-title: 道森积分 / Dawson function
-description: 道森积分 — Dawson function。中英文名称、参考来源与关联词条。
+title: Dawson积分 / Dawson function
+description: Dawson积分 — Dawson function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dawson-function
-  zh: 道森积分
+  zh: Dawson积分
   en: Dawson function
   variants:
     - 道森積分
+    - 道森积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**道森积分** · **Dawson function**
+**Dawson积分** · **Dawson function**
 
 分析学 / Analysis
 

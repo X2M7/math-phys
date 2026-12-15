@@ -1,15 +1,16 @@
 ---
-title: 量子自旋霍尔效应 / Quantum spin Hall effect
-description: 量子自旋霍尔效应 — Quantum spin Hall effect。中英文名称、参考来源与关联词条。
+title: 量子自旋Hall效应 / Quantum spin Hall effect
+description: 量子自旋Hall效应 — Quantum spin Hall effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quantum-spin-hall-effect
-  zh: 量子自旋霍尔效应
+  zh: 量子自旋Hall效应
   en: Quantum spin Hall effect
   variants:
     - 量子自旋霍爾效應
     - quantum spin Hall effect
+    - 量子自旋霍尔效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**量子自旋霍尔效应** · **Quantum spin Hall effect**
+**量子自旋Hall效应** · **Quantum spin Hall effect**
 
 凝聚态物理 / Condensed matter physics
 

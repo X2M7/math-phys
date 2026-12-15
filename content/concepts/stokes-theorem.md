@@ -1,11 +1,11 @@
 ---
-title: 斯托克斯定理 / Stokes' theorem
-description: 斯托克斯定理 — Stokes' theorem。中英文名称、参考来源与关联词条。
+title: Stokes定理 / Stokes' theorem
+description: Stokes定理 — Stokes' theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stokes-theorem
-  zh: 斯托克斯定理
+  zh: Stokes定理
   en: Stokes' theorem
   variants:
     - 斯托克斯公式
@@ -15,6 +15,7 @@ concept:
     - curl theorem
     - Kelvin–Stokes theorem
     - fundamental theorem for curls
+    - 斯托克斯定理
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯托克斯定理** · **Stokes' theorem**
+**Stokes定理** · **Stokes' theorem**
 
 电磁学与光学 / Electromagnetism and optics
 

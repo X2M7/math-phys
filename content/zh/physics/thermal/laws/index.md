@@ -80,7 +80,7 @@ treeConcepts:
 - [状态方程 / Equation of state](/concepts/equation-of-state)
 - [热力学基本关系 / Fundamental thermodynamic relation](/concepts/fundamental-thermodynamic-relation)
 - [不可逆性 / Irreversible process](/concepts/irreversible-process)
-- [洛施密特悖论 / Loschmidt's paradox](/concepts/loschmidt-s-paradox)
+- [Loschmidt悖论 / Loschmidt's paradox](/concepts/loschmidt-s-paradox)
 - [微观可逆性 / Microscopic reversibility](/concepts/microscopic-reversibility)
 - [压强 / Pressure](/concepts/pressure)
 - [过程函数 / Process function](/concepts/process-function)

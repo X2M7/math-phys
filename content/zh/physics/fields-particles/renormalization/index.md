@@ -80,12 +80,12 @@ treeConcepts:
 - [密度矩阵重整化群 / Density matrix renormalization group](/concepts/density-matrix-renormalization-group)
 - [维度减化 / Dimensional reduction](/concepts/dimensional-reduction)
 - [维度正规化 / Dimensional regularization](/concepts/dimensional-regularization)
-- [高斯不动点 / Gaussian fixed point](/concepts/gaussian-fixed-point)
+- [Gauss不动点 / Gaussian fixed point](/concepts/gaussian-fixed-point)
 - [红外发散 / Infrared divergence](/concepts/infrared-divergence)
 - [红外不动点 / Infrared fixed point](/concepts/infrared-fixed-point)
-- [朗道极点 / Landau pole](/concepts/landau-pole)
+- [Landau极点 / Landau pole](/concepts/landau-pole)
 - [质量间隙 / Mass gap](/concepts/mass-gap)
-- [梅尔曼–瓦格纳定理 / Mermin–Wagner theorem](/concepts/merminwagner-theorem)
+- [Mermin–Wagner定理 / Mermin–Wagner theorem](/concepts/merminwagner-theorem)
 - [多相临界点 / Multicritical point](/concepts/multicritical-point)
 - [不可行定理 / No-go theorem](/concepts/no-go-theorem)
 - [量子临界点 / Quantum critical point](/concepts/quantum-critical-point)
@@ -93,8 +93,8 @@ treeConcepts:
 - [三相临界点 / Tricritical point](/concepts/tricritical-point)
 - [紫外发散 / Ultraviolet divergence](/concepts/ultraviolet-divergence)
 - [紫外定点 / Ultraviolet fixed point](/concepts/ultraviolet-fixed-point)
-- [温伯格-维腾定理 / Weinberg–Witten theorem](/concepts/weinbergwitten-theorem)
-- [杨-米尔斯存在性与质量间隙 / Yang–Mills existence and mass gap](/concepts/yangmills-existence-and-mass-gap)
+- [Weinberg–Witten定理 / Weinberg–Witten theorem](/concepts/weinbergwitten-theorem)
+- [Yang–Mills存在性与质量间隙 / Yang–Mills existence and mass gap](/concepts/yangmills-existence-and-mass-gap)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

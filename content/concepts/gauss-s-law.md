@@ -1,16 +1,17 @@
 ---
-title: 高斯定律 / Gauss's law
-description: 高斯定律 — Gauss's law。中英文名称、参考来源与关联词条。
+title: Gauss定律 / Gauss's law
+description: Gauss定律 — Gauss's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gauss-s-law
-  zh: 高斯定律
+  zh: Gauss定律
   en: Gauss's law
   variants:
     - 高斯定理
     - Gauss' law
     - Gauss law
+    - 高斯定律
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯定律** · **Gauss's law**
+**Gauss定律** · **Gauss's law**
 
 电磁学与光学 / Electromagnetism and optics
 

@@ -1,14 +1,15 @@
 ---
-title: 柯西问题 / Cauchy problem
-description: 柯西问题 — Cauchy problem。中英文名称、参考来源与关联词条。
+title: Cauchy问题 / Cauchy problem
+description: Cauchy问题 — Cauchy problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-problem
-  zh: 柯西问题
+  zh: Cauchy问题
   en: Cauchy problem
   variants:
     - 柯西問題
+    - 柯西问题
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西问题** · **Cauchy problem**
+**Cauchy问题** · **Cauchy problem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

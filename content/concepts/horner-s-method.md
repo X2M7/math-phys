@@ -1,11 +1,11 @@
 ---
-title: 秦九韶算法 / Horner's method
-description: 秦九韶算法 — Horner's method。中英文名称、参考来源与关联词条。
+title: Horner算法 / Horner's method
+description: Horner算法 — Horner's method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: horner-s-method
-  zh: 秦九韶算法
+  zh: Horner算法
   en: Horner's method
   variants:
     - 霍纳法则
@@ -13,6 +13,7 @@ concept:
     - 霍纳算法
     - Horner's scheme
     - Horner's rule
+    - 秦九韶算法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**秦九韶算法** · **Horner's method**
+**Horner算法** · **Horner's method**
 
 数值分析与优化 / Numerical analysis and optimization
 

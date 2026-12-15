@@ -1,16 +1,17 @@
 ---
-title: 欧拉-特里科米方程 / Euler–Tricomi equation
-description: 欧拉-特里科米方程 — Euler–Tricomi equation。中英文名称、参考来源与关联词条。
+title: Euler–Tricomi方程 / Euler–Tricomi equation
+description: Euler–Tricomi方程 — Euler–Tricomi equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eulertricomi-equation
-  zh: 欧拉-特里科米方程
+  zh: Euler–Tricomi方程
   en: Euler–Tricomi equation
   variants:
     - 歐拉-特里科米方程
     - 欧拉－特里科米方程
     - 尤拉-特里科米方程
+    - 欧拉-特里科米方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉-特里科米方程** · **Euler–Tricomi equation**
+**Euler–Tricomi方程** · **Euler–Tricomi equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

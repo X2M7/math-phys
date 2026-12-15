@@ -1,14 +1,15 @@
 ---
-title: 弗洛凯理论 / Floquet theory
-description: 弗洛凯理论 — Floquet theory。中英文名称、参考来源与关联词条。
+title: Floquet理论 / Floquet theory
+description: Floquet理论 — Floquet theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: floquet-theory
-  zh: 弗洛凯理论
+  zh: Floquet理论
   en: Floquet theory
   variants:
     - 弗洛凱理論
+    - 弗洛凯理论
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗洛凯理论** · **Floquet theory**
+**Floquet理论** · **Floquet theory**
 
 微分方程与动力系统 / Differential equations and dynamics
 

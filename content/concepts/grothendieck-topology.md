@@ -1,14 +1,15 @@
 ---
-title: 格罗滕迪克拓扑 / Grothendieck topology
-description: 格罗滕迪克拓扑 — Grothendieck topology。中英文名称、参考来源与关联词条。
+title: Grothendieck拓扑 / Grothendieck topology
+description: Grothendieck拓扑 — Grothendieck topology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grothendieck-topology
-  zh: 格罗滕迪克拓扑
+  zh: Grothendieck拓扑
   en: Grothendieck topology
   variants:
     - 格羅滕迪克拓撲
+    - 格罗滕迪克拓扑
   subjects:
     - 范畴论 / Category theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格罗滕迪克拓扑** · **Grothendieck topology**
+**Grothendieck拓扑** · **Grothendieck topology**
 
 范畴论 / Category theory
 

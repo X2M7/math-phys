@@ -1,15 +1,16 @@
 ---
-title: 埃克特数 / Eckert number
-description: 埃克特数 — Eckert number。中英文名称、参考来源与关联词条。
+title: Eckert数 / Eckert number
+description: Eckert数 — Eckert number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eckert-number
-  zh: 埃克特数
+  zh: Eckert数
   en: Eckert number
   variants:
     - Dulong number
     - 埃克特數
+    - 埃克特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃克特数** · **Eckert number**
+**Eckert数** · **Eckert number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

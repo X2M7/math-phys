@@ -1,14 +1,15 @@
 ---
-title: 含时金兹堡-朗道方程 / Time-dependent Ginzburg–Landau theory
-description: 含时金兹堡-朗道方程 — Time-dependent Ginzburg–Landau theory。中英文名称、参考来源与关联词条。
+title: 含时Ginzburg–Landau方程 / Time-dependent Ginzburg–Landau theory
+description: 含时Ginzburg–Landau方程 — Time-dependent Ginzburg–Landau theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: time-dependent-ginzburglandau-theory
-  zh: 含时金兹堡-朗道方程
+  zh: 含时Ginzburg–Landau方程
   en: Time-dependent Ginzburg–Landau theory
   variants:
     - 含時金茲堡-朗道方程
+    - 含时金兹堡-朗道方程
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**含时金兹堡-朗道方程** · **Time-dependent Ginzburg–Landau theory**
+**含时Ginzburg–Landau方程** · **Time-dependent Ginzburg–Landau theory**
 
 凝聚态物理 / Condensed matter physics · 量子场论与粒子物理 / Quantum field theory and particles
 

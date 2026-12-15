@@ -1,11 +1,11 @@
 ---
-title: 柯里-霍华德对应 / Curry–Howard correspondence
-description: 柯里-霍华德对应 — Curry–Howard correspondence。中英文名称、参考来源与关联词条。
+title: Curry–Howard对应 / Curry–Howard correspondence
+description: Curry–Howard对应 — Curry–Howard correspondence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: curryhoward-correspondence
-  zh: 柯里-霍华德对应
+  zh: Curry–Howard对应
   en: Curry–Howard correspondence
   variants:
     - 柯里-霍华德同构
@@ -32,6 +32,7 @@ concept:
     - propositions-
     - equivalence
     - 柯里-霍華德對應
+    - 柯里-霍华德对应
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -40,7 +41,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯里-霍华德对应** · **Curry–Howard correspondence**
+**Curry–Howard对应** · **Curry–Howard correspondence**
 
 数学基础与逻辑 / Foundations and logic
 

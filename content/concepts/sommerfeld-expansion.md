@@ -1,14 +1,15 @@
 ---
-title: 索末菲展开 / Sommerfeld expansion
-description: 索末菲展开 — Sommerfeld expansion。中英文名称、参考来源与关联词条。
+title: Sommerfeld展开 / Sommerfeld expansion
+description: Sommerfeld展开 — Sommerfeld expansion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sommerfeld-expansion
-  zh: 索末菲展开
+  zh: Sommerfeld展开
   en: Sommerfeld expansion
   variants:
     - 索末菲展開
+    - 索末菲展开
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**索末菲展开** · **Sommerfeld expansion**
+**Sommerfeld展开** · **Sommerfeld expansion**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

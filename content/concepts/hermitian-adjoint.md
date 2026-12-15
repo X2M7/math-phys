@@ -1,15 +1,16 @@
 ---
-title: 埃尔米特伴随 / Hermitian adjoint
-description: 埃尔米特伴随 — Hermitian adjoint。中英文名称、参考来源与关联词条。
+title: Hermite伴随 / Hermitian adjoint
+description: Hermite伴随 — Hermitian adjoint。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hermitian-adjoint
-  zh: 埃尔米特伴随
+  zh: Hermite伴随
   en: Hermitian adjoint
   variants:
     - adjoint operator
     - 埃爾米特伴隨
+    - 埃尔米特伴随
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃尔米特伴随** · **Hermitian adjoint**
+**Hermite伴随** · **Hermitian adjoint**
 
 分析学 / Analysis
 

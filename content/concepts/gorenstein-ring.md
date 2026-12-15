@@ -1,15 +1,16 @@
 ---
-title: 葛仑斯坦环 / Gorenstein ring
-description: 葛仑斯坦环 — Gorenstein ring。中英文名称、参考来源与关联词条。
+title: Gorenstein环 / Gorenstein ring
+description: Gorenstein环 — Gorenstein ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gorenstein-ring
-  zh: 葛仑斯坦环
+  zh: Gorenstein环
   en: Gorenstein ring
   variants:
     - Gorenstein環
     - 葛侖斯坦環
+    - 葛仑斯坦环
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**葛仑斯坦环** · **Gorenstein ring**
+**Gorenstein环** · **Gorenstein ring**
 
 代数 / Algebra
 

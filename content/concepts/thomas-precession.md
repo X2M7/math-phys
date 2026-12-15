@@ -1,16 +1,17 @@
 ---
-title: 汤玛斯进动 / Thomas precession
-description: 汤玛斯进动 — Thomas precession。中英文名称、参考来源与关联词条。
+title: Thomas进动 / Thomas precession
+description: Thomas进动 — Thomas precession。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: thomas-precession
-  zh: 汤玛斯进动
+  zh: Thomas进动
   en: Thomas precession
   variants:
     - 汤马斯进动
     - 湯馬斯進動
     - 湯瑪斯進動
+    - 汤玛斯进动
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汤玛斯进动** · **Thomas precession**
+**Thomas进动** · **Thomas precession**
 
 相对论与引力 / Relativity and gravitation
 

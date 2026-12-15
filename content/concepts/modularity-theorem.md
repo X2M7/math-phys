@@ -1,11 +1,11 @@
 ---
-title: 谷山-志村定理 / Modularity theorem
-description: 谷山-志村定理 — Modularity theorem。中英文名称、参考来源与关联词条。
+title: Taniyama–Shimura定理 / Modularity theorem
+description: Taniyama–Shimura定理 — Modularity theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: modularity-theorem
-  zh: 谷山-志村定理
+  zh: Taniyama–Shimura定理
   en: Modularity theorem
   variants:
     - 谷山－志村定理
@@ -15,6 +15,7 @@ concept:
     - Taniyama–Shimura–Weil conjecture
     - Taniyama-Shimura theorem
     - epsilon conjecture
+    - 谷山-志村定理
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**谷山-志村定理** · **Modularity theorem**
+**Taniyama–Shimura定理** · **Modularity theorem**
 
 数论 / Number theory
 

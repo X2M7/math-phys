@@ -1,15 +1,16 @@
 ---
-title: 伪阿诺索夫映射 / Pseudo-Anosov map
-description: 伪阿诺索夫映射 — Pseudo-Anosov map。中英文名称、参考来源与关联词条。
+title: 伪Anosov映射 / Pseudo-Anosov map
+description: 伪Anosov映射 — Pseudo-Anosov map。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pseudo-anosov-map
-  zh: 伪阿诺索夫映射
+  zh: 伪Anosov映射
   en: Pseudo-Anosov map
   variants:
     - pseudo-Anosov map
     - 偽阿諾索夫映射
+    - 伪阿诺索夫映射
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伪阿诺索夫映射** · **Pseudo-Anosov map**
+**伪Anosov映射** · **Pseudo-Anosov map**
 
 微分方程与动力系统 / Differential equations and dynamics · 拓扑学 / Topology
 

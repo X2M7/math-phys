@@ -1,11 +1,11 @@
 ---
-title: 库仑定律 / Coulomb's law
-description: 库仑定律 — Coulomb's law。中英文名称、参考来源与关联词条。
+title: Coulomb定律 / Coulomb's law
+description: Coulomb定律 — Coulomb's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: coulomb-s-law
-  zh: 库仑定律
+  zh: Coulomb定律
   en: Coulomb's law
   variants:
     - 库仑势
@@ -20,6 +20,7 @@ concept:
     - Coulomb force
     - Coulomb law
     - 庫侖定律
+    - 库仑定律
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**库仑定律** · **Coulomb's law**
+**Coulomb定律** · **Coulomb's law**
 
 电磁学与光学 / Electromagnetism and optics
 

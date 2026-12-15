@@ -1,15 +1,16 @@
 ---
-title: 克纳斯特-塔斯基定理 / Knaster–Tarski theorem
-description: 克纳斯特-塔斯基定理 — Knaster–Tarski theorem。中英文名称、参考来源与关联词条。
+title: Knaster–Tarski定理 / Knaster–Tarski theorem
+description: Knaster–Tarski定理 — Knaster–Tarski theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: knastertarski-theorem
-  zh: 克纳斯特-塔斯基定理
+  zh: Knaster–Tarski定理
   en: Knaster–Tarski theorem
   variants:
     - 克纳斯特－塔斯基定理
     - 克納斯特-塔斯基定理
+    - 克纳斯特-塔斯基定理
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克纳斯特-塔斯基定理** · **Knaster–Tarski theorem**
+**Knaster–Tarski定理** · **Knaster–Tarski theorem**
 
 离散数学 / Discrete mathematics
 

@@ -1,15 +1,16 @@
 ---
-title: 伽辽金法 / Galerkin method
-description: 伽辽金法 — Galerkin method。中英文名称、参考来源与关联词条。
+title: Galerkin法 / Galerkin method
+description: Galerkin法 — Galerkin method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galerkin-method
-  zh: 伽辽金法
+  zh: Galerkin法
   en: Galerkin method
   variants:
     - 加廖金法
     - 伽遼金法
+    - 伽辽金法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽辽金法** · **Galerkin method**
+**Galerkin法** · **Galerkin method**
 
 数值分析与优化 / Numerical analysis and optimization
 

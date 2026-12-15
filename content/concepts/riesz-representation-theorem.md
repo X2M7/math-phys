@@ -1,15 +1,15 @@
 ---
-title: 里斯表示定理 / Riesz representation theorem
-description: 里斯表示定理 — Riesz representation theorem。中英文名称、参考来源与关联词条。
+title: Riesz表示定理 / Riesz representation theorem
+description: Riesz表示定理 — Riesz representation theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riesz-representation-theorem
-  zh: 里斯表示定理
+  zh: Riesz表示定理
   en: Riesz representation theorem
   variants:
-    - Riesz表示定理
     - 黎兹表示定理
+    - 里斯表示定理
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里斯表示定理** · **Riesz representation theorem**
+**Riesz表示定理** · **Riesz representation theorem**
 
 代数 / Algebra · 分析学 / Analysis
 

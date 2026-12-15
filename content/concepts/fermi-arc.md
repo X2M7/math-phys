@@ -1,14 +1,15 @@
 ---
-title: 费米弧 / Fermi arc
-description: 费米弧 — Fermi arc。中英文名称、参考来源与关联词条。
+title: Fermi弧 / Fermi arc
+description: Fermi弧 — Fermi arc。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermi-arc
-  zh: 费米弧
+  zh: Fermi弧
   en: Fermi arc
   variants:
     - Fermi Arc
+    - 费米弧
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**费米弧** · **Fermi arc**
+**Fermi弧** · **Fermi arc**
 
 凝聚态物理 / Condensed matter physics
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**费米弧**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**费米弧**。
 
 - [术语在线：《物理学名词》（2019，第三版）—费米弧](https://www.termonline.cn/wordDetail?base=1&subject=c487708e26ac11eeb2bfb068e6519520&termName=%E8%B4%B9%E7%B1%B3%E5%BC%A7)（全国科学技术名词审定委员会）。来源原译名：费米弧；原文英文：Fermi arc。定位：术语编码 08\.3059；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID c487708e26ac11eeb2bfb068e6519520。
 

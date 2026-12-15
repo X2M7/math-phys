@@ -1,13 +1,14 @@
 ---
-title: 西克曼骰子 / Sicherman dice
-description: 西克曼骰子 — Sicherman dice。中英文名称、参考来源与关联词条。
+title: Sicherman骰子 / Sicherman dice
+description: Sicherman骰子 — Sicherman dice。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sicherman-dice
-  zh: 西克曼骰子
+  zh: Sicherman骰子
   en: Sicherman dice
-  variants: []
+  variants:
+    - 西克曼骰子
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**西克曼骰子** · **Sicherman dice**
+**Sicherman骰子** · **Sicherman dice**
 
 离散数学 / Discrete mathematics
 

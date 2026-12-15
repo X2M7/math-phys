@@ -1,14 +1,15 @@
 ---
-title: 比安基分类 / Bianchi classification
-description: 比安基分类 — Bianchi classification。中英文名称、参考来源与关联词条。
+title: Bianchi分类 / Bianchi classification
+description: Bianchi分类 — Bianchi classification。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bianchi-classification
-  zh: 比安基分类
+  zh: Bianchi分类
   en: Bianchi classification
   variants:
     - 比安基分類
+    - 比安基分类
   subjects:
     - 代数 / Algebra
     - 宇宙学 / Cosmology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**比安基分类** · **Bianchi classification**
+**Bianchi分类** · **Bianchi classification**
 
 代数 / Algebra · 宇宙学 / Cosmology · 几何学 / Geometry
 

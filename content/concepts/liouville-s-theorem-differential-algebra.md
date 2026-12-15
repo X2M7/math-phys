@@ -1,16 +1,17 @@
 ---
-title: 刘维尔定理 (微分代数) / Liouville's theorem (differential algebra)
-description: 刘维尔定理 (微分代数) — Liouville's theorem (differential algebra)。中英文名称、参考来源与关联词条。
+title: Liouville定理 (微分代数) / Liouville's theorem (differential algebra)
+description: Liouville定理 (微分代数) — Liouville's theorem (differential algebra)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: liouville-s-theorem-differential-algebra
-  zh: 刘维尔定理 (微分代数)
+  zh: Liouville定理 (微分代数)
   en: Liouville's theorem (differential algebra)
   variants:
     - 刘维尔定理
     - Liouville's theorem
     - 劉維爾定理 (微分代數)
+    - 刘维尔定理 (微分代数)
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**刘维尔定理 \(微分代数\)** · **Liouville's theorem \(differential algebra\)**
+**Liouville定理 \(微分代数\)** · **Liouville's theorem \(differential algebra\)**
 
 代数 / Algebra
 

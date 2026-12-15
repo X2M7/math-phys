@@ -1,11 +1,11 @@
 ---
-title: 阿伏伽德罗常数 / Avogadro constant
-description: 阿伏伽德罗常数 — Avogadro constant。中英文名称、参考来源与关联词条。
+title: Avogadro常数 / Avogadro constant
+description: Avogadro常数 — Avogadro constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: avogadro-constant
-  zh: 阿伏伽德罗常数
+  zh: Avogadro常数
   en: Avogadro constant
   variants:
     - 亞佛加厥常數
@@ -15,6 +15,7 @@ concept:
     - Avogadro's constant
     - 6×10^23
     - 阿伏伽德羅常數
+    - 阿伏伽德罗常数
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿伏伽德罗常数** · **Avogadro constant**
+**Avogadro常数** · **Avogadro constant**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

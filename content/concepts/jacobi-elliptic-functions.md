@@ -1,16 +1,17 @@
 ---
-title: 雅可比椭圆函数 / Jacobi elliptic functions
-description: 雅可比椭圆函数 — Jacobi elliptic functions。中英文名称、参考来源与关联词条。
+title: Jacobi椭圆函数 / Jacobi elliptic functions
+description: Jacobi椭圆函数 — Jacobi elliptic functions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobi-elliptic-functions
-  zh: 雅可比椭圆函数
+  zh: Jacobi椭圆函数
   en: Jacobi elliptic functions
   variants:
     - 亞可比橢圓函數
     - 雅戈比椭圆函数
     - 雅可比橢圓函數
+    - 雅可比椭圆函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比椭圆函数** · **Jacobi elliptic functions**
+**Jacobi椭圆函数** · **Jacobi elliptic functions**
 
 分析学 / Analysis
 

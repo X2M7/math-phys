@@ -1,16 +1,17 @@
 ---
-title: 狄拉克费米子 / Dirac fermion
-description: 狄拉克费米子 — Dirac fermion。中英文名称、参考来源与关联词条。
+title: Dirac Fermi子 / Dirac fermion
+description: Dirac Fermi子 — Dirac fermion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-fermion
-  zh: 狄拉克费米子
+  zh: Dirac Fermi子
   en: Dirac fermion
   variants:
     - 狄拉克機制
     - 狄拉克費米子
     - Dirac particle
+    - 狄拉克费米子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克费米子** · **Dirac fermion**
+**Dirac Fermi子** · **Dirac fermion**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

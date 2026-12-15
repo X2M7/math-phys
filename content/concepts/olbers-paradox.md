@@ -1,11 +1,11 @@
 ---
-title: 奥伯斯佯谬 / Olbers' paradox
-description: 奥伯斯佯谬 — Olbers' paradox。中英文名称、参考来源与关联词条。
+title: Olbers佯谬 / Olbers' paradox
+description: Olbers佯谬 — Olbers' paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: olbers-paradox
-  zh: 奥伯斯佯谬
+  zh: Olbers佯谬
   en: Olbers' paradox
   variants:
     - Olbers's paradox
@@ -13,6 +13,7 @@ concept:
     - photometric paradox
     - Olbers paradox
     - 奧伯斯佯謬
+    - 奥伯斯佯谬
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奥伯斯佯谬** · **Olbers' paradox**
+**Olbers佯谬** · **Olbers' paradox**
 
 宇宙学 / Cosmology
 

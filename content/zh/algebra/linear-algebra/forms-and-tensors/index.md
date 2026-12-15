@@ -72,7 +72,7 @@ treeConcepts:
 - [确定双线性形式 / Definite quadratic form](/concepts/definite-quadratic-form)
 - [退化双线性形式 / Degenerate bilinear form](/concepts/degenerate-bilinear-form)
 - [几何代数 / Geometric algebra](/concepts/geometric-algebra)
-- [列维-奇维塔符号 / Levi-Civita symbol](/concepts/levi-civita-symbol)
+- [Levi-Civita符号 / Levi-Civita symbol](/concepts/levi-civita-symbol)
 - [线性泛函 / Linear form](/concepts/linear-form)
 - [度量张量 / Metric tensor](/concepts/metric-tensor)
 - [多重线性形式 / Multilinear form](/concepts/multilinear-form)

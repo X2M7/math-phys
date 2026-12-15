@@ -1,15 +1,16 @@
 ---
-title: 兰姆位移 / Lamb shift
-description: 兰姆位移 — Lamb shift。中英文名称、参考来源与关联词条。
+title: Lamb位移 / Lamb shift
+description: Lamb位移 — Lamb shift。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lamb-shift
-  zh: 兰姆位移
+  zh: Lamb位移
   en: Lamb shift
   variants:
     - 藍姆位移
     - 蘭姆位移
+    - 兰姆位移
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**兰姆位移** · **Lamb shift**
+**Lamb位移** · **Lamb shift**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

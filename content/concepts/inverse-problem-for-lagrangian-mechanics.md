@@ -1,16 +1,17 @@
 ---
-title: 拉格朗日力学的逆问题 / Inverse problem for Lagrangian mechanics
-description: 拉格朗日力学的逆问题 — Inverse problem for Lagrangian mechanics。中英文名称、参考来源与关联词条。
+title: Lagrange力学的逆问题 / Inverse problem for Lagrangian mechanics
+description: Lagrange力学的逆问题 — Inverse problem for Lagrangian mechanics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: inverse-problem-for-lagrangian-mechanics
-  zh: 拉格朗日力学的逆问题
+  zh: Lagrange力学的逆问题
   en: Inverse problem for Lagrangian mechanics
   variants:
     - 拉格朗日力学逆问题
     - inverse problem for Lagrangian mechanics
     - 拉格朗日力學的逆問題
+    - 拉格朗日力学的逆问题
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日力学的逆问题** · **Inverse problem for Lagrangian mechanics**
+**Lagrange力学的逆问题** · **Inverse problem for Lagrangian mechanics**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics
 

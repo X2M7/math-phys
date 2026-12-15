@@ -1,15 +1,16 @@
 ---
-title: 雅可比-安格展开式 / Jacobi–Anger expansion
-description: 雅可比-安格展开式 — Jacobi–Anger expansion。中英文名称、参考来源与关联词条。
+title: Jacobi–Anger展开式 / Jacobi–Anger expansion
+description: Jacobi–Anger展开式 — Jacobi–Anger expansion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobianger-expansion
-  zh: 雅可比-安格展开式
+  zh: Jacobi–Anger展开式
   en: Jacobi–Anger expansion
   variants:
     - Jacobi-Anger expansion
     - 雅可比-安格展開式
+    - 雅可比-安格展开式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比-安格展开式** · **Jacobi–Anger expansion**
+**Jacobi–Anger展开式** · **Jacobi–Anger expansion**
 
 分析学 / Analysis
 

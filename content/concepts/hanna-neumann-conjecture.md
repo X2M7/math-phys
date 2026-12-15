@@ -1,14 +1,15 @@
 ---
-title: 汉娜·诺伊曼猜想 / Hanna Neumann conjecture
-description: 汉娜·诺伊曼猜想 — Hanna Neumann conjecture。中英文名称、参考来源与关联词条。
+title: Hanna Neumann猜想 / Hanna Neumann conjecture
+description: Hanna Neumann猜想 — Hanna Neumann conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hanna-neumann-conjecture
-  zh: 汉娜·诺伊曼猜想
+  zh: Hanna Neumann猜想
   en: Hanna Neumann conjecture
   variants:
     - 漢娜·諾伊曼猜想
+    - 汉娜·诺伊曼猜想
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汉娜·诺伊曼猜想** · **Hanna Neumann conjecture**
+**Hanna Neumann猜想** · **Hanna Neumann conjecture**
 
 代数 / Algebra
 

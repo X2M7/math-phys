@@ -80,7 +80,7 @@ This branch and its subdivisions contain **34 concepts**.
 - [Equation of state / 状态方程](/concepts/equation-of-state)
 - [Fundamental thermodynamic relation / 热力学基本关系](/concepts/fundamental-thermodynamic-relation)
 - [Irreversible process / 不可逆性](/concepts/irreversible-process)
-- [Loschmidt's paradox / 洛施密特悖论](/concepts/loschmidt-s-paradox)
+- [Loschmidt's paradox / Loschmidt悖论](/concepts/loschmidt-s-paradox)
 - [Microscopic reversibility / 微观可逆性](/concepts/microscopic-reversibility)
 - [Pressure / 压强](/concepts/pressure)
 - [Process function / 过程函数](/concepts/process-function)

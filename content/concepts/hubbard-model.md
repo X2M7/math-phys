@@ -1,13 +1,14 @@
 ---
-title: 赫巴德模型 / Hubbard model
-description: 赫巴德模型 — Hubbard model。中英文名称、参考来源与关联词条。
+title: Hubbard模型 / Hubbard model
+description: Hubbard模型 — Hubbard model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hubbard-model
-  zh: 赫巴德模型
+  zh: Hubbard模型
   en: Hubbard model
-  variants: []
+  variants:
+    - 赫巴德模型
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**赫巴德模型** · **Hubbard model**
+**Hubbard模型** · **Hubbard model**
 
 凝聚态物理 / Condensed matter physics
 

@@ -1,15 +1,16 @@
 ---
-title: 劳仑兹群 / Lorentz group
-description: 劳仑兹群 — Lorentz group。中英文名称、参考来源与关联词条。
+title: Lorentz群 / Lorentz group
+description: Lorentz群 — Lorentz group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorentz-group
-  zh: 劳仑兹群
+  zh: Lorentz群
   en: Lorentz group
   variants:
     - Lorentz symmetry
     - 勞侖茲群
+    - 劳仑兹群
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**劳仑兹群** · **Lorentz group**
+**Lorentz群** · **Lorentz group**
 
 代数 / Algebra · 几何学 / Geometry · 相对论与引力 / Relativity and gravitation
 

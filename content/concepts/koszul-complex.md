@@ -1,13 +1,14 @@
 ---
-title: 科斯居尔复形 / Koszul complex
-description: 科斯居尔复形 — Koszul complex。中英文名称、参考来源与关联词条。
+title: Koszul复形 / Koszul complex
+description: Koszul复形 — Koszul complex。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: koszul-complex
-  zh: 科斯居尔复形
+  zh: Koszul复形
   en: Koszul complex
-  variants: []
+  variants:
+    - 科斯居尔复形
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**科斯居尔复形** · **Koszul complex**
+**Koszul复形** · **Koszul complex**
 
 代数 / Algebra
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**科斯居尔复形**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**科斯居尔复形**。
 
 - [术语在线：《数学名词》（1993，第一版）—科斯居尔复形](https://www.termonline.cn/wordDetail?base=1&subject=8a30e80d26a911eeb80ab068e6519520&termName=%E7%A7%91%E6%96%AF%E5%B1%85%E5%B0%94%E5%A4%8D%E5%BD%A2)（全国科学技术名词审定委员会）。来源原译名：科斯居尔复形；原文英文：Koszul complex。定位：术语编码 04\.1713；数学\_代数学\_代数几何学\_同调代数；公布年度 1993；记录 ID 8a30e80d26a911eeb80ab068e6519520。
 

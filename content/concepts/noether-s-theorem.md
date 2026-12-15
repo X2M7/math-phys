@@ -1,15 +1,16 @@
 ---
-title: 诺特定理 / Noether's theorem
-description: 诺特定理 — Noether's theorem。中英文名称、参考来源与关联词条。
+title: Noether定理 / Noether's theorem
+description: Noether定理 — Noether's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: noether-s-theorem
-  zh: 诺特定理
+  zh: Noether定理
   en: Noether's theorem
   variants:
     - 諾特定理
     - Noether's first theorem
+    - 诺特定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**诺特定理** · **Noether's theorem**
+**Noether定理** · **Noether's theorem**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 量子场论与粒子物理 / Quantum field theory and particles
 

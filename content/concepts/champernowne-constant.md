@@ -1,17 +1,18 @@
 ---
-title: 钱珀瑙恩数 / Champernowne constant
-description: 钱珀瑙恩数 — Champernowne constant。中英文名称、参考来源与关联词条。
+title: Champernowne数 / Champernowne constant
+description: Champernowne数 — Champernowne constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: champernowne-constant
-  zh: 钱珀瑙恩数
+  zh: Champernowne数
   en: Champernowne constant
   variants:
     - 钱珀瑙恩常数
     - 錢珀瑙恩常數
     - Champernowne's constant
     - 錢珀瑙恩數
+    - 钱珀瑙恩数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**钱珀瑙恩数** · **Champernowne constant**
+**Champernowne数** · **Champernowne constant**
 
 数论 / Number theory
 

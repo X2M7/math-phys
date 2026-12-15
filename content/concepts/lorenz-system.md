@@ -1,23 +1,23 @@
 ---
-title: 洛伦茨吸引子 / Lorenz system
-description: 洛伦茨吸引子 — Lorenz system。中英文名称、参考来源与关联词条。
+title: Lorenz吸引子 / Lorenz system
+description: Lorenz吸引子 — Lorenz system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorenz-system
-  zh: 洛伦茨吸引子
+  zh: Lorenz吸引子
   en: Lorenz system
   variants:
     - 洛伦兹吸引子
     - 勞侖次振子
     - 勞倫茲引子
-    - Lorenz吸引子
     - 勞侖次吸子
     - 洛伦茨振子
     - Lorenz吸子
     - Lorenz振子
     - 勞倫茲1963 模式
     - 洛倫茨吸引子
+    - 洛伦茨吸引子
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -26,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛伦茨吸引子** · **Lorenz system**
+**Lorenz吸引子** · **Lorenz system**
 
 微分方程与动力系统 / Differential equations and dynamics
 

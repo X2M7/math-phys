@@ -1,15 +1,16 @@
 ---
-title: 维克定理 / Wick's theorem
-description: 维克定理 — Wick's theorem。中英文名称、参考来源与关联词条。
+title: Wick定理 / Wick's theorem
+description: Wick定理 — Wick's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wick-s-theorem
-  zh: 维克定理
+  zh: Wick定理
   en: Wick's theorem
   variants:
     - 威克定理
     - 維克定理
+    - 维克定理
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维克定理** · **Wick's theorem**
+**Wick定理** · **Wick's theorem**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

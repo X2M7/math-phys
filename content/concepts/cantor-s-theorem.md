@@ -1,14 +1,15 @@
 ---
-title: 康托尔定理 / Cantor's theorem
-description: 康托尔定理 — Cantor's theorem。中英文名称、参考来源与关联词条。
+title: Cantor定理 / Cantor's theorem
+description: Cantor定理 — Cantor's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cantor-s-theorem
-  zh: 康托尔定理
+  zh: Cantor定理
   en: Cantor's theorem
   variants:
     - 康托爾定理
+    - 康托尔定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康托尔定理** · **Cantor's theorem**
+**Cantor定理** · **Cantor's theorem**
 
 数学基础与逻辑 / Foundations and logic
 

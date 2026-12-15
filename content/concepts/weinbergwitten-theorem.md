@@ -1,14 +1,15 @@
 ---
-title: 温伯格-维腾定理 / Weinberg–Witten theorem
-description: 温伯格-维腾定理 — Weinberg–Witten theorem。中英文名称、参考来源与关联词条。
+title: Weinberg–Witten定理 / Weinberg–Witten theorem
+description: Weinberg–Witten定理 — Weinberg–Witten theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weinbergwitten-theorem
-  zh: 温伯格-维腾定理
+  zh: Weinberg–Witten定理
   en: Weinberg–Witten theorem
   variants:
     - 溫伯格-維騰定理
+    - 温伯格-维腾定理
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**温伯格-维腾定理** · **Weinberg–Witten theorem**
+**Weinberg–Witten定理** · **Weinberg–Witten theorem**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

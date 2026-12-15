@@ -1,16 +1,17 @@
 ---
-title: 瑞利问题 / Rayleigh problem
-description: 瑞利问题 — Rayleigh problem。中英文名称、参考来源与关联词条。
+title: Rayleigh问题 / Rayleigh problem
+description: Rayleigh问题 — Rayleigh problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rayleigh-problem
-  zh: 瑞利问题
+  zh: Rayleigh问题
   en: Rayleigh problem
   variants:
     - Stokes’ first problem
     - Stokes first problem
     - 瑞利問題
+    - 瑞利问题
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瑞利问题** · **Rayleigh problem**
+**Rayleigh问题** · **Rayleigh problem**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

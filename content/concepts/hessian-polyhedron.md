@@ -1,14 +1,15 @@
 ---
-title: 黑塞二十七面体 / Hessian polyhedron
-description: 黑塞二十七面体 — Hessian polyhedron。中英文名称、参考来源与关联词条。
+title: Hesse二十七面体 / Hessian polyhedron
+description: Hesse二十七面体 — Hessian polyhedron。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hessian-polyhedron
-  zh: 黑塞二十七面体
+  zh: Hesse二十七面体
   en: Hessian polyhedron
   variants:
     - 黑塞二十七面體
+    - 黑塞二十七面体
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黑塞二十七面体** · **Hessian polyhedron**
+**Hesse二十七面体** · **Hessian polyhedron**
 
 分析学 / Analysis
 

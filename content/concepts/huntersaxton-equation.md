@@ -1,14 +1,15 @@
 ---
-title: 亨特 - 萨克斯顿方程 / Hunter–Saxton equation
-description: 亨特 - 萨克斯顿方程 — Hunter–Saxton equation。中英文名称、参考来源与关联词条。
+title: Hunter–Saxton方程 / Hunter–Saxton equation
+description: Hunter–Saxton方程 — Hunter–Saxton equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: huntersaxton-equation
-  zh: 亨特 - 萨克斯顿方程
+  zh: Hunter–Saxton方程
   en: Hunter–Saxton equation
   variants:
     - 亨特 - 薩克斯頓方程
+    - 亨特 - 萨克斯顿方程
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亨特 - 萨克斯顿方程** · **Hunter–Saxton equation**
+**Hunter–Saxton方程** · **Hunter–Saxton equation**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

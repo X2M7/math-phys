@@ -1,14 +1,15 @@
 ---
-title: 南部-后藤作用 / Nambu–Goto action
-description: 南部-后藤作用 — Nambu–Goto action。中英文名称、参考来源与关联词条。
+title: Nambu–Goto作用 / Nambu–Goto action
+description: Nambu–Goto作用 — Nambu–Goto action。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nambugoto-action
-  zh: 南部-后藤作用
+  zh: Nambu–Goto作用
   en: Nambu–Goto action
   variants:
     - 南部-後藤作用
+    - 南部-后藤作用
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**南部-后藤作用** · **Nambu–Goto action**
+**Nambu–Goto作用** · **Nambu–Goto action**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

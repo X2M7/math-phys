@@ -1,11 +1,11 @@
 ---
-title: 特胡夫特-波利亚科夫磁单极子 / 't Hooft–Polyakov monopole
-description: 特胡夫特-波利亚科夫磁单极子 — 't Hooft–Polyakov monopole。中英文名称、参考来源与关联词条。
+title: "'t Hooft–Polyakov磁单极子 / 't Hooft–Polyakov monopole"
+description: "'t Hooft–Polyakov磁单极子 — 't Hooft–Polyakov monopole。中英文名称、参考来源与关联词条。"
 socialImage: og-image.png
 graph: false
 concept:
   id: t-hooftpolyakov-monopole
-  zh: 特胡夫特-波利亚科夫磁单极子
+  zh: "'t Hooft–Polyakov磁单极子"
   en: "'t Hooft–Polyakov monopole"
   variants:
     - 胡夫-波利亚科夫磁单极子
@@ -18,6 +18,7 @@ concept:
     - 特·胡夫特-泊裏雅科夫單極子
     - "'t Hooft-Polyakov monopole"
     - 特胡夫特-波利亞科夫磁單極子
+    - 特胡夫特-波利亚科夫磁单极子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**特胡夫特-波利亚科夫磁单极子** · **'t Hooft–Polyakov monopole**
+**'t Hooft–Polyakov磁单极子** · **'t Hooft–Polyakov monopole**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

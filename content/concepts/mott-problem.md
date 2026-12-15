@@ -1,14 +1,15 @@
 ---
-title: 莫特问题 / Mott problem
-description: 莫特问题 — Mott problem。中英文名称、参考来源与关联词条。
+title: Mott问题 / Mott problem
+description: Mott问题 — Mott problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mott-problem
-  zh: 莫特问题
+  zh: Mott问题
   en: Mott problem
   variants:
     - 莫特問題
+    - 莫特问题
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫特问题** · **Mott problem**
+**Mott问题** · **Mott problem**
 
 量子力学与量子信息 / Quantum mechanics and information
 

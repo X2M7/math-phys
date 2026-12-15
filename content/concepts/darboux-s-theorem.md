@@ -1,16 +1,17 @@
 ---
-title: 达布定理 (微分几何) / Darboux's theorem
-description: 达布定理 (微分几何) — Darboux's theorem。中英文名称、参考来源与关联词条。
+title: Darboux定理 (微分几何) / Darboux's theorem
+description: Darboux定理 (微分几何) — Darboux's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: darboux-s-theorem
-  zh: 达布定理 (微分几何)
+  zh: Darboux定理 (微分几何)
   en: Darboux's theorem
   variants:
     - 达布定理
     - 達布定理
     - 達布定理 (微分幾何)
+    - 达布定理 (微分几何)
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**达布定理 \(微分几何\)** · **Darboux's theorem**
+**Darboux定理 \(微分几何\)** · **Darboux's theorem**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

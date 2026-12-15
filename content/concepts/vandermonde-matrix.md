@@ -1,16 +1,17 @@
 ---
-title: 范德蒙矩阵 / Vandermonde matrix
-description: 范德蒙矩阵 — Vandermonde matrix。中英文名称、参考来源与关联词条。
+title: Vandermonde矩阵 / Vandermonde matrix
+description: Vandermonde矩阵 — Vandermonde matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: vandermonde-matrix
-  zh: 范德蒙矩阵
+  zh: Vandermonde矩阵
   en: Vandermonde matrix
   variants:
     - 范德蒙行列式
     - Vandermonde's matrix
     - 范德蒙矩陣
+    - 范德蒙矩阵
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**范德蒙矩阵** · **Vandermonde matrix**
+**Vandermonde矩阵** · **Vandermonde matrix**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,14 +1,15 @@
 ---
-title: 彼得罗夫分类 / Petrov classification
-description: 彼得罗夫分类 — Petrov classification。中英文名称、参考来源与关联词条。
+title: Petrov分类 / Petrov classification
+description: Petrov分类 — Petrov classification。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: petrov-classification
-  zh: 彼得罗夫分类
+  zh: Petrov分类
   en: Petrov classification
   variants:
     - Petrov–Pirani–Penrose classification
+    - 彼得罗夫分类
   subjects:
     - 几何学 / Geometry
     - 相对论与引力 / Relativity and gravitation
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**彼得罗夫分类** · **Petrov classification**
+**Petrov分类** · **Petrov classification**
 
 几何学 / Geometry · 相对论与引力 / Relativity and gravitation
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**彼得罗夫分类**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**彼得罗夫分类**。
 
 - [术语在线：《物理学名词》（2019，第三版）—彼得罗夫分类](https://www.termonline.cn/wordDetail?base=1&subject=8d423f5926ac11ee8dbdb068e6519520&termName=%E5%BD%BC%E5%BE%97%E7%BD%97%E5%A4%AB%E5%88%86%E7%B1%BB)（全国科学技术名词审定委员会）。来源原译名：彼得罗夫分类；原文英文：Petrov classification。定位：术语编码 06\.0239；物理学\_相对论、量子理论\_相对论；公布年度 2019；记录 ID 8d423f5926ac11ee8dbdb068e6519520。
 

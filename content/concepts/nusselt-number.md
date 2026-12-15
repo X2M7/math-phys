@@ -1,17 +1,18 @@
 ---
-title: 努塞尔数 / Nusselt number
-description: 努塞尔数 — Nusselt number。中英文名称、参考来源与关联词条。
+title: Nusselt数 / Nusselt number
+description: Nusselt数 — Nusselt number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nusselt-number
-  zh: 努塞尔数
+  zh: Nusselt数
   en: Nusselt number
   variants:
     - 努塞尔特数
     - 努塞爾特數
     - Nusselt number for heat transfer
     - 努塞爾數
+    - 努塞尔数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**努塞尔数** · **Nusselt number**
+**Nusselt数** · **Nusselt number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

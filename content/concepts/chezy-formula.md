@@ -1,16 +1,17 @@
 ---
-title: 蔡希公式 / Chézy formula
-description: 蔡希公式 — Chézy formula。中英文名称、参考来源与关联词条。
+title: Chézy公式 / Chézy formula
+description: Chézy公式 — Chézy formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chezy-formula
-  zh: 蔡希公式
+  zh: Chézy公式
   en: Chézy formula
   variants:
     - Chézy equation
     - Chezy formula
     - Chezy equation
+    - 蔡希公式
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**蔡希公式** · **Chézy formula**
+**Chézy公式** · **Chézy formula**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

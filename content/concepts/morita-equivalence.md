@@ -1,14 +1,15 @@
 ---
-title: 森田等价 / Morita equivalence
-description: 森田等价 — Morita equivalence。中英文名称、参考来源与关联词条。
+title: Morita等价 / Morita equivalence
+description: Morita等价 — Morita equivalence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morita-equivalence
-  zh: 森田等价
+  zh: Morita等价
   en: Morita equivalence
   variants:
     - 森田等價
+    - 森田等价
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**森田等价** · **Morita equivalence**
+**Morita等价** · **Morita equivalence**
 
 代数 / Algebra
 

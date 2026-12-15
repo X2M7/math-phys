@@ -1,16 +1,17 @@
 ---
-title: 柯西-黎曼方程 / Cauchy–Riemann equations
-description: 柯西-黎曼方程 — Cauchy–Riemann equations。中英文名称、参考来源与关联词条。
+title: Cauchy–Riemann方程 / Cauchy–Riemann equations
+description: Cauchy–Riemann方程 — Cauchy–Riemann equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchyriemann-equations
-  zh: 柯西-黎曼方程
+  zh: Cauchy–Riemann方程
   en: Cauchy–Riemann equations
   variants:
     - 柯西－黎曼方程
     - d'Alembert–Euler conditions
     - Cauchy–Riemann conditions
+    - 柯西-黎曼方程
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西-黎曼方程** · **Cauchy–Riemann equations**
+**Cauchy–Riemann方程** · **Cauchy–Riemann equations**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,13 +1,14 @@
 ---
-title: 克拉克森不等式 / Clarkson's inequalities
-description: 克拉克森不等式 — Clarkson's inequalities。中英文名称、参考来源与关联词条。
+title: Clarkson不等式 / Clarkson's inequalities
+description: Clarkson不等式 — Clarkson's inequalities。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clarkson-s-inequalities
-  zh: 克拉克森不等式
+  zh: Clarkson不等式
   en: Clarkson's inequalities
-  variants: []
+  variants:
+    - 克拉克森不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克拉克森不等式** · **Clarkson's inequalities**
+**Clarkson不等式** · **Clarkson's inequalities**
 
 分析学 / Analysis
 

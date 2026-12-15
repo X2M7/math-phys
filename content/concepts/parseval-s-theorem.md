@@ -1,17 +1,18 @@
 ---
-title: 帕塞瓦尔定理 / Parseval's theorem
-description: 帕塞瓦尔定理 — Parseval's theorem。中英文名称、参考来源与关联词条。
+title: Parseval定理 / Parseval's theorem
+description: Parseval定理 — Parseval's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: parseval-s-theorem
-  zh: 帕塞瓦尔定理
+  zh: Parseval定理
   en: Parseval's theorem
   variants:
     - 傅里叶变换#基本性质
     - 傅里叶变换
     - 傅里葉變換#基本性質
     - 帕塞瓦爾定理
+    - 帕塞瓦尔定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**帕塞瓦尔定理** · **Parseval's theorem**
+**Parseval定理** · **Parseval's theorem**
 
 分析学 / Analysis
 

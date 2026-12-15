@@ -1,11 +1,11 @@
 ---
-title: 自由膨胀 / Joule expansion
-description: 自由膨胀 — Joule expansion。中英文名称、参考来源与关联词条。
+title: Joule膨胀 / Joule expansion
+description: Joule膨胀 — Joule expansion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: joule-expansion
-  zh: 自由膨胀
+  zh: Joule膨胀
   en: Joule expansion
   variants:
     - 焦耳扩张
@@ -15,6 +15,7 @@ concept:
     - Gay-Lussac expansion
     - free expansion
     - 自由膨脹
+    - 自由膨胀
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**自由膨胀** · **Joule expansion**
+**Joule膨胀** · **Joule expansion**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

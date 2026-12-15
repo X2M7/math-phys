@@ -1,11 +1,11 @@
 ---
-title: 高斯-赛德尔迭代 / Gauss–Seidel method
-description: 高斯-赛德尔迭代 — Gauss–Seidel method。中英文名称、参考来源与关联词条。
+title: Gauss–Seidel迭代 / Gauss–Seidel method
+description: Gauss–Seidel迭代 — Gauss–Seidel method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussseidel-method
-  zh: 高斯-赛德尔迭代
+  zh: Gauss–Seidel迭代
   en: Gauss–Seidel method
   variants:
     - 高斯-賽德爾疊代法
@@ -13,6 +13,7 @@ concept:
     - Liebmann method
     - method of successive displacement
     - 高斯-賽德爾迭代
+    - 高斯-赛德尔迭代
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯-赛德尔迭代** · **Gauss–Seidel method**
+**Gauss–Seidel迭代** · **Gauss–Seidel method**
 
 数值分析与优化 / Numerical analysis and optimization
 

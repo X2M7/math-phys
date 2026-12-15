@@ -1,11 +1,11 @@
 ---
-title: 迈克耳孙-莫雷实验 / Michelson–Morley experiment
-description: 迈克耳孙-莫雷实验 — Michelson–Morley experiment。中英文名称、参考来源与关联词条。
+title: Michelson–Morley实验 / Michelson–Morley experiment
+description: Michelson–Morley实验 — Michelson–Morley experiment。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: michelsonmorley-experiment
-  zh: 迈克耳孙-莫雷实验
+  zh: Michelson–Morley实验
   en: Michelson–Morley experiment
   variants:
     - 迈克尔逊－莫雷实验
@@ -24,6 +24,7 @@ concept:
     - 邁克生-莫雷實驗
     - 邁克耳孫-莫雷實驗
     - Michelson-Morley experiment
+    - 迈克耳孙-莫雷实验
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -34,7 +35,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**迈克耳孙-莫雷实验** · **Michelson–Morley experiment**
+**Michelson–Morley实验** · **Michelson–Morley experiment**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 相对论与引力 / Relativity and gravitation
 

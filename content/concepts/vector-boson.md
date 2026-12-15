@@ -1,14 +1,15 @@
 ---
-title: 矢量玻色子 / Vector boson
-description: 矢量玻色子 — Vector boson。中英文名称、参考来源与关联词条。
+title: 矢量Bose子 / Vector boson
+description: 矢量Bose子 — Vector boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: vector-boson
-  zh: 矢量玻色子
+  zh: 矢量Bose子
   en: Vector boson
   variants:
     - vector boson
+    - 矢量玻色子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**矢量玻色子** · **Vector boson**
+**矢量Bose子** · **Vector boson**
 
 量子场论与粒子物理 / Quantum field theory and particles
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**矢量玻色子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**矢量玻色子**。
 
 - [术语在线：《物理学名词》（2019，第三版）—矢量玻色子](https://www.termonline.cn/wordDetail?base=1&subject=e284d4c426ac11eea729b068e6519520&termName=%E7%9F%A2%E9%87%8F%E7%8E%BB%E8%89%B2%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：矢量玻色子；原文英文：vector boson。定位：术语编码 09\.0926；物理学\_原子核物理学、粒子物理学\_粒子物理学；公布年度 2019；记录 ID e284d4c426ac11eea729b068e6519520。
 

@@ -1,11 +1,11 @@
 ---
-title: 范甯摩擦系数 / Fanning friction factor
-description: 范甯摩擦系数 — Fanning friction factor。中英文名称、参考来源与关联词条。
+title: Fanning摩擦系数 / Fanning friction factor
+description: Fanning摩擦系数 — Fanning friction factor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fanning-friction-factor
-  zh: 范甯摩擦系数
+  zh: Fanning摩擦系数
   en: Fanning friction factor
   variants:
     - 范宁摩擦系数
@@ -15,6 +15,7 @@ concept:
     - Fanning friction number
     - Fanning number
     - 范甯摩擦係數
+    - 范甯摩擦系数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**范甯摩擦系数** · **Fanning friction factor**
+**Fanning摩擦系数** · **Fanning friction factor**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

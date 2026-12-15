@@ -1,16 +1,17 @@
 ---
-title: Wess-Zumino-Witten模型 / Wess–Zumino–Witten model
-description: Wess-Zumino-Witten模型 — Wess–Zumino–Witten model。中英文名称、参考来源与关联词条。
+title: Wess–Zumino–Witten模型 / Wess–Zumino–Witten model
+description: Wess–Zumino–Witten模型 — Wess–Zumino–Witten model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wesszuminowitten-model
-  zh: Wess-Zumino-Witten模型
+  zh: Wess–Zumino–Witten模型
   en: Wess–Zumino–Witten model
   variants:
     - Wess-Zumino-Witten 模型
     - Wess–Zumino–Novikov–Witten model
     - WZW model
+    - Wess-Zumino-Witten模型
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Wess-Zumino-Witten模型** · **Wess–Zumino–Witten model**
+**Wess–Zumino–Witten模型** · **Wess–Zumino–Witten model**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

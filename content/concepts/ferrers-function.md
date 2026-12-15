@@ -1,14 +1,15 @@
 ---
-title: 斐惹尔斯函数 / Ferrers function
-description: 斐惹尔斯函数 — Ferrers function。中英文名称、参考来源与关联词条。
+title: Ferrers函数 / Ferrers function
+description: Ferrers函数 — Ferrers function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ferrers-function
-  zh: 斐惹尔斯函数
+  zh: Ferrers函数
   en: Ferrers function
   variants:
     - 斐惹爾斯函數
+    - 斐惹尔斯函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斐惹尔斯函数** · **Ferrers function**
+**Ferrers函数** · **Ferrers function**
 
 分析学 / Analysis
 

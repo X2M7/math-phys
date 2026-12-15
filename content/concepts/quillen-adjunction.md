@@ -1,14 +1,15 @@
 ---
-title: 奎伦伴随 / Quillen adjunction
-description: 奎伦伴随 — Quillen adjunction。中英文名称、参考来源与关联词条。
+title: Quillen伴随 / Quillen adjunction
+description: Quillen伴随 — Quillen adjunction。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quillen-adjunction
-  zh: 奎伦伴随
+  zh: Quillen伴随
   en: Quillen adjunction
   variants:
     - 奎倫伴隨
+    - 奎伦伴随
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奎伦伴随** · **Quillen adjunction**
+**Quillen伴随** · **Quillen adjunction**
 
 拓扑学 / Topology
 

@@ -1,14 +1,15 @@
 ---
-title: 伽罗瓦扩张 / Galois extension
-description: 伽罗瓦扩张 — Galois extension。中英文名称、参考来源与关联词条。
+title: Galois扩张 / Galois extension
+description: Galois扩张 — Galois extension。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galois-extension
-  zh: 伽罗瓦扩张
+  zh: Galois扩张
   en: Galois extension
   variants:
     - 伽羅瓦擴張
+    - 伽罗瓦扩张
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽罗瓦扩张** · **Galois extension**
+**Galois扩张** · **Galois extension**
 
 数论 / Number theory
 

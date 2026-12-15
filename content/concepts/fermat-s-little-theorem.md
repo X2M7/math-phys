@@ -1,16 +1,17 @@
 ---
-title: 费马小定理 / Fermat's little theorem
-description: 费马小定理 — Fermat's little theorem。中英文名称、参考来源与关联词条。
+title: Fermat小定理 / Fermat's little theorem
+description: Fermat小定理 — Fermat's little theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermat-s-little-theorem
-  zh: 费马小定理
+  zh: Fermat小定理
   en: Fermat's little theorem
   variants:
     - 費馬小定理的證明
     - 费尔马小定理
     - 費馬小定理
+    - 费马小定理
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费马小定理** · **Fermat's little theorem**
+**Fermat小定理** · **Fermat's little theorem**
 
 数论 / Number theory
 

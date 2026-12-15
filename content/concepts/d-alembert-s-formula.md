@@ -1,17 +1,18 @@
 ---
-title: 达朗贝尔方程 / D'Alembert's formula
-description: 达朗贝尔方程 — D'Alembert's formula。中英文名称、参考来源与关联词条。
+title: D'Alembert方程 / D'Alembert's formula
+description: D'Alembert方程 — D'Alembert's formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: d-alembert-s-formula
-  zh: 达朗贝尔方程
+  zh: D'Alembert方程
   en: D'Alembert's formula
   variants:
     - 达朗贝尔公式
     - d'Alembert's formula
     - D´Alembert's formula
     - 達朗貝爾方程
+    - 达朗贝尔方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**达朗贝尔方程** · **D'Alembert's formula**
+**D'Alembert方程** · **D'Alembert's formula**
 
 微分方程与动力系统 / Differential equations and dynamics
 

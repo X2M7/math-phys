@@ -1,15 +1,16 @@
 ---
-title: 阿廷-韦德伯恩定理 / Wedderburn–Artin theorem
-description: 阿廷-韦德伯恩定理 — Wedderburn–Artin theorem。中英文名称、参考来源与关联词条。
+title: Wedderburn–Artin定理 / Wedderburn–Artin theorem
+description: Wedderburn–Artin定理 — Wedderburn–Artin theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wedderburnartin-theorem
-  zh: 阿廷-韦德伯恩定理
+  zh: Wedderburn–Artin定理
   en: Wedderburn–Artin theorem
   variants:
     - 阿廷-韋德伯恩定理
     - Artin–Wedderburn theorem
+    - 阿廷-韦德伯恩定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿廷-韦德伯恩定理** · **Wedderburn–Artin theorem**
+**Wedderburn–Artin定理** · **Wedderburn–Artin theorem**
 
 代数 / Algebra
 

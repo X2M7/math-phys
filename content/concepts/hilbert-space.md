@@ -1,17 +1,17 @@
 ---
-title: 希尔伯特空间 / Hilbert space
-description: 希尔伯特空间 — Hilbert space。中英文名称、参考来源与关联词条。
+title: Hilbert空间 / Hilbert space
+description: Hilbert空间 — Hilbert space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-space
-  zh: 希尔伯特空间
+  zh: Hilbert空间
   en: Hilbert space
   variants:
     - 希爾伯特空間
-    - Hilbert空间
     - 希耳伯特空間
     - Hilbertian space
+    - 希尔伯特空间
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特空间** · **Hilbert space**
+**Hilbert空间** · **Hilbert space**
 
 代数 / Algebra · 分析学 / Analysis
 

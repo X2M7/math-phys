@@ -1,11 +1,11 @@
 ---
-title: 相对熵 / Kullback–Leibler divergence
-description: 相对熵 — Kullback–Leibler divergence。中英文名称、参考来源与关联词条。
+title: Kullback–Leibler散度 / Kullback–Leibler divergence
+description: Kullback–Leibler散度 — Kullback–Leibler divergence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kullbackleibler-divergence
-  zh: 相对熵
+  zh: Kullback–Leibler散度
   en: Kullback–Leibler divergence
   variants:
     - KL散度
@@ -15,6 +15,7 @@ concept:
     - KL divergence
     - KLIC
     - 相對熵
+    - 相对熵
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**相对熵** · **Kullback–Leibler divergence**
+**Kullback–Leibler散度** · **Kullback–Leibler divergence**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,15 +1,16 @@
 ---
-title: 离散傅里叶变换 / Discrete Fourier transform
-description: 离散傅里叶变换 — Discrete Fourier transform。中英文名称、参考来源与关联词条。
+title: 离散Fourier变换 / Discrete Fourier transform
+description: 离散Fourier变换 — Discrete Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: discrete-fourier-transform
-  zh: 离散傅里叶变换
+  zh: 离散Fourier变换
   en: Discrete Fourier transform
   variants:
     - discrete Fourier transform
     - 離散傅里葉變換
+    - 离散傅里叶变换
   subjects:
     - 分析学 / Analysis
     - 数值分析与优化 / Numerical analysis and optimization
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**离散傅里叶变换** · **Discrete Fourier transform**
+**离散Fourier变换** · **Discrete Fourier transform**
 
 分析学 / Analysis · 数值分析与优化 / Numerical analysis and optimization
 

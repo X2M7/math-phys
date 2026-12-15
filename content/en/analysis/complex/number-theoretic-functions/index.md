@@ -41,16 +41,16 @@ This branch and its subdivisions contain **10 concepts**.
 
 ## Concept entries
 
-- [Dirichlet L-function / 狄利克雷L函数](/concepts/dirichlet-l-function)
+- [Dirichlet L-function / Dirichlet L函数](/concepts/dirichlet-l-function)
 - [L-function / L函数](/concepts/l-function)
 - [Modular form / 模形式](/concepts/modular-form)
 - [Automorphic form / 自守形式](/concepts/automorphic-form)
-- [Riemann hypothesis / 黎曼猜想](/concepts/riemann-hypothesis)
-- [Generalized Riemann hypothesis / 广义黎曼猜想](/concepts/generalized-riemann-hypothesis)
-- [Hilbert modular form / 希尔伯特模形式](/concepts/hilbert-modular-form)
-- [Langlands program / 朗兰兹纲领](/concepts/langlands-program)
+- [Riemann hypothesis / Riemann猜想](/concepts/riemann-hypothesis)
+- [Generalized Riemann hypothesis / 广义Riemann猜想](/concepts/generalized-riemann-hypothesis)
+- [Hilbert modular form / Hilbert模形式](/concepts/hilbert-modular-form)
+- [Langlands program / Langlands纲领](/concepts/langlands-program)
 - [Prime number theorem / 质数定理](/concepts/prime-number-theorem)
-- [Selberg trace formula / 塞尔伯格迹公式](/concepts/selberg-trace-formula)
+- [Selberg trace formula / Selberg迹公式](/concepts/selberg-trace-formula)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

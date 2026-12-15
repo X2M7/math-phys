@@ -1,13 +1,14 @@
 ---
-title: 乌泽尔函数 / Ursell function
-description: 乌泽尔函数 — Ursell function。中英文名称、参考来源与关联词条。
+title: Ursell函数 / Ursell function
+description: Ursell函数 — Ursell function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ursell-function
-  zh: 乌泽尔函数
+  zh: Ursell函数
   en: Ursell function
-  variants: []
+  variants:
+    - 乌泽尔函数
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**乌泽尔函数** · **Ursell function**
+**Ursell函数** · **Ursell function**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**乌泽尔函数**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**乌泽尔函数**。
 
 - [术语在线：《物理学名词》（2019，第三版）—乌泽尔函数](https://www.termonline.cn/wordDetail?base=1&subject=a0bec01e26ac11eeb6c7b068e6519520&termName=%E4%B9%8C%E6%B3%BD%E5%B0%94%E5%87%BD%E6%95%B0)（全国科学技术名词审定委员会）。来源原译名：乌泽尔函数；原文英文：Ursell function。定位：术语编码 05\.0679；物理学\_热学、统计物理学\_统计物理学；公布年度 2019；记录 ID a0bec01e26ac11eeb6c7b068e6519520。
 

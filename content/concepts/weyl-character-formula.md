@@ -1,14 +1,15 @@
 ---
-title: 外尔特征标公式 / Weyl character formula
-description: 外尔特征标公式 — Weyl character formula。中英文名称、参考来源与关联词条。
+title: Weyl特征标公式 / Weyl character formula
+description: Weyl特征标公式 — Weyl character formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weyl-character-formula
-  zh: 外尔特征标公式
+  zh: Weyl特征标公式
   en: Weyl character formula
   variants:
     - 外爾特徵標公式
+    - 外尔特征标公式
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**外尔特征标公式** · **Weyl character formula**
+**Weyl特征标公式** · **Weyl character formula**
 
 代数 / Algebra · 几何学 / Geometry
 

@@ -1,15 +1,16 @@
 ---
-title: 塞伯格-维腾不变量 / Seiberg–Witten invariants
-description: 塞伯格-维腾不变量 — Seiberg–Witten invariants。中英文名称、参考来源与关联词条。
+title: Seiberg–Witten不变量 / Seiberg–Witten invariants
+description: Seiberg–Witten不变量 — Seiberg–Witten invariants。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: seibergwitten-invariants
-  zh: 塞伯格-维腾不变量
+  zh: Seiberg–Witten不变量
   en: Seiberg–Witten invariants
   variants:
     - Seiberg–Witten invariant
     - 塞伯格-維騰不變量
+    - 塞伯格-维腾不变量
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**塞伯格-维腾不变量** · **Seiberg–Witten invariants**
+**Seiberg–Witten不变量** · **Seiberg–Witten invariants**
 
 微分方程与动力系统 / Differential equations and dynamics
 

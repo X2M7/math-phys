@@ -1,16 +1,17 @@
 ---
-title: 格拉晓夫数 / Grashof number
-description: 格拉晓夫数 — Grashof number。中英文名称、参考来源与关联词条。
+title: Grashof数 / Grashof number
+description: Grashof数 — Grashof number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grashof-number
-  zh: 格拉晓夫数
+  zh: Grashof数
   en: Grashof number
   variants:
     - 格拉斯霍夫数
     - 格拉斯霍夫數
     - 格拉曉夫數
+    - 格拉晓夫数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格拉晓夫数** · **Grashof number**
+**Grashof数** · **Grashof number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,14 +1,15 @@
 ---
-title: 离散傅里叶级数 / Discrete Fourier series
-description: 离散傅里叶级数 — Discrete Fourier series。中英文名称、参考来源与关联词条。
+title: 离散Fourier级数 / Discrete Fourier series
+description: 离散Fourier级数 — Discrete Fourier series。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: discrete-fourier-series
-  zh: 离散傅里叶级数
+  zh: 离散Fourier级数
   en: Discrete Fourier series
   variants:
     - 離散傅里葉級數
+    - 离散傅里叶级数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**离散傅里叶级数** · **Discrete Fourier series**
+**离散Fourier级数** · **Discrete Fourier series**
 
 分析学 / Analysis
 

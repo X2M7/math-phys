@@ -1,16 +1,16 @@
 ---
-title: 巴拿赫代数 / Banach algebra
-description: 巴拿赫代数 — Banach algebra。中英文名称、参考来源与关联词条。
+title: Banach代数 / Banach algebra
+description: Banach代数 — Banach algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: banach-algebra
-  zh: 巴拿赫代数
+  zh: Banach代数
   en: Banach algebra
   variants:
-    - Banach代数
     - 巴拿赫代數
     - Banach代數
+    - 巴拿赫代数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴拿赫代数** · **Banach algebra**
+**Banach代数** · **Banach algebra**
 
 分析学 / Analysis
 

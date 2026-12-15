@@ -1,16 +1,17 @@
 ---
-title: 泡克耳斯效应 / Pockels effect
-description: 泡克耳斯效应 — Pockels effect。中英文名称、参考来源与关联词条。
+title: Pockels效应 / Pockels effect
+description: Pockels效应 — Pockels effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pockels-effect
-  zh: 泡克耳斯效应
+  zh: Pockels效应
   en: Pockels effect
   variants:
     - 波克尔斯效应
     - Pockels electro-optic effect
     - 泡克耳斯效應
+    - 泡克耳斯效应
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泡克耳斯效应** · **Pockels effect**
+**Pockels效应** · **Pockels effect**
 
 量子力学与量子信息 / Quantum mechanics and information
 

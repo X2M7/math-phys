@@ -1,21 +1,21 @@
 ---
-title: 卡尔曼滤波 / Kalman filter
-description: 卡尔曼滤波 — Kalman filter。中英文名称、参考来源与关联词条。
+title: Kalman滤波 / Kalman filter
+description: Kalman滤波 — Kalman filter。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kalman-filter
-  zh: 卡尔曼滤波
+  zh: Kalman滤波
   en: Kalman filter
   variants:
     - 卡尔曼滤波器
-    - Kalman滤波
     - 卡爾曼濾波
     - linear quadratic estimation
     - LQE
     - Kálmán filter
     - Stratonovich–Kalman–Bucy filter
     - Kalman filtering
+    - 卡尔曼滤波
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -24,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡尔曼滤波** · **Kalman filter**
+**Kalman滤波** · **Kalman filter**
 
 概率与统计 / Probability and statistics
 

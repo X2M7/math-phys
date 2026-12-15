@@ -1,17 +1,18 @@
 ---
-title: 布尔代数 / Boolean algebra (structure)
-description: 布尔代数 — Boolean algebra (structure)。中英文名称、参考来源与关联词条。
+title: Boole代数 / Boolean algebra (structure)
+description: Boole代数 — Boolean algebra (structure)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-algebra-structure
-  zh: 布尔代数
+  zh: Boole代数
   en: Boolean algebra (structure)
   variants:
     - 布爾代數
     - Boolean algebra
     - Boolean lattice
     - Boolean ring
+    - 布尔代数
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布尔代数** · **Boolean algebra \(structure\)**
+**Boole代数** · **Boolean algebra \(structure\)**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic
 

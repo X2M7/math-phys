@@ -1,17 +1,18 @@
 ---
-title: 后牛顿力学近似方法 / Post-Newtonian expansion
-description: 后牛顿力学近似方法 — Post-Newtonian expansion。中英文名称、参考来源与关联词条。
+title: 后Newton力学近似方法 / Post-Newtonian expansion
+description: 后Newton力学近似方法 — Post-Newtonian expansion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: post-newtonian-expansion
-  zh: 后牛顿力学近似方法
+  zh: 后Newton力学近似方法
   en: Post-Newtonian expansion
   variants:
     - 後牛頓力學近似方法
     - post-Newtonian expansion
     - post-Newtonian approximation Method
     - PN expansion
+    - 后牛顿力学近似方法
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**后牛顿力学近似方法** · **Post-Newtonian expansion**
+**后Newton力学近似方法** · **Post-Newtonian expansion**
 
 相对论与引力 / Relativity and gravitation
 

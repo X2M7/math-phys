@@ -1,11 +1,11 @@
 ---
-title: 巴拿赫-塔斯基定理 / Banach–Tarski paradox
-description: 巴拿赫-塔斯基定理 — Banach–Tarski paradox。中英文名称、参考来源与关联词条。
+title: Banach–Tarski定理 / Banach–Tarski paradox
+description: Banach–Tarski定理 — Banach–Tarski paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: banachtarski-paradox
-  zh: 巴拿赫-塔斯基定理
+  zh: Banach–Tarski定理
   en: Banach–Tarski paradox
   variants:
     - 巴拿赫－塔斯基定理
@@ -17,6 +17,7 @@ concept:
     - 巴拿赫-塔斯基悖论
     - 巴拿赫·塔斯基悖论
     - Banach-Tarski paradox
+    - 巴拿赫-塔斯基定理
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴拿赫-塔斯基定理** · **Banach–Tarski paradox**
+**Banach–Tarski定理** · **Banach–Tarski paradox**
 
 代数 / Algebra · 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic
 

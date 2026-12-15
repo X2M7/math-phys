@@ -1,17 +1,18 @@
 ---
-title: 湍流普朗特数 / Turbulent Prandtl number
-description: 湍流普朗特数 — Turbulent Prandtl number。中英文名称、参考来源与关联词条。
+title: 湍流Prandtl数 / Turbulent Prandtl number
+description: 湍流Prandtl数 — Turbulent Prandtl number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: turbulent-prandtl-number
-  zh: 湍流普朗特数
+  zh: 湍流Prandtl数
   en: Turbulent Prandtl number
   variants:
     - 紊流普兰特数
     - 紊流普蘭特數
     - turbulent Prandtl number
     - 湍流普朗特數
+    - 湍流普朗特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**湍流普朗特数** · **Turbulent Prandtl number**
+**湍流Prandtl数** · **Turbulent Prandtl number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

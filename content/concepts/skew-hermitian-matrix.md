@@ -1,11 +1,11 @@
 ---
-title: 斜埃尔米特矩阵 / Skew-Hermitian matrix
-description: 斜埃尔米特矩阵 — Skew-Hermitian matrix。中英文名称、参考来源与关联词条。
+title: 斜Hermite矩阵 / Skew-Hermitian matrix
+description: 斜Hermite矩阵 — Skew-Hermitian matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: skew-hermitian-matrix
-  zh: 斜埃尔米特矩阵
+  zh: 斜Hermite矩阵
   en: Skew-Hermitian matrix
   variants:
     - 反埃尔米特矩阵
@@ -15,6 +15,7 @@ concept:
     - skew-Hermitian
     - antihermitian matrix
     - anti-Hermitian matrix
+    - 斜埃尔米特矩阵
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斜埃尔米特矩阵** · **Skew-Hermitian matrix**
+**斜Hermite矩阵** · **Skew-Hermitian matrix**
 
 代数 / Algebra
 

@@ -1,22 +1,22 @@
 ---
-title: 斯豪滕-奈恩黑斯括号 / Schouten–Nijenhuis bracket
-description: 斯豪滕-奈恩黑斯括号 — Schouten–Nijenhuis bracket。中英文名称、参考来源与关联词条。
+title: Schouten–Nijenhuis括号 / Schouten–Nijenhuis bracket
+description: Schouten–Nijenhuis括号 — Schouten–Nijenhuis bracket。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schoutennijenhuis-bracket
-  zh: 斯豪滕-奈恩黑斯括号
+  zh: Schouten–Nijenhuis括号
   en: Schouten–Nijenhuis bracket
   variants:
     - 斯豪滕－奈恩黑斯括号
     - Schouten-Nijenhuis括号
     - Schouten括号
     - 斯豪滕括号
-    - Schouten–Nijenhuis括号
     - 斯豪滕–尼延黑斯括号
     - 斯豪滕－尼延黑斯括号
     - Schouten bracket
     - 斯豪滕-奈恩黑斯括號
+    - 斯豪滕-奈恩黑斯括号
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -25,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯豪滕-奈恩黑斯括号** · **Schouten–Nijenhuis bracket**
+**Schouten–Nijenhuis括号** · **Schouten–Nijenhuis bracket**
 
 几何学 / Geometry
 

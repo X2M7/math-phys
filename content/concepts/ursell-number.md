@@ -1,15 +1,16 @@
 ---
-title: 厄塞尔数 / Ursell number
-description: 厄塞尔数 — Ursell number。中英文名称、参考来源与关联词条。
+title: Ursell数 / Ursell number
+description: Ursell数 — Ursell number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ursell-number
-  zh: 厄塞尔数
+  zh: Ursell数
   en: Ursell number
   variants:
     - Ursell數
     - 厄塞爾數
+    - 厄塞尔数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**厄塞尔数** · **Ursell number**
+**Ursell数** · **Ursell number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

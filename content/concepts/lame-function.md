@@ -1,16 +1,17 @@
 ---
-title: 拉梅函数 / Lamé function
-description: 拉梅函数 — Lamé function。中英文名称、参考来源与关联词条。
+title: Lamé函数 / Lamé function
+description: Lamé函数 — Lamé function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lame-function
-  zh: 拉梅函数
+  zh: Lamé函数
   en: Lamé function
   variants:
     - 拉梅函式
     - Lame function
     - 拉梅函數
+    - 拉梅函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉梅函数** · **Lamé function**
+**Lamé函数** · **Lamé function**
 
 分析学 / Analysis
 

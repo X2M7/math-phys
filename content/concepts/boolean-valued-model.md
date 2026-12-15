@@ -1,15 +1,16 @@
 ---
-title: 布尔值模型 / Boolean-valued model
-description: 布尔值模型 — Boolean-valued model。中英文名称、参考来源与关联词条。
+title: Boole值模型 / Boolean-valued model
+description: Boole值模型 — Boolean-valued model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-valued-model
-  zh: 布尔值模型
+  zh: Boole值模型
   en: Boolean-valued model
   variants:
     - 布林值模型
     - 布爾值模型
+    - 布尔值模型
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布尔值模型** · **Boolean-valued model**
+**Boole值模型** · **Boolean-valued model**
 
 数学基础与逻辑 / Foundations and logic
 

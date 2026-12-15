@@ -1,15 +1,16 @@
 ---
-title: 铁木辛柯梁理论 / Timoshenko–Ehrenfest beam theory
-description: 铁木辛柯梁理论 — Timoshenko–Ehrenfest beam theory。中英文名称、参考来源与关联词条。
+title: Timoshenko–Ehrenfest梁理论 / Timoshenko–Ehrenfest beam theory
+description: Timoshenko–Ehrenfest梁理论 — Timoshenko–Ehrenfest beam theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: timoshenkoehrenfest-beam-theory
-  zh: 铁木辛柯梁理论
+  zh: Timoshenko–Ehrenfest梁理论
   en: Timoshenko–Ehrenfest beam theory
   variants:
     - Timoshenko beam theory
     - 鐵木辛柯梁理論
+    - 铁木辛柯梁理论
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**铁木辛柯梁理论** · **Timoshenko–Ehrenfest beam theory**
+**Timoshenko–Ehrenfest梁理论** · **Timoshenko–Ehrenfest beam theory**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

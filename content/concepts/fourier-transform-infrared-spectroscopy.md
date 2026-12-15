@@ -1,11 +1,11 @@
 ---
-title: 傅里叶转换红外光谱 / Fourier-transform infrared spectroscopy
-description: 傅里叶转换红外光谱 — Fourier-transform infrared spectroscopy。中英文名称、参考来源与关联词条。
+title: Fourier转换红外光谱 / Fourier-transform infrared spectroscopy
+description: Fourier转换红外光谱 — Fourier-transform infrared spectroscopy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fourier-transform-infrared-spectroscopy
-  zh: 傅里叶转换红外光谱
+  zh: Fourier转换红外光谱
   en: Fourier-transform infrared spectroscopy
   variants:
     - 傅里叶变换光谱学
@@ -18,6 +18,7 @@ concept:
     - FTIR
     - fourier transform infrared imaging
     - 傅里葉轉換紅外光譜
+    - 傅里叶转换红外光谱
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**傅里叶转换红外光谱** · **Fourier-transform infrared spectroscopy**
+**Fourier转换红外光谱** · **Fourier-transform infrared spectroscopy**
 
 分析学 / Analysis
 

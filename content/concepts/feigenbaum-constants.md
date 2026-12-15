@@ -1,14 +1,15 @@
 ---
-title: 费根鲍姆常数 / Feigenbaum constants
-description: 费根鲍姆常数 — Feigenbaum constants。中英文名称、参考来源与关联词条。
+title: Feigenbaum常数 / Feigenbaum constants
+description: Feigenbaum常数 — Feigenbaum constants。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: feigenbaum-constants
-  zh: 费根鲍姆常数
+  zh: Feigenbaum常数
   en: Feigenbaum constants
   variants:
     - 費根鮑姆常數
+    - 费根鲍姆常数
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费根鲍姆常数** · **Feigenbaum constants**
+**Feigenbaum常数** · **Feigenbaum constants**
 
 微分方程与动力系统 / Differential equations and dynamics
 

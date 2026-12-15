@@ -1,11 +1,11 @@
 ---
-title: 巴拿赫不动点定理 / Banach fixed-point theorem
-description: 巴拿赫不动点定理 — Banach fixed-point theorem。中英文名称、参考来源与关联词条。
+title: Banach不动点定理 / Banach fixed-point theorem
+description: Banach不动点定理 — Banach fixed-point theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: banach-fixed-point-theorem
-  zh: 巴拿赫不动点定理
+  zh: Banach不动点定理
   en: Banach fixed-point theorem
   variants:
     - Banach–Caccioppoli fixed-point theorem
@@ -13,6 +13,7 @@ concept:
     - contractive mapping theorem
     - BFPT
     - 巴拿赫不動點定理
+    - 巴拿赫不动点定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴拿赫不动点定理** · **Banach fixed-point theorem**
+**Banach不动点定理** · **Banach fixed-point theorem**
 
 分析学 / Analysis
 

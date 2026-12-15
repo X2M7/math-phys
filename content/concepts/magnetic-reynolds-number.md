@@ -1,17 +1,18 @@
 ---
-title: 磁雷诺数 / Magnetic Reynolds number
-description: 磁雷诺数 — Magnetic Reynolds number。中英文名称、参考来源与关联词条。
+title: 磁Reynolds数 / Magnetic Reynolds number
+description: 磁Reynolds数 — Magnetic Reynolds number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: magnetic-reynolds-number
-  zh: 磁雷诺数
+  zh: 磁Reynolds数
   en: Magnetic Reynolds number
   variants:
     - 磁扩散系数
     - 磁雷諾數
     - magnetic Reynolds number
     - Reynolds magnetic number
+    - 磁雷诺数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**磁雷诺数** · **Magnetic Reynolds number**
+**磁Reynolds数** · **Magnetic Reynolds number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

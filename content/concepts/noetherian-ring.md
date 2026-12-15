@@ -1,15 +1,16 @@
 ---
-title: 诺特环 / Noetherian ring
-description: 诺特环 — Noetherian ring。中英文名称、参考来源与关联词条。
+title: Noether环 / Noetherian ring
+description: Noether环 — Noetherian ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: noetherian-ring
-  zh: 诺特环
+  zh: Noether环
   en: Noetherian ring
   variants:
     - noetherian ring
     - 諾特環
+    - 诺特环
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**诺特环** · **Noetherian ring**
+**Noether环** · **Noetherian ring**
 
 代数 / Algebra
 

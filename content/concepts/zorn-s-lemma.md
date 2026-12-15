@@ -1,14 +1,15 @@
 ---
-title: 佐恩引理 / Zorn's lemma
-description: 佐恩引理 — Zorn's lemma。中英文名称、参考来源与关联词条。
+title: Zorn引理 / Zorn's lemma
+description: Zorn引理 — Zorn's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zorn-s-lemma
-  zh: 佐恩引理
+  zh: Zorn引理
   en: Zorn's lemma
   variants:
     - Kuratowski–Zorn lemma
+    - 佐恩引理
   subjects:
     - 离散数学 / Discrete mathematics
     - 数学基础与逻辑 / Foundations and logic
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**佐恩引理** · **Zorn's lemma**
+**Zorn引理** · **Zorn's lemma**
 
 离散数学 / Discrete mathematics · 数学基础与逻辑 / Foundations and logic
 

@@ -1,16 +1,17 @@
 ---
-title: 克利福德丛 / Clifford bundle
-description: 克利福德丛 — Clifford bundle。中英文名称、参考来源与关联词条。
+title: Clifford丛 / Clifford bundle
+description: Clifford丛 — Clifford bundle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clifford-bundle
-  zh: 克利福德丛
+  zh: Clifford丛
   en: Clifford bundle
   variants:
     - 克利福德叢
     - 克里福叢
     - Clifford algebra bundle
+    - 克利福德丛
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克利福德丛** · **Clifford bundle**
+**Clifford丛** · **Clifford bundle**
 
 几何学 / Geometry
 

@@ -1,11 +1,11 @@
 ---
-title: 玻恩定则 / Born rule
-description: 玻恩定则 — Born rule。中英文名称、参考来源与关联词条。
+title: Born定则 / Born rule
+description: Born定则 — Born rule。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: born-rule
-  zh: 玻恩定则
+  zh: Born定则
   en: Born rule
   variants:
     - 波恩定则
@@ -16,6 +16,7 @@ concept:
     - Born's rule
     - Born's law
     - 玻恩定則
+    - 玻恩定则
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻恩定则** · **Born rule**
+**Born定则** · **Born rule**
 
 量子力学与量子信息 / Quantum mechanics and information
 

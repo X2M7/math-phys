@@ -1,15 +1,16 @@
 ---
-title: 开尔文船波 / Wake (physics)
-description: 开尔文船波 — Wake (physics)。中英文名称、参考来源与关联词条。
+title: Kelvin船波 / Wake (physics)
+description: Kelvin船波 — Wake (physics)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wake-physics
-  zh: 开尔文船波
+  zh: Kelvin船波
   en: Wake (physics)
   variants:
     - wake
     - 開爾文船波
+    - 开尔文船波
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**开尔文船波** · **Wake \(physics\)**
+**Kelvin船波** · **Wake \(physics\)**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

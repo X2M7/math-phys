@@ -1,14 +1,15 @@
 ---
-title: 罗杰斯多项式 / Rogers polynomials
-description: 罗杰斯多项式 — Rogers polynomials。中英文名称、参考来源与关联词条。
+title: Rogers多项式 / Rogers polynomials
+description: Rogers多项式 — Rogers polynomials。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rogers-polynomials
-  zh: 罗杰斯多项式
+  zh: Rogers多项式
   en: Rogers polynomials
   variants:
     - 羅傑斯多項式
+    - 罗杰斯多项式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**罗杰斯多项式** · **Rogers polynomials**
+**Rogers多项式** · **Rogers polynomials**
 
 分析学 / Analysis
 

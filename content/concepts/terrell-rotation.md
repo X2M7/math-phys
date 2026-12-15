@@ -1,11 +1,11 @@
 ---
-title: 特勒尔旋转 / Terrell rotation
-description: 特勒尔旋转 — Terrell rotation。中英文名称、参考来源与关联词条。
+title: Terrell旋转 / Terrell rotation
+description: Terrell旋转 — Terrell rotation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: terrell-rotation
-  zh: 特勒尔旋转
+  zh: Terrell旋转
   en: Terrell rotation
   variants:
     - Penrose–Terrell rotation
@@ -20,6 +20,7 @@ concept:
     - Terrell-Penrose rotation
     - Terrell effect
     - 特勒爾旋轉
+    - 特勒尔旋转
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**特勒尔旋转** · **Terrell rotation**
+**Terrell旋转** · **Terrell rotation**
 
 相对论与引力 / Relativity and gravitation
 

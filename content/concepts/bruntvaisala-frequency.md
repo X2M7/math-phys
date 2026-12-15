@@ -1,14 +1,15 @@
 ---
-title: 布伦特-维赛拉频率 / Brunt–Väisälä frequency
-description: 布伦特-维赛拉频率 — Brunt–Väisälä frequency。中英文名称、参考来源与关联词条。
+title: Brunt–Väisälä频率 / Brunt–Väisälä frequency
+description: Brunt–Väisälä频率 — Brunt–Väisälä frequency。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bruntvaisala-frequency
-  zh: 布伦特-维赛拉频率
+  zh: Brunt–Väisälä频率
   en: Brunt–Väisälä frequency
   variants:
     - 布倫特-維賽拉頻率
+    - 布伦特-维赛拉频率
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布伦特-维赛拉频率** · **Brunt–Väisälä frequency**
+**Brunt–Väisälä频率** · **Brunt–Väisälä frequency**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

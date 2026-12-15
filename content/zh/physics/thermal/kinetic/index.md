@@ -51,24 +51,24 @@ treeConcepts:
 ## 概念词条
 
 - [分子运动论 / Kinetic theory of gases](/concepts/kinetic-theory-of-gases)
-- [玻尔兹曼方程 / Boltzmann equation](/concepts/boltzmann-equation)
+- [Boltzmann方程 / Boltzmann equation](/concepts/boltzmann-equation)
 - [平均自由程 / Mean free path](/concepts/mean-free-path)
 - [H定理 / H-theorem](/concepts/h-theorem)
-- [波兹曼常数 / Boltzmann constant](/concepts/boltzmann-constant)
-- [波义耳温度 / Boyle temperature](/concepts/boyle-temperature)
-- [爱因斯坦关系 / Einstein relation (kinetic theory)](/concepts/einstein-relation-kinetic-theory)
+- [Boltzmann常数 / Boltzmann constant](/concepts/boltzmann-constant)
+- [Boyle温度 / Boyle temperature](/concepts/boyle-temperature)
+- [Einstein关系 / Einstein relation (kinetic theory)](/concepts/einstein-relation-kinetic-theory)
 - [电化学梯度 / Electrochemical gradient](/concepts/electrochemical-gradient)
-- [菲克定律 / Fick's laws of diffusion](/concepts/fick-s-laws-of-diffusion)
+- [Fick定律 / Fick's laws of diffusion](/concepts/fick-s-laws-of-diffusion)
 - [气体常数 / Gas constant](/concepts/gas-constant)
 - [盒中气体 / Gas in a box](/concepts/gas-in-a-box)
-- [兰纳-琼斯势 / Lennard-Jones potential](/concepts/lennard-jones-potential)
+- [Lennard-Jones势 / Lennard-Jones potential](/concepts/lennard-jones-potential)
 - [线性输运理论 / Linear transport theory](/concepts/linear-transport-theory)
-- [能斯特-普朗克方程 / Nernst–Planck equation](/concepts/nernstplanck-equation)
+- [Nernst–Planck方程 / Nernst–Planck equation](/concepts/nernstplanck-equation)
 - [径向分布函数 / Radial distribution function](/concepts/radial-distribution-function)
 - [热泳 / Thermophoresis](/concepts/thermophoresis)
 - [维里系数 / Virial coefficient](/concepts/virial-coefficient)
 - [维里展开 / Virial expansion](/concepts/virial-expansion)
-- [弗拉索夫方程 / Vlasov equation](/concepts/vlasov-equation)
+- [Vlasov方程 / Vlasov equation](/concepts/vlasov-equation)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

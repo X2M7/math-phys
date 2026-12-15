@@ -1,15 +1,16 @@
 ---
-title: 阿佩尔方程 / Appell's equation of motion
-description: 阿佩尔方程 — Appell's equation of motion。中英文名称、参考来源与关联词条。
+title: Appell方程 / Appell's equation of motion
+description: Appell方程 — Appell's equation of motion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: appell-s-equation-of-motion
-  zh: 阿佩尔方程
+  zh: Appell方程
   en: Appell's equation of motion
   variants:
     - 阿佩爾方程
     - Appellian mechanics
+    - 阿佩尔方程
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿佩尔方程** · **Appell's equation of motion**
+**Appell方程** · **Appell's equation of motion**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

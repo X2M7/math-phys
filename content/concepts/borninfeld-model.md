@@ -1,11 +1,11 @@
 ---
-title: 玻恩-英费尔德方程 / Born–Infeld model
-description: 玻恩-英费尔德方程 — Born–Infeld model。中英文名称、参考来源与关联词条。
+title: Born–Infeld方程 / Born–Infeld model
+description: Born–Infeld方程 — Born–Infeld model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: borninfeld-model
-  zh: 玻恩-英费尔德方程
+  zh: Born–Infeld方程
   en: Born–Infeld model
   variants:
     - Born–Infeld theory
@@ -13,6 +13,7 @@ concept:
     - Born-Infeld theory
     - Born-Infeld model
     - 玻恩-英費爾德方程
+    - 玻恩-英费尔德方程
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻恩-英费尔德方程** · **Born–Infeld model**
+**Born–Infeld方程** · **Born–Infeld model**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

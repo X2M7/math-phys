@@ -1,15 +1,16 @@
 ---
-title: 玻尔兹曼分布 / Boltzmann distribution
-description: 玻尔兹曼分布 — Boltzmann distribution。中英文名称、参考来源与关联词条。
+title: Boltzmann分布 / Boltzmann distribution
+description: Boltzmann分布 — Boltzmann distribution。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boltzmann-distribution
-  zh: 玻尔兹曼分布
+  zh: Boltzmann分布
   en: Boltzmann distribution
   variants:
     - 波茲曼分布
     - 玻爾茲曼分布
+    - 玻尔兹曼分布
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻尔兹曼分布** · **Boltzmann distribution**
+**Boltzmann分布** · **Boltzmann distribution**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

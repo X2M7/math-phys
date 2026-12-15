@@ -1,16 +1,17 @@
 ---
-title: 约瑟夫森效应 / Josephson effect
-description: 约瑟夫森效应 — Josephson effect。中英文名称、参考来源与关联词条。
+title: Josephson效应 / Josephson effect
+description: Josephson效应 — Josephson effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: josephson-effect
-  zh: 约瑟夫森效应
+  zh: Josephson效应
   en: Josephson effect
   variants:
     - 约瑟夫森结
     - 約瑟夫森能量
     - 約瑟夫森效應
+    - 约瑟夫森效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**约瑟夫森效应** · **Josephson effect**
+**Josephson效应** · **Josephson effect**
 
 凝聚态物理 / Condensed matter physics
 

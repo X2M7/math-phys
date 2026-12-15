@@ -1,14 +1,15 @@
 ---
-title: 李双代数 / Lie bialgebra
-description: 李双代数 — Lie bialgebra。中英文名称、参考来源与关联词条。
+title: Lie双代数 / Lie bialgebra
+description: Lie双代数 — Lie bialgebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-bialgebra
-  zh: 李双代数
+  zh: Lie双代数
   en: Lie bialgebra
   variants:
     - 李雙代數
+    - 李双代数
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李双代数** · **Lie bialgebra**
+**Lie双代数** · **Lie bialgebra**
 
 代数 / Algebra · 几何学 / Geometry
 

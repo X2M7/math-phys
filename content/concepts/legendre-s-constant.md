@@ -1,14 +1,15 @@
 ---
-title: 勒让德常数 / Legendre's constant
-description: 勒让德常数 — Legendre's constant。中英文名称、参考来源与关联词条。
+title: Legendre常数 / Legendre's constant
+description: Legendre常数 — Legendre's constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: legendre-s-constant
-  zh: 勒让德常数
+  zh: Legendre常数
   en: Legendre's constant
   variants:
     - 勒讓德常數
+    - 勒让德常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒让德常数** · **Legendre's constant**
+**Legendre常数** · **Legendre's constant**
 
 数论 / Number theory
 

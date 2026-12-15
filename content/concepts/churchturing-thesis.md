@@ -1,11 +1,11 @@
 ---
-title: 邱奇-图灵论题 / Church–Turing thesis
-description: 邱奇-图灵论题 — Church–Turing thesis。中英文名称、参考来源与关联词条。
+title: Church–Turing论题 / Church–Turing thesis
+description: Church–Turing论题 — Church–Turing thesis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: churchturing-thesis
-  zh: 邱奇-图灵论题
+  zh: Church–Turing论题
   en: Church–Turing thesis
   variants:
     - 邱奇－图灵论题
@@ -20,6 +20,7 @@ concept:
     - Church's conjecture
     - Turing's thesis
     - Church-Turing thesis
+    - 邱奇-图灵论题
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**邱奇-图灵论题** · **Church–Turing thesis**
+**Church–Turing论题** · **Church–Turing thesis**
 
 数学基础与逻辑 / Foundations and logic
 

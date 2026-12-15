@@ -1,17 +1,18 @@
 ---
-title: 量子芝诺效应 / Quantum Zeno effect
-description: 量子芝诺效应 — Quantum Zeno effect。中英文名称、参考来源与关联词条。
+title: 量子Zeno效应 / Quantum Zeno effect
+description: 量子Zeno效应 — Quantum Zeno effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quantum-zeno-effect
-  zh: 量子芝诺效应
+  zh: 量子Zeno效应
   en: Quantum Zeno effect
   variants:
     - 量子芝諾效應
     - 量子之諾效應
     - quantum Zeno effect
     - Zeno effect
+    - 量子芝诺效应
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**量子芝诺效应** · **Quantum Zeno effect**
+**量子Zeno效应** · **Quantum Zeno effect**
 
 量子力学与量子信息 / Quantum mechanics and information
 

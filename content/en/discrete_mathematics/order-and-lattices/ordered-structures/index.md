@@ -65,7 +65,7 @@ This branch and its subdivisions contain **30 concepts**.
 - [Partially ordered set / 偏序关系](/concepts/partially-ordered-set)
 - [Total order / 全序关系](/concepts/total-order)
 - [Well-order / 良序关系](/concepts/well-order)
-- [Hasse diagram / 哈斯图](/concepts/hasse-diagram)
+- [Hasse diagram / Hasse图](/concepts/hasse-diagram)
 - [Upper and lower bounds / 上界和下界](/concepts/upper-and-lower-bounds)
 - [Maximal and minimal elements / 极大与极小元](/concepts/maximal-and-minimal-elements)
 - [Antichain / 反链](/concepts/antichain)
@@ -73,12 +73,12 @@ This branch and its subdivisions contain **30 concepts**.
 - [Bounded set / 有界集合](/concepts/bounded-set)
 - [Cofinal (mathematics) / 共尾](/concepts/cofinal-mathematics)
 - [Cofinality / 共尾性](/concepts/cofinality)
-- [Dilworth's theorem / 狄尔沃斯定理](/concepts/dilworth-s-theorem)
+- [Dilworth's theorem / Dilworth定理](/concepts/dilworth-s-theorem)
 - [Directed set / 有向集合](/concepts/directed-set)
 - [Greatest element and least element / 最大与最小元](/concepts/greatest-element-and-least-element)
 - [Interval (mathematics) / 区间](/concepts/interval-mathematics)
-- [Kruskal's tree theorem / 克鲁斯卡尔树定理](/concepts/kruskal-s-tree-theorem)
-- [Kőnig's lemma / 柯尼格引理](/concepts/konig-s-lemma)
+- [Kruskal's tree theorem / Kruskal树定理](/concepts/kruskal-s-tree-theorem)
+- [Kőnig's lemma / Kőnig引理](/concepts/konig-s-lemma)
 - [Law of trichotomy / 三分律](/concepts/law-of-trichotomy)
 - [Least-upper-bound property / 最小上界性](/concepts/least-upper-bound-property)
 - [Lexicographic order / 字典序](/concepts/lexicographic-order)
@@ -90,7 +90,7 @@ This branch and its subdivisions contain **30 concepts**.
 - [Preordered class / 预序类](/concepts/preordered-class)
 - [Upper and lower sets / 上闭集合](/concepts/upper-and-lower-sets)
 - [Well-quasi-ordering / 良拟序](/concepts/well-quasi-ordering)
-- [Zorn's lemma / 佐恩引理](/concepts/zorn-s-lemma)
+- [Zorn's lemma / Zorn引理](/concepts/zorn-s-lemma)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

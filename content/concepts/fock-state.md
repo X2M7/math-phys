@@ -1,14 +1,15 @@
 ---
-title: 福克态 / Fock state
-description: 福克态 — Fock state。中英文名称、参考来源与关联词条。
+title: Fock态 / Fock state
+description: Fock态 — Fock state。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fock-state
-  zh: 福克态
+  zh: Fock态
   en: Fock state
   variants:
     - number state
+    - 福克态
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**福克态** · **Fock state**
+**Fock态** · **Fock state**
 
 量子场论与粒子物理 / Quantum field theory and particles
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**福克态**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**福克态**。
 
 - [术语在线：《物理学名词》（2019，第三版）—福克态](https://www.termonline.cn/wordDetail?base=1&subject=db653a0c26ac11eebabab068e6519520&termName=%E7%A6%8F%E5%85%8B%E6%80%81)（全国科学技术名词审定委员会）。来源原译名：福克态；原文英文：Fock state。定位：术语编码 04\.2538；物理学\_光学、声学\_光学\_光谱学、激光、非线性光学；公布年度 2019；记录 ID db653a0c26ac11eebabab068e6519520。
 

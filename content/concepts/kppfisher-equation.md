@@ -1,11 +1,11 @@
 ---
-title: 费希尔方程 / KPP–Fisher equation
-description: 费希尔方程 — KPP–Fisher equation。中英文名称、参考来源与关联词条。
+title: KPP–Fisher方程 / KPP–Fisher equation
+description: KPP–Fisher方程 — KPP–Fisher equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kppfisher-equation
-  zh: 费希尔方程
+  zh: KPP–Fisher方程
   en: KPP–Fisher equation
   variants:
     - 费希尔-柯尔莫哥洛夫方程
@@ -14,6 +14,7 @@ concept:
     - KPP equation
     - Fisher-KPP equation
     - 費希爾方程
+    - 费希尔方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费希尔方程** · **KPP–Fisher equation**
+**KPP–Fisher方程** · **KPP–Fisher equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

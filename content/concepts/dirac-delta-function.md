@@ -1,11 +1,11 @@
 ---
-title: 狄拉克δ函数 / Dirac delta function
-description: 狄拉克δ函数 — Dirac delta function。中英文名称、参考来源与关联词条。
+title: Diracδ函数 / Dirac delta function
+description: Diracδ函数 — Dirac delta function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-delta-function
-  zh: 狄拉克δ函数
+  zh: Diracδ函数
   en: Dirac delta function
   variants:
     - 狄拉克δ分布
@@ -20,6 +20,7 @@ concept:
     - unit impulse
     - Dirac delta distribution
     - impulse function
+    - 狄拉克δ函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克δ函数** · **Dirac delta function**
+**Diracδ函数** · **Dirac delta function**
 
 分析学 / Analysis
 

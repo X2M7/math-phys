@@ -1,13 +1,14 @@
 ---
-title: 霍奇猜想 / Hodge conjecture
-description: 霍奇猜想 — Hodge conjecture。中英文名称、参考来源与关联词条。
+title: Hodge猜想 / Hodge conjecture
+description: Hodge猜想 — Hodge conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hodge-conjecture
-  zh: 霍奇猜想
+  zh: Hodge猜想
   en: Hodge conjecture
-  variants: []
+  variants:
+    - 霍奇猜想
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍奇猜想** · **Hodge conjecture**
+**Hodge猜想** · **Hodge conjecture**
 
 几何学 / Geometry
 

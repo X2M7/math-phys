@@ -1,14 +1,15 @@
 ---
-title: 豪斯多夫悖论 / Hausdorff paradox
-description: 豪斯多夫悖论 — Hausdorff paradox。中英文名称、参考来源与关联词条。
+title: Hausdorff悖论 / Hausdorff paradox
+description: Hausdorff悖论 — Hausdorff paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hausdorff-paradox
-  zh: 豪斯多夫悖论
+  zh: Hausdorff悖论
   en: Hausdorff paradox
   variants:
     - 豪斯多夫悖論
+    - 豪斯多夫悖论
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**豪斯多夫悖论** · **Hausdorff paradox**
+**Hausdorff悖论** · **Hausdorff paradox**
 
 分析学 / Analysis
 

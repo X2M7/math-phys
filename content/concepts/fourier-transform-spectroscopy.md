@@ -1,15 +1,16 @@
 ---
-title: 傅里叶变换光谱学 / Fourier-transform spectroscopy
-description: 傅里叶变换光谱学 — Fourier-transform spectroscopy。中英文名称、参考来源与关联词条。
+title: Fourier变换光谱学 / Fourier-transform spectroscopy
+description: Fourier变换光谱学 — Fourier-transform spectroscopy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fourier-transform-spectroscopy
-  zh: 傅里叶变换光谱学
+  zh: Fourier变换光谱学
   en: Fourier-transform spectroscopy
   variants:
     - Fourier transform spectroscopy
     - 傅里葉變換光譜學
+    - 傅里叶变换光谱学
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**傅里叶变换光谱学** · **Fourier-transform spectroscopy**
+**Fourier变换光谱学** · **Fourier-transform spectroscopy**
 
 分析学 / Analysis
 

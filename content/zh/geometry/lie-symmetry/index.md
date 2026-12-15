@@ -1,6 +1,6 @@
 ---
-title: 变换群与李几何
-description: 几何对称性组织为连续群、李代数及齐性空间。
+title: 变换群与Lie几何
+description: 几何对称性组织为连续群、Lie代数及齐性空间。
 lang: zh
 alt: /en/geometry/lie-symmetry/
 pageType: concept-tree
@@ -12,7 +12,7 @@ navOrder: 3
 treeNode: geometry-lie-symmetry
 treePathZh:
   - 几何学
-  - 变换群与李几何
+  - 变换群与Lie几何
 treePathEn:
   - Geometry
   - Transformation groups and Lie geometry
@@ -91,7 +91,7 @@ treeConcepts:
 
 [数学物理 Wiki](/zh/) → [几何学](/zh/geometry/)
 
-几何对称性组织为连续群、李代数及齐性空间。
+几何对称性组织为连续群、Lie代数及齐性空间。
 
 **发展阶段**：19世纪后期变换群观点；20世纪结构与表示理论
 
@@ -99,74 +99,74 @@ treeConcepts:
 
 ## 概念词条
 
-- [李群 / Lie group](/concepts/lie-group)
-- [李代数 / Lie algebra](/concepts/lie-algebra)
+- [Lie群 / Lie group](/concepts/lie-group)
+- [Lie代数 / Lie algebra](/concepts/lie-algebra)
 - [齐性空间 / Homogeneous space](/concepts/homogeneous-space)
-- [李群表示 / Representation of a Lie group](/concepts/representation-of-a-lie-group)
+- [Lie群表示 / Representation of a Lie group](/concepts/representation-of-a-lie-group)
 - [埃尔朗根纲领 / Erlangen program](/concepts/erlangen-program)
 - [旋转群 / 3D rotation group](/concepts/3d-rotation-group)
 - [伴随表示 / Adjoint representation](/concepts/adjoint-representation)
 - [仿射群 / Affine group](/concepts/affine-group)
 - [角速度 / Angular velocity](/concepts/angular-velocity)
 - [算术群 / Arithmetic group](/concepts/arithmetic-group)
-- [贝克-坎贝尔-豪斯多夫公式 / Baker–Campbell–Hausdorff formula](/concepts/bakercampbellhausdorff-formula)
-- [比安基分类 / Bianchi classification](/concepts/bianchi-classification)
+- [Baker–Campbell–Hausdorff公式 / Baker–Campbell–Hausdorff formula](/concepts/bakercampbellhausdorff-formula)
+- [Bianchi分类 / Bianchi classification](/concepts/bianchi-classification)
 - [SO(3)上的卡 / Charts on SO(3)](/concepts/charts-on-so-3)
 - [圆群 / Circle group](/concepts/circle-group)
 - [典型群 / Classical group](/concepts/classical-group)
 - [紧群 / Compact group](/concepts/compact-group)
-- [复李群 / Complex Lie group](/concepts/complex-lie-group)
+- [复Lie群 / Complex Lie group](/concepts/complex-lie-group)
 - [连续对称 / Continuous symmetry](/concepts/continuous-symmetry)
 - [覆叠群 / Covering group](/concepts/covering-group)
 - [二面体群 / Dihedral group](/concepts/dihedral-group)
 - [离散群 / Discrete group](/concepts/discrete-group)
-- [爱因斯坦群 / Einstein group](/concepts/einstein-group)
-- [欧几里得群 / Euclidean group](/concepts/euclidean-group)
-- [欧拉角 / Euler angles](/concepts/euler-angles)
-- [指数映射 (李群) / Exponential map (Lie theory)](/concepts/exponential-map-lie-theory)
+- [Einstein群 / Einstein group](/concepts/einstein-group)
+- [Euclid群 / Euclidean group](/concepts/euclidean-group)
+- [Euler角 / Euler angles](/concepts/euler-angles)
+- [指数映射 (Lie群) / Exponential map (Lie theory)](/concepts/exponential-map-lie-theory)
 - [一般线性群 / General linear group](/concepts/general-linear-group)
-- [哈尔测度 / Haar measure](/concepts/haar-measure)
-- [海森伯群 / Heisenberg group](/concepts/heisenberg-group)
-- [希尔伯特第五问题 / Hilbert's fifth problem](/concepts/hilbert-s-fifth-problem)
+- [Haar测度 / Haar measure](/concepts/haar-measure)
+- [Heisenberg群 / Heisenberg group](/concepts/heisenberg-group)
+- [Hilbert第五问题 / Hilbert's fifth problem](/concepts/hilbert-s-fifth-problem)
 - [单位连通区 / Identity component](/concepts/identity-component)
 - [瑕旋转 / Improper rotation](/concepts/improper-rotation)
 - [广义正交群 / Indefinite orthogonal group](/concepts/indefinite-orthogonal-group)
 - [无穷小变换 / Infinitesimal transformation](/concepts/infinitesimal-transformation)
 - [等距群 / Isometry group](/concepts/isometry-group)
-- [岩泽分解 / Iwasawa decomposition](/concepts/iwasawa-decomposition)
-- [基灵型 / Killing form](/concepts/killing-form)
-- [基灵矢量场 / Killing vector field](/concepts/killing-vector-field)
-- [克莱因群 / Kleinian group](/concepts/kleinian-group)
+- [Iwasawa分解 / Iwasawa decomposition](/concepts/iwasawa-decomposition)
+- [Killing型 / Killing form](/concepts/killing-form)
+- [Killing矢量场 / Killing vector field](/concepts/killing-vector-field)
+- [Klein群 / Kleinian group](/concepts/kleinian-group)
 - [格子 / Lattice (group)](/concepts/lattice-group)
-- [李代数胚 / Lie algebroid](/concepts/lie-algebroid)
-- [李双代数 / Lie bialgebra](/concepts/lie-bialgebra)
-- [李群胚 / Lie groupoid](/concepts/lie-groupoid)
-- [劳仑兹群 / Lorentz group](/concepts/lorentz-group)
+- [Lie代数胚 / Lie algebroid](/concepts/lie-algebroid)
+- [Lie双代数 / Lie bialgebra](/concepts/lie-bialgebra)
+- [Lie群胚 / Lie groupoid](/concepts/lie-groupoid)
+- [Lorentz群 / Lorentz group](/concepts/lorentz-group)
 - [矩阵指数 / Matrix exponential](/concepts/matrix-exponential)
-- [马尤厄-嘉当形式 / Maurer–Cartan form](/concepts/maurercartan-form)
+- [Maurer–Cartan形式 / Maurer–Cartan form](/concepts/maurercartan-form)
 - [极大紧子群 / Maximal compact subgroup](/concepts/maximal-compact-subgroup)
 - [极大环面 / Maximal torus](/concepts/maximal-torus)
 - [单参数群 / One-parameter group](/concepts/one-parameter-group)
 - [正交群 / Orthogonal group](/concepts/orthogonal-group)
 - [Pin群 / Pin group](/concepts/pin-group)
 - [乒乓引理 / Ping-pong lemma](/concepts/ping-pong-lemma)
-- [庞加莱群 / Poincaré group](/concepts/poincare-group)
+- [Poincaré群 / Poincaré group](/concepts/poincare-group)
 - [射影线性群 / Projective linear group](/concepts/projective-linear-group)
 - [射影酉群 / Projective unitary group](/concepts/projective-unitary-group)
 - [约化群 / Reductive group](/concepts/reductive-group)
 - [根系 (数学) / Root system](/concepts/root-system)
-- [肖特基群 / Schottky group](/concepts/schottky-group)
-- [单李群 / Simple Lie group](/concepts/simple-lie-group)
+- [Schottky群 / Schottky group](/concepts/schottky-group)
+- [单Lie群 / Simple Lie group](/concepts/simple-lie-group)
 - [SL₂(ℝ) / SL2(R)](/concepts/sl2-r)
 - [特殊酉群 / Special unitary group](/concepts/special-unitary-group)
 - [旋量群 / Spin group](/concepts/spin-group)
 - [对称性 (物理学) / Symmetry (physics)](/concepts/symmetry-physics)
 - [辛群 / Symplectic group](/concepts/symplectic-group)
-- [拓朴交换群 / Topological abelian group](/concepts/topological-abelian-group)
+- [拓扑Abel群 / Topological abelian group](/concepts/topological-abelian-group)
 - [拓扑群 / Topological group](/concepts/topological-group)
 - [酉群 / Unitary group](/concepts/unitary-group)
-- [外尔特征标公式 / Weyl character formula](/concepts/weyl-character-formula)
-- [外尔群 / Weyl group](/concepts/weyl-group)
+- [Weyl特征标公式 / Weyl character formula](/concepts/weyl-character-formula)
+- [Weyl群 / Weyl group](/concepts/weyl-group)
 
 ## 分支与历史参考
 

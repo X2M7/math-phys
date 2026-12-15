@@ -1,14 +1,15 @@
 ---
-title: 嘉当子代数 / Cartan subalgebra
-description: 嘉当子代数 — Cartan subalgebra。中英文名称、参考来源与关联词条。
+title: Cartan子代数 / Cartan subalgebra
+description: Cartan子代数 — Cartan subalgebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cartan-subalgebra
-  zh: 嘉当子代数
+  zh: Cartan子代数
   en: Cartan subalgebra
   variants:
     - 嘉當子代數
+    - 嘉当子代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**嘉当子代数** · **Cartan subalgebra**
+**Cartan子代数** · **Cartan subalgebra**
 
 代数 / Algebra
 

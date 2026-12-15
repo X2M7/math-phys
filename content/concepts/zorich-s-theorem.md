@@ -1,13 +1,14 @@
 ---
-title: 卓里奇定理 / Zorich's theorem
-description: 卓里奇定理 — Zorich's theorem。中英文名称、参考来源与关联词条。
+title: Zorich定理 / Zorich's theorem
+description: Zorich定理 — Zorich's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zorich-s-theorem
-  zh: 卓里奇定理
+  zh: Zorich定理
   en: Zorich's theorem
-  variants: []
+  variants:
+    - 卓里奇定理
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卓里奇定理** · **Zorich's theorem**
+**Zorich定理** · **Zorich's theorem**
 
 拓扑学 / Topology
 

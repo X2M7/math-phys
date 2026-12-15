@@ -1,11 +1,11 @@
 ---
-title: 勒贝格控制收敛定理 / Dominated convergence theorem
-description: 勒贝格控制收敛定理 — Dominated convergence theorem。中英文名称、参考来源与关联词条。
+title: Lebesgue控制收敛定理 / Dominated convergence theorem
+description: Lebesgue控制收敛定理 — Dominated convergence theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dominated-convergence-theorem
-  zh: 勒贝格控制收敛定理
+  zh: Lebesgue控制收敛定理
   en: Dominated convergence theorem
   variants:
     - 受制收斂定理
@@ -13,6 +13,7 @@ concept:
     - 勒貝格控制收斂定理
     - dominated convergence theorem
     - Lebesgue's dominated convergence theorem
+    - 勒贝格控制收敛定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒贝格控制收敛定理** · **Dominated convergence theorem**
+**Lebesgue控制收敛定理** · **Dominated convergence theorem**
 
 分析学 / Analysis
 

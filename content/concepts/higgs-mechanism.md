@@ -1,11 +1,11 @@
 ---
-title: 希格斯机制 / Higgs mechanism
-description: 希格斯机制 — Higgs mechanism。中英文名称、参考来源与关联词条。
+title: Higgs机制 / Higgs mechanism
+description: Higgs机制 — Higgs mechanism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: higgs-mechanism
-  zh: 希格斯机制
+  zh: Higgs机制
   en: Higgs mechanism
   variants:
     - 黑格斯机制
@@ -23,6 +23,7 @@ concept:
     - Brout–Englert–Higgs mechanism
     - Englert-Brout-Higgs-Guralnik-Hagen-Kibble mechanism
     - Englert–Brout–Higgs–Guralnik–Hagen–Kibble mechanism
+    - 希格斯机制
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -32,7 +33,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希格斯机制** · **Higgs mechanism**
+**Higgs机制** · **Higgs mechanism**
 
 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

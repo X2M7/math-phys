@@ -1,13 +1,14 @@
 ---
-title: 布洛赫球面 / Bloch sphere
-description: 布洛赫球面 — Bloch sphere。中英文名称、参考来源与关联词条。
+title: Bloch球面 / Bloch sphere
+description: Bloch球面 — Bloch sphere。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bloch-sphere
-  zh: 布洛赫球面
+  zh: Bloch球面
   en: Bloch sphere
-  variants: []
+  variants:
+    - 布洛赫球面
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布洛赫球面** · **Bloch sphere**
+**Bloch球面** · **Bloch sphere**
 
 量子力学与量子信息 / Quantum mechanics and information
 

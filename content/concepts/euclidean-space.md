@@ -1,17 +1,18 @@
 ---
-title: 欧几里得空间 / Euclidean space
-description: 欧几里得空间 — Euclidean space。中英文名称、参考来源与关联词条。
+title: Euclid空间 / Euclidean space
+description: Euclid空间 — Euclidean space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euclidean-space
-  zh: 欧几里得空间
+  zh: Euclid空间
   en: Euclidean space
   variants:
     - 歐幾里得空間
     - Euclidean vector space
     - finite-dimensional real vector space
     - Euclidean n-space
+    - 欧几里得空间
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧几里得空间** · **Euclidean space**
+**Euclid空间** · **Euclidean space**
 
 代数 / Algebra
 

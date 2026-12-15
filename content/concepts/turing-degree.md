@@ -1,11 +1,11 @@
 ---
-title: 不可解度 / Turing degree
-description: 不可解度 — Turing degree。中英文名称、参考来源与关联词条。
+title: Turing度 / Turing degree
+description: Turing度 — Turing degree。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: turing-degree
-  zh: 不可解度
+  zh: Turing度
   en: Turing degree
   variants:
     - degree of unsolvability
@@ -13,6 +13,7 @@ concept:
     - degrees of unsolvability
     - Turing degrees of unsolvability
     - Turing degree of unsolvability
+    - 不可解度
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**不可解度** · **Turing degree**
+**Turing度** · **Turing degree**
 
 数学基础与逻辑 / Foundations and logic
 

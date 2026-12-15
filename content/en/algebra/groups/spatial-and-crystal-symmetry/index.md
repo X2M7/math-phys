@@ -43,10 +43,10 @@ This branch and its subdivisions contain **8 concepts**.
 - [Point groups in three dimensions / 三维点群](/concepts/point-groups-in-three-dimensions)
 - [Crystallographic restriction theorem / 晶体学限制定理](/concepts/crystallographic-restriction-theorem)
 - [Magnetic space group / 磁空间群](/concepts/magnetic-space-group)
-- [Bravais lattice / 布拉菲晶格](/concepts/bravais-lattice)
+- [Bravais lattice / Bravais晶格](/concepts/bravais-lattice)
 - [Reciprocal lattice / 倒易点阵](/concepts/reciprocal-lattice)
 - [Symmetry group / 空间对称群](/concepts/symmetry-group)
-- [Coxeter group / 考克斯特群](/concepts/coxeter-group)
+- [Coxeter group / Coxeter群](/concepts/coxeter-group)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

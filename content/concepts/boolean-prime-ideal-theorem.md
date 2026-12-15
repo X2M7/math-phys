@@ -1,14 +1,15 @@
 ---
-title: 布尔素理想定理 / Boolean prime ideal theorem
-description: 布尔素理想定理 — Boolean prime ideal theorem。中英文名称、参考来源与关联词条。
+title: Boole素理想定理 / Boolean prime ideal theorem
+description: Boole素理想定理 — Boolean prime ideal theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-prime-ideal-theorem
-  zh: 布尔素理想定理
+  zh: Boole素理想定理
   en: Boolean prime ideal theorem
   variants:
     - 布爾素理想定理
+    - 布尔素理想定理
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布尔素理想定理** · **Boolean prime ideal theorem**
+**Boole素理想定理** · **Boolean prime ideal theorem**
 
 离散数学 / Discrete mathematics
 

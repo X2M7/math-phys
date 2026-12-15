@@ -1,16 +1,17 @@
 ---
-title: 豪斯霍尔德变换 / Householder transformation
-description: 豪斯霍尔德变换 — Householder transformation。中英文名称、参考来源与关联词条。
+title: Householder变换 / Householder transformation
+description: Householder变换 — Householder transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: householder-transformation
-  zh: 豪斯霍尔德变换
+  zh: Householder变换
   en: Householder transformation
   variants:
     - Householder reflection
     - elementary reflector
     - 豪斯霍爾德變換
+    - 豪斯霍尔德变换
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**豪斯霍尔德变换** · **Householder transformation**
+**Householder变换** · **Householder transformation**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,15 +1,16 @@
 ---
-title: 汪-山德勒混合律 / Wong–Sandler mixing rule
-description: 汪-山德勒混合律 — Wong–Sandler mixing rule。中英文名称、参考来源与关联词条。
+title: Wong–Sandler混合律 / Wong–Sandler mixing rule
+description: Wong–Sandler混合律 — Wong–Sandler mixing rule。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wongsandler-mixing-rule
-  zh: 汪-山德勒混合律
+  zh: Wong–Sandler混合律
   en: Wong–Sandler mixing rule
   variants:
     - 汪－山德勒混合律
     - Wong-Sandler mixing rule
+    - 汪-山德勒混合律
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汪-山德勒混合律** · **Wong–Sandler mixing rule**
+**Wong–Sandler混合律** · **Wong–Sandler mixing rule**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

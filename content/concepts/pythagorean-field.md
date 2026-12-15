@@ -1,13 +1,14 @@
 ---
-title: 毕达哥拉斯域 / Pythagorean field
-description: 毕达哥拉斯域 — Pythagorean field。中英文名称、参考来源与关联词条。
+title: Pythagoras域 / Pythagorean field
+description: Pythagoras域 — Pythagorean field。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pythagorean-field
-  zh: 毕达哥拉斯域
+  zh: Pythagoras域
   en: Pythagorean field
-  variants: []
+  variants:
+    - 毕达哥拉斯域
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**毕达哥拉斯域** · **Pythagorean field**
+**Pythagoras域** · **Pythagorean field**
 
 代数 / Algebra
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**毕达哥拉斯域**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**毕达哥拉斯域**。
 
 - [术语在线：《数学名词》（1993，第一版）—毕达哥拉斯域](https://www.termonline.cn/wordDetail?base=1&subject=ba88521326a911eea004b068e6519520&termName=%E6%AF%95%E8%BE%BE%E5%93%A5%E6%8B%89%E6%96%AF%E5%9F%9F)（全国科学技术名词审定委员会）。来源原译名：毕达哥拉斯域；原文英文：Pythagorean field。定位：术语编码 04\.0460；数学\_代数学\_代数几何学\_域·多项式；公布年度 1993；记录 ID ba88521326a911eea004b068e6519520。
 

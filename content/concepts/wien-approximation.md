@@ -1,16 +1,17 @@
 ---
-title: 维恩近似 / Wien approximation
-description: 维恩近似 — Wien approximation。中英文名称、参考来源与关联词条。
+title: Wien近似 / Wien approximation
+description: Wien近似 — Wien approximation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wien-approximation
-  zh: 维恩近似
+  zh: Wien近似
   en: Wien approximation
   variants:
     - Wien's radiation law
     - Wien's law
     - 維恩近似
+    - 维恩近似
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维恩近似** · **Wien approximation**
+**Wien近似** · **Wien approximation**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

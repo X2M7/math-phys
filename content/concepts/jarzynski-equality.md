@@ -1,16 +1,16 @@
 ---
-title: 贾辛斯基恒等式 / Jarzynski equality
-description: 贾辛斯基恒等式 — Jarzynski equality。中英文名称、参考来源与关联词条。
+title: Jarzynski恒等式 / Jarzynski equality
+description: Jarzynski恒等式 — Jarzynski equality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jarzynski-equality
-  zh: 贾辛斯基恒等式
+  zh: Jarzynski恒等式
   en: Jarzynski equality
   variants:
-    - Jarzynski恒等式
     - Jarzynski恆等式
     - 賈辛斯基恆等式
+    - 贾辛斯基恒等式
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贾辛斯基恒等式** · **Jarzynski equality**
+**Jarzynski恒等式** · **Jarzynski equality**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

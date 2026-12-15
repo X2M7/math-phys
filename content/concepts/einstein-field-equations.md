@@ -1,11 +1,11 @@
 ---
-title: 爱因斯坦场方程 / Einstein field equations
-description: 爱因斯坦场方程 — Einstein field equations。中英文名称、参考来源与关联词条。
+title: Einstein场方程 / Einstein field equations
+description: Einstein场方程 — Einstein field equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einstein-field-equations
-  zh: 爱因斯坦场方程
+  zh: Einstein场方程
   en: Einstein field equations
   variants:
     - 愛因斯坦場方程式
@@ -16,6 +16,7 @@ concept:
     - 愛因斯坦方程式
     - Einstein's equations
     - 愛因斯坦場方程
+    - 爱因斯坦场方程
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦场方程** · **Einstein field equations**
+**Einstein场方程** · **Einstein field equations**
 
 相对论与引力 / Relativity and gravitation
 

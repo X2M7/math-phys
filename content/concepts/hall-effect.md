@@ -1,14 +1,15 @@
 ---
-title: 霍尔效应 / Hall effect
-description: 霍尔效应 — Hall effect。中英文名称、参考来源与关联词条。
+title: Hall效应 / Hall effect
+description: Hall效应 — Hall effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hall-effect
-  zh: 霍尔效应
+  zh: Hall效应
   en: Hall effect
   variants:
     - 霍爾效應
+    - 霍尔效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍尔效应** · **Hall effect**
+**Hall效应** · **Hall effect**
 
 凝聚态物理 / Condensed matter physics
 

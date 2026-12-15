@@ -1,14 +1,15 @@
 ---
-title: 摩尔型有限状态机 / Moore machine
-description: 摩尔型有限状态机 — Moore machine。中英文名称、参考来源与关联词条。
+title: Moore型有限状态机 / Moore machine
+description: Moore型有限状态机 — Moore machine。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: moore-machine
-  zh: 摩尔型有限状态机
+  zh: Moore型有限状态机
   en: Moore machine
   variants:
     - 摩爾型有限狀態機
+    - 摩尔型有限状态机
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**摩尔型有限状态机** · **Moore machine**
+**Moore型有限状态机** · **Moore machine**
 
 数学基础与逻辑 / Foundations and logic
 

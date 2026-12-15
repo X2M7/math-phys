@@ -1,17 +1,18 @@
 ---
-title: 布尔函数 / Boolean function
-description: 布尔函数 — Boolean function。中英文名称、参考来源与关联词条。
+title: Boole函数 / Boolean function
+description: Boole函数 — Boolean function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-function
-  zh: 布尔函数
+  zh: Boole函数
   en: Boolean function
   variants:
     - 布爾函數
     - 布林函數
     - Boolean operation
     - logic function
+    - 布尔函数
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布尔函数** · **Boolean function**
+**Boole函数** · **Boolean function**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic · 数论 / Number theory
 

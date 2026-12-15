@@ -1,11 +1,11 @@
 ---
-title: 玻色–爱因斯坦统计 / Bose–Einstein statistics
-description: 玻色–爱因斯坦统计 — Bose–Einstein statistics。中英文名称、参考来源与关联词条。
+title: Bose–Einstein统计 / Bose–Einstein statistics
+description: Bose–Einstein统计 — Bose–Einstein statistics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boseeinstein-statistics
-  zh: 玻色–爱因斯坦统计
+  zh: Bose–Einstein统计
   en: Bose–Einstein statistics
   variants:
     - 玻色-爱因斯坦统计
@@ -17,6 +17,7 @@ concept:
     - Bose distribution function
     - B–E statistics
     - 玻色–愛因斯坦統計
+    - 玻色–爱因斯坦统计
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻色–爱因斯坦统计** · **Bose–Einstein statistics**
+**Bose–Einstein统计** · **Bose–Einstein statistics**
 
 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

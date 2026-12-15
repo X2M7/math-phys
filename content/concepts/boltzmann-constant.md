@@ -1,16 +1,17 @@
 ---
-title: 波兹曼常数 / Boltzmann constant
-description: 波兹曼常数 — Boltzmann constant。中英文名称、参考来源与关联词条。
+title: Boltzmann常数 / Boltzmann constant
+description: Boltzmann常数 — Boltzmann constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boltzmann-constant
-  zh: 波兹曼常数
+  zh: Boltzmann常数
   en: Boltzmann constant
   variants:
     - 玻尔兹曼常数
     - 玻耳兹曼常数
     - 波茲曼常數
+    - 波兹曼常数
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**波兹曼常数** · **Boltzmann constant**
+**Boltzmann常数** · **Boltzmann constant**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

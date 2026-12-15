@@ -1,5 +1,5 @@
 ---
-title: 域与伽罗瓦理论
+title: 域与Galois理论
 description: 多项式可解性、域扩张及其自同构群。
 lang: zh
 alt: /en/algebra/rings-and-fields/fields-and-galois-theory/
@@ -13,7 +13,7 @@ treeNode: algebra-rings-and-fields-fields-and-galois-theory
 treePathZh:
   - 代数
   - 环、模与域
-  - 域与伽罗瓦理论
+  - 域与Galois理论
 treePathEn:
   - Algebra
   - Rings, modules, and fields
@@ -63,29 +63,29 @@ treeConcepts:
 - [域 (数学) / Field (mathematics)](/concepts/field-mathematics)
 - [域扩张 / Field extension](/concepts/field-extension)
 - [代数扩张 / Algebraic extension](/concepts/algebraic-extension)
-- [伽罗瓦理论 / Galois theory](/concepts/galois-theory)
-- [伽罗瓦群 / Galois group](/concepts/galois-group)
+- [Galois理论 / Galois theory](/concepts/galois-theory)
+- [Galois群 / Galois group](/concepts/galois-group)
 - [分裂域 / Splitting field](/concepts/splitting-field)
 - [有限域 / Finite field](/concepts/finite-field)
 - [代数闭域 / Algebraically closed field](/concepts/algebraically-closed-field)
-- [绝对伽罗瓦群 / Absolute Galois group](/concepts/absolute-galois-group)
+- [绝对Galois群 / Absolute Galois group](/concepts/absolute-galois-group)
 - [代数函数 / Algebraic function](/concepts/algebraic-function)
 - [代数独立 / Algebraic independence](/concepts/algebraic-independence)
 - [完全域 / Complete field](/concepts/complete-field)
-- [微分伽罗瓦理论 / Differential Galois theory](/concepts/differential-galois-theory)
+- [微分Galois理论 / Differential Galois theory](/concepts/differential-galois-theory)
 - [分式环 / Field of fractions](/concepts/field-of-fractions)
 - [形式实域 / Formally real field](/concepts/formally-real-field)
-- [弗罗贝尼乌斯自同态 / Frobenius endomorphism](/concepts/frobenius-endomorphism)
-- [伽罗瓦扩张 / Galois extension](/concepts/galois-extension)
+- [Frobenius自同态 / Frobenius endomorphism](/concepts/frobenius-endomorphism)
+- [Galois扩张 / Galois extension](/concepts/galois-extension)
 - [基域 / Ground field](/concepts/ground-field)
-- [亨泽尔引理 / Hensel's lemma](/concepts/hensel-s-lemma)
-- [刘维尔定理 (微分代数) / Liouville's theorem (differential algebra)](/concepts/liouville-s-theorem-differential-algebra)
+- [Hensel引理 / Hensel's lemma](/concepts/hensel-s-lemma)
+- [Liouville定理 (微分代数) / Liouville's theorem (differential algebra)](/concepts/liouville-s-theorem-differential-algebra)
 - [极小多项式 / Minimal polynomial (field theory)](/concepts/minimal-polynomial-field-theory)
 - [正规扩张 / Normal extension](/concepts/normal-extension)
 - [有序域 / Ordered field](/concepts/ordered-field)
 - [完满域 / Perfect field](/concepts/perfect-field)
 - [本原元定理 / Primitive element theorem](/concepts/primitive-element-theorem)
-- [毕达哥拉斯域 / Pythagorean field](/concepts/pythagorean-field)
+- [Pythagoras域 / Pythagorean field](/concepts/pythagorean-field)
 - [拟代数闭域 / Quasi-algebraically closed field](/concepts/quasi-algebraically-closed-field)
 - [实闭域 / Real closed field](/concepts/real-closed-field)
 - [可分扩张 / Separable extension](/concepts/separable-extension)

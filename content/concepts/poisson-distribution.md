@@ -1,15 +1,16 @@
 ---
-title: 卜瓦松分布 / Poisson distribution
-description: 卜瓦松分布 — Poisson distribution。中英文名称、参考来源与关联词条。
+title: Poisson分布 / Poisson distribution
+description: Poisson分布 — Poisson distribution。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-distribution
-  zh: 卜瓦松分布
+  zh: Poisson分布
   en: Poisson distribution
   variants:
     - 泊松分布
     - law of small numbers
+    - 卜瓦松分布
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卜瓦松分布** · **Poisson distribution**
+**Poisson分布** · **Poisson distribution**
 
 概率与统计 / Probability and statistics
 

@@ -1,15 +1,16 @@
 ---
-title: 梭罗维模型 / Solovay model
-description: 梭罗维模型 — Solovay model。中英文名称、参考来源与关联词条。
+title: Solovay模型 / Solovay model
+description: Solovay模型 — Solovay model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: solovay-model
-  zh: 梭罗维模型
+  zh: Solovay模型
   en: Solovay model
   variants:
     - Solovay's theorem
     - 梭羅維模型
+    - 梭罗维模型
   subjects:
     - 分析学 / Analysis
     - 数学基础与逻辑 / Foundations and logic
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**梭罗维模型** · **Solovay model**
+**Solovay模型** · **Solovay model**
 
 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic
 

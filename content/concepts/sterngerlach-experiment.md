@@ -1,11 +1,11 @@
 ---
-title: 施特恩-格拉赫实验 / Stern–Gerlach experiment
-description: 施特恩-格拉赫实验 — Stern–Gerlach experiment。中英文名称、参考来源与关联词条。
+title: Stern–Gerlach实验 / Stern–Gerlach experiment
+description: Stern–Gerlach实验 — Stern–Gerlach experiment。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sterngerlach-experiment
-  zh: 施特恩-格拉赫实验
+  zh: Stern–Gerlach实验
   en: Stern–Gerlach experiment
   variants:
     - 施特恩－格拉赫实验
@@ -13,6 +13,7 @@ concept:
     - 施特恩－格拉赫實驗
     - 斯特恩-革拉赫實驗
     - 施特恩-格拉赫實驗
+    - 施特恩-格拉赫实验
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**施特恩-格拉赫实验** · **Stern–Gerlach experiment**
+**Stern–Gerlach实验** · **Stern–Gerlach experiment**
 
 量子力学与量子信息 / Quantum mechanics and information
 

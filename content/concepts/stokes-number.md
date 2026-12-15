@@ -1,15 +1,16 @@
 ---
-title: 斯托克斯数 / Stokes number
-description: 斯托克斯数 — Stokes number。中英文名称、参考来源与关联词条。
+title: Stokes数 / Stokes number
+description: Stokes数 — Stokes number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stokes-number
-  zh: 斯托克斯数
+  zh: Stokes数
   en: Stokes number
   variants:
     - Stokes time number
     - 斯托克斯數
+    - 斯托克斯数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯托克斯数** · **Stokes number**
+**Stokes数** · **Stokes number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

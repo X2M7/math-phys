@@ -1,15 +1,16 @@
 ---
-title: 埃纳斯托轮廓 / Einasto profile
-description: 埃纳斯托轮廓 — Einasto profile。中英文名称、参考来源与关联词条。
+title: Einasto轮廓 / Einasto profile
+description: Einasto轮廓 — Einasto profile。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einasto-profile
-  zh: 埃纳斯托轮廓
+  zh: Einasto轮廓
   en: Einasto profile
   variants:
     - Einasto model
     - 埃納斯托輪廓
+    - 埃纳斯托轮廓
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃纳斯托轮廓** · **Einasto profile**
+**Einasto轮廓** · **Einasto profile**
 
 宇宙学 / Cosmology
 

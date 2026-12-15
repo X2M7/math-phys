@@ -1,16 +1,17 @@
 ---
-title: 吉伯 (单位) / Gilbert (unit)
-description: 吉伯 (单位) — Gilbert (unit)。中英文名称、参考来源与关联词条。
+title: Gilbert (单位) / Gilbert (unit)
+description: Gilbert (单位) — Gilbert (unit)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gilbert-unit
-  zh: 吉伯 (单位)
+  zh: Gilbert (单位)
   en: Gilbert (unit)
   variants:
     - gilbert
     - Gb
     - 吉伯 (單位)
+    - 吉伯 (单位)
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吉伯 \(单位\)** · **Gilbert \(unit\)**
+**Gilbert \(单位\)** · **Gilbert \(unit\)**
 
 凝聚态物理 / Condensed matter physics
 

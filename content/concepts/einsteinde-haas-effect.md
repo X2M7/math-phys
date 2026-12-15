@@ -1,16 +1,17 @@
 ---
-title: 爱因斯坦-德哈斯效应 / Einstein–de Haas effect
-description: 爱因斯坦-德哈斯效应 — Einstein–de Haas effect。中英文名称、参考来源与关联词条。
+title: Einstein–de Haas效应 / Einstein–de Haas effect
+description: Einstein–de Haas效应 — Einstein–de Haas effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einsteinde-haas-effect
-  zh: 爱因斯坦-德哈斯效应
+  zh: Einstein–de Haas效应
   en: Einstein–de Haas effect
   variants:
     - 爱因斯坦－德哈斯效应
     - Einstein–De Haas effect
     - 愛因斯坦-德哈斯效應
+    - 爱因斯坦-德哈斯效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦-德哈斯效应** · **Einstein–de Haas effect**
+**Einstein–de Haas效应** · **Einstein–de Haas effect**
 
 凝聚态物理 / Condensed matter physics
 

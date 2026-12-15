@@ -1,13 +1,14 @@
 ---
-title: 傅里叶积分算子 / Fourier integral operator
-description: 傅里叶积分算子 — Fourier integral operator。中英文名称、参考来源与关联词条。
+title: Fourier积分算子 / Fourier integral operator
+description: Fourier积分算子 — Fourier integral operator。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fourier-integral-operator
-  zh: 傅里叶积分算子
+  zh: Fourier积分算子
   en: Fourier integral operator
-  variants: []
+  variants:
+    - 傅里叶积分算子
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**傅里叶积分算子** · **Fourier integral operator**
+**Fourier积分算子** · **Fourier integral operator**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**傅里叶积分算子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**傅里叶积分算子**。
 
 - [术语在线：《数学名词》（1993，第一版）—傅里叶积分算子](https://www.termonline.cn/wordDetail?base=1&subject=9a7ea0a826a911eea923b068e6519520&termName=%E5%82%85%E9%87%8C%E5%8F%B6%E7%A7%AF%E5%88%86%E7%AE%97%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：傅里叶积分算子；原文英文：Fourier integral operator。定位：术语编码 06\.0477；数学\_微分方程\_积分方程\_偏微分方程；公布年度 1993；记录 ID 9a7ea0a826a911eea923b068e6519520。
 

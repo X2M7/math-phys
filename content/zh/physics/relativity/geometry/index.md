@@ -1,6 +1,6 @@
 ---
 title: 时空几何与引力场方程
-description: 度规、曲率、因果结构与爱因斯坦方程的几何形式。
+description: 度规、曲率、因果结构与Einstein方程的几何形式。
 lang: zh
 alt: /en/physics/relativity/geometry/
 pageType: concept-tree
@@ -70,7 +70,7 @@ treeConcepts:
 
 [数学物理 Wiki](/zh/) → [物理学](/zh/physics/) → [相对论与引力](/zh/physics/relativity/)
 
-度规、曲率、因果结构与爱因斯坦方程的几何形式。
+度规、曲率、因果结构与Einstein方程的几何形式。
 
 本分支及下级分类收录 **45 个概念**。
 
@@ -80,42 +80,42 @@ treeConcepts:
 - [等效原理 / Equivalence principle](/concepts/equivalence-principle)
 - [时空 / Spacetime](/concepts/spacetime)
 - [测地线 / Geodesic](/concepts/geodesic)
-- [爱因斯坦场方程 / Einstein field equations](/concepts/einstein-field-equations)
-- [爱因斯坦张量 / Einstein tensor](/concepts/einstein-tensor)
+- [Einstein场方程 / Einstein field equations](/concepts/einstein-field-equations)
+- [Einstein张量 / Einstein tensor](/concepts/einstein-tensor)
 - [因果结构 / Causal structure](/concepts/causal-structure)
 - [质心座标时 / Barycentric Coordinate Time](/concepts/barycentric-coordinate-time)
-- [柯西视界 / Cauchy horizon](/concepts/cauchy-horizon)
-- [克里斯托费尔符号 / Christoffel symbols](/concepts/christoffel-symbols)
+- [Cauchy视界 / Cauchy horizon](/concepts/cauchy-horizon)
+- [Christoffel符号 / Christoffel symbols](/concepts/christoffel-symbols)
 - [复时空 / Complex spacetime](/concepts/complex-spacetime)
 - [弯曲空间 / Curved space](/concepts/curved-space)
 - [弯曲时空 / Curved spacetime](/concepts/curved-spacetime)
 - [微分同胚 / Diffeomorphism](/concepts/diffeomorphism)
-- [弯曲时空中的狄拉克方程 / Dirac equation in curved spacetime](/concepts/dirac-equation-in-curved-spacetime)
-- [爱因斯坦-希尔伯特作用量 / Einstein–Hilbert action](/concepts/einsteinhilbert-action)
+- [弯曲时空中的Dirac方程 / Dirac equation in curved spacetime](/concepts/dirac-equation-in-curved-spacetime)
+- [Einstein–Hilbert作用量 / Einstein–Hilbert action](/concepts/einsteinhilbert-action)
 - [电磁应力-能量张量 / Electromagnetic stress–energy tensor](/concepts/electromagnetic-stressenergy-tensor)
 - [能量条件 / Energy condition](/concepts/energy-condition)
 - [四维空间 / Four-dimensional space](/concepts/four-dimensional-space)
 - [四维张量 / Four-tensor](/concepts/four-tensor)
 - [四维矢量 / Four-vector](/concepts/four-vector)
 - [广义协变性 / General covariance](/concepts/general-covariance)
-- [杰勒西群 / Geroch group](/concepts/geroch-group)
+- [Geroch群 / Geroch group](/concepts/geroch-group)
 - [空穴论证 / Hole argument](/concepts/hole-argument)
 - [光锥 / Light cone](/concepts/light-cone)
 - [线元 / Line element](/concepts/line-element)
 - [广义相对论中的质量 / Mass in general relativity](/concepts/mass-in-general-relativity)
-- [弯曲时空中的麦克斯韦方程组 / Maxwell's equations in curved spacetime](/concepts/maxwell-s-equations-in-curved-spacetime)
-- [闵考斯基时空 / Minkowski spacetime](/concepts/minkowski-spacetime)
+- [弯曲时空中的Maxwell方程组 / Maxwell's equations in curved spacetime](/concepts/maxwell-s-equations-in-curved-spacetime)
+- [Minkowski时空 / Minkowski spacetime](/concepts/minkowski-spacetime)
 - [多时间维度 / Multiple time dimensions](/concepts/multiple-time-dimensions)
-- [纽曼-彭罗斯形式体系 / Newman–Penrose formalism](/concepts/newmanpenrose-formalism)
-- [彭罗斯图 / Penrose diagram](/concepts/penrose-diagram)
-- [彼得罗夫分类 / Petrov classification](/concepts/petrov-classification)
+- [Newman–Penrose形式体系 / Newman–Penrose formalism](/concepts/newmanpenrose-formalism)
+- [Penrose图 / Penrose diagram](/concepts/penrose-diagram)
+- [Petrov分类 / Petrov classification](/concepts/petrov-classification)
 - [正能量定理 / Positive energy theorem](/concepts/positive-energy-theorem)
 - [弯曲时空中的量子场论 / Quantum field theory in curved spacetime](/concepts/quantum-field-theory-in-curved-spacetime)
-- [雷乔杜里方程 / Raychaudhuri equation](/concepts/raychaudhuri-equation)
-- [里奇标量 (纽曼-彭罗斯形式) / Ricci scalars (Newman–Penrose formalism)](/concepts/ricci-scalars-newmanpenrose-formalism)
+- [Raychaudhuri方程 / Raychaudhuri equation](/concepts/raychaudhuri-equation)
+- [Ricci标量 (Newman–Penrose形式) / Ricci scalars (Newman–Penrose formalism)](/concepts/ricci-scalars-newmanpenrose-formalism)
 - [空间 / Space](/concepts/space)
 - [时空代数 / Spacetime algebra](/concepts/spacetime-algebra)
-- [闵可夫斯基图 / Spacetime diagram](/concepts/spacetime-diagram)
+- [Minkowski图 / Spacetime diagram](/concepts/spacetime-diagram)
 - [时空拓扑 / Spacetime topology](/concepts/spacetime-topology)
 - [应力-能量张量 / Stress–energy tensor](/concepts/stressenergy-tensor)
 - [时间 / Time](/concepts/time)

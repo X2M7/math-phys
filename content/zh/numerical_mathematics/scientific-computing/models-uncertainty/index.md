@@ -42,7 +42,7 @@ treeConcepts:
 - [计算统计学 / Computational statistics](/concepts/computational-statistics)
 - [多物理场 / Multiphysics simulation](/concepts/multiphysics-simulation)
 - [代理模型 / Surrogate model](/concepts/surrogate-model)
-- [玻恩-奥本海默近似 / Born–Oppenheimer approximation](/concepts/bornoppenheimer-approximation)
+- [Born–Oppenheimer近似 / Born–Oppenheimer approximation](/concepts/bornoppenheimer-approximation)
 - [密度泛函理论 / Density functional theory](/concepts/density-functional-theory)
 - [响应曲面法 / Response surface methodology](/concepts/response-surface-methodology)
 

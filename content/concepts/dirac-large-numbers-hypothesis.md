@@ -1,15 +1,16 @@
 ---
-title: 大数假说 / Dirac large numbers hypothesis
-description: 大数假说 — Dirac large numbers hypothesis。中英文名称、参考来源与关联词条。
+title: Dirac大数假说 / Dirac large numbers hypothesis
+description: Dirac大数假说 — Dirac large numbers hypothesis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-large-numbers-hypothesis
-  zh: 大数假说
+  zh: Dirac大数假说
   en: Dirac large numbers hypothesis
   variants:
     - LNH
     - 大數假說
+    - 大数假说
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**大数假说** · **Dirac large numbers hypothesis**
+**Dirac大数假说** · **Dirac large numbers hypothesis**
 
 宇宙学 / Cosmology
 

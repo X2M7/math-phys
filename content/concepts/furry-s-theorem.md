@@ -1,13 +1,14 @@
 ---
-title: 富利定理 / Furry's theorem
-description: 富利定理 — Furry's theorem。中英文名称、参考来源与关联词条。
+title: Furry定理 / Furry's theorem
+description: Furry定理 — Furry's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: furry-s-theorem
-  zh: 富利定理
+  zh: Furry定理
   en: Furry's theorem
-  variants: []
+  variants:
+    - 富利定理
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**富利定理** · **Furry's theorem**
+**Furry定理** · **Furry's theorem**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

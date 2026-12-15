@@ -1,11 +1,11 @@
 ---
-title: 三不互扣环 / Borromean rings
-description: 三不互扣环 — Borromean rings。中英文名称、参考来源与关联词条。
+title: Borromeo环 / Borromean rings
+description: Borromeo环 — Borromean rings。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: borromean-rings
-  zh: 三不互扣环
+  zh: Borromeo环
   en: Borromean rings
   variants:
     - 博罗梅奥连环
@@ -13,6 +13,7 @@ concept:
     - 博羅梅奧連環
     - L6a4
     - 三不互扣環
+    - 三不互扣环
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**三不互扣环** · **Borromean rings**
+**Borromeo环** · **Borromean rings**
 
 拓扑学 / Topology
 

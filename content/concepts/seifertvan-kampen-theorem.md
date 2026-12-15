@@ -1,17 +1,18 @@
 ---
-title: 塞弗特-范坎彭定理 / Seifert–Van Kampen theorem
-description: 塞弗特-范坎彭定理 — Seifert–Van Kampen theorem。中英文名称、参考来源与关联词条。
+title: Seifert–Van Kampen定理 / Seifert–Van Kampen theorem
+description: Seifert–Van Kampen定理 — Seifert–Van Kampen theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: seifertvan-kampen-theorem
-  zh: 塞弗特-范坎彭定理
+  zh: Seifert–Van Kampen定理
   en: Seifert–Van Kampen theorem
   variants:
     - 塞弗特－范坎彭定理
     - Seifert–van Kampen theorem
     - Seifert-van Kampen theorem
     - van Kampen theorem
+    - 塞弗特-范坎彭定理
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**塞弗特-范坎彭定理** · **Seifert–Van Kampen theorem**
+**Seifert–Van Kampen定理** · **Seifert–Van Kampen theorem**
 
 拓扑学 / Topology
 

@@ -1,15 +1,16 @@
 ---
-title: 哈伯气泡 / Hubble bubble (astronomy)
-description: 哈伯气泡 — Hubble bubble (astronomy)。中英文名称、参考来源与关联词条。
+title: Hubble气泡 / Hubble bubble (astronomy)
+description: Hubble气泡 — Hubble bubble (astronomy)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hubble-bubble-astronomy
-  zh: 哈伯气泡
+  zh: Hubble气泡
   en: Hubble bubble (astronomy)
   variants:
     - Hubble bubble
     - 哈伯氣泡
+    - 哈伯气泡
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈伯气泡** · **Hubble bubble \(astronomy\)**
+**Hubble气泡** · **Hubble bubble \(astronomy\)**
 
 宇宙学 / Cosmology
 

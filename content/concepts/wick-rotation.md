@@ -1,14 +1,15 @@
 ---
-title: 威克转动 / Wick rotation
-description: 威克转动 — Wick rotation。中英文名称、参考来源与关联词条。
+title: Wick转动 / Wick rotation
+description: Wick转动 — Wick rotation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wick-rotation
-  zh: 威克转动
+  zh: Wick转动
   en: Wick rotation
   variants:
     - 威克轉動
+    - 威克转动
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**威克转动** · **Wick rotation**
+**Wick转动** · **Wick rotation**
 
 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

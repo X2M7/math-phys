@@ -1,15 +1,16 @@
 ---
-title: 兰道-拉马努金常数 / Landau–Ramanujan constant
-description: 兰道-拉马努金常数 — Landau–Ramanujan constant。中英文名称、参考来源与关联词条。
+title: Landau–Ramanujan常数 / Landau–Ramanujan constant
+description: Landau–Ramanujan常数 — Landau–Ramanujan constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: landauramanujan-constant
-  zh: 兰道-拉马努金常数
+  zh: Landau–Ramanujan常数
   en: Landau–Ramanujan constant
   variants:
     - 朗道-拉马努金常数
     - 蘭道-拉馬努金常數
+    - 兰道-拉马努金常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**兰道-拉马努金常数** · **Landau–Ramanujan constant**
+**Landau–Ramanujan常数** · **Landau–Ramanujan constant**
 
 数论 / Number theory
 

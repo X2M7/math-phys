@@ -1,15 +1,16 @@
 ---
-title: 伐里农定理 (力学) / Varignon's theorem (mechanics)
-description: 伐里农定理 (力学) — Varignon's theorem (mechanics)。中英文名称、参考来源与关联词条。
+title: Varignon定理 (力学) / Varignon's theorem (mechanics)
+description: Varignon定理 (力学) — Varignon's theorem (mechanics)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: varignon-s-theorem-mechanics
-  zh: 伐里农定理 (力学)
+  zh: Varignon定理 (力学)
   en: Varignon's theorem (mechanics)
   variants:
     - 伐里农定理
     - 伐里農定理 (力學)
+    - 伐里农定理 (力学)
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伐里农定理 \(力学\)** · **Varignon's theorem \(mechanics\)**
+**Varignon定理 \(力学\)** · **Varignon's theorem \(mechanics\)**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

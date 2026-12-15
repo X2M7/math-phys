@@ -1,16 +1,17 @@
 ---
-title: 内维尔Θ函数 / Neville theta functions
-description: 内维尔Θ函数 — Neville theta functions。中英文名称、参考来源与关联词条。
+title: NevilleΘ函数 / Neville theta functions
+description: NevilleΘ函数 — Neville theta functions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: neville-theta-functions
-  zh: 内维尔Θ函数
+  zh: NevilleΘ函数
   en: Neville theta functions
   variants:
     - 内维尔Θ函數
     - Neville Theta functions
     - 內維爾Θ函數
+    - 内维尔Θ函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**内维尔Θ函数** · **Neville theta functions**
+**NevilleΘ函数** · **Neville theta functions**
 
 分析学 / Analysis
 

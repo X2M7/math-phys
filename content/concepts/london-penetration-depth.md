@@ -1,15 +1,16 @@
 ---
-title: 伦敦穿透深度 / London penetration depth
-description: 伦敦穿透深度 — London penetration depth。中英文名称、参考来源与关联词条。
+title: London穿透深度 / London penetration depth
+description: London穿透深度 — London penetration depth。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: london-penetration-depth
-  zh: 伦敦穿透深度
+  zh: London穿透深度
   en: London penetration depth
   variants:
     - penetration depth
     - 倫敦穿透深度
+    - 伦敦穿透深度
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伦敦穿透深度** · **London penetration depth**
+**London穿透深度** · **London penetration depth**
 
 凝聚态物理 / Condensed matter physics
 

@@ -1,16 +1,17 @@
 ---
-title: 黑克代数 / Iwahori–Hecke algebra
-description: 黑克代数 — Iwahori–Hecke algebra。中英文名称、参考来源与关联词条。
+title: Iwahori–Hecke代数 / Iwahori–Hecke algebra
+description: Iwahori–Hecke代数 — Iwahori–Hecke algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: iwahorihecke-algebra
-  zh: 黑克代数
+  zh: Iwahori–Hecke代数
   en: Iwahori–Hecke algebra
   variants:
     - Hecke代数
     - Hecke代數
     - 黑克代數
+    - 黑克代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黑克代数** · **Iwahori–Hecke algebra**
+**Iwahori–Hecke代数** · **Iwahori–Hecke algebra**
 
 代数 / Algebra
 

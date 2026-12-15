@@ -1,15 +1,16 @@
 ---
-title: 埃瓦尔德求和 / Ewald summation
-description: 埃瓦尔德求和 — Ewald summation。中英文名称、参考来源与关联词条。
+title: Ewald求和 / Ewald summation
+description: Ewald求和 — Ewald summation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ewald-summation
-  zh: 埃瓦尔德求和
+  zh: Ewald求和
   en: Ewald summation
   variants:
     - 埃瓦爾德求和
     - Ewald method
+    - 埃瓦尔德求和
   subjects:
     - 分析学 / Analysis
     - 电磁学与光学 / Electromagnetism and optics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃瓦尔德求和** · **Ewald summation**
+**Ewald求和** · **Ewald summation**
 
 分析学 / Analysis · 电磁学与光学 / Electromagnetism and optics
 

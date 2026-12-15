@@ -1,14 +1,15 @@
 ---
-title: 费米面 / Fermi surface
-description: 费米面 — Fermi surface。中英文名称、参考来源与关联词条。
+title: Fermi面 / Fermi surface
+description: Fermi面 — Fermi surface。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermi-surface
-  zh: 费米面
+  zh: Fermi面
   en: Fermi surface
   variants:
     - 費米面
+    - 费米面
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米面** · **Fermi surface**
+**Fermi面** · **Fermi surface**
 
 凝聚态物理 / Condensed matter physics
 

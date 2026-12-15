@@ -1,14 +1,15 @@
 ---
-title: 欧拉正合列 / Euler sequence
-description: 欧拉正合列 — Euler sequence。中英文名称、参考来源与关联词条。
+title: Euler正合列 / Euler sequence
+description: Euler正合列 — Euler sequence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-sequence
-  zh: 欧拉正合列
+  zh: Euler正合列
   en: Euler sequence
   variants:
     - 歐拉正合列
+    - 欧拉正合列
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉正合列** · **Euler sequence**
+**Euler正合列** · **Euler sequence**
 
 几何学 / Geometry
 

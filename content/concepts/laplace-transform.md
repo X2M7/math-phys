@@ -1,11 +1,11 @@
 ---
-title: 拉普拉斯变换 / Laplace transform
-description: 拉普拉斯变换 — Laplace transform。中英文名称、参考来源与关联词条。
+title: Laplace变换 / Laplace transform
+description: Laplace变换 — Laplace transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplace-transform
-  zh: 拉普拉斯变换
+  zh: Laplace变换
   en: Laplace transform
   variants:
     - 拉氏轉換
@@ -16,6 +16,7 @@ concept:
     - 拉普拉斯變換
     - Laplace domain
     - one-sided Laplace transform
+    - 拉普拉斯变换
   subjects:
     - 分析学 / Analysis
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯变换** · **Laplace transform**
+**Laplace变换** · **Laplace transform**
 
 分析学 / Analysis · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

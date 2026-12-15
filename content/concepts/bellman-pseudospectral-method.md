@@ -1,14 +1,15 @@
 ---
-title: 贝尔曼拟谱法 / Bellman pseudospectral method
-description: 贝尔曼拟谱法 — Bellman pseudospectral method。中英文名称、参考来源与关联词条。
+title: Bellman拟谱法 / Bellman pseudospectral method
+description: Bellman拟谱法 — Bellman pseudospectral method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bellman-pseudospectral-method
-  zh: 贝尔曼拟谱法
+  zh: Bellman拟谱法
   en: Bellman pseudospectral method
   variants:
     - 貝爾曼擬譜法
+    - 贝尔曼拟谱法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔曼拟谱法** · **Bellman pseudospectral method**
+**Bellman拟谱法** · **Bellman pseudospectral method**
 
 数值分析与优化 / Numerical analysis and optimization
 

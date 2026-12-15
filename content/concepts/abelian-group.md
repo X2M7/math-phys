@@ -1,18 +1,17 @@
 ---
-title: 阿贝尔群 / Abelian group
-description: 阿贝尔群 — Abelian group。中英文名称、参考来源与关联词条。
+title: Abel群 / Abelian group
+description: Abel群 — Abelian group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: abelian-group
-  zh: 阿贝尔群
+  zh: Abel群
   en: Abelian group
   variants:
     - 可交换群
     - 交换群
     - 加群
     - 可置換群
-    - Abel群
     - 乘法群
     - 可換群
     - 加法群
@@ -20,6 +19,7 @@ concept:
     - 可交換群
     - abelian group
     - commutative group
+    - 阿贝尔群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -28,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿贝尔群** · **Abelian group**
+**Abel群** · **Abelian group**
 
 代数 / Algebra
 

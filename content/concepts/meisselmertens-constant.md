@@ -1,14 +1,15 @@
 ---
-title: Meissel-Mertens常数 / Meissel–Mertens constant
-description: Meissel-Mertens常数 — Meissel–Mertens constant。中英文名称、参考来源与关联词条。
+title: Meissel–Mertens常数 / Meissel–Mertens constant
+description: Meissel–Mertens常数 — Meissel–Mertens constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: meisselmertens-constant
-  zh: Meissel-Mertens常数
+  zh: Meissel–Mertens常数
   en: Meissel–Mertens constant
   variants:
     - Meissel-Mertens常數
+    - Meissel-Mertens常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Meissel-Mertens常数** · **Meissel–Mertens constant**
+**Meissel–Mertens常数** · **Meissel–Mertens constant**
 
 数论 / Number theory
 

@@ -1,15 +1,16 @@
 ---
-title: 布里渊区 / Brillouin zone
-description: 布里渊区 — Brillouin zone。中英文名称、参考来源与关联词条。
+title: Brillouin区 / Brillouin zone
+description: Brillouin区 — Brillouin zone。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brillouin-zone
-  zh: 布里渊区
+  zh: Brillouin区
   en: Brillouin zone
   variants:
     - 布里元區
     - 布里淵區
+    - 布里渊区
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布里渊区** · **Brillouin zone**
+**Brillouin区** · **Brillouin zone**
 
 凝聚态物理 / Condensed matter physics
 

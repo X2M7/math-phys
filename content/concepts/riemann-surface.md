@@ -1,14 +1,15 @@
 ---
-title: 黎曼曲面 / Riemann surface
-description: 黎曼曲面 — Riemann surface。中英文名称、参考来源与关联词条。
+title: Riemann曲面 / Riemann surface
+description: Riemann曲面 — Riemann surface。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemann-surface
-  zh: 黎曼曲面
+  zh: Riemann曲面
   en: Riemann surface
   variants:
     - 黎曼面
+    - 黎曼曲面
   subjects:
     - 分析学 / Analysis
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼曲面** · **Riemann surface**
+**Riemann曲面** · **Riemann surface**
 
 分析学 / Analysis · 几何学 / Geometry
 

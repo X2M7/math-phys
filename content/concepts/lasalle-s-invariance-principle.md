@@ -1,15 +1,16 @@
 ---
-title: 拉萨尔不变集原理 / LaSalle's invariance principle
-description: 拉萨尔不变集原理 — LaSalle's invariance principle。中英文名称、参考来源与关联词条。
+title: LaSalle不变集原理 / LaSalle's invariance principle
+description: LaSalle不变集原理 — LaSalle's invariance principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lasalle-s-invariance-principle
-  zh: 拉萨尔不变集原理
+  zh: LaSalle不变集原理
   en: LaSalle's invariance principle
   variants:
     - Krasovskii–LaSalle principle
     - 拉薩爾不變集原理
+    - 拉萨尔不变集原理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉萨尔不变集原理** · **LaSalle's invariance principle**
+**LaSalle不变集原理** · **LaSalle's invariance principle**
 
 微分方程与动力系统 / Differential equations and dynamics
 

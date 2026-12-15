@@ -1,16 +1,17 @@
 ---
-title: 苏丹函数 / Sudan function
-description: 苏丹函数 — Sudan function。中英文名称、参考来源与关联词条。
+title: Sudan函数 / Sudan function
+description: Sudan函数 — Sudan function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sudan-function
-  zh: 苏丹函数
+  zh: Sudan函数
   en: Sudan function
   variants:
     - Sudan函數
     - 蘇丹函數
     - Sudan函式
+    - 苏丹函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**苏丹函数** · **Sudan function**
+**Sudan函数** · **Sudan function**
 
 分析学 / Analysis
 

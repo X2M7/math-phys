@@ -1,14 +1,15 @@
 ---
-title: 欧拉-丸山法 / Euler–Maruyama method
-description: 欧拉-丸山法 — Euler–Maruyama method。中英文名称、参考来源与关联词条。
+title: Euler–Maruyama法 / Euler–Maruyama method
+description: Euler–Maruyama法 — Euler–Maruyama method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eulermaruyama-method
-  zh: 欧拉-丸山法
+  zh: Euler–Maruyama法
   en: Euler–Maruyama method
   variants:
     - 歐拉-丸山法
+    - 欧拉-丸山法
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉-丸山法** · **Euler–Maruyama method**
+**Euler–Maruyama法** · **Euler–Maruyama method**
 
 概率与统计 / Probability and statistics
 

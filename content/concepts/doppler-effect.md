@@ -1,11 +1,11 @@
 ---
-title: 多普勒效应 / Doppler effect
-description: 多普勒效应 — Doppler effect。中英文名称、参考来源与关联词条。
+title: Doppler效应 / Doppler effect
+description: Doppler效应 — Doppler effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: doppler-effect
-  zh: 多普勒效应
+  zh: Doppler效应
   en: Doppler effect
   variants:
     - 都卜勒效應
@@ -16,6 +16,7 @@ concept:
     - Doppler's principle
     - Doppler shift
     - 多普勒效應
+    - 多普勒效应
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**多普勒效应** · **Doppler effect**
+**Doppler效应** · **Doppler effect**
 
 电磁学与光学 / Electromagnetism and optics
 

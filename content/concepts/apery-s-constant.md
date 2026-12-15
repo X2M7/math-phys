@@ -1,17 +1,18 @@
 ---
-title: 阿培里常数 / Apéry's constant
-description: 阿培里常数 — Apéry's constant。中英文名称、参考来源与关联词条。
+title: Apéry常数 / Apéry's constant
+description: Apéry常数 — Apéry's constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: apery-s-constant
-  zh: 阿培里常数
+  zh: Apéry常数
   en: Apéry's constant
   variants:
     - Zeta(3)
     - Apery's constant
     - ζ(3)
     - 阿培里常數
+    - 阿培里常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿培里常数** · **Apéry's constant**
+**Apéry常数** · **Apéry's constant**
 
 数论 / Number theory
 

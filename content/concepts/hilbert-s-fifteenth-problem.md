@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第十五问题 / Hilbert's fifteenth problem
-description: 希尔伯特第十五问题 — Hilbert's fifteenth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第十五问题 / Hilbert's fifteenth problem
+description: Hilbert第十五问题 — Hilbert's fifteenth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-fifteenth-problem
-  zh: 希尔伯特第十五问题
+  zh: Hilbert第十五问题
   en: Hilbert's fifteenth problem
   variants:
     - 希爾伯特第十五問題
+    - 希尔伯特第十五问题
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第十五问题** · **Hilbert's fifteenth problem**
+**Hilbert第十五问题** · **Hilbert's fifteenth problem**
 
 几何学 / Geometry
 

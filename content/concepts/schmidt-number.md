@@ -1,14 +1,15 @@
 ---
-title: 施密特数 / Schmidt number
-description: 施密特数 — Schmidt number。中英文名称、参考来源与关联词条。
+title: Schmidt数 / Schmidt number
+description: Schmidt数 — Schmidt number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schmidt-number
-  zh: 施密特数
+  zh: Schmidt数
   en: Schmidt number
   variants:
     - 施密特數
+    - 施密特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**施密特数** · **Schmidt number**
+**Schmidt数** · **Schmidt number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

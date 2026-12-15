@@ -13,7 +13,7 @@ treeNode: geometry-classical-euclidean
 treePathZh:
   - 几何学
   - 古典几何与坐标方法
-  - 欧氏几何与度量
+  - Euclid几何与度量
 treePathEn:
   - Geometry
   - Classical geometry and coordinate methods
@@ -52,7 +52,7 @@ This branch and its subdivisions contain **17 concepts**.
 - [Area / 面积](/concepts/area)
 - [Circle / 圆](/concepts/circle)
 - [Sphere / 球面](/concepts/sphere)
-- [Pythagorean theorem / 勾股定理](/concepts/pythagorean-theorem)
+- [Pythagorean theorem / Pythagoras定理](/concepts/pythagorean-theorem)
 - [Annulus (mathematics) / 环形](/concepts/annulus-mathematics)
 - [Ball (mathematics) / 球 (数学)](/concepts/ball-mathematics)
 - [Golden ratio / 黄金分割率](/concepts/golden-ratio)
@@ -60,7 +60,7 @@ This branch and its subdivisions contain **17 concepts**.
 - [Isometry / 等距同构](/concepts/isometry)
 - [Law of cosines / 馀弦定理](/concepts/law-of-cosines)
 - [Line segment / 线段](/concepts/line-segment)
-- [Pythagorean triple / 勾股数](/concepts/pythagorean-triple)
+- [Pythagorean triple / Pythagoras三元组](/concepts/pythagorean-triple)
 - [Tangent / 切线](/concepts/tangent)
 - [Trigonometric functions / 三角函数](/concepts/trigonometric-functions)
 - [Unit circle / 单位圆](/concepts/unit-circle)

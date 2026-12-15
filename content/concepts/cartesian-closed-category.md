@@ -1,16 +1,17 @@
 ---
-title: 笛卡儿闭范畴 / Cartesian closed category
-description: 笛卡儿闭范畴 — Cartesian closed category。中英文名称、参考来源与关联词条。
+title: Descartes闭范畴 / Cartesian closed category
+description: Descartes闭范畴 — Cartesian closed category。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cartesian-closed-category
-  zh: 笛卡儿闭范畴
+  zh: Descartes闭范畴
   en: Cartesian closed category
   variants:
     - cartesian closed category
     - Cartesian closed
     - 笛卡兒閉範疇
+    - 笛卡儿闭范畴
   subjects:
     - 分析学 / Analysis
     - 范畴论 / Category theory
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**笛卡儿闭范畴** · **Cartesian closed category**
+**Descartes闭范畴** · **Cartesian closed category**
 
 分析学 / Analysis · 范畴论 / Category theory · 数学基础与逻辑 / Foundations and logic
 

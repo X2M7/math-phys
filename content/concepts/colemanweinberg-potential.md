@@ -1,15 +1,16 @@
 ---
-title: 科尔曼-温伯格模型 / Coleman–Weinberg potential
-description: 科尔曼-温伯格模型 — Coleman–Weinberg potential。中英文名称、参考来源与关联词条。
+title: Coleman–Weinberg模型 / Coleman–Weinberg potential
+description: Coleman–Weinberg模型 — Coleman–Weinberg potential。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: colemanweinberg-potential
-  zh: 科尔曼-温伯格模型
+  zh: Coleman–Weinberg模型
   en: Coleman–Weinberg potential
   variants:
     - 科曼-温伯格势
     - 科爾曼-溫伯格模型
+    - 科尔曼-温伯格模型
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科尔曼-温伯格模型** · **Coleman–Weinberg potential**
+**Coleman–Weinberg模型** · **Coleman–Weinberg potential**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,14 +1,15 @@
 ---
-title: 布林克曼数 / Brinkman number
-description: 布林克曼数 — Brinkman number。中英文名称、参考来源与关联词条。
+title: Brinkman数 / Brinkman number
+description: Brinkman数 — Brinkman number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brinkman-number
-  zh: 布林克曼数
+  zh: Brinkman数
   en: Brinkman number
   variants:
     - 布林克曼數
+    - 布林克曼数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布林克曼数** · **Brinkman number**
+**Brinkman数** · **Brinkman number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

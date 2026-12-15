@@ -1,11 +1,11 @@
 ---
-title: 指数映射 (黎曼几何) / Exponential map (Riemannian geometry)
-description: 指数映射 (黎曼几何) — Exponential map (Riemannian geometry)。中英文名称、参考来源与关联词条。
+title: 指数映射 (Riemann几何) / Exponential map (Riemannian geometry)
+description: 指数映射 (Riemann几何) — Exponential map (Riemannian geometry)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: exponential-map-riemannian-geometry
-  zh: 指数映射 (黎曼几何)
+  zh: 指数映射 (Riemann几何)
   en: Exponential map (Riemannian geometry)
   variants:
     - 指數映射
@@ -13,6 +13,7 @@ concept:
     - 指數對映
     - exponential map
     - 指數映射 (黎曼幾何)
+    - 指数映射 (黎曼几何)
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**指数映射 \(黎曼几何\)** · **Exponential map \(Riemannian geometry\)**
+**指数映射 \(Riemann几何\)** · **Exponential map \(Riemannian geometry\)**
 
 几何学 / Geometry
 

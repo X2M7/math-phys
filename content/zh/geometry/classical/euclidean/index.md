@@ -1,5 +1,5 @@
 ---
-title: 欧氏几何与度量
+title: Euclid几何与度量
 description: 角、长度、面积与经典平面和球面构形。
 lang: zh
 alt: /en/geometry/classical/euclidean/
@@ -13,7 +13,7 @@ treeNode: geometry-classical-euclidean
 treePathZh:
   - 几何学
   - 古典几何与坐标方法
-  - 欧氏几何与度量
+  - Euclid几何与度量
 treePathEn:
   - Geometry
   - Classical geometry and coordinate methods
@@ -52,7 +52,7 @@ treeConcepts:
 - [面积 / Area](/concepts/area)
 - [圆 / Circle](/concepts/circle)
 - [球面 / Sphere](/concepts/sphere)
-- [勾股定理 / Pythagorean theorem](/concepts/pythagorean-theorem)
+- [Pythagoras定理 / Pythagorean theorem](/concepts/pythagorean-theorem)
 - [环形 / Annulus (mathematics)](/concepts/annulus-mathematics)
 - [球 (数学) / Ball (mathematics)](/concepts/ball-mathematics)
 - [黄金分割率 / Golden ratio](/concepts/golden-ratio)
@@ -60,7 +60,7 @@ treeConcepts:
 - [等距同构 / Isometry](/concepts/isometry)
 - [馀弦定理 / Law of cosines](/concepts/law-of-cosines)
 - [线段 / Line segment](/concepts/line-segment)
-- [勾股数 / Pythagorean triple](/concepts/pythagorean-triple)
+- [Pythagoras三元组 / Pythagorean triple](/concepts/pythagorean-triple)
 - [切线 / Tangent](/concepts/tangent)
 - [三角函数 / Trigonometric functions](/concepts/trigonometric-functions)
 - [单位圆 / Unit circle](/concepts/unit-circle)

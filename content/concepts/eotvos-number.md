@@ -1,14 +1,15 @@
 ---
-title: 厄特沃什数 / Eötvös number
-description: 厄特沃什数 — Eötvös number。中英文名称、参考来源与关联词条。
+title: Eötvös数 / Eötvös number
+description: Eötvös数 — Eötvös number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eotvos-number
-  zh: 厄特沃什数
+  zh: Eötvös数
   en: Eötvös number
   variants:
     - 厄特沃什數
+    - 厄特沃什数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**厄特沃什数** · **Eötvös number**
+**Eötvös数** · **Eötvös number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,15 +1,16 @@
 ---
-title: 傅里叶分析 / Fourier analysis
-description: 傅里叶分析 — Fourier analysis。中英文名称、参考来源与关联词条。
+title: Fourier分析 / Fourier analysis
+description: Fourier分析 — Fourier analysis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fourier-analysis
-  zh: 傅里叶分析
+  zh: Fourier分析
   en: Fourier analysis
   variants:
     - 傅立葉分析
     - 傅里葉分析
+    - 傅里叶分析
   subjects:
     - 分析学 / Analysis
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**傅里叶分析** · **Fourier analysis**
+**Fourier分析** · **Fourier analysis**
 
 分析学 / Analysis · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

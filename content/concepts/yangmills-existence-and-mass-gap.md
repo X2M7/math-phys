@@ -1,14 +1,15 @@
 ---
-title: 杨-米尔斯存在性与质量间隙 / Yang–Mills existence and mass gap
-description: 杨-米尔斯存在性与质量间隙 — Yang–Mills existence and mass gap。中英文名称、参考来源与关联词条。
+title: Yang–Mills存在性与质量间隙 / Yang–Mills existence and mass gap
+description: Yang–Mills存在性与质量间隙 — Yang–Mills existence and mass gap。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yangmills-existence-and-mass-gap
-  zh: 杨-米尔斯存在性与质量间隙
+  zh: Yang–Mills存在性与质量间隙
   en: Yang–Mills existence and mass gap
   variants:
     - 楊-米爾斯存在性與質量間隙
+    - 杨-米尔斯存在性与质量间隙
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨-米尔斯存在性与质量间隙** · **Yang–Mills existence and mass gap**
+**Yang–Mills存在性与质量间隙** · **Yang–Mills existence and mass gap**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

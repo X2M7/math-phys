@@ -1,15 +1,16 @@
 ---
-title: 狄利克雷问题 / Dirichlet problem
-description: 狄利克雷问题 — Dirichlet problem。中英文名称、参考来源与关联词条。
+title: Dirichlet问题 / Dirichlet problem
+description: Dirichlet问题 — Dirichlet problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-problem
-  zh: 狄利克雷问题
+  zh: Dirichlet问题
   en: Dirichlet problem
   variants:
     - 第一边值问题
     - 狄利克雷問題
+    - 狄利克雷问题
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷问题** · **Dirichlet problem**
+**Dirichlet问题** · **Dirichlet problem**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

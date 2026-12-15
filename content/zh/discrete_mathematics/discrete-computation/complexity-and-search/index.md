@@ -46,7 +46,7 @@ treeConcepts:
 - [P/NP问题 / P versus NP problem](/concepts/p-versus-np-problem)
 - [状态空间 (计算机科学) / State space (computer science)](/concepts/state-space-computer-science)
 - [R (复杂度) / R (complexity)](/concepts/r-complexity)
-- [柯氏复杂性 / Kolmogorov complexity](/concepts/kolmogorov-complexity)
+- [Kolmogorov复杂性 / Kolmogorov complexity](/concepts/kolmogorov-complexity)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

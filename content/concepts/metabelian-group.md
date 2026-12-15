@@ -1,15 +1,16 @@
 ---
-title: 亚阿贝尔群 / Metabelian group
-description: 亚阿贝尔群 — Metabelian group。中英文名称、参考来源与关联词条。
+title: 亚Abel群 / Metabelian group
+description: 亚Abel群 — Metabelian group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: metabelian-group
-  zh: 亚阿贝尔群
+  zh: 亚Abel群
   en: Metabelian group
   variants:
     - metabelian group
     - 亞阿貝爾群
+    - 亚阿贝尔群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亚阿贝尔群** · **Metabelian group**
+**亚Abel群** · **Metabelian group**
 
 代数 / Algebra
 

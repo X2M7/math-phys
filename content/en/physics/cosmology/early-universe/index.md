@@ -80,7 +80,7 @@ This branch and its subdivisions contain **24 concepts**.
 - [Photon epoch / 光子时期](/concepts/photon-epoch)
 - [Primordial black hole / 原初黑洞](/concepts/primordial-black-hole)
 - [Quark epoch / 夸克时期](/concepts/quark-epoch)
-- [Sachs–Wolfe effect / 萨克斯-沃尔夫效应](/concepts/sachswolfe-effect)
+- [Sachs–Wolfe effect / Sachs–Wolfe效应](/concepts/sachswolfe-effect)
 
 ## References for the subject and its history
 

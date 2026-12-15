@@ -43,14 +43,14 @@ This branch and its subdivisions contain **10 concepts**.
 
 - [Monoidal category / 幺半范畴](/concepts/monoidal-category)
 - [Tensor product / 张量积](/concepts/tensor-product)
-- [Cartesian closed category / 笛卡儿闭范畴](/concepts/cartesian-closed-category)
+- [Cartesian closed category / Descartes闭范畴](/concepts/cartesian-closed-category)
 - [Monoid / 幺半群](/concepts/monoid)
 - [Fusion category / 融合范畴](/concepts/fusion-category)
 - [Modular tensor category / 模张量范畴](/concepts/modular-tensor-category)
-- [Frobenius algebra / 弗罗贝尼乌斯代数](/concepts/frobenius-algebra)
-- [Hopf algebra / 霍普夫代数](/concepts/hopf-algebra)
+- [Frobenius algebra / Frobenius代数](/concepts/frobenius-algebra)
+- [Hopf algebra / Hopf代数](/concepts/hopf-algebra)
 - [Bialgebra / 双代数](/concepts/bialgebra)
-- [Yang–Baxter equation / 杨-巴克斯特方程](/concepts/yangbaxter-equation)
+- [Yang–Baxter equation / Yang–Baxter方程](/concepts/yangbaxter-equation)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

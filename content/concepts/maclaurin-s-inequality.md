@@ -1,14 +1,15 @@
 ---
-title: 麦克劳林不等式 / Maclaurin's inequality
-description: 麦克劳林不等式 — Maclaurin's inequality。中英文名称、参考来源与关联词条。
+title: Maclaurin不等式 / Maclaurin's inequality
+description: Maclaurin不等式 — Maclaurin's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maclaurin-s-inequality
-  zh: 麦克劳林不等式
+  zh: Maclaurin不等式
   en: Maclaurin's inequality
   variants:
     - 麥克勞林不等式
+    - 麦克劳林不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**麦克劳林不等式** · **Maclaurin's inequality**
+**Maclaurin不等式** · **Maclaurin's inequality**
 
 分析学 / Analysis
 

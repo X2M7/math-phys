@@ -62,7 +62,7 @@ This branch and its subdivisions contain **30 concepts**.
 ## Concept entries
 
 - [Vector space / 向量空间](/concepts/vector-space)
-- [Euclidean vector / 向量](/concepts/euclidean-vector)
+- [Euclidean vector / Euclid向量](/concepts/euclidean-vector)
 - [Scalar (mathematics) / 标量 (数学)](/concepts/scalar-mathematics)
 - [Linear combination / 线性组合](/concepts/linear-combination)
 - [Linear independence / 线性无关](/concepts/linear-independence)
@@ -77,7 +77,7 @@ This branch and its subdivisions contain **30 concepts**.
 - [Dimension / 维度](/concepts/dimension)
 - [Direct sum / 直和](/concepts/direct-sum)
 - [Dual space / 对偶空间](/concepts/dual-space)
-- [Euclidean space / 欧几里得空间](/concepts/euclidean-space)
+- [Euclidean space / Euclid空间](/concepts/euclidean-space)
 - [Flag (linear algebra) / 标记 (线性代数)](/concepts/flag-linear-algebra)
 - [Hyperplane / 超平面](/concepts/hyperplane)
 - [Invariant subspace / 不变子空间](/concepts/invariant-subspace)

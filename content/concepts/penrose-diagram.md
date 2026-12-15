@@ -1,11 +1,11 @@
 ---
-title: 彭罗斯图 / Penrose diagram
-description: 彭罗斯图 — Penrose diagram。中英文名称、参考来源与关联词条。
+title: Penrose图 / Penrose diagram
+description: Penrose图 — Penrose diagram。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: penrose-diagram
-  zh: 彭罗斯图
+  zh: Penrose图
   en: Penrose diagram
   variants:
     - 彭罗斯-卡特图
@@ -15,6 +15,7 @@ concept:
     - Carter–Penrose diagram
     - Carter-Penrose diagram
     - 彭羅斯圖
+    - 彭罗斯图
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**彭罗斯图** · **Penrose diagram**
+**Penrose图** · **Penrose diagram**
 
 相对论与引力 / Relativity and gravitation
 

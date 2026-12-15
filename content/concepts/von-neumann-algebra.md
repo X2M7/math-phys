@@ -1,11 +1,11 @@
 ---
-title: 冯·诺伊曼代数 / Von Neumann algebra
-description: 冯·诺伊曼代数 — Von Neumann algebra。中英文名称、参考来源与关联词条。
+title: Von Neumann代数 / Von Neumann algebra
+description: Von Neumann代数 — Von Neumann algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: von-neumann-algebra
-  zh: 冯·诺伊曼代数
+  zh: Von Neumann代数
   en: Von Neumann algebra
   variants:
     - 冯诺依曼代数
@@ -13,6 +13,7 @@ concept:
     - von Neumann algebra
     - W*-algebra
     - 馮·諾伊曼代數
+    - 冯·诺伊曼代数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**冯·诺伊曼代数** · **Von Neumann algebra**
+**Von Neumann代数** · **Von Neumann algebra**
 
 分析学 / Analysis
 

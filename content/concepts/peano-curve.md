@@ -1,14 +1,15 @@
 ---
-title: 皮亚诺曲线 / Peano curve
-description: 皮亚诺曲线 — Peano curve。中英文名称、参考来源与关联词条。
+title: Peano曲线 / Peano curve
+description: Peano曲线 — Peano curve。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: peano-curve
-  zh: 皮亚诺曲线
+  zh: Peano曲线
   en: Peano curve
   variants:
     - 皮亞諾曲線
+    - 皮亚诺曲线
   subjects:
     - 分析学 / Analysis
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**皮亚诺曲线** · **Peano curve**
+**Peano曲线** · **Peano curve**
 
 分析学 / Analysis · 几何学 / Geometry
 

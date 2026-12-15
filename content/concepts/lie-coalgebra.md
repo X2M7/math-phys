@@ -1,14 +1,15 @@
 ---
-title: 李余代数 / Lie coalgebra
-description: 李余代数 — Lie coalgebra。中英文名称、参考来源与关联词条。
+title: Lie余代数 / Lie coalgebra
+description: Lie余代数 — Lie coalgebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-coalgebra
-  zh: 李余代数
+  zh: Lie余代数
   en: Lie coalgebra
   variants:
     - 李余代數
+    - 李余代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李余代数** · **Lie coalgebra**
+**Lie余代数** · **Lie coalgebra**
 
 代数 / Algebra
 

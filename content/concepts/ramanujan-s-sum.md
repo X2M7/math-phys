@@ -1,14 +1,15 @@
 ---
-title: 拉马努金和 / Ramanujan's sum
-description: 拉马努金和 — Ramanujan's sum。中英文名称、参考来源与关联词条。
+title: Ramanujan和 / Ramanujan's sum
+description: Ramanujan和 — Ramanujan's sum。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ramanujan-s-sum
-  zh: 拉马努金和
+  zh: Ramanujan和
   en: Ramanujan's sum
   variants:
     - 拉馬努金和
+    - 拉马努金和
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉马努金和** · **Ramanujan's sum**
+**Ramanujan和** · **Ramanujan's sum**
 
 数论 / Number theory
 

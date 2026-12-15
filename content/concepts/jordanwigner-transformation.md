@@ -1,16 +1,16 @@
 ---
-title: 乔丹–维格纳变换 / Jordan–Wigner transformation
-description: 乔丹–维格纳变换 — Jordan–Wigner transformation。中英文名称、参考来源与关联词条。
+title: Jordan–Wigner变换 / Jordan–Wigner transformation
+description: Jordan–Wigner变换 — Jordan–Wigner transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jordanwigner-transformation
-  zh: 乔丹–维格纳变换
+  zh: Jordan–Wigner变换
   en: Jordan–Wigner transformation
   variants:
-    - Jordan–Wigner变换
     - Jordan–Wigner變換
     - 喬丹–維格納變換
+    - 乔丹–维格纳变换
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**乔丹–维格纳变换** · **Jordan–Wigner transformation**
+**Jordan–Wigner变换** · **Jordan–Wigner transformation**
 
 凝聚态物理 / Condensed matter physics · 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

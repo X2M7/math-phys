@@ -1,11 +1,11 @@
 ---
-title: 克里斯托费尔符号 / Christoffel symbols
-description: 克里斯托费尔符号 — Christoffel symbols。中英文名称、参考来源与关联词条。
+title: Christoffel符号 / Christoffel symbols
+description: Christoffel符号 — Christoffel symbols。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: christoffel-symbols
-  zh: 克里斯托费尔符号
+  zh: Christoffel符号
   en: Christoffel symbols
   variants:
     - 克里斯托费尔记号
@@ -13,6 +13,7 @@ concept:
     - 克里斯托弗记号
     - 克里斯托費爾符號
     - Christoffel symbol
+    - 克里斯托费尔符号
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克里斯托费尔符号** · **Christoffel symbols**
+**Christoffel符号** · **Christoffel symbols**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

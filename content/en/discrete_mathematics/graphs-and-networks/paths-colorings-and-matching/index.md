@@ -48,20 +48,20 @@ This branch and its subdivisions contain **16 concepts**.
 ## Concept entries
 
 - [Seven Bridges of Königsberg / 柯尼斯堡七桥问题](/concepts/seven-bridges-of-konigsberg)
-- [Eulerian path / 一笔画问题](/concepts/eulerian-path)
-- [Hamiltonian path / 哈密顿路径](/concepts/hamiltonian-path)
+- [Eulerian path / Euler路径](/concepts/eulerian-path)
+- [Hamiltonian path / Hamilton路径](/concepts/hamiltonian-path)
 - [Graph coloring / 图着色问题](/concepts/graph-coloring)
 - [Distance (graph theory) / 距离 (图论)](/concepts/distance-graph-theory)
 - [3-dimensional matching / 三维匹配问题](/concepts/3-dimensional-matching)
 - [Stable matching problem / 稳定婚姻问题](/concepts/stable-matching-problem)
 - [Directed acyclic graph / 有向无环图](/concepts/directed-acyclic-graph)
 - [Domino tiling / 双体模型](/concepts/domino-tiling)
-- [Golomb ruler / 哥隆尺问题](/concepts/golomb-ruler)
-- [Josephus problem / 约瑟夫斯问题](/concepts/josephus-problem)
+- [Golomb ruler / Golomb尺问题](/concepts/golomb-ruler)
+- [Josephus problem / Josephus问题](/concepts/josephus-problem)
 - [Perfect ruler / 完美尺](/concepts/perfect-ruler)
 - [Set (card game) / 神奇形色牌](/concepts/set-card-game)
 - [Set packing / Set packing](/concepts/set-packing)
-- [Sicherman dice / 西克曼骰子](/concepts/sicherman-dice)
+- [Sicherman dice / Sicherman骰子](/concepts/sicherman-dice)
 - [Sparse ruler / 稀疏尺](/concepts/sparse-ruler)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

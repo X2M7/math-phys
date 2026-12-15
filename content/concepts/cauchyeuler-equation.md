@@ -1,11 +1,11 @@
 ---
-title: 柯西-欧拉方程 / Cauchy–Euler equation
-description: 柯西-欧拉方程 — Cauchy–Euler equation。中英文名称、参考来源与关联词条。
+title: Cauchy–Euler方程 / Cauchy–Euler equation
+description: Cauchy–Euler方程 — Cauchy–Euler equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchyeuler-equation
-  zh: 柯西-欧拉方程
+  zh: Cauchy–Euler方程
   en: Cauchy–Euler equation
   variants:
     - 柯西－欧拉方程
@@ -14,6 +14,7 @@ concept:
     - Euler differential equation
     - Euler equation
     - 柯西-歐拉方程
+    - 柯西-欧拉方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西-欧拉方程** · **Cauchy–Euler equation**
+**Cauchy–Euler方程** · **Cauchy–Euler equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

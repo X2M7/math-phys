@@ -1,16 +1,17 @@
 ---
-title: 盖尔范德–奈马克–西格尔构造 / Gelfand–Naimark–Segal construction
-description: 盖尔范德–奈马克–西格尔构造 — Gelfand–Naimark–Segal construction。中英文名称、参考来源与关联词条。
+title: Gelfand–Naimark–Segal构造 / Gelfand–Naimark–Segal construction
+description: Gelfand–Naimark–Segal构造 — Gelfand–Naimark–Segal construction。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gelfandnaimarksegal-construction
-  zh: 盖尔范德–奈马克–西格尔构造
+  zh: Gelfand–Naimark–Segal构造
   en: Gelfand–Naimark–Segal construction
   variants:
     - GNS construction
     - GNS representation
     - 蓋爾范德–奈馬克–西格爾構造
+    - 盖尔范德–奈马克–西格尔构造
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**盖尔范德–奈马克–西格尔构造** · **Gelfand–Naimark–Segal construction**
+**Gelfand–Naimark–Segal构造** · **Gelfand–Naimark–Segal construction**
 
 分析学 / Analysis
 

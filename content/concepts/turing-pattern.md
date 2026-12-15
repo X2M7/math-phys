@@ -1,17 +1,18 @@
 ---
-title: 图灵斑图 / Turing pattern
-description: 图灵斑图 — Turing pattern。中英文名称、参考来源与关联词条。
+title: Turing斑图 / Turing pattern
+description: Turing斑图 — Turing pattern。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: turing-pattern
-  zh: 图灵斑图
+  zh: Turing斑图
   en: Turing pattern
   variants:
     - Turing patterning
     - Turing pattern formation
     - Turing mechanism
     - Turing model
+    - 图灵斑图
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**图灵斑图** · **Turing pattern**
+**Turing斑图** · **Turing pattern**
 
 微分方程与动力系统 / Differential equations and dynamics
 
@@ -33,7 +34,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**图灵斑图**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**图灵斑图**。
 
 - [术语在线：《物理学名词》（2019，第三版）—图灵斑图](https://www.termonline.cn/wordDetail?base=1&subject=eb14d86126ac11eebe54b068e6519520&termName=%E5%9B%BE%E7%81%B5%E6%96%91%E5%9B%BE)（全国科学技术名词审定委员会）。来源原译名：图灵斑图；原文英文：Turing pattern。定位：术语编码 11\.0708；物理学\_交叉学科\_非线性物理学；公布年度 2019；记录 ID eb14d86126ac11eebe54b068e6519520。
 

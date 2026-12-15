@@ -1,14 +1,15 @@
 ---
-title: 海森伯群 / Heisenberg group
-description: 海森伯群 — Heisenberg group。中英文名称、参考来源与关联词条。
+title: Heisenberg群 / Heisenberg group
+description: Heisenberg群 — Heisenberg group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heisenberg-group
-  zh: 海森伯群
+  zh: Heisenberg群
   en: Heisenberg group
   variants:
     - 海森堡群
+    - 海森伯群
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**海森伯群** · **Heisenberg group**
+**Heisenberg群** · **Heisenberg group**
 
 代数 / Algebra · 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

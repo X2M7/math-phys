@@ -1,13 +1,14 @@
 ---
-title: 法拉第波 / Faraday wave
-description: 法拉第波 — Faraday wave。中英文名称、参考来源与关联词条。
+title: Faraday波 / Faraday wave
+description: Faraday波 — Faraday wave。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: faraday-wave
-  zh: 法拉第波
+  zh: Faraday波
   en: Faraday wave
-  variants: []
+  variants:
+    - 法拉第波
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 电磁学与光学 / Electromagnetism and optics
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**法拉第波** · **Faraday wave**
+**Faraday波** · **Faraday wave**
 
 经典力学与连续介质 / Classical and continuum mechanics · 电磁学与光学 / Electromagnetism and optics
 

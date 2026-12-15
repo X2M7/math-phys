@@ -1,14 +1,15 @@
 ---
-title: 狄利克雷特征 / Dirichlet character
-description: 狄利克雷特征 — Dirichlet character。中英文名称、参考来源与关联词条。
+title: Dirichlet特征 / Dirichlet character
+description: Dirichlet特征 — Dirichlet character。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-character
-  zh: 狄利克雷特征
+  zh: Dirichlet特征
   en: Dirichlet character
   variants:
     - 狄利克雷特徵
+    - 狄利克雷特征
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷特征** · **Dirichlet character**
+**Dirichlet特征** · **Dirichlet character**
 
 数论 / Number theory
 

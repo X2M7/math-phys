@@ -1,16 +1,17 @@
 ---
-title: 拉莫尔方程式 / Larmor formula
-description: 拉莫尔方程式 — Larmor formula。中英文名称、参考来源与关联词条。
+title: Larmor方程式 / Larmor formula
+description: Larmor方程式 — Larmor formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: larmor-formula
-  zh: 拉莫尔方程式
+  zh: Larmor方程式
   en: Larmor formula
   variants:
     - 拉莫尔公式
     - 拉莫方程式
     - 拉莫爾方程式
+    - 拉莫尔方程式
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉莫尔方程式** · **Larmor formula**
+**Larmor方程式** · **Larmor formula**
 
 电磁学与光学 / Electromagnetism and optics
 

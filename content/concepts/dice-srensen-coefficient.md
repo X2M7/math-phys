@@ -1,11 +1,11 @@
 ---
-title: Dice系数 / Dice-Sørensen coefficient
-description: Dice系数 — Dice-Sørensen coefficient。中英文名称、参考来源与关联词条。
+title: Dice–Sørensen系数 / Dice-Sørensen coefficient
+description: Dice–Sørensen系数 — Dice-Sørensen coefficient。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dice-srensen-coefficient
-  zh: Dice系数
+  zh: Dice–Sørensen系数
   en: Dice-Sørensen coefficient
   variants:
     - Dice's 系数
@@ -14,6 +14,7 @@ concept:
     - Sørensen index
     - Dice's coefficient
     - Dice係數
+    - Dice系数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Dice系数** · **Dice-Sørensen coefficient**
+**Dice–Sørensen系数** · **Dice-Sørensen coefficient**
 
 分析学 / Analysis
 

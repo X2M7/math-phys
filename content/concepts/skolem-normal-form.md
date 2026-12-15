@@ -1,17 +1,17 @@
 ---
-title: 斯科伦范式 / Skolem normal form
-description: 斯科伦范式 — Skolem normal form。中英文名称、参考来源与关联词条。
+title: Skolem范式 / Skolem normal form
+description: Skolem范式 — Skolem normal form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: skolem-normal-form
-  zh: 斯科伦范式
+  zh: Skolem范式
   en: Skolem normal form
   variants:
-    - Skolem范式
     - 斯柯伦标准型
     - Skolem函数
     - 斯科倫範式
+    - 斯科伦范式
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯科伦范式** · **Skolem normal form**
+**Skolem范式** · **Skolem normal form**
 
 数学基础与逻辑 / Foundations and logic
 

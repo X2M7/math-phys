@@ -1,15 +1,16 @@
 ---
-title: 库尔卡尼-野水积 / Kulkarni–Nomizu product
-description: 库尔卡尼-野水积 — Kulkarni–Nomizu product。中英文名称、参考来源与关联词条。
+title: Kulkarni–Nomizu积 / Kulkarni–Nomizu product
+description: Kulkarni–Nomizu积 — Kulkarni–Nomizu product。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kulkarninomizu-product
-  zh: 库尔卡尼-野水积
+  zh: Kulkarni–Nomizu积
   en: Kulkarni–Nomizu product
   variants:
     - 庫爾卡尼－野水積
     - 庫爾卡尼-野水積
+    - 库尔卡尼-野水积
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**库尔卡尼-野水积** · **Kulkarni–Nomizu product**
+**Kulkarni–Nomizu积** · **Kulkarni–Nomizu product**
 
 几何学 / Geometry
 

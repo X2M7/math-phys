@@ -1,15 +1,16 @@
 ---
-title: 怀特海问题 / Whitehead problem
-description: 怀特海问题 — Whitehead problem。中英文名称、参考来源与关联词条。
+title: Whitehead问题 / Whitehead problem
+description: Whitehead问题 — Whitehead problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: whitehead-problem
-  zh: 怀特海问题
+  zh: Whitehead问题
   en: Whitehead problem
   variants:
     - 怀特海德难题
     - 懷特海問題
+    - 怀特海问题
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**怀特海问题** · **Whitehead problem**
+**Whitehead问题** · **Whitehead problem**
 
 代数 / Algebra
 

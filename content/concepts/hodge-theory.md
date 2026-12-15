@@ -1,15 +1,16 @@
 ---
-title: 霍奇理论 / Hodge theory
-description: 霍奇理论 — Hodge theory。中英文名称、参考来源与关联词条。
+title: Hodge理论 / Hodge theory
+description: Hodge理论 — Hodge theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hodge-theory
-  zh: 霍奇理论
+  zh: Hodge理论
   en: Hodge theory
   variants:
     - 霍奇定理
     - 霍奇理論
+    - 霍奇理论
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍奇理论** · **Hodge theory**
+**Hodge理论** · **Hodge theory**
 
 几何学 / Geometry · 拓扑学 / Topology
 

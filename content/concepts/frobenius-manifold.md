@@ -1,14 +1,15 @@
 ---
-title: 弗罗贝尼乌斯流形 / Frobenius manifold
-description: 弗罗贝尼乌斯流形 — Frobenius manifold。中英文名称、参考来源与关联词条。
+title: Frobenius流形 / Frobenius manifold
+description: Frobenius流形 — Frobenius manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frobenius-manifold
-  zh: 弗罗贝尼乌斯流形
+  zh: Frobenius流形
   en: Frobenius manifold
   variants:
     - 弗羅貝尼烏斯流形
+    - 弗罗贝尼乌斯流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗罗贝尼乌斯流形** · **Frobenius manifold**
+**Frobenius流形** · **Frobenius manifold**
 
 几何学 / Geometry
 

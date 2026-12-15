@@ -1,13 +1,14 @@
 ---
-title: 笠–高柳猜想 / Ryu–Takayanagi conjecture
-description: 笠–高柳猜想 — Ryu–Takayanagi conjecture。中英文名称、参考来源与关联词条。
+title: Ryu–Takayanagi猜想 / Ryu–Takayanagi conjecture
+description: Ryu–Takayanagi猜想 — Ryu–Takayanagi conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ryutakayanagi-conjecture
-  zh: 笠–高柳猜想
+  zh: Ryu–Takayanagi猜想
   en: Ryu–Takayanagi conjecture
-  variants: []
+  variants:
+    - 笠–高柳猜想
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**笠–高柳猜想** · **Ryu–Takayanagi conjecture**
+**Ryu–Takayanagi猜想** · **Ryu–Takayanagi conjecture**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

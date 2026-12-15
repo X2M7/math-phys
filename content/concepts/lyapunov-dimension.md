@@ -1,13 +1,14 @@
 ---
-title: 李雅普诺夫维数 / Lyapunov dimension
-description: 李雅普诺夫维数 — Lyapunov dimension。中英文名称、参考来源与关联词条。
+title: Lyapunov维数 / Lyapunov dimension
+description: Lyapunov维数 — Lyapunov dimension。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lyapunov-dimension
-  zh: 李雅普诺夫维数
+  zh: Lyapunov维数
   en: Lyapunov dimension
-  variants: []
+  variants:
+    - 李雅普诺夫维数
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**李雅普诺夫维数** · **Lyapunov dimension**
+**Lyapunov维数** · **Lyapunov dimension**
 
 微分方程与动力系统 / Differential equations and dynamics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**李雅普诺夫维数**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**李雅普诺夫维数**。
 
 - [术语在线：《物理学名词》（2019，第三版）—李雅普诺夫维数](https://www.termonline.cn/wordDetail?base=1&subject=ec98c13726ac11ee9abbb068e6519520&termName=%E6%9D%8E%E9%9B%85%E6%99%AE%E8%AF%BA%E5%A4%AB%E7%BB%B4%E6%95%B0)（全国科学技术名词审定委员会）。来源原译名：李雅普诺夫维数；原文英文：Lyapunov dimension。定位：术语编码 11\.0637；物理学\_交叉学科\_非线性物理学；公布年度 2019；记录 ID ec98c13726ac11ee9abbb068e6519520。
 

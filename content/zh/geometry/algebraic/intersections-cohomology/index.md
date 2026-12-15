@@ -45,13 +45,13 @@ treeConcepts:
 - [代数闭链 / Algebraic cycle](/concepts/algebraic-cycle)
 - [除子 / Divisor (algebraic geometry)](/concepts/divisor-algebraic-geometry)
 - [相交理论 / Intersection theory](/concepts/intersection-theory)
-- [周环 / Chow group](/concepts/chow-group)
+- [Chow环 / Chow group](/concepts/chow-group)
 - [代数K理论 / Algebraic K-theory](/concepts/algebraic-k-theory)
-- [陈类 / Chern class](/concepts/chern-class)
+- [Chern类 / Chern class](/concepts/chern-class)
 - [晶体上同调 / Crystalline cohomology](/concepts/crystalline-cohomology)
-- [霍奇猜想 / Hodge conjecture](/concepts/hodge-conjecture)
-- [小平消没定理 / Kodaira vanishing theorem](/concepts/kodaira-vanishing-theorem)
-- [皮卡德群 / Picard group](/concepts/picard-group)
+- [Hodge猜想 / Hodge conjecture](/concepts/hodge-conjecture)
+- [Kodaira消没定理 / Kodaira vanishing theorem](/concepts/kodaira-vanishing-theorem)
+- [Picard群 / Picard group](/concepts/picard-group)
 - [棱镜上同调 / Prismatic cohomology](/concepts/prismatic-cohomology)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。

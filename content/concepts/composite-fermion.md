@@ -1,13 +1,14 @@
 ---
-title: 复合费米子 / Composite fermion
-description: 复合费米子 — Composite fermion。中英文名称、参考来源与关联词条。
+title: 复合Fermi子 / Composite fermion
+description: 复合Fermi子 — Composite fermion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: composite-fermion
-  zh: 复合费米子
+  zh: 复合Fermi子
   en: Composite fermion
-  variants: []
+  variants:
+    - 复合费米子
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**复合费米子** · **Composite fermion**
+**复合Fermi子** · **Composite fermion**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**复合费米子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**复合费米子**。
 
 - [术语在线：《物理学名词》（2019，第三版）—复合费米子](https://www.termonline.cn/wordDetail?base=1&subject=b53852ee26ac11ee9b1fb068e6519520&termName=%E5%A4%8D%E5%90%88%E8%B4%B9%E7%B1%B3%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：复合费米子；原文英文：composite fermion。定位：术语编码 09\.1174；物理学\_原子核物理学、粒子物理学\_粒子物理学；公布年度 2019；记录 ID b53852ee26ac11ee9b1fb068e6519520。
 - [分数态排列的隐秘秩序：二维电子气中的级联规律](https://icqm.pku.edu.cn/xwdt/zxxw/f36244427fa7430e98a147092d564aec.htm)（北京大学量子材料科学中心）。来源原译名：复合费米子；原文英文：composite fermion。定位：2026-05-06；图 1 后首段：复合费米子理论、磁通量子和分数量子霍尔态。

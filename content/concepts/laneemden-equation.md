@@ -1,15 +1,16 @@
 ---
-title: 莱恩-埃姆登方程 / Lane–Emden equation
-description: 莱恩-埃姆登方程 — Lane–Emden equation。中英文名称、参考来源与关联词条。
+title: Lane–Emden方程 / Lane–Emden equation
+description: Lane–Emden方程 — Lane–Emden equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laneemden-equation
-  zh: 莱恩-埃姆登方程
+  zh: Lane–Emden方程
   en: Lane–Emden equation
   variants:
     - 莱恩－埃姆登方程
     - 萊恩-埃姆登方程
+    - 莱恩-埃姆登方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莱恩-埃姆登方程** · **Lane–Emden equation**
+**Lane–Emden方程** · **Lane–Emden equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

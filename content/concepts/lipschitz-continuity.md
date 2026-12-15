@@ -1,17 +1,18 @@
 ---
-title: 利普希茨连续 / Lipschitz continuity
-description: 利普希茨连续 — Lipschitz continuity。中英文名称、参考来源与关联词条。
+title: Lipschitz连续 / Lipschitz continuity
+description: Lipschitz连续 — Lipschitz continuity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lipschitz-continuity
-  zh: 利普希茨连续
+  zh: Lipschitz连续
   en: Lipschitz continuity
   variants:
     - Lipschitz function
     - Lipschitz continuous function
     - Lipschitz map
     - 利普希茨連續
+    - 利普希茨连续
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**利普希茨连续** · **Lipschitz continuity**
+**Lipschitz连续** · **Lipschitz continuity**
 
 几何学 / Geometry
 

@@ -1,19 +1,19 @@
 ---
-title: 艾里函数 / Airy function
-description: 艾里函数 — Airy function。中英文名称、参考来源与关联词条。
+title: Airy函数 / Airy function
+description: Airy函数 — Airy function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: airy-function
-  zh: 艾里函数
+  zh: Airy函数
   en: Airy function
   variants:
     - 艾里方程
     - 艾里方程式
-    - Airy函数
     - Airy functions
     - Airy integral
     - 艾里函數
+    - 艾里函数
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -23,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**艾里函数** · **Airy function**
+**Airy函数** · **Airy function**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

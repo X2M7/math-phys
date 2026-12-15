@@ -1,14 +1,15 @@
 ---
-title: 雷米兹演算法 / Remez algorithm
-description: 雷米兹演算法 — Remez algorithm。中英文名称、参考来源与关联词条。
+title: Remez演算法 / Remez algorithm
+description: Remez演算法 — Remez algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: remez-algorithm
-  zh: 雷米兹演算法
+  zh: Remez演算法
   en: Remez algorithm
   variants:
     - 雷米茲演算法
+    - 雷米兹演算法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雷米兹演算法** · **Remez algorithm**
+**Remez演算法** · **Remez algorithm**
 
 数值分析与优化 / Numerical analysis and optimization
 

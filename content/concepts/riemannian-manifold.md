@@ -1,11 +1,11 @@
 ---
-title: 黎曼流形 / Riemannian manifold
-description: 黎曼流形 — Riemannian manifold。中英文名称、参考来源与关联词条。
+title: Riemann流形 / Riemannian manifold
+description: Riemann流形 — Riemannian manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemannian-manifold
-  zh: 黎曼流形
+  zh: Riemann流形
   en: Riemannian manifold
   variants:
     - 黎曼度規
@@ -13,6 +13,7 @@ concept:
     - Riemann space
     - Riemann manifold
     - Riemannian space
+    - 黎曼流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼流形** · **Riemannian manifold**
+**Riemann流形** · **Riemannian manifold**
 
 几何学 / Geometry
 

@@ -1,11 +1,11 @@
 ---
-title: 庞加莱猜想 / Poincaré conjecture
-description: 庞加莱猜想 — Poincaré conjecture。中英文名称、参考来源与关联词条。
+title: Poincaré猜想 / Poincaré conjecture
+description: Poincaré猜想 — Poincaré conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-conjecture
-  zh: 庞加莱猜想
+  zh: Poincaré猜想
   en: Poincaré conjecture
   variants:
     - Poincare Conjecture
@@ -15,6 +15,7 @@ concept:
     - Poincare conjecture
     - Poincaré theorem
     - Perelman’s theorem
+    - 庞加莱猜想
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱猜想** · **Poincaré conjecture**
+**Poincaré猜想** · **Poincaré conjecture**
 
 几何学 / Geometry · 拓扑学 / Topology
 

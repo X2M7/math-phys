@@ -1,14 +1,15 @@
 ---
-title: 巴恩斯积分 / Barnes integral
-description: 巴恩斯积分 — Barnes integral。中英文名称、参考来源与关联词条。
+title: Barnes积分 / Barnes integral
+description: Barnes积分 — Barnes integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: barnes-integral
-  zh: 巴恩斯积分
+  zh: Barnes积分
   en: Barnes integral
   variants:
     - 巴恩斯積分
+    - 巴恩斯积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**巴恩斯积分** · **Barnes integral**
+**Barnes积分** · **Barnes integral**
 
 分析学 / Analysis
 

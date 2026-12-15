@@ -1,16 +1,17 @@
 ---
-title: 斯坦顿数 / Stanton number
-description: 斯坦顿数 — Stanton number。中英文名称、参考来源与关联词条。
+title: Stanton数 / Stanton number
+description: Stanton数 — Stanton number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stanton-number
-  zh: 斯坦顿数
+  zh: Stanton数
   en: Stanton number
   variants:
     - Stanton number for heat transfer
     - Margoulis number
     - 斯坦頓數
+    - 斯坦顿数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯坦顿数** · **Stanton number**
+**Stanton数** · **Stanton number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

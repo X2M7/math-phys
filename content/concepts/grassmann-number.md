@@ -1,14 +1,15 @@
 ---
-title: 格拉斯曼数 / Grassmann number
-description: 格拉斯曼数 — Grassmann number。中英文名称、参考来源与关联词条。
+title: Grassmann数 / Grassmann number
+description: Grassmann数 — Grassmann number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grassmann-number
-  zh: 格拉斯曼数
+  zh: Grassmann数
   en: Grassmann number
   variants:
     - 格拉斯曼數
+    - 格拉斯曼数
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格拉斯曼数** · **Grassmann number**
+**Grassmann数** · **Grassmann number**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

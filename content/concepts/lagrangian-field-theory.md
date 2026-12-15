@@ -1,11 +1,11 @@
 ---
-title: 拉格朗日量 / Lagrangian (field theory)
-description: 拉格朗日量 — Lagrangian (field theory)。中英文名称、参考来源与关联词条。
+title: Lagrange量 / Lagrangian (field theory)
+description: Lagrange量 — Lagrangian (field theory)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lagrangian-field-theory
-  zh: 拉格朗日量
+  zh: Lagrange量
   en: Lagrangian (field theory)
   variants:
     - 拉格朗日函数
@@ -17,6 +17,7 @@ concept:
     - 拉格朗日
     - Lagrangian
     - Lagrange density
+    - 拉格朗日量
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日量** · **Lagrangian \(field theory\)**
+**Lagrange量** · **Lagrangian \(field theory\)**
 
 微分方程与动力系统 / Differential equations and dynamics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

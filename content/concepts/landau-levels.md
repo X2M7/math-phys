@@ -1,16 +1,17 @@
 ---
-title: 朗道量子化 / Landau levels
-description: 朗道量子化 — Landau levels。中英文名称、参考来源与关联词条。
+title: Landau量子化 / Landau levels
+description: Landau量子化 — Landau levels。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: landau-levels
-  zh: 朗道量子化
+  zh: Landau量子化
   en: Landau levels
   variants:
     - eletrongas
     - Landau quantization
     - Landau level
+    - 朗道量子化
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗道量子化** · **Landau levels**
+**Landau量子化** · **Landau levels**
 
 量子力学与量子信息 / Quantum mechanics and information
 

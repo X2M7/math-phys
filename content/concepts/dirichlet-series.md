@@ -1,14 +1,15 @@
 ---
-title: 狄利克雷级数 / Dirichlet series
-description: 狄利克雷级数 — Dirichlet series。中英文名称、参考来源与关联词条。
+title: Dirichlet级数 / Dirichlet series
+description: Dirichlet级数 — Dirichlet series。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-series
-  zh: 狄利克雷级数
+  zh: Dirichlet级数
   en: Dirichlet series
   variants:
     - 狄利克雷級數
+    - 狄利克雷级数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄利克雷级数** · **Dirichlet series**
+**Dirichlet级数** · **Dirichlet series**
 
 数论 / Number theory
 

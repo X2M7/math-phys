@@ -1,14 +1,15 @@
 ---
-title: 法诺共振 / Fano resonance
-description: 法诺共振 — Fano resonance。中英文名称、参考来源与关联词条。
+title: Fano共振 / Fano resonance
+description: Fano共振 — Fano resonance。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fano-resonance
-  zh: 法诺共振
+  zh: Fano共振
   en: Fano resonance
   variants:
     - 法諾共振
+    - 法诺共振
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**法诺共振** · **Fano resonance**
+**Fano共振** · **Fano resonance**
 
 量子力学与量子信息 / Quantum mechanics and information
 

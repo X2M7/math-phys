@@ -1,16 +1,17 @@
 ---
-title: 兰金-雨贡纽条件 / Rankine–Hugoniot conditions
-description: 兰金-雨贡纽条件 — Rankine–Hugoniot conditions。中英文名称、参考来源与关联词条。
+title: Rankine–Hugoniot条件 / Rankine–Hugoniot conditions
+description: Rankine–Hugoniot条件 — Rankine–Hugoniot conditions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rankinehugoniot-conditions
-  zh: 兰金-雨贡纽条件
+  zh: Rankine–Hugoniot条件
   en: Rankine–Hugoniot conditions
   variants:
     - 兰金－雨贡纽条件
     - Rankine-Hugoniot equation
     - 蘭金-雨貢紐條件
+    - 兰金-雨贡纽条件
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**兰金-雨贡纽条件** · **Rankine–Hugoniot conditions**
+**Rankine–Hugoniot条件** · **Rankine–Hugoniot conditions**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

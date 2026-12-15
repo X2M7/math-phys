@@ -1,16 +1,17 @@
 ---
-title: 开尔文-亥姆霍兹不稳定性 / Kelvin–Helmholtz instability
-description: 开尔文-亥姆霍兹不稳定性 — Kelvin–Helmholtz instability。中英文名称、参考来源与关联词条。
+title: Kelvin–Helmholtz不稳定性 / Kelvin–Helmholtz instability
+description: Kelvin–Helmholtz不稳定性 — Kelvin–Helmholtz instability。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kelvinhelmholtz-instability
-  zh: 开尔文-亥姆霍兹不稳定性
+  zh: Kelvin–Helmholtz不稳定性
   en: Kelvin–Helmholtz instability
   variants:
     - Kelvin-Helmholtz Instability
     - KH instability
     - 開爾文-亥姆霍茲不穩定性
+    - 开尔文-亥姆霍兹不稳定性
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**开尔文-亥姆霍兹不稳定性** · **Kelvin–Helmholtz instability**
+**Kelvin–Helmholtz不稳定性** · **Kelvin–Helmholtz instability**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

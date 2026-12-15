@@ -1,15 +1,16 @@
 ---
-title: 埃伦费斯特定理 / Ehrenfest theorem
-description: 埃伦费斯特定理 — Ehrenfest theorem。中英文名称、参考来源与关联词条。
+title: Ehrenfest定理 / Ehrenfest theorem
+description: Ehrenfest定理 — Ehrenfest theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ehrenfest-theorem
-  zh: 埃伦费斯特定理
+  zh: Ehrenfest定理
   en: Ehrenfest theorem
   variants:
     - Ehrenfest's theorem
     - 埃倫費斯特定理
+    - 埃伦费斯特定理
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃伦费斯特定理** · **Ehrenfest theorem**
+**Ehrenfest定理** · **Ehrenfest theorem**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

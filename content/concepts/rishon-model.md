@@ -1,14 +1,15 @@
 ---
-title: 哈拉里—修普先子模型 / Rishon model
-description: 哈拉里—修普先子模型 — Rishon model。中英文名称、参考来源与关联词条。
+title: Harari–Shupe先子模型 / Rishon model
+description: Harari–Shupe先子模型 — Rishon model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rishon-model
-  zh: 哈拉里—修普先子模型
+  zh: Harari–Shupe先子模型
   en: Rishon model
   variants:
     - Harari-Schupe preon model
+    - 哈拉里—修普先子模型
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈拉里—修普先子模型** · **Rishon model**
+**Harari–Shupe先子模型** · **Rishon model**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

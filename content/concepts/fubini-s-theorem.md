@@ -1,15 +1,16 @@
 ---
-title: 富比尼定理 / Fubini's theorem
-description: 富比尼定理 — Fubini's theorem。中英文名称、参考来源与关联词条。
+title: Fubini定理 / Fubini's theorem
+description: Fubini定理 — Fubini's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fubini-s-theorem
-  zh: 富比尼定理
+  zh: Fubini定理
   en: Fubini's theorem
   variants:
     - Tonelli-Fubini theorem
     - Fubini-Tonelli theorem
+    - 富比尼定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**富比尼定理** · **Fubini's theorem**
+**Fubini定理** · **Fubini's theorem**
 
 分析学 / Analysis
 

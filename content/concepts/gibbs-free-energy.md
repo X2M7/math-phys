@@ -1,11 +1,11 @@
 ---
-title: 吉布斯能 / Gibbs free energy
-description: 吉布斯能 — Gibbs free energy。中英文名称、参考来源与关联词条。
+title: Gibbs自由能 / Gibbs free energy
+description: Gibbs自由能 — Gibbs free energy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gibbs-free-energy
-  zh: 吉布斯能
+  zh: Gibbs自由能
   en: Gibbs free energy
   variants:
     - 吉布斯自由能
@@ -13,6 +13,7 @@ concept:
     - 吉布士自由能
     - Gibbs energy
     - Gibbs function
+    - 吉布斯能
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吉布斯能** · **Gibbs free energy**
+**Gibbs自由能** · **Gibbs free energy**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

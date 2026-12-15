@@ -1,15 +1,16 @@
 ---
-title: 杜隆-珀蒂定律 / Dulong–Petit law
-description: 杜隆-珀蒂定律 — Dulong–Petit law。中英文名称、参考来源与关联词条。
+title: Dulong–Petit定律 / Dulong–Petit law
+description: Dulong–Petit定律 — Dulong–Petit law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dulongpetit-law
-  zh: 杜隆-珀蒂定律
+  zh: Dulong–Petit定律
   en: Dulong–Petit law
   variants:
     - 杜隆－珀蒂定律
     - Dulong-Petit law
+    - 杜隆-珀蒂定律
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杜隆-珀蒂定律** · **Dulong–Petit law**
+**Dulong–Petit定律** · **Dulong–Petit law**
 
 凝聚态物理 / Condensed matter physics · 热力学与统计物理 / Thermodynamics and statistical physics
 

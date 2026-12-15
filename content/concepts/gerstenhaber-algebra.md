@@ -1,16 +1,16 @@
 ---
-title: 格尔斯滕哈伯代数 / Gerstenhaber algebra
-description: 格尔斯滕哈伯代数 — Gerstenhaber algebra。中英文名称、参考来源与关联词条。
+title: Gerstenhaber代数 / Gerstenhaber algebra
+description: Gerstenhaber代数 — Gerstenhaber algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gerstenhaber-algebra
-  zh: 格尔斯滕哈伯代数
+  zh: Gerstenhaber代数
   en: Gerstenhaber algebra
   variants:
     - Gerstenhaber代數
-    - Gerstenhaber代数
     - 格爾斯滕哈伯代數
+    - 格尔斯滕哈伯代数
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格尔斯滕哈伯代数** · **Gerstenhaber algebra**
+**Gerstenhaber代数** · **Gerstenhaber algebra**
 
 几何学 / Geometry
 

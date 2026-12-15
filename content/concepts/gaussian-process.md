@@ -1,15 +1,16 @@
 ---
-title: 高斯过程 / Gaussian process
-description: 高斯过程 — Gaussian process。中英文名称、参考来源与关联词条。
+title: Gauss过程 / Gaussian process
+description: Gauss过程 — Gaussian process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-process
-  zh: 高斯过程
+  zh: Gauss过程
   en: Gaussian process
   variants:
     - Gaussian stochastic process
     - 高斯過程
+    - 高斯过程
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯过程** · **Gaussian process**
+**Gauss过程** · **Gaussian process**
 
 概率与统计 / Probability and statistics
 

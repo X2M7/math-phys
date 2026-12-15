@@ -1,16 +1,17 @@
 ---
-title: Q阶乘幂 / Q-Pochhammer symbol
-description: Q阶乘幂 — Q-Pochhammer symbol。中英文名称、参考来源与关联词条。
+title: q-Pochhammer符号 / Q-Pochhammer symbol
+description: q-Pochhammer符号 — Q-Pochhammer symbol。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: q-pochhammer-symbol
-  zh: Q阶乘幂
+  zh: q-Pochhammer符号
   en: Q-Pochhammer symbol
   variants:
     - q阶乘幂
     - q-Pochhammer symbol
     - Q階乘冪
+    - Q阶乘幂
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Q阶乘幂** · **Q-Pochhammer symbol**
+**q-Pochhammer符号** · **Q-Pochhammer symbol**
 
 数论 / Number theory
 

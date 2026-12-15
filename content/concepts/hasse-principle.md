@@ -1,15 +1,16 @@
 ---
-title: 哈瑟原则 / Hasse principle
-description: 哈瑟原则 — Hasse principle。中英文名称、参考来源与关联词条。
+title: Hasse原则 / Hasse principle
+description: Hasse原则 — Hasse principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hasse-principle
-  zh: 哈瑟原则
+  zh: Hasse原则
   en: Hasse principle
   variants:
     - Local-global principle
     - 哈瑟原則
+    - 哈瑟原则
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈瑟原则** · **Hasse principle**
+**Hasse原则** · **Hasse principle**
 
 数论 / Number theory
 

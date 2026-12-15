@@ -1,14 +1,15 @@
 ---
-title: 吉尔布雷斯猜想 / Gilbreath's conjecture
-description: 吉尔布雷斯猜想 — Gilbreath's conjecture。中英文名称、参考来源与关联词条。
+title: Gilbreath猜想 / Gilbreath's conjecture
+description: Gilbreath猜想 — Gilbreath's conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gilbreath-s-conjecture
-  zh: 吉尔布雷斯猜想
+  zh: Gilbreath猜想
   en: Gilbreath's conjecture
   variants:
     - 吉爾布雷斯猜想
+    - 吉尔布雷斯猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吉尔布雷斯猜想** · **Gilbreath's conjecture**
+**Gilbreath猜想** · **Gilbreath's conjecture**
 
 数论 / Number theory
 

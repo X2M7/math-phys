@@ -1,14 +1,15 @@
 ---
-title: 克努森层 / Knudsen layer
-description: 克努森层 — Knudsen layer。中英文名称、参考来源与关联词条。
+title: Knudsen层 / Knudsen layer
+description: Knudsen层 — Knudsen layer。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: knudsen-layer
-  zh: 克努森层
+  zh: Knudsen层
   en: Knudsen layer
   variants:
     - 克努森層
+    - 克努森层
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克努森层** · **Knudsen layer**
+**Knudsen层** · **Knudsen layer**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

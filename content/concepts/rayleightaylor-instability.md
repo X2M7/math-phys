@@ -1,11 +1,11 @@
 ---
-title: 瑞利-泰勒不稳定性 / Rayleigh–Taylor instability
-description: 瑞利-泰勒不稳定性 — Rayleigh–Taylor instability。中英文名称、参考来源与关联词条。
+title: Rayleigh–Taylor不稳定性 / Rayleigh–Taylor instability
+description: Rayleigh–Taylor不稳定性 — Rayleigh–Taylor instability。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rayleightaylor-instability
-  zh: 瑞利-泰勒不稳定性
+  zh: Rayleigh–Taylor不稳定性
   en: Rayleigh–Taylor instability
   variants:
     - 瑞利－泰勒不稳定性
@@ -16,6 +16,7 @@ concept:
     - Rayleigh-Taylor instability
     - RT instability
     - 瑞利-泰勒不穩定性
+    - 瑞利-泰勒不稳定性
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瑞利-泰勒不稳定性** · **Rayleigh–Taylor instability**
+**Rayleigh–Taylor不稳定性** · **Rayleigh–Taylor instability**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

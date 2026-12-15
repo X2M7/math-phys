@@ -1,17 +1,18 @@
 ---
-title: 戈德斯通玻色子 / Goldstone boson
-description: 戈德斯通玻色子 — Goldstone boson。中英文名称、参考来源与关联词条。
+title: Goldstone Bose子 / Goldstone boson
+description: Goldstone Bose子 — Goldstone boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: goldstone-boson
-  zh: 戈德斯通玻色子
+  zh: Goldstone Bose子
   en: Goldstone boson
   variants:
     - 南部-戈德斯通玻色子
     - NGB
     - Nambu–Goldstone boson
     - Goldstone mode
+    - 戈德斯通玻色子
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**戈德斯通玻色子** · **Goldstone boson**
+**Goldstone Bose子** · **Goldstone boson**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

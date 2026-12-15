@@ -57,7 +57,7 @@ treeConcepts:
 - [重图 / Multigraph](/concepts/multigraph)
 - [超图 / Hypergraph](/concepts/hypergraph)
 - [图同构 / Graph isomorphism](/concepts/graph-isomorphism)
-- [凯莱图 / Cayley graph](/concepts/cayley-graph)
+- [Cayley图 / Cayley graph](/concepts/cayley-graph)
 - [环图 / Cycle graph (algebra)](/concepts/cycle-graph-algebra)
 - [图同态 / Graph homomorphism](/concepts/graph-homomorphism)
 - [图子式 / Graph minor](/concepts/graph-minor)

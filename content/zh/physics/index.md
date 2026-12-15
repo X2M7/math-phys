@@ -32,10 +32,10 @@ treeConcepts: []
 - [经典力学与连续介质](/zh/physics/mechanics/) · 古代前史；17—19世纪奠基，20世纪继续发展 · 462 个概念
   - [物理量、单位与测量](/zh/physics/mechanics/measurement/) · 15 个概念
   - [运动学与参考系](/zh/physics/mechanics/kinematics/) · 25 个概念
-  - [牛顿动力学与守恒定律](/zh/physics/mechanics/newtonian/) · 17世纪定律的综合；1687年《原理》是重要节点 · 42 个概念
+  - [Newton动力学与守恒定律](/zh/physics/mechanics/newtonian/) · 17世纪定律的综合；1687年《原理》是重要节点 · 42 个概念
   - [天体力学与引力轨道](/zh/physics/mechanics/celestial/) · 12 个概念
   - [振动、声学与机械波](/zh/physics/mechanics/waves/) · 47 个概念
-  - [拉格朗日、哈密顿与几何力学](/zh/physics/mechanics/analytical/) · 48 个概念
+  - [Lagrange、Hamilton与几何力学](/zh/physics/mechanics/analytical/) · 48 个概念
   - [弹性、塑性与固体连续介质](/zh/physics/mechanics/solids/) · 45 个概念
   - [流体动力学与界面](/zh/physics/mechanics/fluids/) · 149 个概念
   - [量纲相似与流动尺度](/zh/physics/mechanics/similarity/) · 48 个概念
@@ -58,10 +58,10 @@ treeConcepts: []
   - [电荷、静电场与介质](/zh/physics/electromagnetism/electrostatics/) · 28 个概念
   - [磁场与磁响应](/zh/physics/electromagnetism/magnetism/) · 55 个概念
   - [电流、电路与感应](/zh/physics/electromagnetism/circuits/) · 20 个概念
-  - [麦克斯韦理论、相对论与辐射](/zh/physics/electromagnetism/maxwell/) · 19世纪场的统一；麦克斯韦1865年论文是重要节点 · 47 个概念
+  - [Maxwell理论、相对论与辐射](/zh/physics/electromagnetism/maxwell/) · 19世纪场的统一；Maxwell于1865年发表的论文是重要节点 · 47 个概念
   - [等离子体与磁流体](/zh/physics/electromagnetism/plasma/) · 12 个概念
 - [相对论与引力](/zh/physics/relativity/) · 1905年前后狭义理论；1915年前后广义理论与后续发展 · 171 个概念
-  - [狭义相对论与洛伦兹运动学](/zh/physics/relativity/special/) · 40 个概念
+  - [狭义相对论与Lorentz运动学](/zh/physics/relativity/special/) · 40 个概念
   - [时空几何与引力场方程](/zh/physics/relativity/geometry/) · 45 个概念
   - [引力检验、波与相对论天体](/zh/physics/relativity/astrophysics/) · 22 个概念
   - [黑洞、奇点与视界](/zh/physics/relativity/black-holes/) · 49 个概念
@@ -86,7 +86,7 @@ treeConcepts: []
 - [凝聚态与多体物理](/zh/physics/condensed/) · 19世纪材料研究前史；20世纪量子多体理论及其后续 · 252 个概念
   - [晶体、结构与晶格振动](/zh/physics/condensed/crystals/) · 47 个概念
   - [磁有序、自旋与共振](/zh/physics/condensed/magnetism/) · 55 个概念
-  - [能带、费米面与电子输运](/zh/physics/condensed/electrons/) · 45 个概念
+  - [能带、Fermi面与电子输运](/zh/physics/condensed/electrons/) · 45 个概念
   - [超导、超流与凝聚](/zh/physics/condensed/superconductivity/) · 37 个概念
   - [准粒子与关联模型](/zh/physics/condensed/quasiparticles/) · 26 个概念
   - [软物质、表面与流变](/zh/physics/condensed/soft-matter/) · 23 个概念

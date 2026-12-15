@@ -1,11 +1,11 @@
 ---
-title: 后牛顿形式论 / Parameterized post-Newtonian formalism
-description: 后牛顿形式论 — Parameterized post-Newtonian formalism。中英文名称、参考来源与关联词条。
+title: 后Newton形式论 / Parameterized post-Newtonian formalism
+description: 后Newton形式论 — Parameterized post-Newtonian formalism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: parameterized-post-newtonian-formalism
-  zh: 后牛顿形式论
+  zh: 后Newton形式论
   en: Parameterized post-Newtonian formalism
   variants:
     - 参数化后牛顿形式
@@ -15,6 +15,7 @@ concept:
     - PPN formalism
     - parametrized post-Newtonian formalism
     - 後牛頓形式論
+    - 后牛顿形式论
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**后牛顿形式论** · **Parameterized post-Newtonian formalism**
+**后Newton形式论** · **Parameterized post-Newtonian formalism**
 
 相对论与引力 / Relativity and gravitation
 

@@ -1,15 +1,16 @@
 ---
-title: 杰斐缅柯方程式 / Jefimenko's equations
-description: 杰斐缅柯方程式 — Jefimenko's equations。中英文名称、参考来源与关联词条。
+title: Jefimenko方程式 / Jefimenko's equations
+description: Jefimenko方程式 — Jefimenko's equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jefimenko-s-equations
-  zh: 杰斐缅柯方程式
+  zh: Jefimenko方程式
   en: Jefimenko's equations
   variants:
     - 杰斐缅柯方程
     - 傑斐緬柯方程式
+    - 杰斐缅柯方程式
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杰斐缅柯方程式** · **Jefimenko's equations**
+**Jefimenko方程式** · **Jefimenko's equations**
 
 电磁学与光学 / Electromagnetism and optics
 

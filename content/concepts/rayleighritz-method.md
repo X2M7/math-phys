@@ -1,15 +1,16 @@
 ---
-title: 瑞利-里兹法 / Rayleigh–Ritz method
-description: 瑞利-里兹法 — Rayleigh–Ritz method。中英文名称、参考来源与关联词条。
+title: Rayleigh–Ritz法 / Rayleigh–Ritz method
+description: Rayleigh–Ritz法 — Rayleigh–Ritz method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rayleighritz-method
-  zh: 瑞利-里兹法
+  zh: Rayleigh–Ritz法
   en: Rayleigh–Ritz method
   variants:
     - 瑞利-里茨法
     - 瑞利-里茲法
+    - 瑞利-里兹法
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瑞利-里兹法** · **Rayleigh–Ritz method**
+**Rayleigh–Ritz法** · **Rayleigh–Ritz method**
 
 微分方程与动力系统 / Differential equations and dynamics
 

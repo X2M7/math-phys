@@ -1,11 +1,11 @@
 ---
-title: 亥姆霍兹自由能 / Helmholtz free energy
-description: 亥姆霍兹自由能 — Helmholtz free energy。中英文名称、参考来源与关联词条。
+title: Helmholtz自由能 / Helmholtz free energy
+description: Helmholtz自由能 — Helmholtz free energy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: helmholtz-free-energy
-  zh: 亥姆霍兹自由能
+  zh: Helmholtz自由能
   en: Helmholtz free energy
   variants:
     - 亥姆霍茨自由能
@@ -13,6 +13,7 @@ concept:
     - Helmholtz energy
     - Helmholtz function
     - free energy
+    - 亥姆霍兹自由能
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亥姆霍兹自由能** · **Helmholtz free energy**
+**Helmholtz自由能** · **Helmholtz free energy**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

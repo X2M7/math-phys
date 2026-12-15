@@ -1,15 +1,16 @@
 ---
-title: 费马原理 / Fermat's principle
-description: 费马原理 — Fermat's principle。中英文名称、参考来源与关联词条。
+title: Fermat原理 / Fermat's principle
+description: Fermat原理 — Fermat's principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermat-s-principle
-  zh: 费马原理
+  zh: Fermat原理
   en: Fermat's principle
   variants:
     - 费尔马原理
     - 費馬原理
+    - 费马原理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 电磁学与光学 / Electromagnetism and optics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费马原理** · **Fermat's principle**
+**Fermat原理** · **Fermat's principle**
 
 微分方程与动力系统 / Differential equations and dynamics · 电磁学与光学 / Electromagnetism and optics
 

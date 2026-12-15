@@ -1,5 +1,5 @@
 ---
-title: 加性、阿贝尔与导出范畴
+title: 加性、Abel与导出范畴
 description: 范畴论组织线性结构、正合性和同调代数。
 lang: zh
 alt: /en/foundations_of_mathematics/category-theory/additive-and-derived-categories/
@@ -13,7 +13,7 @@ treeNode: foundations_of_mathematics-category-theory-additive-and-derived-catego
 treePathZh:
   - 数学基础
   - 范畴论
-  - 加性、阿贝尔与导出范畴
+  - 加性、Abel与导出范畴
 treePathEn:
   - Foundations of mathematics
   - Category theory
@@ -44,7 +44,7 @@ treeConcepts:
 
 - [预可加范畴 / Preadditive category](/concepts/preadditive-category)
 - [可加范畴 / Additive category](/concepts/additive-category)
-- [阿贝尔范畴 / Abelian category](/concepts/abelian-category)
+- [Abel范畴 / Abelian category](/concepts/abelian-category)
 - [双积 / Biproduct](/concepts/biproduct)
 - [余象 / Coimage](/concepts/coimage)
 - [余核 / Cokernel](/concepts/cokernel)

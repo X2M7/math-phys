@@ -1,14 +1,15 @@
 ---
-title: 博赫纳恒等式 / Bochner identity
-description: 博赫纳恒等式 — Bochner identity。中英文名称、参考来源与关联词条。
+title: Bochner恒等式 / Bochner identity
+description: Bochner恒等式 — Bochner identity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bochner-identity
-  zh: 博赫纳恒等式
+  zh: Bochner恒等式
   en: Bochner identity
   variants:
     - 博赫納恆等式
+    - 博赫纳恒等式
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博赫纳恒等式** · **Bochner identity**
+**Bochner恒等式** · **Bochner identity**
 
 几何学 / Geometry
 

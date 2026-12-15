@@ -1,16 +1,17 @@
 ---
-title: 狄拉克之海 / Dirac sea
-description: 狄拉克之海 — Dirac sea。中英文名称、参考来源与关联词条。
+title: Dirac之海 / Dirac sea
+description: Dirac之海 — Dirac sea。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-sea
-  zh: 狄拉克之海
+  zh: Dirac之海
   en: Dirac sea
   variants:
     - 迪拉克之海
     - 狄拉克海
     - 迪拉克海
+    - 狄拉克之海
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克之海** · **Dirac sea**
+**Dirac之海** · **Dirac sea**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

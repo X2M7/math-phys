@@ -1,11 +1,11 @@
 ---
-title: 德拉姆上同调 / De Rham cohomology
-description: 德拉姆上同调 — De Rham cohomology。中英文名称、参考来源与关联词条。
+title: De Rham上同调 / De Rham cohomology
+description: De Rham上同调 — De Rham cohomology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-rham-cohomology
-  zh: 德拉姆上同调
+  zh: De Rham上同调
   en: De Rham cohomology
   variants:
     - De Rham 上同调
@@ -14,6 +14,7 @@ concept:
     - 德拉姆复形
     - 德拉姆上同調
     - de Rham cohomology
+    - 德拉姆上同调
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德拉姆上同调** · **De Rham cohomology**
+**De Rham上同调** · **De Rham cohomology**
 
 拓扑学 / Topology
 

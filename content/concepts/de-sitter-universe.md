@@ -1,17 +1,18 @@
 ---
-title: 德西特宇宙 / De Sitter universe
-description: 德西特宇宙 — De Sitter universe。中英文名称、参考来源与关联词条。
+title: De Sitter宇宙 / De Sitter universe
+description: De Sitter宇宙 — De Sitter universe。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-sitter-universe
-  zh: 德西特宇宙
+  zh: De Sitter宇宙
   en: De Sitter universe
   variants:
     - 德西特宇宙模型
     - de Sitter universe
     - Asymptotically de Sitter
     - asymptotically de Sitter
+    - 德西特宇宙
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德西特宇宙** · **De Sitter universe**
+**De Sitter宇宙** · **De Sitter universe**
 
 宇宙学 / Cosmology
 

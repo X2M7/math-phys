@@ -1,15 +1,16 @@
 ---
-title: 岩泽分解 / Iwasawa decomposition
-description: 岩泽分解 — Iwasawa decomposition。中英文名称、参考来源与关联词条。
+title: Iwasawa分解 / Iwasawa decomposition
+description: Iwasawa分解 — Iwasawa decomposition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: iwasawa-decomposition
-  zh: 岩泽分解
+  zh: Iwasawa分解
   en: Iwasawa decomposition
   variants:
     - 岩澤分解
     - 巖澤分解
+    - 岩泽分解
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**岩泽分解** · **Iwasawa decomposition**
+**Iwasawa分解** · **Iwasawa decomposition**
 
 几何学 / Geometry
 

@@ -1,16 +1,16 @@
 ---
-title: 佩特里网 / Petri net
-description: 佩特里网 — Petri net。中英文名称、参考来源与关联词条。
+title: Petri网 / Petri net
+description: Petri网 — Petri net。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: petri-net
-  zh: 佩特里网
+  zh: Petri网
   en: Petri net
   variants:
-    - Petri网
     - Petri網
     - 佩特里網
+    - 佩特里网
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**佩特里网** · **Petri net**
+**Petri网** · **Petri net**
 
 离散数学 / Discrete mathematics
 

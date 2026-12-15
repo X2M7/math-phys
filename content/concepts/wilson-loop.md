@@ -1,11 +1,11 @@
 ---
-title: 威尔森回圈 / Wilson loop
-description: 威尔森回圈 — Wilson loop。中英文名称、参考来源与关联词条。
+title: Wilson回圈 / Wilson loop
+description: Wilson回圈 — Wilson loop。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wilson-loop
-  zh: 威尔森回圈
+  zh: Wilson回圈
   en: Wilson loop
   variants:
     - 威尔森循环
@@ -13,6 +13,7 @@ concept:
     - Wilson line
     - Wilson operator
     - 威爾森迴圈
+    - 威尔森回圈
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**威尔森回圈** · **Wilson loop**
+**Wilson回圈** · **Wilson loop**
 
 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

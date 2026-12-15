@@ -1,16 +1,17 @@
 ---
-title: BHK释义 / Brouwer–Heyting–Kolmogorov interpretation
-description: BHK释义 — Brouwer–Heyting–Kolmogorov interpretation。中英文名称、参考来源与关联词条。
+title: Brouwer–Heyting–Kolmogorov释义 / Brouwer–Heyting–Kolmogorov interpretation
+description: Brouwer–Heyting–Kolmogorov释义 — Brouwer–Heyting–Kolmogorov interpretation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brouwerheytingkolmogorov-interpretation
-  zh: BHK释义
+  zh: Brouwer–Heyting–Kolmogorov释义
   en: Brouwer–Heyting–Kolmogorov interpretation
   variants:
     - BHK interpretation
     - Brouwer-Heyting-Kolmogorov interpretation
     - BHK釋義
+    - BHK释义
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**BHK释义** · **Brouwer–Heyting–Kolmogorov interpretation**
+**Brouwer–Heyting–Kolmogorov释义** · **Brouwer–Heyting–Kolmogorov interpretation**
 
 数学基础与逻辑 / Foundations and logic
 

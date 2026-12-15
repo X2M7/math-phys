@@ -1,17 +1,18 @@
 ---
-title: 哥德尔完备性定理 / Gödel's completeness theorem
-description: 哥德尔完备性定理 — Gödel's completeness theorem。中英文名称、参考来源与关联词条。
+title: Gödel完备性定理 / Gödel's completeness theorem
+description: Gödel完备性定理 — Gödel's completeness theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: godel-s-completeness-theorem
-  zh: 哥德尔完备性定理
+  zh: Gödel完备性定理
   en: Gödel's completeness theorem
   variants:
     - 哥得尔完备性定理
     - 强完备性定理
     - 哥德尔完全性定理
     - 哥德爾完備性定理
+    - 哥德尔完备性定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哥德尔完备性定理** · **Gödel's completeness theorem**
+**Gödel完备性定理** · **Gödel's completeness theorem**
 
 数学基础与逻辑 / Foundations and logic
 

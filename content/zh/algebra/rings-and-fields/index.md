@@ -38,7 +38,7 @@ treeConcepts:
 - [环与理想](/zh/algebra/rings-and-fields/rings-and-ideals/) · 35 个概念
 - [局部与交换代数](/zh/algebra/rings-and-fields/local-and-commutative-algebra/) · 23 个概念
 - [模与结合代数](/zh/algebra/rings-and-fields/modules-and-associative-algebras/) · 32 个概念
-- [域与伽罗瓦理论](/zh/algebra/rings-and-fields/fields-and-galois-theory/) · 29 个概念
+- [域与Galois理论](/zh/algebra/rings-and-fields/fields-and-galois-theory/) · 29 个概念
 
 ## 本层概念
 

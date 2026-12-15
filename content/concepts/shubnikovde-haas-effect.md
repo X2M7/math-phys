@@ -1,16 +1,17 @@
 ---
-title: 舒勃尼科夫-德哈斯效应 / Shubnikov–de Haas effect
-description: 舒勃尼科夫-德哈斯效应 — Shubnikov–de Haas effect。中英文名称、参考来源与关联词条。
+title: Shubnikov–de Haas效应 / Shubnikov–de Haas effect
+description: Shubnikov–de Haas效应 — Shubnikov–de Haas effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: shubnikovde-haas-effect
-  zh: 舒勃尼科夫-德哈斯效应
+  zh: Shubnikov–de Haas效应
   en: Shubnikov–de Haas effect
   variants:
     - 舒布尼科夫-德哈斯效應
     - SdH
     - 舒勃尼科夫-德哈斯效應
+    - 舒勃尼科夫-德哈斯效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**舒勃尼科夫-德哈斯效应** · **Shubnikov–de Haas effect**
+**Shubnikov–de Haas效应** · **Shubnikov–de Haas effect**
 
 凝聚态物理 / Condensed matter physics
 

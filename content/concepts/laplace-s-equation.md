@@ -1,11 +1,11 @@
 ---
-title: 拉普拉斯方程 / Laplace's equation
-description: 拉普拉斯方程 — Laplace's equation。中英文名称、参考来源与关联词条。
+title: Laplace方程 / Laplace's equation
+description: Laplace方程 — Laplace's equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplace-s-equation
-  zh: 拉普拉斯方程
+  zh: Laplace方程
   en: Laplace's equation
   variants:
     - 调和方程
@@ -13,6 +13,7 @@ concept:
     - Laplace equation
     - Laplace's PDE
     - Laplace PDE
+    - 拉普拉斯方程
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯方程** · **Laplace's equation**
+**Laplace方程** · **Laplace's equation**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

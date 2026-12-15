@@ -1,16 +1,17 @@
 ---
-title: 康托尔函数 / Cantor function
-description: 康托尔函数 — Cantor function。中英文名称、参考来源与关联词条。
+title: Cantor函数 / Cantor function
+description: Cantor函数 — Cantor function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cantor-function
-  zh: 康托尔函数
+  zh: Cantor函数
   en: Cantor function
   variants:
     - Devil's staircase
     - Cantor's staircase
     - 康托爾函數
+    - 康托尔函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康托尔函数** · **Cantor function**
+**Cantor函数** · **Cantor function**
 
 分析学 / Analysis
 

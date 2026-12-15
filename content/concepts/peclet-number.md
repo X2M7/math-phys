@@ -1,11 +1,11 @@
 ---
-title: 佩克莱特数 / Péclet number
-description: 佩克莱特数 — Péclet number。中英文名称、参考来源与关联词条。
+title: Péclet数 / Péclet number
+description: Péclet数 — Péclet number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: peclet-number
-  zh: 佩克莱特数
+  zh: Péclet数
   en: Péclet number
   variants:
     - 佩克萊特數
@@ -13,6 +13,7 @@ concept:
     - Pe
     - Peclet number
     - thermal Péclet number
+    - 佩克莱特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**佩克莱特数** · **Péclet number**
+**Péclet数** · **Péclet number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

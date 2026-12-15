@@ -1,11 +1,11 @@
 ---
-title: 狄拉克符号 / Bra–ket notation
-description: 狄拉克符号 — Bra–ket notation。中英文名称、参考来源与关联词条。
+title: Dirac符号 / Bra–ket notation
+description: Dirac符号 — Bra–ket notation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: braket-notation
-  zh: 狄拉克符号
+  zh: Dirac符号
   en: Bra–ket notation
   variants:
     - 右括向量
@@ -17,6 +17,7 @@ concept:
     - Dirac notation
     - bra-ket notation
     - 狄拉克符號
+    - 狄拉克符号
   subjects:
     - 代数 / Algebra
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克符号** · **Bra–ket notation**
+**Dirac符号** · **Bra–ket notation**
 
 代数 / Algebra · 量子力学与量子信息 / Quantum mechanics and information
 

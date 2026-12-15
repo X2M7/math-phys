@@ -102,13 +102,13 @@ This branch and its subdivisions contain **39 concepts**.
 - [Pointed space / 带基点的空间](/concepts/pointed-space)
 - [Product topology / 积空间](/concepts/product-topology)
 - [Quotient space (topology) / 商空间](/concepts/quotient-space-topology)
-- [Sierpiński space / 谢尔宾斯基空间](/concepts/sierpinski-space)
+- [Sierpiński space / Sierpiński空间](/concepts/sierpinski-space)
 - [Subbase / 子基](/concepts/subbase)
 - [Subspace topology / 相对化拓扑](/concepts/subspace-topology)
 - [Topological indistinguishability / 拓扑不可区分性](/concepts/topological-indistinguishability)
 - [Topological property / 拓扑不变量](/concepts/topological-property)
 - [Trivial topology / 密着拓扑](/concepts/trivial-topology)
-- [Zariski topology / 扎里斯基拓扑](/concepts/zariski-topology)
+- [Zariski topology / Zariski拓扑](/concepts/zariski-topology)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

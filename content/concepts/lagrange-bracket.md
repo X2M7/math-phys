@@ -1,14 +1,15 @@
 ---
-title: 拉格朗日括号 / Lagrange bracket
-description: 拉格朗日括号 — Lagrange bracket。中英文名称、参考来源与关联词条。
+title: Lagrange括号 / Lagrange bracket
+description: Lagrange括号 — Lagrange bracket。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lagrange-bracket
-  zh: 拉格朗日括号
+  zh: Lagrange括号
   en: Lagrange bracket
   variants:
     - 拉格朗日括號
+    - 拉格朗日括号
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日括号** · **Lagrange bracket**
+**Lagrange括号** · **Lagrange bracket**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

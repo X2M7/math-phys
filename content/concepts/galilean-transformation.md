@@ -1,11 +1,11 @@
 ---
-title: 伽利略变换 / Galilean transformation
-description: 伽利略变换 — Galilean transformation。中英文名称、参考来源与关联词条。
+title: Galileo变换 / Galilean transformation
+description: Galileo变换 — Galilean transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galilean-transformation
-  zh: 伽利略变换
+  zh: Galileo变换
   en: Galilean transformation
   variants:
     - 伽利略递升
@@ -13,6 +13,7 @@ concept:
     - 伽利略變換
     - 伽利略遞升
     - Galilean group
+    - 伽利略变换
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽利略变换** · **Galilean transformation**
+**Galileo变换** · **Galilean transformation**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

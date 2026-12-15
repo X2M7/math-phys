@@ -1,11 +1,11 @@
 ---
-title: 欧拉公式 / Euler's formula
-description: 欧拉公式 — Euler's formula。中英文名称、参考来源与关联词条。
+title: Euler公式 / Euler's formula
+description: Euler公式 — Euler's formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-s-formula
-  zh: 欧拉公式
+  zh: Euler公式
   en: Euler's formula
   variants:
     - 尤拉等式
@@ -13,6 +13,7 @@ concept:
     - 尤拉公式
     - 欧拉变形
     - 歐拉公式
+    - 欧拉公式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉公式** · **Euler's formula**
+**Euler公式** · **Euler's formula**
 
 分析学 / Analysis
 

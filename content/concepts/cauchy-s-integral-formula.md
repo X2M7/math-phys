@@ -1,14 +1,15 @@
 ---
-title: 柯西积分公式 / Cauchy's integral formula
-description: 柯西积分公式 — Cauchy's integral formula。中英文名称、参考来源与关联词条。
+title: Cauchy积分公式 / Cauchy's integral formula
+description: Cauchy积分公式 — Cauchy's integral formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-s-integral-formula
-  zh: 柯西积分公式
+  zh: Cauchy积分公式
   en: Cauchy's integral formula
   variants:
     - 柯西積分公式
+    - 柯西积分公式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西积分公式** · **Cauchy's integral formula**
+**Cauchy积分公式** · **Cauchy's integral formula**
 
 分析学 / Analysis
 

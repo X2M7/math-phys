@@ -1,15 +1,16 @@
 ---
-title: 马赫下俯 / Mach tuck
-description: 马赫下俯 — Mach tuck。中英文名称、参考来源与关联词条。
+title: Mach下俯 / Mach tuck
+description: Mach下俯 — Mach tuck。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mach-tuck
-  zh: 马赫下俯
+  zh: Mach下俯
   en: Mach tuck
   variants:
     - mach tuck
     - 馬赫下俯
+    - 马赫下俯
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马赫下俯** · **Mach tuck**
+**Mach下俯** · **Mach tuck**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

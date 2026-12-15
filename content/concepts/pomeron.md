@@ -1,13 +1,14 @@
 ---
-title: 坡密子 / Pomeron
-description: 坡密子 — Pomeron。中英文名称、参考来源与关联词条。
+title: Pomeranchuk子 / Pomeron
+description: Pomeranchuk子 — Pomeron。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pomeron
-  zh: 坡密子
+  zh: Pomeranchuk子
   en: Pomeron
-  variants: []
+  variants:
+    - 坡密子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**坡密子** · **Pomeron**
+**Pomeranchuk子** · **Pomeron**
 
 量子场论与粒子物理 / Quantum field theory and particles
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**坡密子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**坡密子**。
 
 - [术语在线：《物理学名词》（2019，第三版）—坡密子](https://www.termonline.cn/wordDetail?base=1&subject=919b030726ac11ee907ab068e6519520&termName=%E5%9D%A1%E5%AF%86%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：坡密子；原文英文：pomeron。定位：术语编码 09\.1044；物理学\_原子核物理学、粒子物理学\_粒子物理学；公布年度 2019；记录 ID 919b030726ac11ee907ab068e6519520。
 

@@ -1,14 +1,15 @@
 ---
-title: 安格尔函数 / Anger function
-description: 安格尔函数 — Anger function。中英文名称、参考来源与关联词条。
+title: Anger函数 / Anger function
+description: Anger函数 — Anger function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: anger-function
-  zh: 安格尔函数
+  zh: Anger函数
   en: Anger function
   variants:
     - 安格爾函數
+    - 安格尔函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**安格尔函数** · **Anger function**
+**Anger函数** · **Anger function**
 
 分析学 / Analysis
 

@@ -1,16 +1,17 @@
 ---
-title: 普朗克单位制 / Planck units
-description: 普朗克单位制 — Planck units。中英文名称、参考来源与关联词条。
+title: Planck单位制 / Planck units
+description: Planck单位制 — Planck units。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: planck-units
-  zh: 普朗克单位制
+  zh: Planck单位制
   en: Planck units
   variants:
     - Planck scale
     - God units
     - 普朗克單位制
+    - 普朗克单位制
   subjects:
     - 宇宙学 / Cosmology
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗克单位制** · **Planck units**
+**Planck单位制** · **Planck units**
 
 宇宙学 / Cosmology · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

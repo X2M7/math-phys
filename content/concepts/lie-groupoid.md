@@ -1,13 +1,14 @@
 ---
-title: 李群胚 / Lie groupoid
-description: 李群胚 — Lie groupoid。中英文名称、参考来源与关联词条。
+title: Lie群胚 / Lie groupoid
+description: Lie群胚 — Lie groupoid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-groupoid
-  zh: 李群胚
+  zh: Lie群胚
   en: Lie groupoid
-  variants: []
+  variants:
+    - 李群胚
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李群胚** · **Lie groupoid**
+**Lie群胚** · **Lie groupoid**
 
 几何学 / Geometry
 

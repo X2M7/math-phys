@@ -1,11 +1,11 @@
 ---
-title: 金兹堡-朗道方程 / Ginzburg–Landau theory
-description: 金兹堡-朗道方程 — Ginzburg–Landau theory。中英文名称、参考来源与关联词条。
+title: Ginzburg–Landau方程 / Ginzburg–Landau theory
+description: Ginzburg–Landau方程 — Ginzburg–Landau theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ginzburglandau-theory
-  zh: 金兹堡-朗道方程
+  zh: Ginzburg–Landau方程
   en: Ginzburg–Landau theory
   variants:
     - 金兹堡－朗道方程
@@ -13,6 +13,7 @@ concept:
     - 金茨堡-朗道方程
     - 金茲堡－朗道方程
     - Ginzburg–Landau–Abrikosov–Gor'kov theory
+    - 金兹堡-朗道方程
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**金兹堡-朗道方程** · **Ginzburg–Landau theory**
+**Ginzburg–Landau方程** · **Ginzburg–Landau theory**
 
 凝聚态物理 / Condensed matter physics · 量子场论与粒子物理 / Quantum field theory and particles
 

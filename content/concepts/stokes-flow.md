@@ -1,15 +1,16 @@
 ---
-title: 斯托克斯流 / Stokes flow
-description: 斯托克斯流 — Stokes flow。中英文名称、参考来源与关联词条。
+title: Stokes流 / Stokes flow
+description: Stokes流 — Stokes flow。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stokes-flow
-  zh: 斯托克斯流
+  zh: Stokes流
   en: Stokes flow
   variants:
     - creeping flow
     - creeping motion
+    - 斯托克斯流
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯托克斯流** · **Stokes flow**
+**Stokes流** · **Stokes flow**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

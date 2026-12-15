@@ -1,11 +1,11 @@
 ---
-title: 惠更斯-菲涅耳原理 / Huygens–Fresnel principle
-description: 惠更斯-菲涅耳原理 — Huygens–Fresnel principle。中英文名称、参考来源与关联词条。
+title: Huygens–Fresnel原理 / Huygens–Fresnel principle
+description: Huygens–Fresnel原理 — Huygens–Fresnel principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: huygensfresnel-principle
-  zh: 惠更斯-菲涅耳原理
+  zh: Huygens–Fresnel原理
   en: Huygens–Fresnel principle
   variants:
     - 惠更斯－菲涅耳原理
@@ -14,6 +14,7 @@ concept:
     - 惠菲原理
     - 惠更斯原理
     - 惠－菲原理
+    - 惠更斯-菲涅耳原理
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**惠更斯-菲涅耳原理** · **Huygens–Fresnel principle**
+**Huygens–Fresnel原理** · **Huygens–Fresnel principle**
 
 电磁学与光学 / Electromagnetism and optics
 

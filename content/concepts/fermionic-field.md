@@ -1,16 +1,17 @@
 ---
-title: 狄拉克场 / Fermionic field
-description: 狄拉克场 — Fermionic field。中英文名称、参考来源与关联词条。
+title: Fermi子场 / Fermionic field
+description: Fermi子场 — Fermionic field。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermionic-field
-  zh: 狄拉克场
+  zh: Fermi子场
   en: Fermionic field
   variants:
     - 費米子場
     - fermionic field
     - 狄拉克場
+    - 狄拉克场
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克场** · **Fermionic field**
+**Fermi子场** · **Fermionic field**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

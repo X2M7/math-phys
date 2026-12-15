@@ -1,16 +1,17 @@
 ---
-title: 刘维尔定理 (哈密顿力学) / Liouville's theorem (Hamiltonian)
-description: 刘维尔定理 (哈密顿力学) — Liouville's theorem (Hamiltonian)。中英文名称、参考来源与关联词条。
+title: Liouville定理 (Hamilton力学) / Liouville's theorem (Hamiltonian)
+description: Liouville定理 (Hamilton力学) — Liouville's theorem (Hamiltonian)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: liouville-s-theorem-hamiltonian
-  zh: 刘维尔定理 (哈密顿力学)
+  zh: Liouville定理 (Hamilton力学)
   en: Liouville's theorem (Hamiltonian)
   variants:
     - 刘维尔定理
     - Liouville's theorem
     - 劉維爾定理 (哈密頓力學)
+    - 刘维尔定理 (哈密顿力学)
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**刘维尔定理 \(哈密顿力学\)** · **Liouville's theorem \(Hamiltonian\)**
+**Liouville定理 \(Hamilton力学\)** · **Liouville's theorem \(Hamiltonian\)**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

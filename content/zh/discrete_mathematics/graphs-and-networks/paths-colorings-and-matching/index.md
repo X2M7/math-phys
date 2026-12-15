@@ -48,20 +48,20 @@ treeConcepts:
 ## 概念词条
 
 - [柯尼斯堡七桥问题 / Seven Bridges of Königsberg](/concepts/seven-bridges-of-konigsberg)
-- [一笔画问题 / Eulerian path](/concepts/eulerian-path)
-- [哈密顿路径 / Hamiltonian path](/concepts/hamiltonian-path)
+- [Euler路径 / Eulerian path](/concepts/eulerian-path)
+- [Hamilton路径 / Hamiltonian path](/concepts/hamiltonian-path)
 - [图着色问题 / Graph coloring](/concepts/graph-coloring)
 - [距离 (图论) / Distance (graph theory)](/concepts/distance-graph-theory)
 - [三维匹配问题 / 3-dimensional matching](/concepts/3-dimensional-matching)
 - [稳定婚姻问题 / Stable matching problem](/concepts/stable-matching-problem)
 - [有向无环图 / Directed acyclic graph](/concepts/directed-acyclic-graph)
 - [双体模型 / Domino tiling](/concepts/domino-tiling)
-- [哥隆尺问题 / Golomb ruler](/concepts/golomb-ruler)
-- [约瑟夫斯问题 / Josephus problem](/concepts/josephus-problem)
+- [Golomb尺问题 / Golomb ruler](/concepts/golomb-ruler)
+- [Josephus问题 / Josephus problem](/concepts/josephus-problem)
 - [完美尺 / Perfect ruler](/concepts/perfect-ruler)
 - [神奇形色牌 / Set (card game)](/concepts/set-card-game)
 - [Set packing / Set packing](/concepts/set-packing)
-- [西克曼骰子 / Sicherman dice](/concepts/sicherman-dice)
+- [Sicherman骰子 / Sicherman dice](/concepts/sicherman-dice)
 - [稀疏尺 / Sparse ruler](/concepts/sparse-ruler)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。

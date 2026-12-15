@@ -1,14 +1,15 @@
 ---
-title: 广义黎曼猜想 / Generalized Riemann hypothesis
-description: 广义黎曼猜想 — Generalized Riemann hypothesis。中英文名称、参考来源与关联词条。
+title: 广义Riemann猜想 / Generalized Riemann hypothesis
+description: 广义Riemann猜想 — Generalized Riemann hypothesis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: generalized-riemann-hypothesis
-  zh: 广义黎曼猜想
+  zh: 广义Riemann猜想
   en: Generalized Riemann hypothesis
   variants:
     - 廣義黎曼猜想
+    - 广义黎曼猜想
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**广义黎曼猜想** · **Generalized Riemann hypothesis**
+**广义Riemann猜想** · **Generalized Riemann hypothesis**
 
 几何学 / Geometry
 

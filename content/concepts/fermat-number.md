@@ -1,11 +1,11 @@
 ---
-title: 费马数 / Fermat number
-description: 费马数 — Fermat number。中英文名称、参考来源与关联词条。
+title: Fermat数 / Fermat number
+description: Fermat数 — Fermat number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermat-number
-  zh: 费马数
+  zh: Fermat数
   en: Fermat number
   variants:
     - 费尔马数
@@ -14,6 +14,7 @@ concept:
     - 费马质数
     - 費馬素數
     - 費馬數
+    - 费马数
   subjects:
     - 分析学 / Analysis
     - 数论 / Number theory
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费马数** · **Fermat number**
+**Fermat数** · **Fermat number**
 
 分析学 / Analysis · 数论 / Number theory
 

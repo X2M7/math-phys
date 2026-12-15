@@ -1,14 +1,15 @@
 ---
-title: 莱曼α发射体 / Lyman-alpha emitter
-description: 莱曼α发射体 — Lyman-alpha emitter。中英文名称、参考来源与关联词条。
+title: Lymanα发射体 / Lyman-alpha emitter
+description: Lymanα发射体 — Lyman-alpha emitter。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lyman-alpha-emitter
-  zh: 莱曼α发射体
+  zh: Lymanα发射体
   en: Lyman-alpha emitter
   variants:
     - 萊曼α發射體
+    - 莱曼α发射体
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莱曼α发射体** · **Lyman-alpha emitter**
+**Lymanα发射体** · **Lyman-alpha emitter**
 
 宇宙学 / Cosmology
 

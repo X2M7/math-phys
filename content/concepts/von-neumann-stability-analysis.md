@@ -1,14 +1,15 @@
 ---
-title: 冯诺依曼稳定性分析 / Von Neumann stability analysis
-description: 冯诺依曼稳定性分析 — Von Neumann stability analysis。中英文名称、参考来源与关联词条。
+title: Von Neumann稳定性分析 / Von Neumann stability analysis
+description: Von Neumann稳定性分析 — Von Neumann stability analysis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: von-neumann-stability-analysis
-  zh: 冯诺依曼稳定性分析
+  zh: Von Neumann稳定性分析
   en: Von Neumann stability analysis
   variants:
     - 馮諾依曼穩定性分析
+    - 冯诺依曼稳定性分析
   subjects:
     - 分析学 / Analysis
     - 数值分析与优化 / Numerical analysis and optimization
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**冯诺依曼稳定性分析** · **Von Neumann stability analysis**
+**Von Neumann稳定性分析** · **Von Neumann stability analysis**
 
 分析学 / Analysis · 数值分析与优化 / Numerical analysis and optimization
 

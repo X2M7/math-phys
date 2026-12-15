@@ -1,17 +1,18 @@
 ---
-title: 沃德-高桥恒等式 / Ward–Takahashi identity
-description: 沃德-高桥恒等式 — Ward–Takahashi identity。中英文名称、参考来源与关联词条。
+title: Ward–Takahashi恒等式 / Ward–Takahashi identity
+description: Ward–Takahashi恒等式 — Ward–Takahashi identity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wardtakahashi-identity
-  zh: 沃德-高桥恒等式
+  zh: Ward–Takahashi恒等式
   en: Ward–Takahashi identity
   variants:
     - 瓦德恒等式
     - 瓦德恆等式
     - Ward identity
     - 沃德-高橋恆等式
+    - 沃德-高桥恒等式
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**沃德-高桥恒等式** · **Ward–Takahashi identity**
+**Ward–Takahashi恒等式** · **Ward–Takahashi identity**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

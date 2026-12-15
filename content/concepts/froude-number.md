@@ -1,11 +1,11 @@
 ---
-title: 福禄数 / Froude number
-description: 福禄数 — Froude number。中英文名称、参考来源与关联词条。
+title: Froude数 / Froude number
+description: Froude数 — Froude number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: froude-number
-  zh: 福禄数
+  zh: Froude数
   en: Froude number
   variants:
     - 佛路德數
@@ -13,6 +13,7 @@ concept:
     - 臨界流
     - Froude number for mass transfer
     - 福祿數
+    - 福禄数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**福禄数** · **Froude number**
+**Froude数** · **Froude number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,16 +1,17 @@
 ---
-title: 穆斯堡尔效应 / Mössbauer effect
-description: 穆斯堡尔效应 — Mössbauer effect。中英文名称、参考来源与关联词条。
+title: Mössbauer效应 / Mössbauer effect
+description: Mössbauer效应 — Mössbauer effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mossbauer-effect
-  zh: 穆斯堡尔效应
+  zh: Mössbauer效应
   en: Mössbauer effect
   variants:
     - 穆斯堡爾效應
     - 穆斯保尔效应
     - recoilless nuclear resonance fluorescence
+    - 穆斯堡尔效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**穆斯堡尔效应** · **Mössbauer effect**
+**Mössbauer效应** · **Mössbauer effect**
 
 凝聚态物理 / Condensed matter physics
 

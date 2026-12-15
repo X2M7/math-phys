@@ -1,13 +1,14 @@
 ---
-title: 戴德金和 / Dedekind sum
-description: 戴德金和 — Dedekind sum。中英文名称、参考来源与关联词条。
+title: Dedekind和 / Dedekind sum
+description: Dedekind和 — Dedekind sum。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dedekind-sum
-  zh: 戴德金和
+  zh: Dedekind和
   en: Dedekind sum
-  variants: []
+  variants:
+    - 戴德金和
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**戴德金和** · **Dedekind sum**
+**Dedekind和** · **Dedekind sum**
 
 数论 / Number theory
 

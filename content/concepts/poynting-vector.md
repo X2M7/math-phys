@@ -1,17 +1,18 @@
 ---
-title: 坡印廷向量 / Poynting vector
-description: 坡印廷向量 — Poynting vector。中英文名称、参考来源与关联词条。
+title: Poynting向量 / Poynting vector
+description: Poynting向量 — Poynting vector。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poynting-vector
-  zh: 坡印廷向量
+  zh: Poynting向量
   en: Poynting vector
   variants:
     - 玻印亭矢量
     - 波印亭向量
     - 坡印亭矢量
     - Umov–Poynting vector
+    - 坡印廷向量
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**坡印廷向量** · **Poynting vector**
+**Poynting向量** · **Poynting vector**
 
 电磁学与光学 / Electromagnetism and optics
 

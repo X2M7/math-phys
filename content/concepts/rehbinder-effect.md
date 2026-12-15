@@ -1,15 +1,16 @@
 ---
-title: 列平杰效应 / Rehbinder effect
-description: 列平杰效应 — Rehbinder effect。中英文名称、参考来源与关联词条。
+title: Rehbinder效应 / Rehbinder effect
+description: Rehbinder效应 — Rehbinder effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rehbinder-effect
-  zh: 列平杰效应
+  zh: Rehbinder效应
   en: Rehbinder effect
   variants:
     - 列平傑效應
     - 列平杰效應
+    - 列平杰效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**列平杰效应** · **Rehbinder effect**
+**Rehbinder效应** · **Rehbinder effect**
 
 凝聚态物理 / Condensed matter physics
 

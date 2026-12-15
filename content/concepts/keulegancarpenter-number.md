@@ -1,14 +1,15 @@
 ---
-title: Kc数 / Keulegan–Carpenter number
-description: Kc数 — Keulegan–Carpenter number。中英文名称、参考来源与关联词条。
+title: Keulegan–Carpenter数 / Keulegan–Carpenter number
+description: Keulegan–Carpenter数 — Keulegan–Carpenter number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: keulegancarpenter-number
-  zh: Kc数
+  zh: Keulegan–Carpenter数
   en: Keulegan–Carpenter number
   variants:
     - Kc數
+    - Kc数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Kc数** · **Keulegan–Carpenter number**
+**Keulegan–Carpenter数** · **Keulegan–Carpenter number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

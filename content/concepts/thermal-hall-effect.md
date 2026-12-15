@@ -1,16 +1,17 @@
 ---
-title: 里吉-勒杜克效应 / Thermal Hall effect
-description: 里吉-勒杜克效应 — Thermal Hall effect。中英文名称、参考来源与关联词条。
+title: 热Hall效应 / Thermal Hall effect
+description: 热Hall效应 — Thermal Hall effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: thermal-hall-effect
-  zh: 里吉-勒杜克效应
+  zh: 热Hall效应
   en: Thermal Hall effect
   variants:
     - thermal Hall effect
     - Righi-Leduc effect
     - 里吉-勒杜克效應
+    - 里吉-勒杜克效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里吉-勒杜克效应** · **Thermal Hall effect**
+**热Hall效应** · **Thermal Hall effect**
 
 凝聚态物理 / Condensed matter physics
 

@@ -1,17 +1,18 @@
 ---
-title: 伊藤积分 / Itô calculus
-description: 伊藤积分 — Itô calculus。中英文名称、参考来源与关联词条。
+title: Itô积分 / Itô calculus
+description: Itô积分 — Itô calculus。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ito-calculus
-  zh: 伊藤积分
+  zh: Itô积分
   en: Itô calculus
   variants:
     - 伊藤微積分
     - 伊藤微积分
     - 伊藤積分
     - Itō calculus
+    - 伊藤积分
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伊藤积分** · **Itô calculus**
+**Itô积分** · **Itô calculus**
 
 概率与统计 / Probability and statistics
 

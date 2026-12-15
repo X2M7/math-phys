@@ -1,14 +1,15 @@
 ---
-title: 柯尼格斯函数 / Koenigs function
-description: 柯尼格斯函数 — Koenigs function。中英文名称、参考来源与关联词条。
+title: Koenigs函数 / Koenigs function
+description: Koenigs函数 — Koenigs function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: koenigs-function
-  zh: 柯尼格斯函数
+  zh: Koenigs函数
   en: Koenigs function
   variants:
     - 柯尼格斯函數
+    - 柯尼格斯函数
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯尼格斯函数** · **Koenigs function**
+**Koenigs函数** · **Koenigs function**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

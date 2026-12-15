@@ -1,11 +1,11 @@
 ---
-title: 凯撒密码 / Caesar cipher
-description: 凯撒密码 — Caesar cipher。中英文名称、参考来源与关联词条。
+title: Caesar密码 / Caesar cipher
+description: Caesar密码 — Caesar cipher。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: caesar-cipher
-  zh: 凯撒密码
+  zh: Caesar密码
   en: Caesar cipher
   variants:
     - 變換加密
@@ -17,6 +17,7 @@ concept:
     - Caesar's code
     - Caesar shift
     - 凱撒密碼
+    - 凯撒密码
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**凯撒密码** · **Caesar cipher**
+**Caesar密码** · **Caesar cipher**
 
 代数 / Algebra
 

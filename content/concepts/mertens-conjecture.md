@@ -1,15 +1,16 @@
 ---
-title: 梅滕斯猜想 / Mertens conjecture
-description: 梅滕斯猜想 — Mertens conjecture。中英文名称、参考来源与关联词条。
+title: Mertens猜想 / Mertens conjecture
+description: Mertens猜想 — Mertens conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mertens-conjecture
-  zh: 梅滕斯猜想
+  zh: Mertens猜想
   en: Mertens conjecture
   variants:
     - 默滕斯猜想
     - Mertens hypothesis
+    - 梅滕斯猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**梅滕斯猜想** · **Mertens conjecture**
+**Mertens猜想** · **Mertens conjecture**
 
 数论 / Number theory
 

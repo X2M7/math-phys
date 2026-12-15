@@ -1,15 +1,16 @@
 ---
-title: 哥白尼原则 / Copernican principle
-description: 哥白尼原则 — Copernican principle。中英文名称、参考来源与关联词条。
+title: Copernicus原则 / Copernican principle
+description: Copernicus原则 — Copernican principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: copernican-principle
-  zh: 哥白尼原则
+  zh: Copernicus原则
   en: Copernican principle
   variants:
     - 哥白尼原理
     - 哥白尼原則
+    - 哥白尼原则
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哥白尼原则** · **Copernican principle**
+**Copernicus原则** · **Copernican principle**
 
 宇宙学 / Cosmology
 

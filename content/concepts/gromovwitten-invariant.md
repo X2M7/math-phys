@@ -1,11 +1,11 @@
 ---
-title: 格罗莫夫–威滕不变量 / Gromov–Witten invariant
-description: 格罗莫夫–威滕不变量 — Gromov–Witten invariant。中英文名称、参考来源与关联词条。
+title: Gromov–Witten不变量 / Gromov–Witten invariant
+description: Gromov–Witten不变量 — Gromov–Witten invariant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gromovwitten-invariant
-  zh: 格罗莫夫–威滕不变量
+  zh: Gromov–Witten不变量
   en: Gromov–Witten invariant
   variants:
     - Gromov-Witten不变量
@@ -15,6 +15,7 @@ concept:
     - Gromov-Witten不變數
     - 格羅莫夫-威滕不變數
     - 格羅莫夫–威滕不變量
+    - 格罗莫夫–威滕不变量
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格罗莫夫–威滕不变量** · **Gromov–Witten invariant**
+**Gromov–Witten不变量** · **Gromov–Witten invariant**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

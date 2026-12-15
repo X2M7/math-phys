@@ -1,14 +1,15 @@
 ---
-title: 受制玻色子 / Slave boson
-description: 受制玻色子 — Slave boson。中英文名称、参考来源与关联词条。
+title: 受制Bose子 / Slave boson
+description: 受制Bose子 — Slave boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: slave-boson
-  zh: 受制玻色子
+  zh: 受制Bose子
   en: Slave boson
   variants:
     - auxiliary boson
+    - 受制玻色子
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**受制玻色子** · **Slave boson**
+**受制Bose子** · **Slave boson**
 
 凝聚态物理 / Condensed matter physics
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**受制玻色子**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**受制玻色子**。
 
 - [术语在线：《物理学名词》（2019，第三版）—受制玻色子](https://www.termonline.cn/wordDetail?base=1&subject=b56dbd5d26ac11ee890bb068e6519520&termName=%E5%8F%97%E5%88%B6%E7%8E%BB%E8%89%B2%E5%AD%90)（全国科学技术名词审定委员会）。来源原译名：受制玻色子；原文英文：slave boson。定位：术语编码 05\.0614；物理学\_热学、统计物理学\_统计物理学；公布年度 2019；记录 ID b56dbd5d26ac11ee890bb068e6519520。
 

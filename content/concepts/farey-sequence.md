@@ -1,15 +1,16 @@
 ---
-title: 法里数列 / Farey sequence
-description: 法里数列 — Farey sequence。中英文名称、参考来源与关联词条。
+title: Farey数列 / Farey sequence
+description: Farey数列 — Farey sequence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: farey-sequence
-  zh: 法里数列
+  zh: Farey数列
   en: Farey sequence
   variants:
     - Farey series
     - 法里數列
+    - 法里数列
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**法里数列** · **Farey sequence**
+**Farey数列** · **Farey sequence**
 
 数论 / Number theory
 

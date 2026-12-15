@@ -1,16 +1,17 @@
 ---
-title: 黎曼球面 / Riemann sphere
-description: 黎曼球面 — Riemann sphere。中英文名称、参考来源与关联词条。
+title: Riemann球面 / Riemann sphere
+description: Riemann球面 — Riemann sphere。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemann-sphere
-  zh: 黎曼球面
+  zh: Riemann球面
   en: Riemann sphere
   variants:
     - 扩展的复平面
     - 黎曼球
     - 扩充复平面
+    - 黎曼球面
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼球面** · **Riemann sphere**
+**Riemann球面** · **Riemann sphere**
 
 几何学 / Geometry
 

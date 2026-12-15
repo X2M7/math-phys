@@ -71,7 +71,7 @@ treeConcepts:
 - [相位响应 / Phase response](/concepts/phase-response)
 - [光子晶体 / Photonic crystal](/concepts/photonic-crystal)
 - [光子分子 / Photonic molecule](/concepts/photonic-molecule)
-- [泡克耳斯效应 / Pockels effect](/concepts/pockels-effect)
+- [Pockels效应 / Pockels effect](/concepts/pockels-effect)
 - [传播常数 / Propagation constant](/concepts/propagation-constant)
 - [辐射捕获 / Radiation trapping](/concepts/radiation-trapping)
 - [驻波比 / Standing wave ratio](/concepts/standing-wave-ratio)

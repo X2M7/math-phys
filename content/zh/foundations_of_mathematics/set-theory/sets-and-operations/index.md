@@ -59,7 +59,7 @@ treeConcepts:
 - [并集 / Union (set theory)](/concepts/union-set-theory)
 - [交集 / Intersection (set theory)](/concepts/intersection-set-theory)
 - [幂集 / Power set](/concepts/power-set)
-- [笛卡儿积 / Cartesian product](/concepts/cartesian-product)
+- [Descartes积 / Cartesian product](/concepts/cartesian-product)
 - [类 (数学) / Class (set theory)](/concepts/class-set-theory)
 - [不交并 / Disjoint union](/concepts/disjoint-union)
 - [集合族 / Family of sets](/concepts/family-of-sets)

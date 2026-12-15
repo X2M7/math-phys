@@ -1,16 +1,17 @@
 ---
-title: 博雷尔测度 / Borel measure
-description: 博雷尔测度 — Borel measure。中英文名称、参考来源与关联词条。
+title: Borel测度 / Borel measure
+description: Borel测度 — Borel measure。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: borel-measure
-  zh: 博雷尔测度
+  zh: Borel测度
   en: Borel measure
   variants:
     - Borel測度
     - 波莱尔测度
     - 博雷爾測度
+    - 博雷尔测度
   subjects:
     - 分析学 / Analysis
     - 数学基础与逻辑 / Foundations and logic
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**博雷尔测度** · **Borel measure**
+**Borel测度** · **Borel measure**
 
 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

@@ -1,15 +1,16 @@
 ---
-title: 克卜勒问题 / Kepler problem
-description: 克卜勒问题 — Kepler problem。中英文名称、参考来源与关联词条。
+title: Kepler问题 / Kepler problem
+description: Kepler问题 — Kepler problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kepler-problem
-  zh: 克卜勒问题
+  zh: Kepler问题
   en: Kepler problem
   variants:
     - 开普勒问题
     - 克卜勒問題
+    - 克卜勒问题
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克卜勒问题** · **Kepler problem**
+**Kepler问题** · **Kepler problem**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

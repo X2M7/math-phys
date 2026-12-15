@@ -1,15 +1,16 @@
 ---
-title: 韦达跳跃 / Vieta jumping
-description: 韦达跳跃 — Vieta jumping。中英文名称、参考来源与关联词条。
+title: Vieta跳跃 / Vieta jumping
+description: Vieta跳跃 — Vieta jumping。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: vieta-jumping
-  zh: 韦达跳跃
+  zh: Vieta跳跃
   en: Vieta jumping
   variants:
     - root flipping
     - 韋達跳躍
+    - 韦达跳跃
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**韦达跳跃** · **Vieta jumping**
+**Vieta跳跃** · **Vieta jumping**
 
 数论 / Number theory
 

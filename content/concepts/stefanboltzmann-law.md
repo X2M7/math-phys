@@ -1,11 +1,11 @@
 ---
-title: 斯特藩-玻尔兹曼定律 / Stefan–Boltzmann law
-description: 斯特藩-玻尔兹曼定律 — Stefan–Boltzmann law。中英文名称、参考来源与关联词条。
+title: Stefan–Boltzmann定律 / Stefan–Boltzmann law
+description: Stefan–Boltzmann定律 — Stefan–Boltzmann law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stefanboltzmann-law
-  zh: 斯特藩-玻尔兹曼定律
+  zh: Stefan–Boltzmann定律
   en: Stefan–Boltzmann law
   variants:
     - 斯特藩－玻尔兹曼定律
@@ -16,6 +16,7 @@ concept:
     - Stefan's law
     - Stefan-Boltzmann's law
     - 斯特藩-玻爾茲曼定律
+    - 斯特藩-玻尔兹曼定律
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯特藩-玻尔兹曼定律** · **Stefan–Boltzmann law**
+**Stefan–Boltzmann定律** · **Stefan–Boltzmann law**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

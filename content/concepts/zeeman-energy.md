@@ -1,13 +1,14 @@
 ---
-title: 塞曼能量 / Zeeman energy
-description: 塞曼能量 — Zeeman energy。中英文名称、参考来源与关联词条。
+title: Zeeman能量 / Zeeman energy
+description: Zeeman能量 — Zeeman energy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: zeeman-energy
-  zh: 塞曼能量
+  zh: Zeeman能量
   en: Zeeman energy
-  variants: []
+  variants:
+    - 塞曼能量
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**塞曼能量** · **Zeeman energy**
+**Zeeman能量** · **Zeeman energy**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**塞曼能量**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**塞曼能量**。
 
 - [术语在线：《物理学名词》（2019，第三版）—塞曼能量](https://www.termonline.cn/wordDetail?base=1&subject=d1abb2e726ac11ee98cdb068e6519520&termName=%E5%A1%9E%E6%9B%BC%E8%83%BD%E9%87%8F)（全国科学技术名词审定委员会）。来源原译名：塞曼能量；原文英文：Zeeman energy。定位：术语编码 07\.0080；物理学\_原子、分子物理学；公布年度 2019；记录 ID d1abb2e726ac11ee98cdb068e6519520。
 

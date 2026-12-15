@@ -1,15 +1,16 @@
 ---
-title: 马格努斯展开 / Magnus expansion
-description: 马格努斯展开 — Magnus expansion。中英文名称、参考来源与关联词条。
+title: Magnus展开 / Magnus expansion
+description: Magnus展开 — Magnus expansion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: magnus-expansion
-  zh: 马格努斯展开
+  zh: Magnus展开
   en: Magnus expansion
   variants:
     - Magnus展開
     - 馬格努斯展開
+    - 马格努斯展开
   subjects:
     - 代数 / Algebra
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马格努斯展开** · **Magnus expansion**
+**Magnus展开** · **Magnus expansion**
 
 代数 / Algebra · 微分方程与动力系统 / Differential equations and dynamics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 概率与统计 / Probability and statistics
 

@@ -44,15 +44,15 @@ treeConcepts:
 ## 概念词条
 
 - [天体力学 / Celestial mechanics](/concepts/celestial-mechanics)
-- [克卜勒问题 / Kepler problem](/concepts/kepler-problem)
+- [Kepler问题 / Kepler problem](/concepts/kepler-problem)
 - [N体问题 / N-body problem](/concepts/n-body-problem)
 - [三体问题 / Three-body problem](/concepts/three-body-problem)
-- [伯特兰定理 / Bertrand's theorem](/concepts/bertrand-s-theorem)
+- [Bertrand定理 / Bertrand's theorem](/concepts/bertrand-s-theorem)
 - [周转频率 / Epicyclic frequency](/concepts/epicyclic-frequency)
 - [晕轮轨道 / Halo orbit](/concepts/halo-orbit)
-- [拉格朗日点 / Lagrange point](/concepts/lagrange-point)
-- [拉普拉斯-龙格-冷次向量 / Laplace–Runge–Lenz vector](/concepts/laplacerungelenz-vector)
-- [利萨如轨道 / Lissajous orbit](/concepts/lissajous-orbit)
+- [Lagrange点 / Lagrange point](/concepts/lagrange-point)
+- [Laplace–Runge–Lenz向量 / Laplace–Runge–Lenz vector](/concepts/laplacerungelenz-vector)
+- [Lissajous轨道 / Lissajous orbit](/concepts/lissajous-orbit)
 - [轨道衰变 / Orbital decay](/concepts/orbital-decay)
 - [祝融星 / Vulcan (hypothetical planet)](/concepts/vulcan-hypothetical-planet)
 

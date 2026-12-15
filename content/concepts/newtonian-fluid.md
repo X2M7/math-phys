@@ -1,14 +1,15 @@
 ---
-title: 牛顿流体 / Newtonian fluid
-description: 牛顿流体 — Newtonian fluid。中英文名称、参考来源与关联词条。
+title: Newton流体 / Newtonian fluid
+description: Newton流体 — Newtonian fluid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newtonian-fluid
-  zh: 牛顿流体
+  zh: Newton流体
   en: Newtonian fluid
   variants:
     - 牛頓流體
+    - 牛顿流体
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿流体** · **Newtonian fluid**
+**Newton流体** · **Newtonian fluid**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

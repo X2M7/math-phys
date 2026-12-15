@@ -1,16 +1,17 @@
 ---
-title: 阿廷环 / Artinian ring
-description: 阿廷环 — Artinian ring。中英文名称、参考来源与关联词条。
+title: Artin环 / Artinian ring
+description: Artin环 — Artinian ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: artinian-ring
-  zh: 阿廷环
+  zh: Artin环
   en: Artinian ring
   variants:
     - artinian ring
     - Artin ring
     - 阿廷環
+    - 阿廷环
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿廷环** · **Artinian ring**
+**Artin环** · **Artinian ring**
 
 代数 / Algebra
 

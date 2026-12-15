@@ -1,15 +1,16 @@
 ---
-title: 微分几何中的拉普拉斯算子 / Laplace operators in differential geometry
-description: 微分几何中的拉普拉斯算子 — Laplace operators in differential geometry。中英文名称、参考来源与关联词条。
+title: 微分几何中的Laplace算子 / Laplace operators in differential geometry
+description: 微分几何中的Laplace算子 — Laplace operators in differential geometry。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplace-operators-in-differential-geometry
-  zh: 微分几何中的拉普拉斯算子
+  zh: 微分几何中的Laplace算子
   en: Laplace operators in differential geometry
   variants:
     - 微分幾何中的拉普拉斯運算元
     - 微分幾何中的拉普拉斯算子
+    - 微分几何中的拉普拉斯算子
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**微分几何中的拉普拉斯算子** · **Laplace operators in differential geometry**
+**微分几何中的Laplace算子** · **Laplace operators in differential geometry**
 
 几何学 / Geometry
 

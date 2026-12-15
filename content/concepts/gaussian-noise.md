@@ -1,14 +1,15 @@
 ---
-title: 高斯噪声 / Gaussian noise
-description: 高斯噪声 — Gaussian noise。中英文名称、参考来源与关联词条。
+title: Gauss噪声 / Gaussian noise
+description: Gauss噪声 — Gaussian noise。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-noise
-  zh: 高斯噪声
+  zh: Gauss噪声
   en: Gaussian noise
   variants:
     - 高斯噪聲
+    - 高斯噪声
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯噪声** · **Gaussian noise**
+**Gauss噪声** · **Gaussian noise**
 
 概率与统计 / Probability and statistics
 

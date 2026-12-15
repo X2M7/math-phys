@@ -43,14 +43,14 @@ treeConcepts:
 
 - [幺半范畴 / Monoidal category](/concepts/monoidal-category)
 - [张量积 / Tensor product](/concepts/tensor-product)
-- [笛卡儿闭范畴 / Cartesian closed category](/concepts/cartesian-closed-category)
+- [Descartes闭范畴 / Cartesian closed category](/concepts/cartesian-closed-category)
 - [幺半群 / Monoid](/concepts/monoid)
 - [融合范畴 / Fusion category](/concepts/fusion-category)
 - [模张量范畴 / Modular tensor category](/concepts/modular-tensor-category)
-- [弗罗贝尼乌斯代数 / Frobenius algebra](/concepts/frobenius-algebra)
-- [霍普夫代数 / Hopf algebra](/concepts/hopf-algebra)
+- [Frobenius代数 / Frobenius algebra](/concepts/frobenius-algebra)
+- [Hopf代数 / Hopf algebra](/concepts/hopf-algebra)
 - [双代数 / Bialgebra](/concepts/bialgebra)
-- [杨-巴克斯特方程 / Yang–Baxter equation](/concepts/yangbaxter-equation)
+- [Yang–Baxter方程 / Yang–Baxter equation](/concepts/yangbaxter-equation)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

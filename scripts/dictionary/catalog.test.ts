@@ -117,6 +117,39 @@ test("concept presentation uses verified simplified titles while source identiti
   assert.deepEqual(entry.sources, before)
 })
 
+test("site eponyms preserve the original article title and searchable translations", async () => {
+  const root = await mkdtemp(path.join(os.tmpdir(), "dictionary-eponym-"))
+  try {
+    const source = structuredClone(catalog)
+    const entry = source.entries[0]
+    entry.id = "hamiltonian-quantum-mechanics"
+    entry.zh = "哈密顿算符"
+    entry.en = "Hamiltonian (quantum mechanics)"
+    entry.sources.zhWikipedia!.title = entry.zh
+    entry.sources.zhWikipedia!.titleVariants = { "zh-hans": entry.zh }
+    entry.variants = ["哈密顿量", "Hamilton量"]
+    const names = { [entry.id]: "Hamilton量" }
+    const original = structuredClone(entry)
+    await generateConcepts(root, source, subjects, names)
+    await checkConcepts(root, source, names)
+    const target = path.join(root, "content/concepts", entry.id + ".md")
+    const page = matter(await readFile(target, "utf8"))
+    assert.equal(page.data.title, "Hamilton量 / Hamiltonian (quantum mechanics)")
+    assert.equal(page.data.concept.zh, "Hamilton量")
+    assert.deepEqual(page.data.concept.variants, ["哈密顿量", "哈密顿算符"])
+    assert(page.content.includes("**Hamilton量**"))
+    assert(page.content.includes("[中文 Wikipedia：哈密顿算符]"))
+    assert.deepEqual(entry, original)
+    await assert.rejects(checkConcepts(root, source, { missing: "Newton法" }), /unknown eponym/)
+    await assert.rejects(
+      checkConcepts(root, source, { [entry.id]: "Hamilton算符" }),
+      /stale eponym/,
+    )
+  } finally {
+    await rm(root, { recursive: true, force: true })
+  }
+})
+
 test("catalog validation requires a verified simplified primary title and retains original aliases", () => {
   const stale = structuredClone(catalog)
   stale.entries[0].zh = "張量積"

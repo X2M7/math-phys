@@ -1,16 +1,17 @@
 ---
-title: 狄拉克旋量 / Dirac spinor
-description: 狄拉克旋量 — Dirac spinor。中英文名称、参考来源与关联词条。
+title: Dirac旋量 / Dirac spinor
+description: Dirac旋量 — Dirac spinor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-spinor
-  zh: 狄拉克旋量
+  zh: Dirac旋量
   en: Dirac spinor
   variants:
     - 雙旋量
     - Dirac representation
     - bispinor
+    - 狄拉克旋量
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克旋量** · **Dirac spinor**
+**Dirac旋量** · **Dirac spinor**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

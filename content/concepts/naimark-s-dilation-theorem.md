@@ -1,14 +1,15 @@
 ---
-title: 奈马克扩张定理 / Naimark's dilation theorem
-description: 奈马克扩张定理 — Naimark's dilation theorem。中英文名称、参考来源与关联词条。
+title: Naimark扩张定理 / Naimark's dilation theorem
+description: Naimark扩张定理 — Naimark's dilation theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: naimark-s-dilation-theorem
-  zh: 奈马克扩张定理
+  zh: Naimark扩张定理
   en: Naimark's dilation theorem
   variants:
     - 奈馬克擴張定理
+    - 奈马克扩张定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奈马克扩张定理** · **Naimark's dilation theorem**
+**Naimark扩张定理** · **Naimark's dilation theorem**
 
 分析学 / Analysis
 

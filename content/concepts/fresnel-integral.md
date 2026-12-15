@@ -1,14 +1,15 @@
 ---
-title: 菲涅耳积分 / Fresnel integral
-description: 菲涅耳积分 — Fresnel integral。中英文名称、参考来源与关联词条。
+title: Fresnel积分 / Fresnel integral
+description: Fresnel积分 — Fresnel integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fresnel-integral
-  zh: 菲涅耳积分
+  zh: Fresnel积分
   en: Fresnel integral
   variants:
     - 菲涅耳積分
+    - 菲涅耳积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**菲涅耳积分** · **Fresnel integral**
+**Fresnel积分** · **Fresnel integral**
 
 分析学 / Analysis
 

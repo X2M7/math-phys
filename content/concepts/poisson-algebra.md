@@ -1,14 +1,15 @@
 ---
-title: 泊松代数 / Poisson algebra
-description: 泊松代数 — Poisson algebra。中英文名称、参考来源与关联词条。
+title: Poisson代数 / Poisson algebra
+description: Poisson代数 — Poisson algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-algebra
-  zh: 泊松代数
+  zh: Poisson代数
   en: Poisson algebra
   variants:
     - 泊松代數
+    - 泊松代数
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松代数** · **Poisson algebra**
+**Poisson代数** · **Poisson algebra**
 
 几何学 / Geometry
 

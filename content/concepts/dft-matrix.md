@@ -1,15 +1,16 @@
 ---
-title: 离散傅里叶变换矩阵 / DFT matrix
-description: 离散傅里叶变换矩阵 — DFT matrix。中英文名称、参考来源与关联词条。
+title: 离散Fourier变换矩阵 / DFT matrix
+description: 离散Fourier变换矩阵 — DFT matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dft-matrix
-  zh: 离散傅里叶变换矩阵
+  zh: 离散Fourier变换矩阵
   en: DFT matrix
   variants:
     - 離散傅立葉變換矩陣
     - 離散傅里葉變換矩陣
+    - 离散傅里叶变换矩阵
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**离散傅里叶变换矩阵** · **DFT matrix**
+**离散Fourier变换矩阵** · **DFT matrix**
 
 分析学 / Analysis
 

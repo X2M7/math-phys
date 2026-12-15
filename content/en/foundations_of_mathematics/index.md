@@ -61,6 +61,6 @@ Branches follow the historical formation and subsequent development of each subj
 - [Foundations of mathematics / 数学基础](/concepts/foundations-of-mathematics)
 - [Mathematical object / 数学对象](/concepts/mathematical-object)
 - [Mathematical structure / 数学结构](/concepts/mathematical-structure)
-- [Hilbert's problems / 希尔伯特的23个问题](/concepts/hilbert-s-problems)
+- [Hilbert's problems / Hilbert的23个问题](/concepts/hilbert-s-problems)
 
 <!-- concept-tree:end -->

@@ -4,6 +4,7 @@
 这是持续扩充的术语名称与参考来源索引，不声称穷尽全部数学物理词汇，也不是已逐条审定的翻译标准。
 
 - `catalog.json`：稳定 ID、QID、中英文标题、来源别名、学科、Wikipedia 页面 ID/修订版本，以及经核对的 nLab 链接。
+- [eponyms.json](eponyms.json) 按概念 ID 指定本站中文标题中的人名写法。来源快照和原译名独立保留。
 - `english-only-reviewed.json`：没有关联中文 Wikipedia 页面的已审译名、正式术语或学术文献依据，以及英文页面身份和中文关联状态的核验记录。刷新时必须保留此文件。
 - `subjects.json`：20 个学科组的中英文标签；一项可以属于多个组。
 - `manifest.json`：采集日期、来源边界、正式收录/待审/排除统计。
@@ -20,7 +21,7 @@
 
 正式收录有两条路径，英文页面均须实际存在、不是消歧页，并通过页面自身的 QID 核验概念身份：
 
-1. **有中英文 Wikipedia 对应页**：两个页面的 Wikidata QID 相同。中文主名称使用 `varianttitles` API 核验的 `zh-hans` 简体标题；原始标题、URL、页面 ID 和修订版本保留，繁体标题保留为可搜索的别名。其他来源别名取自该实体的 Wikidata 标签/别名，尚未全部人工审定。
+1. **有中英文 Wikipedia 对应页**：两个页面的 Wikidata QID 相同。来源快照中的中文名使用 `varianttitles` API 核验的 `zh-hans` 简体标题。原始标题、URL、页面 ID 和修订版本保留，繁体标题保留为可搜索的别名。其他来源别名取自该实体的 Wikidata 标签/别名，尚未全部人工审定。
 2. **未找到关联中文页，有可靠中文译名**：同时核验英文页面的语言链接和 Wikidata 的中文站点链接。中文译名优先采用全国科学技术名词审定委员会公布、由术语在线提供的正式学科名词；没有适用审定词条时，采用高校、研究机构或学术期刊中可核对的中英用法。逐条记录原文词对、发布机构、出处、术语编码或文献定位、核验日期，并区分 `official-terminology` 与 `academic-usage`。同英文不同学科的含义不能仅凭字符串匹配收录。
 
 第二条路径的主名称同样用简体。正式名词中的方括号按[审定原则及方法](https://cnterm.cn/sdgb/sdyzjff/)表示可省略部分，采用完整名称，并保留来源原写法及简称。没有可靠依据的中文标签或直译继续留在待审清单；学术用法不标称为唯一标准译名。“未找到关联中文页”是核验时的跨站关联状态，不等于证明中文 Wikipedia 上没有尚未关联的文章。
@@ -37,6 +38,10 @@ nLab 不应被统一标注为 CC BY-SA。引用原文时请另外核对对应来
 站点每个概念页都保留原始链接和 Wikipedia/Wikidata 的采集时修订链接。
 
 ## 作者录入与关联文章
+
+中文标题中的人名采用英文词条中的拼写，包括中文姓名。多人联名使用 `–`，如 Yang–Mills理论和 Chern–Simons理论。派生词还原姓氏，如 Hamilton量、Hamilton力学、Bose子、Fermi子。两个独立名称相邻时留空格，如 Higgs Bose子。按概念核对姓氏，尤其注意 Yang 与 Young、Lorenz 与 Lorentz 等相近译名。
+
+对从词库导入的概念，在 `eponyms.json` 中填写 ID 和完整中文标题。新页面由 `npm run dictionary:generate` 生成，旧译名自动进入搜索别名。已有页面需同步修改 `title`、`description`、`concept.zh` 和正文首行，在 `concept.variants` 保留原简体标题。保留来源中的译名和文献题名。随后运行 `npm run tree:generate` 和 `npm run check`。
 
 编辑已有 `content/concepts/<id>.md`，在来源索引之后补充自己的定义、公式、例子和参考资料。
 保留 `concept.id` 与 `dictionarySource.qid`，修改译名时可更新 `concept.zh`、页面标题和正文。

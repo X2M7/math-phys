@@ -1,14 +1,15 @@
 ---
-title: 黎瑟尔数 / Riesel number
-description: 黎瑟尔数 — Riesel number。中英文名称、参考来源与关联词条。
+title: Riesel数 / Riesel number
+description: Riesel数 — Riesel number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riesel-number
-  zh: 黎瑟尔数
+  zh: Riesel数
   en: Riesel number
   variants:
     - 黎瑟爾數
+    - 黎瑟尔数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎瑟尔数** · **Riesel number**
+**Riesel数** · **Riesel number**
 
 数论 / Number theory
 

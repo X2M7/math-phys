@@ -1,14 +1,15 @@
 ---
-title: 施瓦茨导数 / Schwarzian derivative
-description: 施瓦茨导数 — Schwarzian derivative。中英文名称、参考来源与关联词条。
+title: Schwarz导数 / Schwarzian derivative
+description: Schwarz导数 — Schwarzian derivative。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schwarzian-derivative
-  zh: 施瓦茨导数
+  zh: Schwarz导数
   en: Schwarzian derivative
   variants:
     - Schwarz derivative
+    - 施瓦茨导数
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -21,7 +22,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**施瓦茨导数** · **Schwarzian derivative**
+**Schwarz导数** · **Schwarzian derivative**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics · 数论 / Number theory
 
@@ -33,7 +34,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**施瓦茨导数**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**施瓦茨导数**。
 
 - [术语在线：《物理学名词》（2019，第三版）—施瓦茨导数](https://www.termonline.cn/wordDetail?base=1&subject=c9d004cf26ac11eea9f2b068e6519520&termName=%E6%96%BD%E7%93%A6%E8%8C%A8%E5%AF%BC%E6%95%B0)（全国科学技术名词审定委员会）。来源原译名：施瓦茨导数；原文英文：Schwarz derivative。定位：术语编码 11\.0741；物理学\_交叉学科\_非线性物理学；公布年度 2019；记录 ID c9d004cf26ac11eea9f2b068e6519520。
 - [不连续导电模式 DC-DC 变换器的倍周期分岔机理研究](https://wulixb.iphy.ac.cn/article/doi/10.7498/aps.57.2728)（中国物理学会《物理学报》）。来源原译名：施瓦茨导数；原文英文：Schwarzian derivative。定位：王学梅、张波、丘东元；2008，57\(5\)，2728–2736；中英文关键词；DOI：10\.7498/aps\.57\.2728。

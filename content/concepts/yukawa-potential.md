@@ -1,14 +1,15 @@
 ---
-title: 汤川势 / Yukawa potential
-description: 汤川势 — Yukawa potential。中英文名称、参考来源与关联词条。
+title: Yukawa势 / Yukawa potential
+description: Yukawa势 — Yukawa potential。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yukawa-potential
-  zh: 汤川势
+  zh: Yukawa势
   en: Yukawa potential
   variants:
     - 湯川勢
+    - 汤川势
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汤川势** · **Yukawa potential**
+**Yukawa势** · **Yukawa potential**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

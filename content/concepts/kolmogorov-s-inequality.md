@@ -1,14 +1,15 @@
 ---
-title: 柯尔莫哥洛夫不等式 / Kolmogorov's inequality
-description: 柯尔莫哥洛夫不等式 — Kolmogorov's inequality。中英文名称、参考来源与关联词条。
+title: Kolmogorov不等式 / Kolmogorov's inequality
+description: Kolmogorov不等式 — Kolmogorov's inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kolmogorov-s-inequality
-  zh: 柯尔莫哥洛夫不等式
+  zh: Kolmogorov不等式
   en: Kolmogorov's inequality
   variants:
     - 柯爾莫哥洛夫不等式
+    - 柯尔莫哥洛夫不等式
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯尔莫哥洛夫不等式** · **Kolmogorov's inequality**
+**Kolmogorov不等式** · **Kolmogorov's inequality**
 
 概率与统计 / Probability and statistics
 

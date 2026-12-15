@@ -44,15 +44,15 @@ This branch and its subdivisions contain **12 concepts**.
 ## Concept entries
 
 - [Celestial mechanics / 天体力学](/concepts/celestial-mechanics)
-- [Kepler problem / 克卜勒问题](/concepts/kepler-problem)
+- [Kepler problem / Kepler问题](/concepts/kepler-problem)
 - [N-body problem / N体问题](/concepts/n-body-problem)
 - [Three-body problem / 三体问题](/concepts/three-body-problem)
-- [Bertrand's theorem / 伯特兰定理](/concepts/bertrand-s-theorem)
+- [Bertrand's theorem / Bertrand定理](/concepts/bertrand-s-theorem)
 - [Epicyclic frequency / 周转频率](/concepts/epicyclic-frequency)
 - [Halo orbit / 晕轮轨道](/concepts/halo-orbit)
-- [Lagrange point / 拉格朗日点](/concepts/lagrange-point)
-- [Laplace–Runge–Lenz vector / 拉普拉斯-龙格-冷次向量](/concepts/laplacerungelenz-vector)
-- [Lissajous orbit / 利萨如轨道](/concepts/lissajous-orbit)
+- [Lagrange point / Lagrange点](/concepts/lagrange-point)
+- [Laplace–Runge–Lenz vector / Laplace–Runge–Lenz向量](/concepts/laplacerungelenz-vector)
+- [Lissajous orbit / Lissajous轨道](/concepts/lissajous-orbit)
 - [Orbital decay / 轨道衰变](/concepts/orbital-decay)
 - [Vulcan (hypothetical planet) / 祝融星](/concepts/vulcan-hypothetical-planet)
 

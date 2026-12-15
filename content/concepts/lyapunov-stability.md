@@ -1,16 +1,17 @@
 ---
-title: 李雅普诺夫稳定性 / Lyapunov stability
-description: 李雅普诺夫稳定性 — Lyapunov stability。中英文名称、参考来源与关联词条。
+title: Lyapunov稳定性 / Lyapunov stability
+description: Lyapunov稳定性 — Lyapunov stability。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lyapunov-stability
-  zh: 李雅普诺夫稳定性
+  zh: Lyapunov稳定性
   en: Lyapunov stability
   variants:
     - 李亞普諾夫穩定性
     - 李雅普諾夫穩定性
     - Lyapunov stable
+    - 李雅普诺夫稳定性
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李雅普诺夫稳定性** · **Lyapunov stability**
+**Lyapunov稳定性** · **Lyapunov stability**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics
 

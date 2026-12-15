@@ -1,15 +1,16 @@
 ---
-title: 嘉当联络 / Cartan connection
-description: 嘉当联络 — Cartan connection。中英文名称、参考来源与关联词条。
+title: Cartan联络 / Cartan connection
+description: Cartan联络 — Cartan connection。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cartan-connection
-  zh: 嘉当联络
+  zh: Cartan联络
   en: Cartan connection
   variants:
     - 卡当联络
     - 嘉當聯絡
+    - 嘉当联络
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**嘉当联络** · **Cartan connection**
+**Cartan联络** · **Cartan connection**
 
 几何学 / Geometry
 

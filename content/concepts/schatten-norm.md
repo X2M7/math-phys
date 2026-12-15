@@ -1,17 +1,17 @@
 ---
-title: 沙滕范数 / Schatten norm
-description: 沙滕范数 — Schatten norm。中英文名称、参考来源与关联词条。
+title: Schatten范数 / Schatten norm
+description: Schatten范数 — Schatten norm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schatten-norm
-  zh: 沙滕范数
+  zh: Schatten范数
   en: Schatten norm
   variants:
-    - Schatten范数
     - Schatten範數
     - Schatten–von-Neumann norm
     - 沙滕範數
+    - 沙滕范数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**沙滕范数** · **Schatten norm**
+**Schatten范数** · **Schatten norm**
 
 分析学 / Analysis
 

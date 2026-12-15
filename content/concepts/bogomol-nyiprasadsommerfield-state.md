@@ -1,15 +1,16 @@
 ---
-title: BPS态 / Bogomol'nyi–Prasad–Sommerfield state
-description: BPS态 — Bogomol'nyi–Prasad–Sommerfield state。中英文名称、参考来源与关联词条。
+title: Bogomol'nyi–Prasad–Sommerfield态 / Bogomol'nyi–Prasad–Sommerfield state
+description: Bogomol'nyi–Prasad–Sommerfield态 — Bogomol'nyi–Prasad–Sommerfield state。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bogomol-nyiprasadsommerfield-state
-  zh: BPS态
+  zh: Bogomol'nyi–Prasad–Sommerfield态
   en: Bogomol'nyi–Prasad–Sommerfield state
   variants:
     - BPS state
     - BPS態
+    - BPS态
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**BPS态** · **Bogomol'nyi–Prasad–Sommerfield state**
+**Bogomol'nyi–Prasad–Sommerfield态** · **Bogomol'nyi–Prasad–Sommerfield state**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

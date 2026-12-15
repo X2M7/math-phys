@@ -1,15 +1,16 @@
 ---
-title: 陈类 / Chern class
-description: 陈类 — Chern class。中英文名称、参考来源与关联词条。
+title: Chern类 / Chern class
+description: Chern类 — Chern class。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chern-class
-  zh: 陈类
+  zh: Chern类
   en: Chern class
   variants:
     - 陳類
     - 陳特徵標
+    - 陈类
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**陈类** · **Chern class**
+**Chern类** · **Chern class**
 
 几何学 / Geometry · 拓扑学 / Topology
 

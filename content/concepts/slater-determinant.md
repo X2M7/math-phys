@@ -1,14 +1,15 @@
 ---
-title: 斯莱特行列式 / Slater determinant
-description: 斯莱特行列式 — Slater determinant。中英文名称、参考来源与关联词条。
+title: Slater行列式 / Slater determinant
+description: Slater行列式 — Slater determinant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: slater-determinant
-  zh: 斯莱特行列式
+  zh: Slater行列式
   en: Slater determinant
   variants:
     - 斯萊特行列式
+    - 斯莱特行列式
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯莱特行列式** · **Slater determinant**
+**Slater行列式** · **Slater determinant**
 
 量子力学与量子信息 / Quantum mechanics and information
 

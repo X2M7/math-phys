@@ -1,16 +1,17 @@
 ---
-title: 刘维尔公式 (微分方程) / Liouville's formula
-description: 刘维尔公式 (微分方程) — Liouville's formula。中英文名称、参考来源与关联词条。
+title: Liouville公式 (微分方程) / Liouville's formula
+description: Liouville公式 (微分方程) — Liouville's formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: liouville-s-formula
-  zh: 刘维尔公式 (微分方程)
+  zh: Liouville公式 (微分方程)
   en: Liouville's formula
   variants:
     - 刘维尔公式
     - Abel–Jacobi–Liouville identit
     - 劉維爾公式 (微分方程)
+    - 刘维尔公式 (微分方程)
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**刘维尔公式 \(微分方程\)** · **Liouville's formula**
+**Liouville公式 \(微分方程\)** · **Liouville's formula**
 
 微分方程与动力系统 / Differential equations and dynamics
 

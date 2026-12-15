@@ -1,15 +1,16 @@
 ---
-title: 伽莫夫 - 泰勒跃迁 / Beta decay transition
-description: 伽莫夫 - 泰勒跃迁 — Beta decay transition。中英文名称、参考来源与关联词条。
+title: Gamow–Teller跃迁 / Beta decay transition
+description: Gamow–Teller跃迁 — Beta decay transition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: beta-decay-transition
-  zh: 伽莫夫 - 泰勒跃迁
+  zh: Gamow–Teller跃迁
   en: Beta decay transition
   variants:
     - Gamow-Teller Transition
     - 伽莫夫 - 泰勒躍遷
+    - 伽莫夫 - 泰勒跃迁
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽莫夫 - 泰勒跃迁** · **Beta decay transition**
+**Gamow–Teller跃迁** · **Beta decay transition**
 
 量子力学与量子信息 / Quantum mechanics and information
 

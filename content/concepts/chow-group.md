@@ -1,15 +1,16 @@
 ---
-title: 周环 / Chow group
-description: 周环 — Chow group。中英文名称、参考来源与关联词条。
+title: Chow环 / Chow group
+description: Chow环 — Chow group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chow-group
-  zh: 周环
+  zh: Chow环
   en: Chow group
   variants:
     - Chow ring
     - 周環
+    - 周环
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**周环** · **Chow group**
+**Chow环** · **Chow group**
 
 几何学 / Geometry
 

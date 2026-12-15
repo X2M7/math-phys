@@ -1,14 +1,15 @@
 ---
-title: 莫顿数 / Morton number
-description: 莫顿数 — Morton number。中英文名称、参考来源与关联词条。
+title: Morton数 / Morton number
+description: Morton数 — Morton number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morton-number
-  zh: 莫顿数
+  zh: Morton数
   en: Morton number
   variants:
     - 莫頓數
+    - 莫顿数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫顿数** · **Morton number**
+**Morton数** · **Morton number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

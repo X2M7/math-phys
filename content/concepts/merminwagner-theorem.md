@@ -1,15 +1,15 @@
 ---
-title: 梅尔曼–瓦格纳定理 / Mermin–Wagner theorem
-description: 梅尔曼–瓦格纳定理 — Mermin–Wagner theorem。中英文名称、参考来源与关联词条。
+title: Mermin–Wagner定理 / Mermin–Wagner theorem
+description: Mermin–Wagner定理 — Mermin–Wagner theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: merminwagner-theorem
-  zh: 梅尔曼–瓦格纳定理
+  zh: Mermin–Wagner定理
   en: Mermin–Wagner theorem
   variants:
-    - Mermin–Wagner定理
     - 梅爾曼–瓦格納定理
+    - 梅尔曼–瓦格纳定理
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**梅尔曼–瓦格纳定理** · **Mermin–Wagner theorem**
+**Mermin–Wagner定理** · **Mermin–Wagner theorem**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,14 +1,15 @@
 ---
-title: 盖尔曼–劳定理 / Gell-Mann and Low theorem
-description: 盖尔曼–劳定理 — Gell-Mann and Low theorem。中英文名称、参考来源与关联词条。
+title: Gell-Mann–Low定理 / Gell-Mann and Low theorem
+description: Gell-Mann–Low定理 — Gell-Mann and Low theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gell-mann-and-low-theorem
-  zh: 盖尔曼–劳定理
+  zh: Gell-Mann–Low定理
   en: Gell-Mann and Low theorem
   variants:
     - 蓋爾曼–勞定理
+    - 盖尔曼–劳定理
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**盖尔曼–劳定理** · **Gell-Mann and Low theorem**
+**Gell-Mann–Low定理** · **Gell-Mann and Low theorem**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

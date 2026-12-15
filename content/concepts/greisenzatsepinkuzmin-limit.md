@@ -1,11 +1,11 @@
 ---
-title: GZK极限 / Greisen–Zatsepin–Kuzmin limit
-description: GZK极限 — Greisen–Zatsepin–Kuzmin limit。中英文名称、参考来源与关联词条。
+title: Greisen–Zatsepin–Kuzmin极限 / Greisen–Zatsepin–Kuzmin limit
+description: Greisen–Zatsepin–Kuzmin极限 — Greisen–Zatsepin–Kuzmin limit。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: greisenzatsepinkuzmin-limit
-  zh: GZK极限
+  zh: Greisen–Zatsepin–Kuzmin极限
   en: Greisen–Zatsepin–Kuzmin limit
   variants:
     - GZK 謬論
@@ -16,6 +16,7 @@ concept:
     - 宇宙射線悖論
     - GZK limit
     - GZK極限
+    - GZK极限
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**GZK极限** · **Greisen–Zatsepin–Kuzmin limit**
+**Greisen–Zatsepin–Kuzmin极限** · **Greisen–Zatsepin–Kuzmin limit**
 
 相对论与引力 / Relativity and gravitation
 

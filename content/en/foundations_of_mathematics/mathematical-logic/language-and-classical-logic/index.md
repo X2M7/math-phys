@@ -86,7 +86,7 @@ This branch and its subdivisions contain **34 concepts**.
 - [Logical equivalence / 逻辑等价](/concepts/logical-equivalence)
 - [Metalanguage / 元语言](/concepts/metalanguage)
 - [Modus ponens / 肯定前件](/concepts/modus-ponens)
-- [Peirce's law / 皮尔士定律](/concepts/peirce-s-law)
+- [Peirce's law / Peirce定律](/concepts/peirce-s-law)
 - [Second-order logic / 二阶逻辑](/concepts/second-order-logic)
 - [Sentence (mathematical logic) / 句子 (数理逻辑)](/concepts/sentence-mathematical-logic)
 - [Signature (logic) / 字元集 (数理逻辑)](/concepts/signature-logic)

@@ -1,15 +1,16 @@
 ---
-title: 杨-拉普拉斯公式 / Young–Laplace equation
-description: 杨-拉普拉斯公式 — Young–Laplace equation。中英文名称、参考来源与关联词条。
+title: Young–Laplace公式 / Young–Laplace equation
+description: Young–Laplace公式 — Young–Laplace equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: younglaplace-equation
-  zh: 杨-拉普拉斯公式
+  zh: Young–Laplace公式
   en: Young–Laplace equation
   variants:
     - 楊-拉普拉斯公式
     - Laplace's law
+    - 杨-拉普拉斯公式
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨-拉普拉斯公式** · **Young–Laplace equation**
+**Young–Laplace公式** · **Young–Laplace equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

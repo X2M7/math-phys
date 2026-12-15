@@ -1,11 +1,11 @@
 ---
-title: 短时距傅立叶变换 / Short-time Fourier transform
-description: 短时距傅立叶变换 — Short-time Fourier transform。中英文名称、参考来源与关联词条。
+title: 短时距Fourier变换 / Short-time Fourier transform
+description: 短时距Fourier变换 — Short-time Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: short-time-fourier-transform
-  zh: 短时距傅立叶变换
+  zh: 短时距Fourier变换
   en: Short-time Fourier transform
   variants:
     - 短时距傅利叶转换
@@ -16,6 +16,7 @@ concept:
     - short-time Fourier transform
     - STFT
     - 短時距傅立葉變換
+    - 短时距傅立叶变换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**短时距傅立叶变换** · **Short-time Fourier transform**
+**短时距Fourier变换** · **Short-time Fourier transform**
 
 分析学 / Analysis
 

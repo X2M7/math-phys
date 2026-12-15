@@ -1,16 +1,17 @@
 ---
-title: 牛顿分形 / Newton fractal
-description: 牛顿分形 — Newton fractal。中英文名称、参考来源与关联词条。
+title: Newton分形 / Newton fractal
+description: Newton分形 — Newton fractal。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newton-fractal
-  zh: 牛顿分形
+  zh: Newton分形
   en: Newton fractal
   variants:
     - 牛顿碎形
     - 牛頓碎形
     - 牛頓分形
+    - 牛顿分形
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿分形** · **Newton fractal**
+**Newton分形** · **Newton fractal**
 
 数值分析与优化 / Numerical analysis and optimization
 

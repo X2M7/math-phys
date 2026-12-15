@@ -1,16 +1,17 @@
 ---
-title: 法拉第电磁感应定律 / Faraday's law of induction
-description: 法拉第电磁感应定律 — Faraday's law of induction。中英文名称、参考来源与关联词条。
+title: Faraday电磁感应定律 / Faraday's law of induction
+description: Faraday电磁感应定律 — Faraday's law of induction。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: faraday-s-law-of-induction
-  zh: 法拉第电磁感应定律
+  zh: Faraday电磁感应定律
   en: Faraday's law of induction
   variants:
     - 法拉定电磁感应定律
     - 法拉第感應定律
     - 法拉第電磁感應定律
+    - 法拉第电磁感应定律
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**法拉第电磁感应定律** · **Faraday's law of induction**
+**Faraday电磁感应定律** · **Faraday's law of induction**
 
 电磁学与光学 / Electromagnetism and optics
 

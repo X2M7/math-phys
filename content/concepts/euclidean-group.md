@@ -1,16 +1,17 @@
 ---
-title: 欧几里得群 / Euclidean group
-description: 欧几里得群 — Euclidean group。中英文名称、参考来源与关联词条。
+title: Euclid群 / Euclidean group
+description: Euclid群 — Euclidean group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euclidean-group
-  zh: 欧几里得群
+  zh: Euclid群
   en: Euclidean group
   variants:
     - 欧几里德群
     - 歐幾里得群
     - 歐幾里德群
+    - 欧几里得群
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧几里得群** · **Euclidean group**
+**Euclid群** · **Euclidean group**
 
 几何学 / Geometry
 

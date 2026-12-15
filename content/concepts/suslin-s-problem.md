@@ -1,16 +1,17 @@
 ---
-title: 苏斯林问题 / Suslin's problem
-description: 苏斯林问题 — Suslin's problem。中英文名称、参考来源与关联词条。
+title: Suslin问题 / Suslin's problem
+description: Suslin问题 — Suslin's problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: suslin-s-problem
-  zh: 苏斯林问题
+  zh: Suslin问题
   en: Suslin's problem
   variants:
     - 萨斯林问题
     - 薩斯林問題
     - 蘇斯林問題
+    - 苏斯林问题
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**苏斯林问题** · **Suslin's problem**
+**Suslin问题** · **Suslin's problem**
 
 离散数学 / Discrete mathematics
 

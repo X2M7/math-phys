@@ -1,11 +1,11 @@
 ---
-title: 贝叶斯定理 / Bayes' theorem
-description: 贝叶斯定理 — Bayes' theorem。中英文名称、参考来源与关联词条。
+title: Bayes定理 / Bayes' theorem
+description: Bayes定理 — Bayes' theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bayes-theorem
-  zh: 贝叶斯定理
+  zh: Bayes定理
   en: Bayes' theorem
   variants:
     - 贝耶斯公式
@@ -14,13 +14,13 @@ concept:
     - 貝葉斯規則
     - 貝斯法則
     - 貝氏定理
-    - Bayes定理
     - Bayes' rule
     - Bayes–Price theorem
     - Bayesian law
     - Bayes' law
     - Bayes theorem
     - 貝葉斯定理
+    - 贝叶斯定理
   subjects:
     - 概率与统计 / Probability and statistics
 dictionarySource:
@@ -29,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝叶斯定理** · **Bayes' theorem**
+**Bayes定理** · **Bayes' theorem**
 
 概率与统计 / Probability and statistics
 

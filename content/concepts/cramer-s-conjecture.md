@@ -1,14 +1,15 @@
 ---
-title: 克拉梅尔猜想 / Cramér's conjecture
-description: 克拉梅尔猜想 — Cramér's conjecture。中英文名称、参考来源与关联词条。
+title: Cramér猜想 / Cramér's conjecture
+description: Cramér猜想 — Cramér's conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cramer-s-conjecture
-  zh: 克拉梅尔猜想
+  zh: Cramér猜想
   en: Cramér's conjecture
   variants:
     - 克拉梅爾猜想
+    - 克拉梅尔猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克拉梅尔猜想** · **Cramér's conjecture**
+**Cramér猜想** · **Cramér's conjecture**
 
 数论 / Number theory
 

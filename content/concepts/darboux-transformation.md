@@ -1,14 +1,15 @@
 ---
-title: 达布变换 / Darboux transformation
-description: 达布变换 — Darboux transformation。中英文名称、参考来源与关联词条。
+title: Darboux变换 / Darboux transformation
+description: Darboux变换 — Darboux transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: darboux-transformation
-  zh: 达布变换
+  zh: Darboux变换
   en: Darboux transformation
   variants:
     - 達布變換
+    - 达布变换
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**达布变换** · **Darboux transformation**
+**Darboux变换** · **Darboux transformation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

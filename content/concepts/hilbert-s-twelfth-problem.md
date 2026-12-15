@@ -1,15 +1,16 @@
 ---
-title: 希尔伯特第十二问题 / Hilbert's twelfth problem
-description: 希尔伯特第十二问题 — Hilbert's twelfth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第十二问题 / Hilbert's twelfth problem
+description: Hilbert第十二问题 — Hilbert's twelfth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-twelfth-problem
-  zh: 希尔伯特第十二问题
+  zh: Hilbert第十二问题
   en: Hilbert's twelfth problem
   variants:
     - twelfth problem of Hilbert
     - 希爾伯特第十二問題
+    - 希尔伯特第十二问题
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第十二问题** · **Hilbert's twelfth problem**
+**Hilbert第十二问题** · **Hilbert's twelfth problem**
 
 数论 / Number theory
 

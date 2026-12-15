@@ -1,15 +1,16 @@
 ---
-title: 弗里德曼方程 / Friedmann equations
-description: 弗里德曼方程 — Friedmann equations。中英文名称、参考来源与关联词条。
+title: Friedmann方程 / Friedmann equations
+description: Friedmann方程 — Friedmann equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: friedmann-equations
-  zh: 弗里德曼方程
+  zh: Friedmann方程
   en: Friedmann equations
   variants:
     - 弗里德曼方程式
     - Friedmann–Lemaître equations
+    - 弗里德曼方程
   subjects:
     - 宇宙学 / Cosmology
     - 相对论与引力 / Relativity and gravitation
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗里德曼方程** · **Friedmann equations**
+**Friedmann方程** · **Friedmann equations**
 
 宇宙学 / Cosmology · 相对论与引力 / Relativity and gravitation
 

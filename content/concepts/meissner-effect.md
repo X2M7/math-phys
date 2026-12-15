@@ -1,15 +1,16 @@
 ---
-title: 迈斯纳效应 / Meissner effect
-description: 迈斯纳效应 — Meissner effect。中英文名称、参考来源与关联词条。
+title: Meissner效应 / Meissner effect
+description: Meissner效应 — Meissner effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: meissner-effect
-  zh: 迈斯纳效应
+  zh: Meissner效应
   en: Meissner effect
   variants:
     - 麥士納效應
     - 邁斯納效應
+    - 迈斯纳效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**迈斯纳效应** · **Meissner effect**
+**Meissner效应** · **Meissner effect**
 
 凝聚态物理 / Condensed matter physics
 

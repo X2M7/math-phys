@@ -1,21 +1,21 @@
 ---
-title: 奈恩黑斯-理查德森括号 / Nijenhuis–Richardson bracket
-description: 奈恩黑斯-理查德森括号 — Nijenhuis–Richardson bracket。中英文名称、参考来源与关联词条。
+title: Nijenhuis–Richardson括号 / Nijenhuis–Richardson bracket
+description: Nijenhuis–Richardson括号 — Nijenhuis–Richardson bracket。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nijenhuisrichardson-bracket
-  zh: 奈恩黑斯-理查德森括号
+  zh: Nijenhuis–Richardson括号
   en: Nijenhuis–Richardson bracket
   variants:
     - 奈恩黑斯－理查德森括号
     - Nijenhuis-Richardson括号
     - 代数括号
-    - Nijenhuis–Richardson括号
     - 尼延黑斯–理查德森括号
     - 尼延黑斯－理查德森括号
     - Algebraic bracket
     - 奈恩黑斯-理查德森括號
+    - 奈恩黑斯-理查德森括号
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -24,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奈恩黑斯-理查德森括号** · **Nijenhuis–Richardson bracket**
+**Nijenhuis–Richardson括号** · **Nijenhuis–Richardson bracket**
 
 代数 / Algebra
 

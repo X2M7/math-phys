@@ -1,15 +1,16 @@
 ---
-title: 埃克曼输送 / Ekman transport
-description: 埃克曼输送 — Ekman transport。中英文名称、参考来源与关联词条。
+title: Ekman输送 / Ekman transport
+description: Ekman输送 — Ekman transport。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ekman-transport
-  zh: 埃克曼输送
+  zh: Ekman输送
   en: Ekman transport
   variants:
     - 艾克曼移動
     - 埃克曼輸送
+    - 埃克曼输送
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃克曼输送** · **Ekman transport**
+**Ekman输送** · **Ekman transport**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

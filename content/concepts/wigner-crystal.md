@@ -1,13 +1,14 @@
 ---
-title: 维格纳晶体 / Wigner crystal
-description: 维格纳晶体 — Wigner crystal。中英文名称、参考来源与关联词条。
+title: Wigner晶体 / Wigner crystal
+description: Wigner晶体 — Wigner crystal。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wigner-crystal
-  zh: 维格纳晶体
+  zh: Wigner晶体
   en: Wigner crystal
-  variants: []
+  variants:
+    - 维格纳晶体
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**维格纳晶体** · **Wigner crystal**
+**Wigner晶体** · **Wigner crystal**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-学术文献用法。核验日期：2026-11-10。采用简体名：**维格纳晶体**。
+学术文献用法。核验日期：2026-11-10。来源简体名：**维格纳晶体**。
 
 - [维格纳晶体的实验观测](https://www.cpsjournals.cn/article/doi/10.7498/aps.73.20241039?viewType=HTML)（中国物理学会《物理学报》）。来源原译名：维格纳晶体；原文英文：Wigner crystals。定位：2024, 73\(24\):240501，中英文标题；DOI:10\.7498/aps\.73\.20241039。
 

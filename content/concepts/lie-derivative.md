@@ -1,14 +1,15 @@
 ---
-title: 李导数 / Lie derivative
-description: 李导数 — Lie derivative。中英文名称、参考来源与关联词条。
+title: Lie导数 / Lie derivative
+description: Lie导数 — Lie derivative。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-derivative
-  zh: 李导数
+  zh: Lie导数
   en: Lie derivative
   variants:
     - 李導數
+    - 李导数
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李导数** · **Lie derivative**
+**Lie导数** · **Lie derivative**
 
 几何学 / Geometry
 

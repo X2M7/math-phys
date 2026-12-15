@@ -1,16 +1,17 @@
 ---
-title: 希尔伯特的23个问题 / Hilbert's problems
-description: 希尔伯特的23个问题 — Hilbert's problems。中英文名称、参考来源与关联词条。
+title: Hilbert的23个问题 / Hilbert's problems
+description: Hilbert的23个问题 — Hilbert's problems。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-problems
-  zh: 希尔伯特的23个问题
+  zh: Hilbert的23个问题
   en: Hilbert's problems
   variants:
     - 希尔伯特数学问题
     - 希尔伯特问题
     - 希爾伯特的23個問題
+    - 希尔伯特的23个问题
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特的23个问题** · **Hilbert's problems**
+**Hilbert的23个问题** · **Hilbert's problems**
 
 分析学 / Analysis
 

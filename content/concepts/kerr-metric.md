@@ -1,11 +1,11 @@
 ---
-title: 克尔度规 / Kerr metric
-description: 克尔度规 — Kerr metric。中英文名称、参考来源与关联词条。
+title: Kerr度规 / Kerr metric
+description: Kerr度规 — Kerr metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kerr-metric
-  zh: 克尔度规
+  zh: Kerr度规
   en: Kerr metric
   variants:
     - 克尔解
@@ -13,6 +13,7 @@ concept:
     - 克爾解
     - 克爾真空
     - 克爾度規
+    - 克尔度规
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克尔度规** · **Kerr metric**
+**Kerr度规** · **Kerr metric**
 
 相对论与引力 / Relativity and gravitation
 

@@ -1,17 +1,18 @@
 ---
-title: 哈特格斯数 / Hartogs number
-description: 哈特格斯数 — Hartogs number。中英文名称、参考来源与关联词条。
+title: Hartogs数 / Hartogs number
+description: Hartogs数 — Hartogs number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hartogs-number
-  zh: 哈特格斯数
+  zh: Hartogs数
   en: Hartogs number
   variants:
     - Hartogs 数
     - Hartogs 數
     - Hartogs ordinal
     - 哈特格斯數
+    - 哈特格斯数
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈特格斯数** · **Hartogs number**
+**Hartogs数** · **Hartogs number**
 
 数学基础与逻辑 / Foundations and logic
 

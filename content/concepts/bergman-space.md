@@ -1,14 +1,15 @@
 ---
-title: 伯格曼空间 / Bergman space
-description: 伯格曼空间 — Bergman space。中英文名称、参考来源与关联词条。
+title: Bergman空间 / Bergman space
+description: Bergman空间 — Bergman space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bergman-space
-  zh: 伯格曼空间
+  zh: Bergman空间
   en: Bergman space
   variants:
     - 伯格曼空間
+    - 伯格曼空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯格曼空间** · **Bergman space**
+**Bergman空间** · **Bergman space**
 
 分析学 / Analysis
 

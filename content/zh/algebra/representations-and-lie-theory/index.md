@@ -1,5 +1,5 @@
 ---
-title: 表示与李理论
+title: 表示与Lie理论
 description: 线性表示与连续对称性联系群、几何和物理。
 lang: zh
 alt: /en/algebra/representations-and-lie-theory/
@@ -12,7 +12,7 @@ navOrder: 5
 treeNode: algebra-representations-and-lie-theory
 treePathZh:
   - 代数
-  - 表示与李理论
+  - 表示与Lie理论
 treePathEn:
   - Algebra
   - Representations and Lie theory
@@ -36,13 +36,13 @@ treeConcepts:
 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 
 - [连续群与经典群](/zh/algebra/representations-and-lie-theory/continuous-groups/) · 25 个概念
-- [李群与李代数](/zh/algebra/representations-and-lie-theory/lie-groups-and-algebras/) · 39 个概念
+- [Lie群与Lie代数](/zh/algebra/representations-and-lie-theory/lie-groups-and-algebras/) · 39 个概念
 - [群表示与特征标](/zh/algebra/representations-and-lie-theory/representation-and-character-theory/) · 18 个概念
 - [量子、超与无限维对称性](/zh/algebra/representations-and-lie-theory/quantum-and-infinite-symmetry/) · 20世纪发展，持续拓展 · 19 个概念
 
 ## 本层概念
 
 - [表示论 / Representation theory](/concepts/representation-theory)
-- [李代数 / Lie algebra](/concepts/lie-algebra)
+- [Lie代数 / Lie algebra](/concepts/lie-algebra)
 
 <!-- concept-tree:end -->

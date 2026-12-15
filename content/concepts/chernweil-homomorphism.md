@@ -1,16 +1,17 @@
 ---
-title: 陈-韦伊同态 / Chern–Weil homomorphism
-description: 陈-韦伊同态 — Chern–Weil homomorphism。中英文名称、参考来源与关联词条。
+title: Chern–Weil同态 / Chern–Weil homomorphism
+description: Chern–Weil同态 — Chern–Weil homomorphism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chernweil-homomorphism
-  zh: 陈-韦伊同态
+  zh: Chern–Weil同态
   en: Chern–Weil homomorphism
   variants:
     - 陳－韋伊同態
     - Chern-Weil homomorphism
     - 陳-韋伊同態
+    - 陈-韦伊同态
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**陈-韦伊同态** · **Chern–Weil homomorphism**
+**Chern–Weil同态** · **Chern–Weil homomorphism**
 
 几何学 / Geometry
 

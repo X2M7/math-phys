@@ -1,14 +1,15 @@
 ---
-title: 离散哈特利转换 / Discrete Hartley transform
-description: 离散哈特利转换 — Discrete Hartley transform。中英文名称、参考来源与关联词条。
+title: 离散Hartley转换 / Discrete Hartley transform
+description: 离散Hartley转换 — Discrete Hartley transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: discrete-hartley-transform
-  zh: 离散哈特利转换
+  zh: 离散Hartley转换
   en: Discrete Hartley transform
   variants:
     - 離散哈特利轉換
+    - 离散哈特利转换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**离散哈特利转换** · **Discrete Hartley transform**
+**离散Hartley转换** · **Discrete Hartley transform**
 
 分析学 / Analysis
 

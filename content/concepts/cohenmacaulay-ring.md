@@ -1,17 +1,18 @@
 ---
-title: 科恩-麦考利环 / Cohen–Macaulay ring
-description: 科恩-麦考利环 — Cohen–Macaulay ring。中英文名称、参考来源与关联词条。
+title: Cohen–Macaulay环 / Cohen–Macaulay ring
+description: Cohen–Macaulay环 — Cohen–Macaulay ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cohenmacaulay-ring
-  zh: 科恩-麦考利环
+  zh: Cohen–Macaulay环
   en: Cohen–Macaulay ring
   variants:
     - Cohen-Macaulay環
     - Cohen-Macaulay ring
     - CM ring
     - 科恩-麥考利環
+    - 科恩-麦考利环
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科恩-麦考利环** · **Cohen–Macaulay ring**
+**Cohen–Macaulay环** · **Cohen–Macaulay ring**
 
 代数 / Algebra · 几何学 / Geometry
 

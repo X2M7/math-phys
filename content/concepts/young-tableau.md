@@ -1,17 +1,18 @@
 ---
-title: 杨表 / Young tableau
-description: 杨表 — Young tableau。中英文名称、参考来源与关联词条。
+title: Young表 / Young tableau
+description: Young表 — Young tableau。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: young-tableau
-  zh: 杨表
+  zh: Young表
   en: Young tableau
   variants:
     - 杨氏矩阵
     - 楊氏表
     - Young diagram
     - 楊表
+    - 杨表
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨表** · **Young tableau**
+**Young表** · **Young tableau**
 
 代数 / Algebra · 分析学 / Analysis · 离散数学 / Discrete mathematics · 数论 / Number theory
 

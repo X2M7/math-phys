@@ -1,13 +1,14 @@
 ---
-title: 康威群 / Conway group
-description: 康威群 — Conway group。中英文名称、参考来源与关联词条。
+title: Conway群 / Conway group
+description: Conway群 — Conway group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: conway-group
-  zh: 康威群
+  zh: Conway群
   en: Conway group
-  variants: []
+  variants:
+    - 康威群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康威群** · **Conway group**
+**Conway群** · **Conway group**
 
 代数 / Algebra
 

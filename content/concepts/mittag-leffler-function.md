@@ -1,14 +1,15 @@
 ---
-title: 米塔-列夫勒函数 / Mittag-Leffler function
-description: 米塔-列夫勒函数 — Mittag-Leffler function。中英文名称、参考来源与关联词条。
+title: Mittag-Leffler函数 / Mittag-Leffler function
+description: Mittag-Leffler函数 — Mittag-Leffler function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mittag-leffler-function
-  zh: 米塔-列夫勒函数
+  zh: Mittag-Leffler函数
   en: Mittag-Leffler function
   variants:
     - 米塔-列夫勒函數
+    - 米塔-列夫勒函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**米塔-列夫勒函数** · **Mittag-Leffler function**
+**Mittag-Leffler函数** · **Mittag-Leffler function**
 
 分析学 / Analysis
 

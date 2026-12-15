@@ -1,14 +1,15 @@
 ---
-title: 完全费米—狄拉克积分 / Complete Fermi–Dirac integral
-description: 完全费米—狄拉克积分 — Complete Fermi–Dirac integral。中英文名称、参考来源与关联词条。
+title: 完全Fermi–Dirac积分 / Complete Fermi–Dirac integral
+description: 完全Fermi–Dirac积分 — Complete Fermi–Dirac integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: complete-fermidirac-integral
-  zh: 完全费米—狄拉克积分
+  zh: 完全Fermi–Dirac积分
   en: Complete Fermi–Dirac integral
   variants:
     - 完全費米—狄拉克積分
+    - 完全费米—狄拉克积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**完全费米—狄拉克积分** · **Complete Fermi–Dirac integral**
+**完全Fermi–Dirac积分** · **Complete Fermi–Dirac integral**
 
 分析学 / Analysis
 

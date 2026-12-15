@@ -1,15 +1,16 @@
 ---
-title: 玻色弦理论 / Bosonic string theory
-description: 玻色弦理论 — Bosonic string theory。中英文名称、参考来源与关联词条。
+title: Bose弦理论 / Bosonic string theory
+description: Bose弦理论 — Bosonic string theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bosonic-string-theory
-  zh: 玻色弦理论
+  zh: Bose弦理论
   en: Bosonic string theory
   variants:
     - bosonic string theory
     - 玻色弦理論
+    - 玻色弦理论
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻色弦理论** · **Bosonic string theory**
+**Bose弦理论** · **Bosonic string theory**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

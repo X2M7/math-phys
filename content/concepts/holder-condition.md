@@ -1,15 +1,16 @@
 ---
-title: 赫尔德条件 / Hölder condition
-description: 赫尔德条件 — Hölder condition。中英文名称、参考来源与关联词条。
+title: Hölder条件 / Hölder condition
+description: Hölder条件 — Hölder condition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: holder-condition
-  zh: 赫尔德条件
+  zh: Hölder条件
   en: Hölder condition
   variants:
     - Hölder continuity
     - 赫爾德條件
+    - 赫尔德条件
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**赫尔德条件** · **Hölder condition**
+**Hölder条件** · **Hölder condition**
 
 分析学 / Analysis
 

@@ -1,14 +1,15 @@
 ---
-title: 奥斯特洛夫斯基定理 / Ostrowski's theorem
-description: 奥斯特洛夫斯基定理 — Ostrowski's theorem。中英文名称、参考来源与关联词条。
+title: Ostrowski定理 / Ostrowski's theorem
+description: Ostrowski定理 — Ostrowski's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ostrowski-s-theorem
-  zh: 奥斯特洛夫斯基定理
+  zh: Ostrowski定理
   en: Ostrowski's theorem
   variants:
     - 奧斯特洛夫斯基定理
+    - 奥斯特洛夫斯基定理
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**奥斯特洛夫斯基定理** · **Ostrowski's theorem**
+**Ostrowski定理** · **Ostrowski's theorem**
 
 代数 / Algebra · 数论 / Number theory
 

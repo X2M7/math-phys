@@ -1,15 +1,16 @@
 ---
-title: 狄拉克方程式 / Dirac equation
-description: 狄拉克方程式 — Dirac equation。中英文名称、参考来源与关联词条。
+title: Dirac方程式 / Dirac equation
+description: Dirac方程式 — Dirac equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-equation
-  zh: 狄拉克方程式
+  zh: Dirac方程式
   en: Dirac equation
   variants:
     - 狄拉克方程
     - 狄雷克方程
+    - 狄拉克方程式
   subjects:
     - 代数 / Algebra
     - 经典力学与连续介质 / Classical and continuum mechanics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄拉克方程式** · **Dirac equation**
+**Dirac方程式** · **Dirac equation**
 
 代数 / Algebra · 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 量子场论与粒子物理 / Quantum field theory and particles · 相对论与引力 / Relativity and gravitation
 

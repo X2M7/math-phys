@@ -1,15 +1,16 @@
 ---
-title: 罗素悖论 / Russell's paradox
-description: 罗素悖论 — Russell's paradox。中英文名称、参考来源与关联词条。
+title: Russell悖论 / Russell's paradox
+description: Russell悖论 — Russell's paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: russell-s-paradox
-  zh: 罗素悖论
+  zh: Russell悖论
   en: Russell's paradox
   variants:
     - Russell's antinomy
     - 羅素悖論
+    - 罗素悖论
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**罗素悖论** · **Russell's paradox**
+**Russell悖论** · **Russell's paradox**
 
 数学基础与逻辑 / Foundations and logic
 

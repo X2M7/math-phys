@@ -1,11 +1,11 @@
 ---
-title: 庞特里亚金对偶性 / Pontryagin duality
-description: 庞特里亚金对偶性 — Pontryagin duality。中英文名称、参考来源与关联词条。
+title: Pontryagin对偶性 / Pontryagin duality
+description: Pontryagin对偶性 — Pontryagin duality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pontryagin-duality
-  zh: 庞特里亚金对偶性
+  zh: Pontryagin对偶性
   en: Pontryagin duality
   variants:
     - 庞特里雅金对偶性
@@ -13,6 +13,7 @@ concept:
     - dual group
     - dual abelian group
     - 龐特里亞金對偶性
+    - 庞特里亚金对偶性
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞特里亚金对偶性** · **Pontryagin duality**
+**Pontryagin对偶性** · **Pontryagin duality**
 
 分析学 / Analysis
 

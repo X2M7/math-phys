@@ -1,16 +1,17 @@
 ---
-title: 外尔引理 / Weyl's lemma (Laplace equation)
-description: 外尔引理 — Weyl's lemma (Laplace equation)。中英文名称、参考来源与关联词条。
+title: Weyl引理 (Laplace方程) / Weyl's lemma (Laplace equation)
+description: Weyl引理 (Laplace方程) — Weyl's lemma (Laplace equation)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weyl-s-lemma-laplace-equation
-  zh: 外尔引理
+  zh: Weyl引理 (Laplace方程)
   en: Weyl's lemma (Laplace equation)
   variants:
     - Weyl引理
     - Weyl's lemma
     - 外爾引理
+    - 外尔引理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**外尔引理** · **Weyl's lemma \(Laplace equation\)**
+**Weyl引理 \(Laplace方程\)** · **Weyl's lemma \(Laplace equation\)**
 
 微分方程与动力系统 / Differential equations and dynamics
 

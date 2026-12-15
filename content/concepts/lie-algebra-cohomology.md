@@ -1,14 +1,15 @@
 ---
-title: 李代数上同调 / Lie algebra cohomology
-description: 李代数上同调 — Lie algebra cohomology。中英文名称、参考来源与关联词条。
+title: Lie代数上同调 / Lie algebra cohomology
+description: Lie代数上同调 — Lie algebra cohomology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-algebra-cohomology
-  zh: 李代数上同调
+  zh: Lie代数上同调
   en: Lie algebra cohomology
   variants:
     - 李代數上同調
+    - 李代数上同调
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李代数上同调** · **Lie algebra cohomology**
+**Lie代数上同调** · **Lie algebra cohomology**
 
 代数 / Algebra
 

@@ -1,15 +1,16 @@
 ---
-title: 哈代空间 / Hardy space
-description: 哈代空间 — Hardy space。中英文名称、参考来源与关联词条。
+title: Hardy空间 / Hardy space
+description: Hardy空间 — Hardy space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hardy-space
-  zh: 哈代空间
+  zh: Hardy空间
   en: Hardy space
   variants:
     - Hardy class
     - 哈代空間
+    - 哈代空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈代空间** · **Hardy space**
+**Hardy空间** · **Hardy space**
 
 分析学 / Analysis
 

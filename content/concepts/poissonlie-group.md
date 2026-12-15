@@ -1,15 +1,16 @@
 ---
-title: 泊松李群 / Poisson–Lie group
-description: 泊松李群 — Poisson–Lie group。中英文名称、参考来源与关联词条。
+title: Poisson–Lie群 / Poisson–Lie group
+description: Poisson–Lie群 — Poisson–Lie group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poissonlie-group
-  zh: 泊松李群
+  zh: Poisson–Lie群
   en: Poisson–Lie group
   variants:
     - 泊鬆-李群
     - Poisson Lie group
+    - 泊松李群
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松李群** · **Poisson–Lie group**
+**Poisson–Lie群** · **Poisson–Lie group**
 
 几何学 / Geometry
 

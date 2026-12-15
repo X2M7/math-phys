@@ -1,16 +1,17 @@
 ---
-title: 高德勒涡旋 / Görtler vortices
-description: 高德勒涡旋 — Görtler vortices。中英文名称、参考来源与关联词条。
+title: Görtler涡旋 / Görtler vortices
+description: Görtler涡旋 — Görtler vortices。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gortler-vortices
-  zh: 高德勒涡旋
+  zh: Görtler涡旋
   en: Görtler vortices
   variants:
     - Görtler渦旋
     - Goertler vortices
     - 高德勒渦旋
+    - 高德勒涡旋
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高德勒涡旋** · **Görtler vortices**
+**Görtler涡旋** · **Görtler vortices**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

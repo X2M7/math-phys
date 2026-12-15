@@ -1,14 +1,15 @@
 ---
-title: 考夫曼多项式 / Kauffman polynomial
-description: 考夫曼多项式 — Kauffman polynomial。中英文名称、参考来源与关联词条。
+title: Kauffman多项式 / Kauffman polynomial
+description: Kauffman多项式 — Kauffman polynomial。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kauffman-polynomial
-  zh: 考夫曼多项式
+  zh: Kauffman多项式
   en: Kauffman polynomial
   variants:
     - 考夫曼多項式
+    - 考夫曼多项式
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**考夫曼多项式** · **Kauffman polynomial**
+**Kauffman多项式** · **Kauffman polynomial**
 
 拓扑学 / Topology
 

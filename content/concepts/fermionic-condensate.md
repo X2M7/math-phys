@@ -1,11 +1,11 @@
 ---
-title: 费米凝聚 / Fermionic condensate
-description: 费米凝聚 — Fermionic condensate。中英文名称、参考来源与关联词条。
+title: Fermi子凝聚态 / Fermionic condensate
+description: Fermi子凝聚态 — Fermionic condensate。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermionic-condensate
-  zh: 费米凝聚
+  zh: Fermi子凝聚态
   en: Fermionic condensate
   variants:
     - 费米子凝聚态
@@ -13,6 +13,7 @@ concept:
     - fermionic condensate
     - Fermi-Dirac condensate
     - 費米凝聚
+    - 费米凝聚
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米凝聚** · **Fermionic condensate**
+**Fermi子凝聚态** · **Fermionic condensate**
 
 凝聚态物理 / Condensed matter physics · 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,17 +1,18 @@
 ---
-title: 托尔曼-奥本海默-沃尔科夫极限 / Tolman–Oppenheimer–Volkoff limit
-description: 托尔曼-奥本海默-沃尔科夫极限 — Tolman–Oppenheimer–Volkoff limit。中英文名称、参考来源与关联词条。
+title: Tolman–Oppenheimer–Volkoff极限 / Tolman–Oppenheimer–Volkoff limit
+description: Tolman–Oppenheimer–Volkoff极限 — Tolman–Oppenheimer–Volkoff limit。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: tolmanoppenheimervolkoff-limit
-  zh: 托尔曼-奥本海默-沃尔科夫极限
+  zh: Tolman–Oppenheimer–Volkoff极限
   en: Tolman–Oppenheimer–Volkoff limit
   variants:
     - 歐本海默極限
     - Tolman-Oppenheimer-Volkoff limit
     - TOV limit
     - 托爾曼-奧本海默-沃爾科夫極限
+    - 托尔曼-奥本海默-沃尔科夫极限
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**托尔曼-奥本海默-沃尔科夫极限** · **Tolman–Oppenheimer–Volkoff limit**
+**Tolman–Oppenheimer–Volkoff极限** · **Tolman–Oppenheimer–Volkoff limit**
 
 相对论与引力 / Relativity and gravitation
 

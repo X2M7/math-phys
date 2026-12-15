@@ -1,16 +1,17 @@
 ---
-title: 单李群 / Simple Lie group
-description: 单李群 — Simple Lie group。中英文名称、参考来源与关联词条。
+title: 单Lie群 / Simple Lie group
+description: 单Lie群 — Simple Lie group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: simple-lie-group
-  zh: 单李群
+  zh: 单Lie群
   en: Simple Lie group
   variants:
     - 單純李氏群
     - simple Lie group
     - 單李群
+    - 单李群
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**单李群** · **Simple Lie group**
+**单Lie群** · **Simple Lie group**
 
 代数 / Algebra · 几何学 / Geometry
 

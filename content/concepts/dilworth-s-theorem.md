@@ -1,15 +1,16 @@
 ---
-title: 狄尔沃斯定理 / Dilworth's theorem
-description: 狄尔沃斯定理 — Dilworth's theorem。中英文名称、参考来源与关联词条。
+title: Dilworth定理 / Dilworth's theorem
+description: Dilworth定理 — Dilworth's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dilworth-s-theorem
-  zh: 狄尔沃斯定理
+  zh: Dilworth定理
   en: Dilworth's theorem
   variants:
     - 迪爾沃思定理
     - 狄爾沃斯定理
+    - 狄尔沃斯定理
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**狄尔沃斯定理** · **Dilworth's theorem**
+**Dilworth定理** · **Dilworth's theorem**
 
 离散数学 / Discrete mathematics
 

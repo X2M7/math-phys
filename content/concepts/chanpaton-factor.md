@@ -1,14 +1,15 @@
 ---
-title: 陈–怕吞因素 / Chan–Paton factor
-description: 陈–怕吞因素 — Chan–Paton factor。中英文名称、参考来源与关联词条。
+title: Chan–Paton因素 / Chan–Paton factor
+description: Chan–Paton因素 — Chan–Paton factor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chanpaton-factor
-  zh: 陈–怕吞因素
+  zh: Chan–Paton因素
   en: Chan–Paton factor
   variants:
     - 陳–怕吞因素
+    - 陈–怕吞因素
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**陈–怕吞因素** · **Chan–Paton factor**
+**Chan–Paton因素** · **Chan–Paton factor**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

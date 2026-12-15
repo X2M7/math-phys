@@ -1,15 +1,16 @@
 ---
-title: 玻色子 / Boson
-description: 玻色子 — Boson。中英文名称、参考来源与关联词条。
+title: Bose子 / Boson
+description: Bose子 — Boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boson
-  zh: 玻色子
+  zh: Bose子
   en: Boson
   variants:
     - 媒介子
     - boson
+    - 玻色子
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻色子** · **Boson**
+**Bose子** · **Boson**
 
 凝聚态物理 / Condensed matter physics · 量子场论与粒子物理 / Quantum field theory and particles
 

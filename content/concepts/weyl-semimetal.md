@@ -1,16 +1,17 @@
 ---
-title: 魏尔费米子 / Weyl semimetal
-description: 魏尔费米子 — Weyl semimetal。中英文名称、参考来源与关联词条。
+title: Weyl半金属 / Weyl semimetal
+description: Weyl半金属 — Weyl semimetal。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weyl-semimetal
-  zh: 魏尔费米子
+  zh: Weyl半金属
   en: Weyl semimetal
   variants:
     - 外爾費米子
     - Weyl fermion semimetal
     - 魏爾費米子
+    - 魏尔费米子
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏尔费米子** · **Weyl semimetal**
+**Weyl半金属** · **Weyl semimetal**
 
 凝聚态物理 / Condensed matter physics
 

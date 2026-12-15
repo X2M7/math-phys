@@ -1,14 +1,15 @@
 ---
-title: 洛朗级数 / Laurent series
-description: 洛朗级数 — Laurent series。中英文名称、参考来源与关联词条。
+title: Laurent级数 / Laurent series
+description: Laurent级数 — Laurent series。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laurent-series
-  zh: 洛朗级数
+  zh: Laurent级数
   en: Laurent series
   variants:
     - 洛朗級數
+    - 洛朗级数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛朗级数** · **Laurent series**
+**Laurent级数** · **Laurent series**
 
 分析学 / Analysis
 

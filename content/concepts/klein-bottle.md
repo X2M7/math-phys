@@ -1,14 +1,15 @@
 ---
-title: 克莱因瓶 / Klein bottle
-description: 克莱因瓶 — Klein bottle。中英文名称、参考来源与关联词条。
+title: Klein瓶 / Klein bottle
+description: Klein瓶 — Klein bottle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: klein-bottle
-  zh: 克莱因瓶
+  zh: Klein瓶
   en: Klein bottle
   variants:
     - 克萊因瓶
+    - 克莱因瓶
   subjects:
     - 数学基础与逻辑 / Foundations and logic
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱因瓶** · **Klein bottle**
+**Klein瓶** · **Klein bottle**
 
 数学基础与逻辑 / Foundations and logic · 几何学 / Geometry · 拓扑学 / Topology
 

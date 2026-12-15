@@ -1,13 +1,14 @@
 ---
-title: 庞特里亚金类 / Pontryagin class
-description: 庞特里亚金类 — Pontryagin class。中英文名称、参考来源与关联词条。
+title: Pontryagin类 / Pontryagin class
+description: Pontryagin类 — Pontryagin class。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pontryagin-class
-  zh: 庞特里亚金类
+  zh: Pontryagin类
   en: Pontryagin class
-  variants: []
+  variants:
+    - 庞特里亚金类
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**庞特里亚金类** · **Pontryagin class**
+**Pontryagin类** · **Pontryagin class**
 
 几何学 / Geometry
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**庞特里亚金类**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**庞特里亚金类**。
 
 - [术语在线：《数学名词》（1993，第一版）—庞特里亚金类](https://www.termonline.cn/wordDetail?base=1&subject=c40b467826a911ee890bb068e6519520&termName=%E5%BA%9E%E7%89%B9%E9%87%8C%E4%BA%9A%E9%87%91%E7%B1%BB)（全国科学技术名词审定委员会）。来源原译名：庞特里亚金类；原文英文：Pontryagin class。定位：术语编码 08\.0864；数学\_几何学\_拓扑学\_代数拓扑学；公布年度 1993；记录 ID c40b467826a911ee890bb068e6519520。
 

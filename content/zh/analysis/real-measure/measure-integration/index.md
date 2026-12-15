@@ -1,5 +1,5 @@
 ---
-title: 测度与勒贝格积分
+title: 测度与Lebesgue积分
 description: 可测空间、测度、零集、积分收敛与测度的几何应用。
 lang: zh
 alt: /en/analysis/real-measure/measure-integration/
@@ -13,7 +13,7 @@ treeNode: analysis-real-measure-measure-integration
 treePathZh:
   - 分析学
   - 实分析与测度
-  - 测度与勒贝格积分
+  - 测度与Lebesgue积分
 treePathEn:
   - Analysis
   - Real analysis and measure
@@ -73,38 +73,38 @@ treeConcepts:
 - [可测空间 / Measurable space](/concepts/measurable-space)
 - [测度空间 / Measure space](/concepts/measure-space)
 - [可测函数 / Measurable function](/concepts/measurable-function)
-- [勒贝格测度 / Lebesgue measure](/concepts/lebesgue-measure)
-- [勒贝格积分 / Lebesgue integral](/concepts/lebesgue-integral)
+- [Lebesgue测度 / Lebesgue measure](/concepts/lebesgue-measure)
+- [Lebesgue积分 / Lebesgue integral](/concepts/lebesgue-integral)
 - [几乎 / Almost](/concepts/almost)
 - [几乎处处 / Almost everywhere](/concepts/almost-everywhere)
-- [巴拿赫-塔斯基定理 / Banach–Tarski paradox](/concepts/banachtarski-paradox)
-- [博雷尔测度 / Borel measure](/concepts/borel-measure)
-- [博雷尔集 / Borel set](/concepts/borel-set)
+- [Banach–Tarski定理 / Banach–Tarski paradox](/concepts/banachtarski-paradox)
+- [Borel测度 / Borel measure](/concepts/borel-measure)
+- [Borel集 / Borel set](/concepts/borel-set)
 - [依测度收敛 / Convergence in measure](/concepts/convergence-in-measure)
 - [测度收敛 / Convergence of measures](/concepts/convergence-of-measures)
 - [计数测度 / Counting measure](/concepts/counting-measure)
-- [勒贝格控制收敛定理 / Dominated convergence theorem](/concepts/dominated-convergence-theorem)
+- [Lebesgue控制收敛定理 / Dominated convergence theorem](/concepts/dominated-convergence-theorem)
 - [本质上确界和本质下确界 / Essential infimum and essential supremum](/concepts/essential-infimum-and-essential-supremum)
-- [法图引理 / Fatou's lemma](/concepts/fatou-s-lemma)
-- [富比尼定理 / Fubini's theorem](/concepts/fubini-s-theorem)
+- [Fatou引理 / Fatou's lemma](/concepts/fatou-s-lemma)
+- [Fubini定理 / Fubini's theorem](/concepts/fubini-s-theorem)
 - [几何测度论 / Geometric measure theory](/concepts/geometric-measure-theory)
-- [豪斯多夫悖论 / Hausdorff paradox](/concepts/hausdorff-paradox)
+- [Hausdorff悖论 / Hausdorff paradox](/concepts/hausdorff-paradox)
 - [指示函数 / Indicator function](/concepts/indicator-function)
 - [不变测度 / Invariant measure](/concepts/invariant-measure)
 - [单调收敛定理 / Monotone convergence theorem](/concepts/monotone-convergence-theorem)
 - [不可测集 / Non-measurable set](/concepts/non-measurable-set)
 - [零测集 / Null set](/concepts/null-set)
 - [概率测度 / Probability measure](/concepts/probability-measure)
-- [拉东测度 / Radon measure](/concepts/radon-measure)
+- [Radon测度 / Radon measure](/concepts/radon-measure)
 - [可加性 / Sigma-additive set function](/concepts/sigma-additive-set-function)
 - [Σ环 / Sigma-ring](/concepts/sigma-ring)
 - [简单函数 / Simple function](/concepts/simple-function)
 - [传输理论 / Transportation theory (mathematics)](/concepts/transportation-theory-mathematics)
 - [淡拓扑 / Vague topology](/concepts/vague-topology)
 - [向量测度 / Vector measure](/concepts/vector-measure)
-- [维塔利覆盖引理 / Vitali covering lemma](/concepts/vitali-covering-lemma)
-- [维塔利集合 / Vitali set](/concepts/vitali-set)
-- [沃瑟斯坦度量 / Wasserstein metric](/concepts/wasserstein-metric)
+- [Vitali覆盖引理 / Vitali covering lemma](/concepts/vitali-covering-lemma)
+- [Vitali集合 / Vitali set](/concepts/vitali-set)
+- [Wasserstein度量 / Wasserstein metric](/concepts/wasserstein-metric)
 - [弱可测函数 / Weakly measurable function](/concepts/weakly-measurable-function)
 - [Σ-代数 / Σ-algebra](/concepts/algebra)
 

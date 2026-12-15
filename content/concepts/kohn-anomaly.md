@@ -1,13 +1,14 @@
 ---
-title: 科恩反常 / Kohn anomaly
-description: 科恩反常 — Kohn anomaly。中英文名称、参考来源与关联词条。
+title: Kohn反常 / Kohn anomaly
+description: Kohn反常 — Kohn anomaly。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kohn-anomaly
-  zh: 科恩反常
+  zh: Kohn反常
   en: Kohn anomaly
-  variants: []
+  variants:
+    - 科恩反常
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**科恩反常** · **Kohn anomaly**
+**Kohn反常** · **Kohn anomaly**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**科恩反常**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**科恩反常**。
 
 - [术语在线：《物理学名词》（2019，第三版）—科恩反常](https://www.termonline.cn/wordDetail?base=1&subject=e43f867226ac11ee962fb068e6519520&termName=%E7%A7%91%E6%81%A9%E5%8F%8D%E5%B8%B8)（全国科学技术名词审定委员会）。来源原译名：科恩反常；原文英文：Kohn anomaly。定位：术语编码 08\.2874；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID e43f867226ac11ee962fb068e6519520。
 

@@ -1,11 +1,11 @@
 ---
-title: 费米液体理论 / Fermi liquid theory
-description: 费米液体理论 — Fermi liquid theory。中英文名称、参考来源与关联词条。
+title: Fermi液体理论 / Fermi liquid theory
+description: Fermi液体理论 — Fermi liquid theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermi-liquid-theory
-  zh: 费米液体理论
+  zh: Fermi液体理论
   en: Fermi liquid theory
   variants:
     - 朗道-费米液体
@@ -14,6 +14,7 @@ concept:
     - Landau-Fermi liquid theory
     - Landau's Fermi-liquid theory
     - 費米液體理論
+    - 费米液体理论
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费米液体理论** · **Fermi liquid theory**
+**Fermi液体理论** · **Fermi liquid theory**
 
 凝聚态物理 / Condensed matter physics
 

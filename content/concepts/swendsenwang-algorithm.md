@@ -1,15 +1,16 @@
 ---
-title: 斯温森-王算法 / Swendsen–Wang algorithm
-description: 斯温森-王算法 — Swendsen–Wang algorithm。中英文名称、参考来源与关联词条。
+title: Swendsen–Wang算法 / Swendsen–Wang algorithm
+description: Swendsen–Wang算法 — Swendsen–Wang algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: swendsenwang-algorithm
-  zh: 斯温森-王算法
+  zh: Swendsen–Wang算法
   en: Swendsen–Wang algorithm
   variants:
     - 斯温森－王算法
     - 斯溫森-王算法
+    - 斯温森-王算法
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯温森-王算法** · **Swendsen–Wang algorithm**
+**Swendsen–Wang算法** · **Swendsen–Wang algorithm**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

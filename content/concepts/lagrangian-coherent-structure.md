@@ -1,15 +1,16 @@
 ---
-title: 拉格朗日拟序结构 / Lagrangian coherent structure
-description: 拉格朗日拟序结构 — Lagrangian coherent structure。中英文名称、参考来源与关联词条。
+title: Lagrange拟序结构 / Lagrangian coherent structure
+description: Lagrange拟序结构 — Lagrangian coherent structure。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lagrangian-coherent-structure
-  zh: 拉格朗日拟序结构
+  zh: Lagrange拟序结构
   en: Lagrangian coherent structure
   variants:
     - Lagrangian coherent structures
     - 拉格朗日擬序結構
+    - 拉格朗日拟序结构
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日拟序结构** · **Lagrangian coherent structure**
+**Lagrange拟序结构** · **Lagrangian coherent structure**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics
 

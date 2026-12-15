@@ -1,15 +1,16 @@
 ---
-title: 贝特–萨尔皮特方程 / Bethe–Salpeter equation
-description: 贝特–萨尔皮特方程 — Bethe–Salpeter equation。中英文名称、参考来源与关联词条。
+title: Bethe–Salpeter方程 / Bethe–Salpeter equation
+description: Bethe–Salpeter方程 — Bethe–Salpeter equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bethesalpeter-equation
-  zh: 贝特–萨尔皮特方程
+  zh: Bethe–Salpeter方程
   en: Bethe–Salpeter equation
   variants:
     - Bethe-Salpeter equation
     - 貝特–薩爾皮特方程
+    - 贝特–萨尔皮特方程
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝特–萨尔皮特方程** · **Bethe–Salpeter equation**
+**Bethe–Salpeter方程** · **Bethe–Salpeter equation**
 
 量子场论与粒子物理 / Quantum field theory and particles · 量子力学与量子信息 / Quantum mechanics and information
 

@@ -1,17 +1,18 @@
 ---
-title: 规范玻色子 / Gauge boson
-description: 规范玻色子 — Gauge boson。中英文名称、参考来源与关联词条。
+title: 规范Bose子 / Gauge boson
+description: 规范Bose子 — Gauge boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gauge-boson
-  zh: 规范玻色子
+  zh: 规范Bose子
   en: Gauge boson
   variants:
     - 中间玻色子
     - 规范粒子
     - 規範玻色子
     - gauge boson
+    - 规范玻色子
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**规范玻色子** · **Gauge boson**
+**规范Bose子** · **Gauge boson**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

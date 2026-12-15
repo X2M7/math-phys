@@ -1,11 +1,11 @@
 ---
-title: 哈密顿-雅可比方程式 / Hamilton–Jacobi equation
-description: 哈密顿-雅可比方程式 — Hamilton–Jacobi equation。中英文名称、参考来源与关联词条。
+title: Hamilton–Jacobi方程式 / Hamilton–Jacobi equation
+description: Hamilton–Jacobi方程式 — Hamilton–Jacobi equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamiltonjacobi-equation
-  zh: 哈密顿-雅可比方程式
+  zh: Hamilton–Jacobi方程式
   en: Hamilton–Jacobi equation
   variants:
     - 哈密顿－雅可比方程
@@ -19,6 +19,7 @@ concept:
     - HJE
     - HJ equation
     - 哈密頓-雅可比方程式
+    - 哈密顿-雅可比方程式
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -29,7 +30,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿-雅可比方程式** · **Hamilton–Jacobi equation**
+**Hamilton–Jacobi方程式** · **Hamilton–Jacobi equation**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 几何学 / Geometry
 

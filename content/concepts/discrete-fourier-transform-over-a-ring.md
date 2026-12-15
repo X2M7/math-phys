@@ -1,17 +1,18 @@
 ---
-title: 数论转换 / Discrete Fourier transform over a ring
-description: 数论转换 — Discrete Fourier transform over a ring。中英文名称、参考来源与关联词条。
+title: 环上的离散Fourier变换 / Discrete Fourier transform over a ring
+description: 环上的离散Fourier变换 — Discrete Fourier transform over a ring。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: discrete-fourier-transform-over-a-ring
-  zh: 数论转换
+  zh: 环上的离散Fourier变换
   en: Discrete Fourier transform over a ring
   variants:
     - 数论变换
     - discrete Fourier transform
     - number-theoretic transform
     - 數論轉換
+    - 数论转换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**数论转换** · **Discrete Fourier transform over a ring**
+**环上的离散Fourier变换** · **Discrete Fourier transform over a ring**
 
 分析学 / Analysis
 

@@ -1,16 +1,17 @@
 ---
-title: 凯勒流形 / Kähler manifold
-description: 凯勒流形 — Kähler manifold。中英文名称、参考来源与关联词条。
+title: Kähler流形 / Kähler manifold
+description: Kähler流形 — Kähler manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kahler-manifold
-  zh: 凯勒流形
+  zh: Kähler流形
   en: Kähler manifold
   variants:
     - 凯勒度量
     - 凯勒势
     - 凱勒流形
+    - 凯勒流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**凯勒流形** · **Kähler manifold**
+**Kähler流形** · **Kähler manifold**
 
 几何学 / Geometry
 

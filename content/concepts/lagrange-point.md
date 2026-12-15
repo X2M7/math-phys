@@ -1,11 +1,11 @@
 ---
-title: 拉格朗日点 / Lagrange point
-description: 拉格朗日点 — Lagrange point。中英文名称、参考来源与关联词条。
+title: Lagrange点 / Lagrange point
+description: Lagrange点 — Lagrange point。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lagrange-point
-  zh: 拉格朗日点
+  zh: Lagrange点
   en: Lagrange point
   variants:
     - 天平点
@@ -14,6 +14,7 @@ concept:
     - Lagrange points
     - L-points
     - libration points
+    - 拉格朗日点
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日点** · **Lagrange point**
+**Lagrange点** · **Lagrange point**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

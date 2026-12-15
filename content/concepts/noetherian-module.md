@@ -1,14 +1,15 @@
 ---
-title: 诺特模 / Noetherian module
-description: 诺特模 — Noetherian module。中英文名称、参考来源与关联词条。
+title: Noether模 / Noetherian module
+description: Noether模 — Noetherian module。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: noetherian-module
-  zh: 诺特模
+  zh: Noether模
   en: Noetherian module
   variants:
     - 諾特模
+    - 诺特模
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**诺特模** · **Noetherian module**
+**Noether模** · **Noetherian module**
 
 代数 / Algebra
 

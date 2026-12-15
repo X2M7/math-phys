@@ -1,14 +1,15 @@
 ---
-title: 贝尔纲定理 / Baire category theorem
-description: 贝尔纲定理 — Baire category theorem。中英文名称、参考来源与关联词条。
+title: Baire纲定理 / Baire category theorem
+description: Baire纲定理 — Baire category theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: baire-category-theorem
-  zh: 贝尔纲定理
+  zh: Baire纲定理
   en: Baire category theorem
   variants:
     - 貝爾綱定理
+    - 贝尔纲定理
   subjects:
     - 分析学 / Analysis
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝尔纲定理** · **Baire category theorem**
+**Baire纲定理** · **Baire category theorem**
 
 分析学 / Analysis · 拓扑学 / Topology
 

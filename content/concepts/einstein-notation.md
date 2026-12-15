@@ -1,11 +1,11 @@
 ---
-title: 爱因斯坦求和约定 / Einstein notation
-description: 爱因斯坦求和约定 — Einstein notation。中英文名称、参考来源与关联词条。
+title: Einstein求和约定 / Einstein notation
+description: Einstein求和约定 — Einstein notation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einstein-notation
-  zh: 爱因斯坦求和约定
+  zh: Einstein求和约定
   en: Einstein notation
   variants:
     - 愛因斯坦記號
@@ -20,6 +20,7 @@ concept:
     - 愛因斯坦求和約定
     - Einstein summation convention
     - summation convention
+    - 爱因斯坦求和约定
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -29,7 +30,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦求和约定** · **Einstein notation**
+**Einstein求和约定** · **Einstein notation**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

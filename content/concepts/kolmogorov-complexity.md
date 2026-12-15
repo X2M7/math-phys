@@ -1,17 +1,18 @@
 ---
-title: 柯氏复杂性 / Kolmogorov complexity
-description: 柯氏复杂性 — Kolmogorov complexity。中英文名称、参考来源与关联词条。
+title: Kolmogorov复杂性 / Kolmogorov complexity
+description: Kolmogorov复杂性 — Kolmogorov complexity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kolmogorov-complexity
-  zh: 柯氏复杂性
+  zh: Kolmogorov复杂性
   en: Kolmogorov complexity
   variants:
     - 柯尔莫哥洛夫复杂度
     - 柯氏複雜性
     - algorithmic complexity
     - program-size complexity
+    - 柯氏复杂性
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯氏复杂性** · **Kolmogorov complexity**
+**Kolmogorov复杂性** · **Kolmogorov complexity**
 
 数学基础与逻辑 / Foundations and logic
 

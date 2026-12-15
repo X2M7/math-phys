@@ -1,14 +1,15 @@
 ---
-title: 尚努埃尔引理 / Schanuel's lemma
-description: 尚努埃尔引理 — Schanuel's lemma。中英文名称、参考来源与关联词条。
+title: Schanuel引理 / Schanuel's lemma
+description: Schanuel引理 — Schanuel's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schanuel-s-lemma
-  zh: 尚努埃尔引理
+  zh: Schanuel引理
   en: Schanuel's lemma
   variants:
     - 尚努埃爾引理
+    - 尚努埃尔引理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**尚努埃尔引理** · **Schanuel's lemma**
+**Schanuel引理** · **Schanuel's lemma**
 
 代数 / Algebra
 

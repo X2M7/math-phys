@@ -59,7 +59,7 @@ This branch and its subdivisions contain **21 concepts**.
 - [Union (set theory) / 并集](/concepts/union-set-theory)
 - [Intersection (set theory) / 交集](/concepts/intersection-set-theory)
 - [Power set / 幂集](/concepts/power-set)
-- [Cartesian product / 笛卡儿积](/concepts/cartesian-product)
+- [Cartesian product / Descartes积](/concepts/cartesian-product)
 - [Class (set theory) / 类 (数学)](/concepts/class-set-theory)
 - [Disjoint union / 不交并](/concepts/disjoint-union)
 - [Family of sets / 集合族](/concepts/family-of-sets)

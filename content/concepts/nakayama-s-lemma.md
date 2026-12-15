@@ -1,16 +1,17 @@
 ---
-title: 中山引理 / Nakayama's lemma
-description: 中山引理 — Nakayama's lemma。中英文名称、参考来源与关联词条。
+title: Nakayama引理 / Nakayama's lemma
+description: Nakayama引理 — Nakayama's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nakayama-s-lemma
-  zh: 中山引理
+  zh: Nakayama引理
   en: Nakayama's lemma
   variants:
     - 中山正引理
     - Nakayama lemma
     - Krull–Azumaya theorem
+    - 中山引理
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**中山引理** · **Nakayama's lemma**
+**Nakayama引理** · **Nakayama's lemma**
 
 代数 / Algebra · 几何学 / Geometry
 

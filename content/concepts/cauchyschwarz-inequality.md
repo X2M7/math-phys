@@ -1,11 +1,11 @@
 ---
-title: 柯西-施瓦茨不等式 / Cauchy–Schwarz inequality
-description: 柯西-施瓦茨不等式 — Cauchy–Schwarz inequality。中英文名称、参考来源与关联词条。
+title: Cauchy–Schwarz不等式 / Cauchy–Schwarz inequality
+description: Cauchy–Schwarz不等式 — Cauchy–Schwarz inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchyschwarz-inequality
-  zh: 柯西-施瓦茨不等式
+  zh: Cauchy–Schwarz不等式
   en: Cauchy–Schwarz inequality
   variants:
     - Cauchy不等式
@@ -19,6 +19,7 @@ concept:
     - 柯西-许瓦兹不等式
     - Cauchy–Bunyakovsky–Schwarz inequality
     - Cauchy–Schwarz–Bunyakovsky inequality
+    - 柯西-施瓦茨不等式
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西-施瓦茨不等式** · **Cauchy–Schwarz inequality**
+**Cauchy–Schwarz不等式** · **Cauchy–Schwarz inequality**
 
 代数 / Algebra · 分析学 / Analysis
 

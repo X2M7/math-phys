@@ -64,19 +64,19 @@ This branch and its subdivisions contain **23 concepts**.
 - [Dissipative particle dynamics / 耗散粒子动力学](/concepts/dissipative-particle-dynamics)
 - [Electromechanical coupling coefficient / 机电耦合系数](/concepts/electromechanical-coupling-coefficient)
 - [Ferrofluid / 铁磁流体](/concepts/ferrofluid)
-- [Flory–Huggins solution theory / 弗洛里-哈金斯溶液理论](/concepts/floryhuggins-solution-theory)
+- [Flory–Huggins solution theory / Flory–Huggins溶液理论](/concepts/floryhuggins-solution-theory)
 - [Jamming (physics) / 堵塞 (物理)](/concepts/jamming-physics)
 - [Phase (matter) / 相 (物质)](/concepts/phase-matter)
 - [Phase separation / 相分离](/concepts/phase-separation)
-- [Pickering emulsion / 皮克林乳液](/concepts/pickering-emulsion)
+- [Pickering emulsion / Pickering乳液](/concepts/pickering-emulsion)
 - [Piezoelectricity / 压电效应](/concepts/piezoelectricity)
 - [Piezophototronics / 压电光电子学](/concepts/piezophototronics)
 - [Pyroelectricity / 热释电性](/concepts/pyroelectricity)
-- [Rehbinder effect / 列平杰效应](/concepts/rehbinder-effect)
+- [Rehbinder effect / Rehbinder效应](/concepts/rehbinder-effect)
 - [State of matter / 物质状态](/concepts/state-of-matter)
 - [Superlubricity / 超润滑](/concepts/superlubricity)
 - [Surface energy / 表面能](/concepts/surface-energy)
-- [Synergetics (Haken) / 协同学](/concepts/synergetics-haken)
+- [Synergetics (Haken) / 协同学 (Haken)](/concepts/synergetics-haken)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

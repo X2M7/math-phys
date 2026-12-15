@@ -1,14 +1,15 @@
 ---
-title: 雅可比坐标 / Jacobi coordinates
-description: 雅可比坐标 — Jacobi coordinates。中英文名称、参考来源与关联词条。
+title: Jacobi坐标 / Jacobi coordinates
+description: Jacobi坐标 — Jacobi coordinates。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobi-coordinates
-  zh: 雅可比坐标
+  zh: Jacobi坐标
   en: Jacobi coordinates
   variants:
     - 雅可比坐標
+    - 雅可比坐标
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比坐标** · **Jacobi coordinates**
+**Jacobi坐标** · **Jacobi coordinates**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

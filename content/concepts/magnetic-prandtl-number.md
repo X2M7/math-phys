@@ -1,17 +1,18 @@
 ---
-title: 磁普兰特数 / Magnetic Prandtl number
-description: 磁普兰特数 — Magnetic Prandtl number。中英文名称、参考来源与关联词条。
+title: 磁Prandtl数 / Magnetic Prandtl number
+description: 磁Prandtl数 — Magnetic Prandtl number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: magnetic-prandtl-number
-  zh: 磁普兰特数
+  zh: 磁Prandtl数
   en: Magnetic Prandtl number
   variants:
     - magnetic Prandtl number
     - Prm
     - Prandtl magnetic number
     - 磁普蘭特數
+    - 磁普兰特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**磁普兰特数** · **Magnetic Prandtl number**
+**磁Prandtl数** · **Magnetic Prandtl number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

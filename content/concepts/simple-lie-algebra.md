@@ -1,14 +1,15 @@
 ---
-title: 单李代数 / Simple Lie algebra
-description: 单李代数 — Simple Lie algebra。中英文名称、参考来源与关联词条。
+title: 单Lie代数 / Simple Lie algebra
+description: 单Lie代数 — Simple Lie algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: simple-lie-algebra
-  zh: 单李代数
+  zh: 单Lie代数
   en: Simple Lie algebra
   variants:
     - simple Lie algebra
+    - 单李代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**单李代数** · **Simple Lie algebra**
+**单Lie代数** · **Simple Lie algebra**
 
 代数 / Algebra
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**单李代数**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**单李代数**。
 
 - [术语在线：《数学名词》（1993，第一版）—单李代数](https://www.termonline.cn/wordDetail?base=1&subject=8e5467f026a911eea4e7b068e6519520&termName=%E5%8D%95%E6%9D%8E%E4%BB%A3%E6%95%B0)（全国科学技术名词审定委员会）。来源原译名：单李代数；原文英文：simple Lie algebra。定位：术语编码 04\.1518；数学\_代数学\_代数几何学\_非结合环；公布年度 1993；记录 ID 8e5467f026a911eea4e7b068e6519520。
 

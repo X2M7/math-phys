@@ -1,15 +1,16 @@
 ---
-title: 剩余布尔代数 / Residuated Boolean algebra
-description: 剩余布尔代数 — Residuated Boolean algebra。中英文名称、参考来源与关联词条。
+title: 剩余Boole代数 / Residuated Boolean algebra
+description: 剩余Boole代数 — Residuated Boolean algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: residuated-boolean-algebra
-  zh: 剩余布尔代数
+  zh: 剩余Boole代数
   en: Residuated Boolean algebra
   variants:
     - residuated Boolean algebra
     - 剩餘布爾代數
+    - 剩余布尔代数
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**剩余布尔代数** · **Residuated Boolean algebra**
+**剩余Boole代数** · **Residuated Boolean algebra**
 
 数学基础与逻辑 / Foundations and logic
 

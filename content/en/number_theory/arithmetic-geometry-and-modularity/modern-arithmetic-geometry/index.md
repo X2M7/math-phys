@@ -13,7 +13,7 @@ treeNode: number_theory-arithmetic-geometry-and-modularity-modern-arithmetic-geo
 treePathZh:
   - 数论
   - 算术几何与模性
-  - 现代算术几何与朗兰兹纲领
+  - 现代算术几何与Langlands纲领
 treePathEn:
   - Number theory
   - Arithmetic geometry and modularity
@@ -40,13 +40,13 @@ This branch and its subdivisions contain **8 concepts**.
 ## Concept entries
 
 - [Scheme (mathematics) / 概形](/concepts/scheme-mathematics)
-- [Langlands program / 朗兰兹纲领](/concepts/langlands-program)
-- [Geometric Langlands correspondence / 几何朗兰兹纲领](/concepts/geometric-langlands-correspondence)
+- [Langlands program / Langlands纲领](/concepts/langlands-program)
+- [Geometric Langlands correspondence / 几何Langlands纲领](/concepts/geometric-langlands-correspondence)
 - [Prismatic cohomology / 棱镜上同调](/concepts/prismatic-cohomology)
-- [Drinfeld module / 德林费尔德模](/concepts/drinfeld-module)
+- [Drinfeld module / Drinfeld模](/concepts/drinfeld-module)
 - [Arithmetic topology / 算术拓扑](/concepts/arithmetic-topology)
-- [Grothendieck–Teichmüller group / 格罗滕迪克-泰希缪勒群](/concepts/grothendieckteichmuller-group)
-- [Selberg trace formula / 塞尔伯格迹公式](/concepts/selberg-trace-formula)
+- [Grothendieck–Teichmüller group / Grothendieck–Teichmüller群](/concepts/grothendieckteichmuller-group)
+- [Selberg trace formula / Selberg迹公式](/concepts/selberg-trace-formula)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

@@ -1,11 +1,11 @@
 ---
-title: 马赫 / Mach number
-description: 马赫 — Mach number。中英文名称、参考来源与关联词条。
+title: Mach数 / Mach number
+description: Mach数 — Mach number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mach-number
-  zh: 马赫
+  zh: Mach数
   en: Mach number
   variants:
     - 馬赫
@@ -14,6 +14,7 @@ concept:
     - M
     - Ma
     - Mach
+    - 马赫
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马赫** · **Mach number**
+**Mach数** · **Mach number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

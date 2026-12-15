@@ -1,16 +1,17 @@
 ---
-title: 柯西积分定理 / Cauchy's integral theorem
-description: 柯西积分定理 — Cauchy's integral theorem。中英文名称、参考来源与关联词条。
+title: Cauchy积分定理 / Cauchy's integral theorem
+description: Cauchy积分定理 — Cauchy's integral theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-s-integral-theorem
-  zh: 柯西积分定理
+  zh: Cauchy积分定理
   en: Cauchy's integral theorem
   variants:
     - 柯西積分定理
     - Cauchy integral theorem
     - Cauchy's theorem
+    - 柯西积分定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西积分定理** · **Cauchy's integral theorem**
+**Cauchy积分定理** · **Cauchy's integral theorem**
 
 分析学 / Analysis
 

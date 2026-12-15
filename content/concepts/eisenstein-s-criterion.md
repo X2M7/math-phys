@@ -1,15 +1,16 @@
 ---
-title: 艾森斯坦判别法 / Eisenstein's criterion
-description: 艾森斯坦判别法 — Eisenstein's criterion。中英文名称、参考来源与关联词条。
+title: Eisenstein判别法 / Eisenstein's criterion
+description: Eisenstein判别法 — Eisenstein's criterion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: eisenstein-s-criterion
-  zh: 艾森斯坦判别法
+  zh: Eisenstein判别法
   en: Eisenstein's criterion
   variants:
     - 艾森斯坦因判别法
     - 艾森斯坦判別法
+    - 艾森斯坦判别法
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**艾森斯坦判别法** · **Eisenstein's criterion**
+**Eisenstein判别法** · **Eisenstein's criterion**
 
 代数 / Algebra
 

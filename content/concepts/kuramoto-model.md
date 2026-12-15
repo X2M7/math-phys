@@ -1,15 +1,16 @@
 ---
-title: 藏本模型 / Kuramoto model
-description: 藏本模型 — Kuramoto model。中英文名称、参考来源与关联词条。
+title: Kuramoto模型 / Kuramoto model
+description: Kuramoto模型 — Kuramoto model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kuramoto-model
-  zh: 藏本模型
+  zh: Kuramoto模型
   en: Kuramoto model
   variants:
     - Kuramoto oscillators
     - Kuramoto–Daido model
+    - 藏本模型
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**藏本模型** · **Kuramoto model**
+**Kuramoto模型** · **Kuramoto model**
 
 微分方程与动力系统 / Differential equations and dynamics
 

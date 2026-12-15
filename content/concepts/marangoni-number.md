@@ -1,15 +1,16 @@
 ---
-title: 马兰戈尼数 / Marangoni number
-description: 马兰戈尼数 — Marangoni number。中英文名称、参考来源与关联词条。
+title: Marangoni数 / Marangoni number
+description: Marangoni数 — Marangoni number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: marangoni-number
-  zh: 马兰戈尼数
+  zh: Marangoni数
   en: Marangoni number
   variants:
     - Thompson number
     - 馬蘭戈尼數
+    - 马兰戈尼数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马兰戈尼数** · **Marangoni number**
+**Marangoni数** · **Marangoni number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

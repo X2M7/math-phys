@@ -1,14 +1,15 @@
 ---
-title: 克拉莫-克若尼关系式 / Kramers–Kronig relations
-description: 克拉莫-克若尼关系式 — Kramers–Kronig relations。中英文名称、参考来源与关联词条。
+title: Kramers–Kronig关系式 / Kramers–Kronig relations
+description: Kramers–Kronig关系式 — Kramers–Kronig relations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kramerskronig-relations
-  zh: 克拉莫-克若尼关系式
+  zh: Kramers–Kronig关系式
   en: Kramers–Kronig relations
   variants:
     - 克拉莫-克若尼關係式
+    - 克拉莫-克若尼关系式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克拉莫-克若尼关系式** · **Kramers–Kronig relations**
+**Kramers–Kronig关系式** · **Kramers–Kronig relations**
 
 分析学 / Analysis
 

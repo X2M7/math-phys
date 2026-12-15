@@ -1,14 +1,15 @@
 ---
-title: 李善兰恒等式 / Li Shanlan identity
-description: 李善兰恒等式 — Li Shanlan identity。中英文名称、参考来源与关联词条。
+title: Li Shanlan恒等式 / Li Shanlan identity
+description: Li Shanlan恒等式 — Li Shanlan identity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: li-shanlan-identity
-  zh: 李善兰恒等式
+  zh: Li Shanlan恒等式
   en: Li Shanlan identity
   variants:
     - 李善蘭恆等式
+    - 李善兰恒等式
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李善兰恒等式** · **Li Shanlan identity**
+**Li Shanlan恒等式** · **Li Shanlan identity**
 
 离散数学 / Discrete mathematics
 

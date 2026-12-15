@@ -1,16 +1,17 @@
 ---
-title: 哥德巴赫猜想 / Goldbach's conjecture
-description: 哥德巴赫猜想 — Goldbach's conjecture。中英文名称、参考来源与关联词条。
+title: Goldbach猜想 / Goldbach's conjecture
+description: Goldbach猜想 — Goldbach's conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: goldbach-s-conjecture
-  zh: 哥德巴赫猜想
+  zh: Goldbach猜想
   en: Goldbach's conjecture
   variants:
     - 歌德巴赫猜想
     - 强哥德巴赫猜想
     - Goldbach conjecture
+    - 哥德巴赫猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哥德巴赫猜想** · **Goldbach's conjecture**
+**Goldbach猜想** · **Goldbach's conjecture**
 
 数论 / Number theory
 

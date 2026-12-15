@@ -1,14 +1,15 @@
 ---
-title: 斯托克斯流函数 / Stokes stream function
-description: 斯托克斯流函数 — Stokes stream function。中英文名称、参考来源与关联词条。
+title: Stokes流函数 / Stokes stream function
+description: Stokes流函数 — Stokes stream function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stokes-stream-function
-  zh: 斯托克斯流函数
+  zh: Stokes流函数
   en: Stokes stream function
   variants:
     - 斯托克斯流函數
+    - 斯托克斯流函数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯托克斯流函数** · **Stokes stream function**
+**Stokes流函数** · **Stokes stream function**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,14 +1,15 @@
 ---
-title: 葛莱佘-金可林常数 / Glaisher–Kinkelin constant
-description: 葛莱佘-金可林常数 — Glaisher–Kinkelin constant。中英文名称、参考来源与关联词条。
+title: Glaisher–Kinkelin常数 / Glaisher–Kinkelin constant
+description: Glaisher–Kinkelin常数 — Glaisher–Kinkelin constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: glaisherkinkelin-constant
-  zh: 葛莱佘-金可林常数
+  zh: Glaisher–Kinkelin常数
   en: Glaisher–Kinkelin constant
   variants:
     - 葛萊佘-金可林常數
+    - 葛莱佘-金可林常数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**葛莱佘-金可林常数** · **Glaisher–Kinkelin constant**
+**Glaisher–Kinkelin常数** · **Glaisher–Kinkelin constant**
 
 数论 / Number theory
 

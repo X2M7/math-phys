@@ -1,16 +1,17 @@
 ---
-title: 兰道尔-桑卓姆模型 / Randall–Sundrum model
-description: 兰道尔-桑卓姆模型 — Randall–Sundrum model。中英文名称、参考来源与关联词条。
+title: Randall–Sundrum模型 / Randall–Sundrum model
+description: Randall–Sundrum模型 — Randall–Sundrum model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: randallsundrum-model
-  zh: 兰道尔-桑卓姆模型
+  zh: Randall–Sundrum模型
   en: Randall–Sundrum model
   variants:
     - 5-dimensional warped geometry theory
     - RS1
     - RS2
+    - 兰道尔-桑卓姆模型
   subjects:
     - 宇宙学 / Cosmology
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -23,7 +24,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**兰道尔-桑卓姆模型** · **Randall–Sundrum model**
+**Randall–Sundrum模型** · **Randall–Sundrum model**
 
 宇宙学 / Cosmology · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 
@@ -35,7 +36,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**兰道尔-桑卓姆模型**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**兰道尔-桑卓姆模型**。
 
 - [术语在线：《天文学名词》（2024，第三版）—兰道尔-桑卓姆模型](https://www.termonline.cn/wordDetail?base=1&subject=f130a2f0774511f080660242ac110003&termName=%E5%85%B0%E9%81%93%E5%B0%94-%E6%A1%91%E5%8D%93%E5%A7%86%E6%A8%A1%E5%9E%8B)（全国科学技术名词审定委员会）。来源原译名：兰道尔-桑卓姆模型；原文英文：Randall-Sundrum model。定位：术语编码 07\.654；天文学\_星系和宇宙学；公布年度 2024；记录 ID f130a2f0774511f080660242ac110003。
 

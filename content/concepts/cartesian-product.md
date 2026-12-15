@@ -1,11 +1,11 @@
 ---
-title: 笛卡儿积 / Cartesian product
-description: 笛卡儿积 — Cartesian product。中英文名称、参考来源与关联词条。
+title: Descartes积 / Cartesian product
+description: Descartes积 — Cartesian product。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cartesian-product
-  zh: 笛卡儿积
+  zh: Descartes积
   en: Cartesian product
   variants:
     - 卡氏积
@@ -20,6 +20,7 @@ concept:
     - Cartesian product of sets
     - direct product
     - product of sets
+    - 笛卡儿积
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -29,7 +30,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**笛卡儿积** · **Cartesian product**
+**Descartes积** · **Cartesian product**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic
 

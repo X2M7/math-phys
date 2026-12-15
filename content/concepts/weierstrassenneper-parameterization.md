@@ -1,16 +1,17 @@
 ---
-title: 魏尔斯特拉斯-恩内佩尔曲面 / Weierstrass–Enneper parameterization
-description: 魏尔斯特拉斯-恩内佩尔曲面 — Weierstrass–Enneper parameterization。中英文名称、参考来源与关联词条。
+title: Weierstrass–Enneper曲面 / Weierstrass–Enneper parameterization
+description: Weierstrass–Enneper曲面 — Weierstrass–Enneper parameterization。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weierstrassenneper-parameterization
-  zh: 魏尔斯特拉斯-恩内佩尔曲面
+  zh: Weierstrass–Enneper曲面
   en: Weierstrass–Enneper parameterization
   variants:
     - 魏尔斯特拉斯-恩内佩尔参数化
     - 魏爾斯特拉斯-恩內佩爾引數化
     - 魏爾斯特拉斯-恩內佩爾曲面
+    - 魏尔斯特拉斯-恩内佩尔曲面
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏尔斯特拉斯-恩内佩尔曲面** · **Weierstrass–Enneper parameterization**
+**Weierstrass–Enneper曲面** · **Weierstrass–Enneper parameterization**
 
 几何学 / Geometry
 

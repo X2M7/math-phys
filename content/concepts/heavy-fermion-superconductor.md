@@ -1,14 +1,15 @@
 ---
-title: 重费米子超导体 / Heavy fermion superconductor
-description: 重费米子超导体 — Heavy fermion superconductor。中英文名称、参考来源与关联词条。
+title: 重Fermi子超导体 / Heavy fermion superconductor
+description: 重Fermi子超导体 — Heavy fermion superconductor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heavy-fermion-superconductor
-  zh: 重费米子超导体
+  zh: 重Fermi子超导体
   en: Heavy fermion superconductor
   variants:
     - Heavy fermion superconductors
+    - 重费米子超导体
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**重费米子超导体** · **Heavy fermion superconductor**
+**重Fermi子超导体** · **Heavy fermion superconductor**
 
 凝聚态物理 / Condensed matter physics
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**重费米子超导体**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**重费米子超导体**。
 
 - [术语在线：《物理学名词》（2019，第三版）—重费米子超导体](https://www.termonline.cn/wordDetail?base=1&subject=d84d6de426ac11ee821bb068e6519520&termName=%E9%87%8D%E8%B4%B9%E7%B1%B3%E5%AD%90%E8%B6%85%E5%AF%BC%E4%BD%93)（全国科学技术名词审定委员会）。来源原译名：重费米子超导体；原文英文：heavy fermion superconductor。定位：术语编码 08\.3181；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID d84d6de426ac11ee821bb068e6519520。
 

@@ -1,14 +1,15 @@
 ---
-title: 外尔群 / Weyl group
-description: 外尔群 — Weyl group。中英文名称、参考来源与关联词条。
+title: Weyl群 / Weyl group
+description: Weyl群 — Weyl group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weyl-group
-  zh: 外尔群
+  zh: Weyl群
   en: Weyl group
   variants:
     - 外爾群
+    - 外尔群
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**外尔群** · **Weyl group**
+**Weyl群** · **Weyl group**
 
 代数 / Algebra · 几何学 / Geometry
 

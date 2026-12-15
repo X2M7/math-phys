@@ -1,15 +1,16 @@
 ---
-title: 闵可夫斯基图 / Spacetime diagram
-description: 闵可夫斯基图 — Spacetime diagram。中英文名称、参考来源与关联词条。
+title: Minkowski图 / Spacetime diagram
+description: Minkowski图 — Spacetime diagram。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: spacetime-diagram
-  zh: 闵可夫斯基图
+  zh: Minkowski图
   en: Spacetime diagram
   variants:
     - Minkowski diagram
     - 閔可夫斯基圖
+    - 闵可夫斯基图
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**闵可夫斯基图** · **Spacetime diagram**
+**Minkowski图** · **Spacetime diagram**
 
 相对论与引力 / Relativity and gravitation
 

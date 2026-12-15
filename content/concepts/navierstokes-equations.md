@@ -1,11 +1,11 @@
 ---
-title: 纳维-斯托克斯方程 / Navier–Stokes equations
-description: 纳维-斯托克斯方程 — Navier–Stokes equations。中英文名称、参考来源与关联词条。
+title: Navier–Stokes方程 / Navier–Stokes equations
+description: Navier–Stokes方程 — Navier–Stokes equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: navierstokes-equations
-  zh: 纳维-斯托克斯方程
+  zh: Navier–Stokes方程
   en: Navier–Stokes equations
   variants:
     - 纳维－斯托克斯方程
@@ -18,6 +18,7 @@ concept:
     - 納維－斯托克斯方程
     - Navier-Stokes equations
     - Navier-Stokes equation
+    - 纳维-斯托克斯方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**纳维-斯托克斯方程** · **Navier–Stokes equations**
+**Navier–Stokes方程** · **Navier–Stokes equations**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -38,11 +38,11 @@ treeConcepts:
 ## 概念词条
 
 - [常微分方程数值方法 / Numerical methods for ordinary differential equations](/concepts/numerical-methods-for-ordinary-differential-equations)
-- [龙格-库塔法 / Runge–Kutta methods](/concepts/rungekutta-methods)
+- [Runge–Kutta法 / Runge–Kutta methods](/concepts/rungekutta-methods)
 - [线性多步法 / Linear multistep method](/concepts/linear-multistep-method)
-- [欧拉-丸山法 / Euler–Maruyama method](/concepts/eulermaruyama-method)
+- [Euler–Maruyama法 / Euler–Maruyama method](/concepts/eulermaruyama-method)
 - [预估-校正方法 / Predictor–corrector method](/concepts/predictorcorrector-method)
-- [冯诺依曼稳定性分析 / Von Neumann stability analysis](/concepts/von-neumann-stability-analysis)
+- [Von Neumann稳定性分析 / Von Neumann stability analysis](/concepts/von-neumann-stability-analysis)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

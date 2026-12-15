@@ -1,11 +1,11 @@
 ---
-title: 普朗克常数 / Planck constant
-description: 普朗克常数 — Planck constant。中英文名称、参考来源与关联词条。
+title: Planck常数 / Planck constant
+description: Planck常数 — Planck constant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: planck-constant
-  zh: 普朗克常数
+  zh: Planck常数
   en: Planck constant
   variants:
     - 约化普朗克常数
@@ -16,6 +16,7 @@ concept:
     - 卜朗克常數
     - 普朗克關係式
     - Planck's constant
+    - 普朗克常数
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗克常数** · **Planck constant**
+**Planck常数** · **Planck constant**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子力学与量子信息 / Quantum mechanics and information
 

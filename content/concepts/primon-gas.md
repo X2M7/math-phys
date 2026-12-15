@@ -1,15 +1,16 @@
 ---
-title: 自由黎曼气体 / Primon gas
-description: 自由黎曼气体 — Primon gas。中英文名称、参考来源与关联词条。
+title: 自由Riemann气体 / Primon gas
+description: 自由Riemann气体 — Primon gas。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: primon-gas
-  zh: 自由黎曼气体
+  zh: 自由Riemann气体
   en: Primon gas
   variants:
     - primon gas
     - 自由黎曼氣體
+    - 自由黎曼气体
   subjects:
     - 数论 / Number theory
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**自由黎曼气体** · **Primon gas**
+**自由Riemann气体** · **Primon gas**
 
 数论 / Number theory · 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

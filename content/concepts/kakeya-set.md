@@ -1,16 +1,17 @@
 ---
-title: 挂谷集合 / Kakeya set
-description: 挂谷集合 — Kakeya set。中英文名称、参考来源与关联词条。
+title: Kakeya集合 / Kakeya set
+description: Kakeya集合 — Kakeya set。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kakeya-set
-  zh: 挂谷集合
+  zh: Kakeya集合
   en: Kakeya set
   variants:
     - 掛谷集
     - Besicovitch set
     - 掛谷集合
+    - 挂谷集合
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**挂谷集合** · **Kakeya set**
+**Kakeya集合** · **Kakeya set**
 
 分析学 / Analysis
 

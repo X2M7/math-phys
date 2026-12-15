@@ -1,14 +1,15 @@
 ---
-title: 布朗马达 / Brownian motor
-description: 布朗马达 — Brownian motor。中英文名称、参考来源与关联词条。
+title: Brown马达 / Brownian motor
+description: Brown马达 — Brownian motor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brownian-motor
-  zh: 布朗马达
+  zh: Brown马达
   en: Brownian motor
   variants:
     - 布朗馬達
+    - 布朗马达
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布朗马达** · **Brownian motor**
+**Brown马达** · **Brownian motor**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,15 +1,16 @@
 ---
-title: 亚当–威廉姆森方程 / Adams–Williamson equation
-description: 亚当–威廉姆森方程 — Adams–Williamson equation。中英文名称、参考来源与关联词条。
+title: Adams–Williamson方程 / Adams–Williamson equation
+description: Adams–Williamson方程 — Adams–Williamson equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: adamswilliamson-equation
-  zh: 亚当–威廉姆森方程
+  zh: Adams–Williamson方程
   en: Adams–Williamson equation
   variants:
     - 亚当–威廉姆斯方程
     - 亞當–威廉姆森方程
+    - 亚当–威廉姆森方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亚当–威廉姆森方程** · **Adams–Williamson equation**
+**Adams–Williamson方程** · **Adams–Williamson equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

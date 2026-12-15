@@ -1,14 +1,15 @@
 ---
-title: 弗罗贝尼乌斯代数 / Frobenius algebra
-description: 弗罗贝尼乌斯代数 — Frobenius algebra。中英文名称、参考来源与关联词条。
+title: Frobenius代数 / Frobenius algebra
+description: Frobenius代数 — Frobenius algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frobenius-algebra
-  zh: 弗罗贝尼乌斯代数
+  zh: Frobenius代数
   en: Frobenius algebra
   variants:
     - 弗羅貝尼烏斯代數
+    - 弗罗贝尼乌斯代数
   subjects:
     - 范畴论 / Category theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗罗贝尼乌斯代数** · **Frobenius algebra**
+**Frobenius代数** · **Frobenius algebra**
 
 范畴论 / Category theory
 

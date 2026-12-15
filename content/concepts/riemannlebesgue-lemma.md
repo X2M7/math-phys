@@ -1,14 +1,15 @@
 ---
-title: 黎曼-勒贝格定理 / Riemann–Lebesgue lemma
-description: 黎曼-勒贝格定理 — Riemann–Lebesgue lemma。中英文名称、参考来源与关联词条。
+title: Riemann–Lebesgue引理 / Riemann–Lebesgue lemma
+description: Riemann–Lebesgue引理 — Riemann–Lebesgue lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemannlebesgue-lemma
-  zh: 黎曼-勒贝格定理
+  zh: Riemann–Lebesgue引理
   en: Riemann–Lebesgue lemma
   variants:
     - 黎曼-勒貝格定理
+    - 黎曼-勒贝格定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼-勒贝格定理** · **Riemann–Lebesgue lemma**
+**Riemann–Lebesgue引理** · **Riemann–Lebesgue lemma**
 
 分析学 / Analysis
 

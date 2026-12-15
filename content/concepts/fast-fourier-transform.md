@@ -1,11 +1,11 @@
 ---
-title: 快速傅里叶变换 / Fast Fourier transform
-description: 快速傅里叶变换 — Fast Fourier transform。中英文名称、参考来源与关联词条。
+title: 快速Fourier变换 / Fast Fourier transform
+description: 快速Fourier变换 — Fast Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fast-fourier-transform
-  zh: 快速傅里叶变换
+  zh: 快速Fourier变换
   en: Fast Fourier transform
   variants:
     - 快速傅立葉轉換
@@ -17,6 +17,7 @@ concept:
     - fast Fourier transform
     - FFT
     - fast Fourier transformation
+    - 快速傅里叶变换
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**快速傅里叶变换** · **Fast Fourier transform**
+**快速Fourier变换** · **Fast Fourier transform**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,15 +1,16 @@
 ---
-title: 谢尔宾斯基空间 / Sierpiński space
-description: 谢尔宾斯基空间 — Sierpiński space。中英文名称、参考来源与关联词条。
+title: Sierpiński空间 / Sierpiński space
+description: Sierpiński空间 — Sierpiński space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sierpinski-space
-  zh: 谢尔宾斯基空间
+  zh: Sierpiński空间
   en: Sierpiński space
   variants:
     - connected two-point set
     - 謝爾賓斯基空間
+    - 谢尔宾斯基空间
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**谢尔宾斯基空间** · **Sierpiński space**
+**Sierpiński空间** · **Sierpiński space**
 
 拓扑学 / Topology
 

@@ -1,11 +1,11 @@
 ---
-title: 逻辑代数 / Boolean algebra
-description: 逻辑代数 — Boolean algebra。中英文名称、参考来源与关联词条。
+title: Boole逻辑代数 / Boolean algebra
+description: Boole逻辑代数 — Boolean algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boolean-algebra
-  zh: 逻辑代数
+  zh: Boole逻辑代数
   en: Boolean algebra
   variants:
     - 布尔代数
@@ -19,6 +19,7 @@ concept:
     - Boolean logic
     - switching algebra
     - digital logic
+    - 逻辑代数
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**逻辑代数** · **Boolean algebra**
+**Boole逻辑代数** · **Boolean algebra**
 
 离散数学 / Discrete mathematics
 

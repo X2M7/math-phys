@@ -80,7 +80,7 @@ treeConcepts:
 - [光子时期 / Photon epoch](/concepts/photon-epoch)
 - [原初黑洞 / Primordial black hole](/concepts/primordial-black-hole)
 - [夸克时期 / Quark epoch](/concepts/quark-epoch)
-- [萨克斯-沃尔夫效应 / Sachs–Wolfe effect](/concepts/sachswolfe-effect)
+- [Sachs–Wolfe效应 / Sachs–Wolfe effect](/concepts/sachswolfe-effect)
 
 ## 分支与历史参考
 

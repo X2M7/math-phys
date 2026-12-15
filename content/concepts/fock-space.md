@@ -1,13 +1,14 @@
 ---
-title: 福克空间 / Fock space
-description: 福克空间 — Fock space。中英文名称、参考来源与关联词条。
+title: Fock空间 / Fock space
+description: Fock空间 — Fock space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fock-space
-  zh: 福克空间
+  zh: Fock空间
   en: Fock space
-  variants: []
+  variants:
+    - 福克空间
   subjects:
     - 代数 / Algebra
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**福克空间** · **Fock space**
+**Fock空间** · **Fock space**
 
 代数 / Algebra · 量子场论与粒子物理 / Quantum field theory and particles · 量子力学与量子信息 / Quantum mechanics and information
 
@@ -32,7 +33,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**福克空间**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**福克空间**。
 
 - [术语在线：《物理学名词》（2019，第三版）—福克空间](https://www.termonline.cn/wordDetail?base=1&subject=b3c096c426ac11ee8e11b068e6519520&termName=%E7%A6%8F%E5%85%8B%E7%A9%BA%E9%97%B4)（全国科学技术名词审定委员会）。来源原译名：福克空间；原文英文：Fock space。定位：术语编码 05\.0714；物理学\_热学、统计物理学\_统计物理学；公布年度 2019；记录 ID b3c096c426ac11ee8e11b068e6519520。
 

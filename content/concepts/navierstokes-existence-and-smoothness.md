@@ -1,14 +1,15 @@
 ---
-title: 纳维-斯托克斯存在性与光滑性 / Navier–Stokes existence and smoothness
-description: 纳维-斯托克斯存在性与光滑性 — Navier–Stokes existence and smoothness。中英文名称、参考来源与关联词条。
+title: Navier–Stokes存在性与光滑性 / Navier–Stokes existence and smoothness
+description: Navier–Stokes存在性与光滑性 — Navier–Stokes existence and smoothness。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: navierstokes-existence-and-smoothness
-  zh: 纳维-斯托克斯存在性与光滑性
+  zh: Navier–Stokes存在性与光滑性
   en: Navier–Stokes existence and smoothness
   variants:
     - 納維-斯托克斯存在性與光滑性
+    - 纳维-斯托克斯存在性与光滑性
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**纳维-斯托克斯存在性与光滑性** · **Navier–Stokes existence and smoothness**
+**Navier–Stokes存在性与光滑性** · **Navier–Stokes existence and smoothness**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

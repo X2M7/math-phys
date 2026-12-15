@@ -1,15 +1,16 @@
 ---
-title: 自由阿贝尔群 / Free abelian group
-description: 自由阿贝尔群 — Free abelian group。中英文名称、参考来源与关联词条。
+title: 自由Abel群 / Free abelian group
+description: 自由Abel群 — Free abelian group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: free-abelian-group
-  zh: 自由阿贝尔群
+  zh: 自由Abel群
   en: Free abelian group
   variants:
     - 自由阿貝爾群
     - free abelian group
+    - 自由阿贝尔群
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**自由阿贝尔群** · **Free abelian group**
+**自由Abel群** · **Free abelian group**
 
 代数 / Algebra · 数论 / Number theory
 

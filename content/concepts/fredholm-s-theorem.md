@@ -1,13 +1,14 @@
 ---
-title: 弗雷德霍姆定理 / Fredholm's theorem
-description: 弗雷德霍姆定理 — Fredholm's theorem。中英文名称、参考来源与关联词条。
+title: Fredholm定理 / Fredholm's theorem
+description: Fredholm定理 — Fredholm's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fredholm-s-theorem
-  zh: 弗雷德霍姆定理
+  zh: Fredholm定理
   en: Fredholm's theorem
-  variants: []
+  variants:
+    - 弗雷德霍姆定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗雷德霍姆定理** · **Fredholm's theorem**
+**Fredholm定理** · **Fredholm's theorem**
 
 代数 / Algebra
 

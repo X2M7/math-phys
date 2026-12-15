@@ -1,11 +1,11 @@
 ---
-title: 希格斯玻色子 / Higgs boson
-description: 希格斯玻色子 — Higgs boson。中英文名称、参考来源与关联词条。
+title: Higgs Bose子 / Higgs boson
+description: Higgs Bose子 — Higgs boson。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: higgs-boson
-  zh: 希格斯玻色子
+  zh: Higgs Bose子
   en: Higgs boson
   variants:
     - God particle
@@ -13,6 +13,7 @@ concept:
     - Higgs particle
     - Higgson
     - higgson
+    - 希格斯玻色子
   subjects:
     - 代数 / Algebra
     - 经典力学与连续介质 / Classical and continuum mechanics
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希格斯玻色子** · **Higgs boson**
+**Higgs Bose子** · **Higgs boson**
 
 代数 / Algebra · 经典力学与连续介质 / Classical and continuum mechanics · 量子场论与粒子物理 / Quantum field theory and particles · 热力学与统计物理 / Thermodynamics and statistical physics
 

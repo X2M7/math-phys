@@ -1,15 +1,16 @@
 ---
-title: 高登-汤普森不等式 / Golden–Thompson inequality
-description: 高登-汤普森不等式 — Golden–Thompson inequality。中英文名称、参考来源与关联词条。
+title: Golden–Thompson不等式 / Golden–Thompson inequality
+description: Golden–Thompson不等式 — Golden–Thompson inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: goldenthompson-inequality
-  zh: 高登-汤普森不等式
+  zh: Golden–Thompson不等式
   en: Golden–Thompson inequality
   variants:
     - 高登─湯普森不等式
     - 高登-湯普森不等式
+    - 高登-汤普森不等式
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高登-汤普森不等式** · **Golden–Thompson inequality**
+**Golden–Thompson不等式** · **Golden–Thompson inequality**
 
 代数 / Algebra
 

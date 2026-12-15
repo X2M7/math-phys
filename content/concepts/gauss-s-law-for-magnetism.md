@@ -1,15 +1,16 @@
 ---
-title: 高斯磁定律 / Gauss's law for magnetism
-description: 高斯磁定律 — Gauss's law for magnetism。中英文名称、参考来源与关联词条。
+title: Gauss磁定律 / Gauss's law for magnetism
+description: Gauss磁定律 — Gauss's law for magnetism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gauss-s-law-for-magnetism
-  zh: 高斯磁定律
+  zh: Gauss磁定律
   en: Gauss's law for magnetism
   variants:
     - 磁场的高斯定律
     - 磁场的高斯定理
+    - 高斯磁定律
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯磁定律** · **Gauss's law for magnetism**
+**Gauss磁定律** · **Gauss's law for magnetism**
 
 凝聚态物理 / Condensed matter physics
 

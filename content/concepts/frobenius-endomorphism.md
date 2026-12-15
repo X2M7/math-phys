@@ -1,15 +1,16 @@
 ---
-title: 弗罗贝尼乌斯自同态 / Frobenius endomorphism
-description: 弗罗贝尼乌斯自同态 — Frobenius endomorphism。中英文名称、参考来源与关联词条。
+title: Frobenius自同态 / Frobenius endomorphism
+description: Frobenius自同态 — Frobenius endomorphism。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frobenius-endomorphism
-  zh: 弗罗贝尼乌斯自同态
+  zh: Frobenius自同态
   en: Frobenius endomorphism
   variants:
     - 弗羅貝尼烏斯自同態
     - Frobenius automorphism
+    - 弗罗贝尼乌斯自同态
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗罗贝尼乌斯自同态** · **Frobenius endomorphism**
+**Frobenius自同态** · **Frobenius endomorphism**
 
 数论 / Number theory
 

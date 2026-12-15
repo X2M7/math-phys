@@ -1,15 +1,16 @@
 ---
-title: 克利福德代数 / Clifford algebra
-description: 克利福德代数 — Clifford algebra。中英文名称、参考来源与关联词条。
+title: Clifford代数 / Clifford algebra
+description: Clifford代数 — Clifford algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clifford-algebra
-  zh: 克利福德代数
+  zh: Clifford代数
   en: Clifford algebra
   variants:
     - 克利福德代數
     - Clifford algebras
+    - 克利福德代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克利福德代数** · **Clifford algebra**
+**Clifford代数** · **Clifford algebra**
 
 代数 / Algebra
 

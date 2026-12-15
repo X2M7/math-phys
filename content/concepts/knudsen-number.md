@@ -1,14 +1,15 @@
 ---
-title: 克努森数 / Knudsen number
-description: 克努森数 — Knudsen number。中英文名称、参考来源与关联词条。
+title: Knudsen数 / Knudsen number
+description: Knudsen数 — Knudsen number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: knudsen-number
-  zh: 克努森数
+  zh: Knudsen数
   en: Knudsen number
   variants:
     - 克努森數
+    - 克努森数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克努森数** · **Knudsen number**
+**Knudsen数** · **Knudsen number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

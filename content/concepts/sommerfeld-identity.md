@@ -1,14 +1,15 @@
 ---
-title: 索末菲恒等式 / Sommerfeld identity
-description: 索末菲恒等式 — Sommerfeld identity。中英文名称、参考来源与关联词条。
+title: Sommerfeld恒等式 / Sommerfeld identity
+description: Sommerfeld恒等式 — Sommerfeld identity。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sommerfeld-identity
-  zh: 索末菲恒等式
+  zh: Sommerfeld恒等式
   en: Sommerfeld identity
   variants:
     - 索末菲恆等式
+    - 索末菲恒等式
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**索末菲恒等式** · **Sommerfeld identity**
+**Sommerfeld恒等式** · **Sommerfeld identity**
 
 电磁学与光学 / Electromagnetism and optics
 

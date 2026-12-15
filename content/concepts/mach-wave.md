@@ -1,14 +1,15 @@
 ---
-title: 马赫波 / Mach wave
-description: 马赫波 — Mach wave。中英文名称、参考来源与关联词条。
+title: Mach波 / Mach wave
+description: Mach波 — Mach wave。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mach-wave
-  zh: 马赫波
+  zh: Mach波
   en: Mach wave
   variants:
     - 馬赫波
+    - 马赫波
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马赫波** · **Mach wave**
+**Mach波** · **Mach wave**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

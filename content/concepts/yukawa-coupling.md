@@ -1,16 +1,17 @@
 ---
-title: 汤川耦合 / Yukawa coupling
-description: 汤川耦合 — Yukawa coupling。中英文名称、参考来源与关联词条。
+title: Yukawa耦合 / Yukawa coupling
+description: Yukawa耦合 — Yukawa coupling。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yukawa-coupling
-  zh: 汤川耦合
+  zh: Yukawa耦合
   en: Yukawa coupling
   variants:
     - Yukawa interaction
     - Yukawa's interaction
     - 湯川耦合
+    - 汤川耦合
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汤川耦合** · **Yukawa coupling**
+**Yukawa耦合** · **Yukawa coupling**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

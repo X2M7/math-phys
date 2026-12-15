@@ -1,15 +1,16 @@
 ---
-title: 穆迪图 / Moody chart
-description: 穆迪图 — Moody chart。中英文名称、参考来源与关联词条。
+title: Moody图 / Moody chart
+description: Moody图 — Moody chart。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: moody-chart
-  zh: 穆迪图
+  zh: Moody图
   en: Moody chart
   variants:
     - Moody diagram
     - 穆迪圖
+    - 穆迪图
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**穆迪图** · **Moody chart**
+**Moody图** · **Moody chart**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

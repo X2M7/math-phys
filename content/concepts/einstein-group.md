@@ -1,14 +1,15 @@
 ---
-title: 爱因斯坦群 / Einstein group
-description: 爱因斯坦群 — Einstein group。中英文名称、参考来源与关联词条。
+title: Einstein群 / Einstein group
+description: Einstein群 — Einstein group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einstein-group
-  zh: 爱因斯坦群
+  zh: Einstein群
   en: Einstein group
   variants:
     - 愛因斯坦群
+    - 爱因斯坦群
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦群** · **Einstein group**
+**Einstein群** · **Einstein group**
 
 几何学 / Geometry
 

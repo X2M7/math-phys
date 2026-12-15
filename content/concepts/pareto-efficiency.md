@@ -1,11 +1,11 @@
 ---
-title: 帕累托效率 / Pareto efficiency
-description: 帕累托效率 — Pareto efficiency。中英文名称、参考来源与关联词条。
+title: Pareto效率 / Pareto efficiency
+description: Pareto效率 — Pareto efficiency。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pareto-efficiency
-  zh: 帕累托效率
+  zh: Pareto效率
   en: Pareto efficiency
   variants:
     - 帕累托最適
@@ -23,6 +23,7 @@ concept:
     - Pareto criterion
     - Pareto-optimal
     - Pareto-efficient
+    - 帕累托效率
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -31,7 +32,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**帕累托效率** · **Pareto efficiency**
+**Pareto效率** · **Pareto efficiency**
 
 数值分析与优化 / Numerical analysis and optimization
 

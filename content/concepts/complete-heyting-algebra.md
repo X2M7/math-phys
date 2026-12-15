@@ -1,18 +1,18 @@
 ---
-title: 完全海廷代数 / Complete Heyting algebra
-description: 完全海廷代数 — Complete Heyting algebra。中英文名称、参考来源与关联词条。
+title: 完全Heyting代数 / Complete Heyting algebra
+description: 完全Heyting代数 — Complete Heyting algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: complete-heyting-algebra
-  zh: 完全海廷代数
+  zh: 完全Heyting代数
   en: Complete Heyting algebra
   variants:
-    - 完全Heyting代数
     - complete Heyting algebra
     - frame
     - locale
     - 完全海廷代數
+    - 完全海廷代数
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**完全海廷代数** · **Complete Heyting algebra**
+**完全Heyting代数** · **Complete Heyting algebra**
 
 离散数学 / Discrete mathematics
 

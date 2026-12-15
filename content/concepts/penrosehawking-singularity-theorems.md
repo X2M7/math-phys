@@ -1,15 +1,16 @@
 ---
-title: 彭罗斯-霍金奇点定理 / Penrose–Hawking singularity theorems
-description: 彭罗斯-霍金奇点定理 — Penrose–Hawking singularity theorems。中英文名称、参考来源与关联词条。
+title: Penrose–Hawking奇点定理 / Penrose–Hawking singularity theorems
+description: Penrose–Hawking奇点定理 — Penrose–Hawking singularity theorems。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: penrosehawking-singularity-theorems
-  zh: 彭罗斯-霍金奇点定理
+  zh: Penrose–Hawking奇点定理
   en: Penrose–Hawking singularity theorems
   variants:
     - 彭罗斯－霍金奇点定理
     - 彭羅斯-霍金奇點定理
+    - 彭罗斯-霍金奇点定理
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**彭罗斯-霍金奇点定理** · **Penrose–Hawking singularity theorems**
+**Penrose–Hawking奇点定理** · **Penrose–Hawking singularity theorems**
 
 相对论与引力 / Relativity and gravitation
 

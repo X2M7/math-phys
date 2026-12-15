@@ -1,14 +1,15 @@
 ---
-title: 牛顿旋转轨道定理 / Newton's theorem of revolving orbits
-description: 牛顿旋转轨道定理 — Newton's theorem of revolving orbits。中英文名称、参考来源与关联词条。
+title: Newton旋转轨道定理 / Newton's theorem of revolving orbits
+description: Newton旋转轨道定理 — Newton's theorem of revolving orbits。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newton-s-theorem-of-revolving-orbits
-  zh: 牛顿旋转轨道定理
+  zh: Newton旋转轨道定理
   en: Newton's theorem of revolving orbits
   variants:
     - 牛頓旋轉軌道定理
+    - 牛顿旋转轨道定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿旋转轨道定理** · **Newton's theorem of revolving orbits**
+**Newton旋转轨道定理** · **Newton's theorem of revolving orbits**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

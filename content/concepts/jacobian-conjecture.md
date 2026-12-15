@@ -1,13 +1,14 @@
 ---
-title: 雅可比猜想 / Jacobian conjecture
-description: 雅可比猜想 — Jacobian conjecture。中英文名称、参考来源与关联词条。
+title: Jacobi猜想 / Jacobian conjecture
+description: Jacobi猜想 — Jacobian conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobian-conjecture
-  zh: 雅可比猜想
+  zh: Jacobi猜想
   en: Jacobian conjecture
-  variants: []
+  variants:
+    - 雅可比猜想
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比猜想** · **Jacobian conjecture**
+**Jacobi猜想** · **Jacobian conjecture**
 
 几何学 / Geometry
 

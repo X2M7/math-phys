@@ -1,15 +1,16 @@
 ---
-title: 玻尔兹曼方程 / Boltzmann equation
-description: 玻尔兹曼方程 — Boltzmann equation。中英文名称、参考来源与关联词条。
+title: Boltzmann方程 / Boltzmann equation
+description: Boltzmann方程 — Boltzmann equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boltzmann-equation
-  zh: 玻尔兹曼方程
+  zh: Boltzmann方程
   en: Boltzmann equation
   variants:
     - 波爾茲曼方程
     - 玻爾茲曼方程
+    - 玻尔兹曼方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻尔兹曼方程** · **Boltzmann equation**
+**Boltzmann方程** · **Boltzmann equation**
 
 微分方程与动力系统 / Differential equations and dynamics · 热力学与统计物理 / Thermodynamics and statistical physics
 

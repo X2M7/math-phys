@@ -1,15 +1,16 @@
 ---
-title: 马蒂厄群 / Mathieu group
-description: 马蒂厄群 — Mathieu group。中英文名称、参考来源与关联词条。
+title: Mathieu群 / Mathieu group
+description: Mathieu群 — Mathieu group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mathieu-group
-  zh: 马蒂厄群
+  zh: Mathieu群
   en: Mathieu group
   variants:
     - 馬蒂厄群
     - Mathieu groups
+    - 马蒂厄群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马蒂厄群** · **Mathieu group**
+**Mathieu群** · **Mathieu group**
 
 代数 / Algebra
 

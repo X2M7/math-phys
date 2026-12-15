@@ -1,15 +1,16 @@
 ---
-title: 里奇流 / Ricci flow
-description: 里奇流 — Ricci flow。中英文名称、参考来源与关联词条。
+title: Ricci流 / Ricci flow
+description: Ricci流 — Ricci flow。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ricci-flow
-  zh: 里奇流
+  zh: Ricci流
   en: Ricci flow
   variants:
     - 里奇流动
     - Ricci-Hamilton flow
+    - 里奇流
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里奇流** · **Ricci flow**
+**Ricci流** · **Ricci flow**
 
 微分方程与动力系统 / Differential equations and dynamics · 几何学 / Geometry
 

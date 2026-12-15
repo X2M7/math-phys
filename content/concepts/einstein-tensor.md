@@ -1,17 +1,18 @@
 ---
-title: 爱因斯坦张量 / Einstein tensor
-description: 爱因斯坦张量 — Einstein tensor。中英文名称、参考来源与关联词条。
+title: Einstein张量 / Einstein tensor
+description: Einstein张量 — Einstein tensor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einstein-tensor
-  zh: 爱因斯坦张量
+  zh: Einstein张量
   en: Einstein tensor
   variants:
     - 愛因斯坦張量
     - Einstein curvature
     - Einstein curvature tensor
     - trace-reversed Ricci tensor
+    - 爱因斯坦张量
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 相对论与引力 / Relativity and gravitation
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦张量** · **Einstein tensor**
+**Einstein张量** · **Einstein tensor**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 相对论与引力 / Relativity and gravitation
 

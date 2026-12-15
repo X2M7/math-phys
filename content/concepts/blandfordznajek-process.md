@@ -1,15 +1,16 @@
 ---
-title: 布兰德福–日纳杰过程 / Blandford–Znajek process
-description: 布兰德福–日纳杰过程 — Blandford–Znajek process。中英文名称、参考来源与关联词条。
+title: Blandford–Znajek过程 / Blandford–Znajek process
+description: Blandford–Znajek过程 — Blandford–Znajek process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: blandfordznajek-process
-  zh: 布兰德福–日纳杰过程
+  zh: Blandford–Znajek过程
   en: Blandford–Znajek process
   variants:
     - 布蘭德福德-茲那傑克機制
     - 布蘭德福–日納傑過程
+    - 布兰德福–日纳杰过程
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布兰德福–日纳杰过程** · **Blandford–Znajek process**
+**Blandford–Znajek过程** · **Blandford–Znajek process**
 
 相对论与引力 / Relativity and gravitation
 

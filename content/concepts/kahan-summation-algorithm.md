@@ -1,17 +1,18 @@
 ---
-title: 卡韩求和算法 / Kahan summation algorithm
-description: 卡韩求和算法 — Kahan summation algorithm。中英文名称、参考来源与关联词条。
+title: Kahan求和算法 / Kahan summation algorithm
+description: Kahan求和算法 — Kahan summation algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kahan-summation-algorithm
-  zh: 卡韩求和算法
+  zh: Kahan求和算法
   en: Kahan summation algorithm
   variants:
     - Kahan–Babuška summation
     - Kahan summation
     - Kahan–Babushka
     - 卡韓求和算法
+    - 卡韩求和算法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡韩求和算法** · **Kahan summation algorithm**
+**Kahan求和算法** · **Kahan summation algorithm**
 
 数值分析与优化 / Numerical analysis and optimization
 

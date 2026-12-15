@@ -13,7 +13,7 @@ treeNode: physics-electromagnetism-maxwell
 treePathZh:
   - 物理学
   - 电磁场与电路
-  - 麦克斯韦理论、相对论与辐射
+  - Maxwell理论、相对论与辐射
 treePathEn:
   - Physics
   - Electromagnetic fields and circuits
@@ -82,14 +82,14 @@ This branch and its subdivisions contain **47 concepts**.
 
 - [Electromagnetism / 电磁学](/concepts/electromagnetism)
 - [Electromagnetic field / 电磁场](/concepts/electromagnetic-field)
-- [Maxwell's equations / 马克士威方程组](/concepts/maxwell-s-equations)
+- [Maxwell's equations / Maxwell方程组](/concepts/maxwell-s-equations)
 - [Electromagnetic wave equation / 电磁波方程式](/concepts/electromagnetic-wave-equation)
 - [Electromagnetic radiation / 电磁辐射](/concepts/electromagnetic-radiation)
-- [Poynting vector / 坡印廷向量](/concepts/poynting-vector)
+- [Poynting vector / Poynting向量](/concepts/poynting-vector)
 - [A Dynamical Theory of the Electromagnetic Field / 电磁场的动力学理论](/concepts/a-dynamical-theory-of-the-electromagnetic-field)
-- [Aharonov–Bohm effect / 阿哈罗诺夫-玻姆效应](/concepts/aharonovbohm-effect)
-- [Askaryan radiation / 阿斯卡莱恩效应](/concepts/askaryan-radiation)
-- [Cherenkov radiation / 契忍可夫辐射](/concepts/cherenkov-radiation)
+- [Aharonov–Bohm effect / Aharonov–Bohm效应](/concepts/aharonovbohm-effect)
+- [Askaryan radiation / Askaryan效应](/concepts/askaryan-radiation)
+- [Cherenkov radiation / Cherenkov辐射](/concepts/cherenkov-radiation)
 - [Classical electromagnetism / 经典电磁学](/concepts/classical-electromagnetism)
 - [Covariant formulation of classical electromagnetism / 经典电磁理论的协变形式](/concepts/covariant-formulation-of-classical-electromagnetism)
 - [Displacement current density / 位移电流](/concepts/displacement-current-density)
@@ -105,22 +105,22 @@ This branch and its subdivisions contain **47 concepts**.
 - [Gravitoelectromagnetism / 重力电磁性](/concepts/gravitoelectromagnetism)
 - [Impedance of free space / 自由空间阻抗](/concepts/impedance-of-free-space)
 - [Inhomogeneous electromagnetic wave equation / 非齐次的电磁波方程](/concepts/inhomogeneous-electromagnetic-wave-equation)
-- [Jefimenko's equations / 杰斐缅柯方程式](/concepts/jefimenko-s-equations)
-- [Larmor formula / 拉莫尔方程式](/concepts/larmor-formula)
+- [Jefimenko's equations / Jefimenko方程式](/concepts/jefimenko-s-equations)
+- [Larmor formula / Larmor方程式](/concepts/larmor-formula)
 - [Light / 光](/concepts/light)
-- [Lorentz force / 洛伦兹力](/concepts/lorentz-force)
-- [Lorentz force velocimetry / 洛伦兹力测速仪](/concepts/lorentz-force-velocimetry)
-- [Lorenz gauge condition / 洛伦茨规范](/concepts/lorenz-gauge-condition)
+- [Lorentz force / Lorentz力](/concepts/lorentz-force)
+- [Lorentz force velocimetry / Lorentz力测速仪](/concepts/lorentz-force-velocimetry)
+- [Lorenz gauge condition / Lorenz规范](/concepts/lorenz-gauge-condition)
 - [Mathematical descriptions of the electromagnetic field / 电磁场的数学表述](/concepts/mathematical-descriptions-of-the-electromagnetic-field)
-- [Maxwell stress tensor / 马克士威应力张量](/concepts/maxwell-stress-tensor)
-- [Maxwell's equations in curved spacetime / 弯曲时空中的麦克斯韦方程组](/concepts/maxwell-s-equations-in-curved-spacetime)
+- [Maxwell stress tensor / Maxwell应力张量](/concepts/maxwell-stress-tensor)
+- [Maxwell's equations in curved spacetime / 弯曲时空中的Maxwell方程组](/concepts/maxwell-s-equations-in-curved-spacetime)
 - [Paradox of radiation of charged particles in a gravitational field / 重力场中电荷辐射悖论](/concepts/paradox-of-radiation-of-charged-particles-in-a-gravitational-field)
 - [Permeability (electromagnetism) / 磁导率](/concepts/permeability-electromagnetism)
-- [Poynting–Robertson effect / 坡印亭-罗伯逊效应](/concepts/poyntingrobertson-effect)
+- [Poynting–Robertson effect / Poynting–Robertson效应](/concepts/poyntingrobertson-effect)
 - [Proximity effect (electromagnetism) / 邻近效应](/concepts/proximity-effect-electromagnetism)
 - [Radiation trapping / 辐射捕获](/concepts/radiation-trapping)
 - [Reciprocity (electromagnetism) / 互易定理](/concepts/reciprocity-electromagnetism)
-- [Sommerfeld identity / 索末菲恒等式](/concepts/sommerfeld-identity)
+- [Sommerfeld identity / Sommerfeld恒等式](/concepts/sommerfeld-identity)
 - [Synchrotron radiation / 同步辐射](/concepts/synchrotron-radiation)
 - [Thermal radiation / 热辐射](/concepts/thermal-radiation)
 - [Transition radiation / 穿越辐射](/concepts/transition-radiation)

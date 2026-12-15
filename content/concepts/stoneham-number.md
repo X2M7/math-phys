@@ -1,14 +1,15 @@
 ---
-title: 斯托纳姆数 / Stoneham number
-description: 斯托纳姆数 — Stoneham number。中英文名称、参考来源与关联词条。
+title: Stoneham数 / Stoneham number
+description: Stoneham数 — Stoneham number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stoneham-number
-  zh: 斯托纳姆数
+  zh: Stoneham数
   en: Stoneham number
   variants:
     - 斯托納姆數
+    - 斯托纳姆数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯托纳姆数** · **Stoneham number**
+**Stoneham数** · **Stoneham number**
 
 数论 / Number theory
 

@@ -1,15 +1,16 @@
 ---
-title: 黑格纳数 / Heegner number
-description: 黑格纳数 — Heegner number。中英文名称、参考来源与关联词条。
+title: Heegner数 / Heegner number
+description: Heegner数 — Heegner number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heegner-number
-  zh: 黑格纳数
+  zh: Heegner数
   en: Heegner number
   variants:
     - Heegner數
     - 黑格納數
+    - 黑格纳数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黑格纳数** · **Heegner number**
+**Heegner数** · **Heegner number**
 
 数论 / Number theory
 

@@ -46,7 +46,7 @@ treeConcepts:
 - [等离子体 / Plasma (physics)](/concepts/plasma-physics)
 - [电离 / Ionization](/concepts/ionization)
 - [磁流体力学 / Magnetohydrodynamics](/concepts/magnetohydrodynamics)
-- [弗拉索夫方程 / Vlasov equation](/concepts/vlasov-equation)
+- [Vlasov方程 / Vlasov equation](/concepts/vlasov-equation)
 - [地磁扰动指数 / Disturbance storm time index](/concepts/disturbance-storm-time-index)
 - [电子回旋共振 / Electron cyclotron resonance](/concepts/electron-cyclotron-resonance)
 - [太阳圈电流片 / Heliospheric current sheet](/concepts/heliospheric-current-sheet)

@@ -1,15 +1,16 @@
 ---
-title: 哈密顿系统 / Hamiltonian system
-description: 哈密顿系统 — Hamiltonian system。中英文名称、参考来源与关联词条。
+title: Hamilton系统 / Hamiltonian system
+description: Hamilton系统 — Hamiltonian system。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamiltonian-system
-  zh: 哈密顿系统
+  zh: Hamilton系统
   en: Hamiltonian system
   variants:
     - 漢密頓系統
     - 哈密頓系統
+    - 哈密顿系统
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿系统** · **Hamiltonian system**
+**Hamilton系统** · **Hamiltonian system**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

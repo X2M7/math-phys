@@ -1,17 +1,18 @@
 ---
-title: 卡塔兰数 / Catalan number
-description: 卡塔兰数 — Catalan number。中英文名称、参考来源与关联词条。
+title: Catalan数 / Catalan number
+description: Catalan数 — Catalan number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: catalan-number
-  zh: 卡塔兰数
+  zh: Catalan数
   en: Catalan number
   variants:
     - 卡特兰数
     - 开塔兰数
     - 卡塔蘭數
     - Segner number
+    - 卡塔兰数
   subjects:
     - 分析学 / Analysis
     - 离散数学 / Discrete mathematics
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡塔兰数** · **Catalan number**
+**Catalan数** · **Catalan number**
 
 分析学 / Analysis · 离散数学 / Discrete mathematics · 数论 / Number theory
 

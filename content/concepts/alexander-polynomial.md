@@ -1,14 +1,15 @@
 ---
-title: 亚历山大多项式 / Alexander polynomial
-description: 亚历山大多项式 — Alexander polynomial。中英文名称、参考来源与关联词条。
+title: Alexander多项式 / Alexander polynomial
+description: Alexander多项式 — Alexander polynomial。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: alexander-polynomial
-  zh: 亚历山大多项式
+  zh: Alexander多项式
   en: Alexander polynomial
   variants:
     - 亞歷山大多項式
+    - 亚历山大多项式
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亚历山大多项式** · **Alexander polynomial**
+**Alexander多项式** · **Alexander polynomial**
 
 拓扑学 / Topology
 

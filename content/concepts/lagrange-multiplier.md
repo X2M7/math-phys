@@ -1,17 +1,18 @@
 ---
-title: 拉格朗日乘数 / Lagrange multiplier
-description: 拉格朗日乘数 — Lagrange multiplier。中英文名称、参考来源与关联词条。
+title: Lagrange乘数 / Lagrange multiplier
+description: Lagrange乘数 — Lagrange multiplier。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lagrange-multiplier
-  zh: 拉格朗日乘数
+  zh: Lagrange乘数
   en: Lagrange multiplier
   variants:
     - 拉格朗日乘子
     - 拉格朗日乘數
     - method of Lagrange multiplier
     - undetermined multiplier
+    - 拉格朗日乘数
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日乘数** · **Lagrange multiplier**
+**Lagrange乘数** · **Lagrange multiplier**
 
 数值分析与优化 / Numerical analysis and optimization
 

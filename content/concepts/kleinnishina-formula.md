@@ -1,15 +1,16 @@
 ---
-title: 克莱因-仁科公式 / Klein–Nishina formula
-description: 克莱因-仁科公式 — Klein–Nishina formula。中英文名称、参考来源与关联词条。
+title: Klein–Nishina公式 / Klein–Nishina formula
+description: Klein–Nishina公式 — Klein–Nishina formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kleinnishina-formula
-  zh: 克莱因-仁科公式
+  zh: Klein–Nishina公式
   en: Klein–Nishina formula
   variants:
     - Klein-Nishina's formula
     - 克萊因-仁科公式
+    - 克莱因-仁科公式
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱因-仁科公式** · **Klein–Nishina formula**
+**Klein–Nishina公式** · **Klein–Nishina formula**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

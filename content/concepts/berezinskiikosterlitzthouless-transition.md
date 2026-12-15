@@ -1,17 +1,18 @@
 ---
-title: 别列津斯基-科斯特利茨-索利斯相变 / Berezinskii–Kosterlitz–Thouless transition
-description: 别列津斯基-科斯特利茨-索利斯相变 — Berezinskii–Kosterlitz–Thouless transition。中英文名称、参考来源与关联词条。
+title: Berezinskii–Kosterlitz–Thouless相变 / Berezinskii–Kosterlitz–Thouless transition
+description: Berezinskii–Kosterlitz–Thouless相变 — Berezinskii–Kosterlitz–Thouless transition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: berezinskiikosterlitzthouless-transition
-  zh: 别列津斯基-科斯特利茨-索利斯相变
+  zh: Berezinskii–Kosterlitz–Thouless相变
   en: Berezinskii–Kosterlitz–Thouless transition
   variants:
     - 科斯特利茨-索利斯相變
     - 別列津斯基-科斯特利茨-索利斯相變
     - Kosterlitz–Thouless transition
     - BKT transition
+    - 别列津斯基-科斯特利茨-索利斯相变
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**别列津斯基-科斯特利茨-索利斯相变** · **Berezinskii–Kosterlitz–Thouless transition**
+**Berezinskii–Kosterlitz–Thouless相变** · **Berezinskii–Kosterlitz–Thouless transition**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,17 +1,18 @@
 ---
-title: 莫比乌斯变换 / Möbius transformation
-description: 莫比乌斯变换 — Möbius transformation。中英文名称、参考来源与关联词条。
+title: Möbius变换 / Möbius transformation
+description: Möbius变换 — Möbius transformation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mobius-transformation
-  zh: 莫比乌斯变换
+  zh: Möbius变换
   en: Möbius transformation
   variants:
     - bilinear transformation
     - fractional linear transformation
     - homographic transformation
     - 莫比烏斯變換
+    - 莫比乌斯变换
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫比乌斯变换** · **Möbius transformation**
+**Möbius变换** · **Möbius transformation**
 
 几何学 / Geometry
 

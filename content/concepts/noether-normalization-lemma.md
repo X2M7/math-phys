@@ -1,14 +1,15 @@
 ---
-title: 诺特正规化引理 / Noether normalization lemma
-description: 诺特正规化引理 — Noether normalization lemma。中英文名称、参考来源与关联词条。
+title: Noether正规化引理 / Noether normalization lemma
+description: Noether正规化引理 — Noether normalization lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: noether-normalization-lemma
-  zh: 诺特正规化引理
+  zh: Noether正规化引理
   en: Noether normalization lemma
   variants:
     - 諾特正規化引理
+    - 诺特正规化引理
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**诺特正规化引理** · **Noether normalization lemma**
+**Noether正规化引理** · **Noether normalization lemma**
 
 代数 / Algebra · 几何学 / Geometry
 

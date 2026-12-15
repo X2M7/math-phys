@@ -1,14 +1,15 @@
 ---
-title: 德拜函数 / Debye function
-description: 德拜函数 — Debye function。中英文名称、参考来源与关联词条。
+title: Debye函数 / Debye function
+description: Debye函数 — Debye function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: debye-function
-  zh: 德拜函数
+  zh: Debye函数
   en: Debye function
   variants:
     - 德拜函數
+    - 德拜函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德拜函数** · **Debye function**
+**Debye函数** · **Debye function**
 
 分析学 / Analysis
 

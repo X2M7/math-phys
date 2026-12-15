@@ -1,11 +1,11 @@
 ---
-title: 安培-匝数 / Ampere-turn
-description: 安培-匝数 — Ampere-turn。中英文名称、参考来源与关联词条。
+title: Ampère匝 / Ampere-turn
+description: Ampère匝 — Ampere-turn。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ampere-turn
-  zh: 安培-匝数
+  zh: Ampère匝
   en: Ampere-turn
   variants:
     - 安培转
@@ -14,6 +14,7 @@ concept:
     - At
     - Ampere turn
     - 安培-匝數
+    - 安培-匝数
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**安培-匝数** · **Ampere-turn**
+**Ampère匝** · **Ampere-turn**
 
 凝聚态物理 / Condensed matter physics
 

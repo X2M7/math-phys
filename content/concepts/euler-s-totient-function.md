@@ -1,11 +1,11 @@
 ---
-title: 欧拉函数 / Euler's totient function
-description: 欧拉函数 — Euler's totient function。中英文名称、参考来源与关联词条。
+title: Euler函数 / Euler's totient function
+description: Euler函数 — Euler's totient function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-s-totient-function
-  zh: 欧拉函数
+  zh: Euler函数
   en: Euler's totient function
   variants:
     - 歐拉φ函數
@@ -15,6 +15,7 @@ concept:
     - Euler phi function
     - Euler totient function
     - totient function
+    - 欧拉函数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉函数** · **Euler's totient function**
+**Euler函数** · **Euler's totient function**
 
 数论 / Number theory
 

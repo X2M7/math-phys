@@ -1,14 +1,15 @@
 ---
-title: 索伯列夫空间 / Sobolev space
-description: 索伯列夫空间 — Sobolev space。中英文名称、参考来源与关联词条。
+title: Sobolev空间 / Sobolev space
+description: Sobolev空间 — Sobolev space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sobolev-space
-  zh: 索伯列夫空间
+  zh: Sobolev空间
   en: Sobolev space
   variants:
     - 索伯列夫空間
+    - 索伯列夫空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**索伯列夫空间** · **Sobolev space**
+**Sobolev空间** · **Sobolev space**
 
 分析学 / Analysis
 

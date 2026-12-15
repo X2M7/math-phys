@@ -1,14 +1,15 @@
 ---
-title: 复李群 / Complex Lie group
-description: 复李群 — Complex Lie group。中英文名称、参考来源与关联词条。
+title: 复Lie群 / Complex Lie group
+description: 复Lie群 — Complex Lie group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: complex-lie-group
-  zh: 复李群
+  zh: 复Lie群
   en: Complex Lie group
   variants:
     - complex Lie group
+    - 复李群
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**复李群** · **Complex Lie group**
+**复Lie群** · **Complex Lie group**
 
 几何学 / Geometry
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**复李群**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**复李群**。
 
 - [术语在线：《数学名词》（1993，第一版）—复李群](https://www.termonline.cn/wordDetail?base=1&subject=be96cd9826a911ee8c94b068e6519520&termName=%E5%A4%8D%E6%9D%8E%E7%BE%A4)（全国科学技术名词审定委员会）。来源原译名：复李群；原文英文：complex Lie group。定位：术语编码 04\.2076；数学\_代数学\_代数几何学\_李群；公布年度 1993；记录 ID be96cd9826a911ee8c94b068e6519520。
 

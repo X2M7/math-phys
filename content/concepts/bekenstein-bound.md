@@ -1,14 +1,15 @@
 ---
-title: 贝肯斯坦上限 / Bekenstein bound
-description: 贝肯斯坦上限 — Bekenstein bound。中英文名称、参考来源与关联词条。
+title: Bekenstein上限 / Bekenstein bound
+description: Bekenstein上限 — Bekenstein bound。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bekenstein-bound
-  zh: 贝肯斯坦上限
+  zh: Bekenstein上限
   en: Bekenstein bound
   variants:
     - 貝肯斯坦上限
+    - 贝肯斯坦上限
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
     - 相对论与引力 / Relativity and gravitation
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**贝肯斯坦上限** · **Bekenstein bound**
+**Bekenstein上限** · **Bekenstein bound**
 
 量子力学与量子信息 / Quantum mechanics and information · 相对论与引力 / Relativity and gravitation
 

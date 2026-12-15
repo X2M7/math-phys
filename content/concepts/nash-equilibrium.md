@@ -1,16 +1,17 @@
 ---
-title: 纳什均衡 / Nash equilibrium
-description: 纳什均衡 — Nash equilibrium。中英文名称、参考来源与关联词条。
+title: Nash均衡 / Nash equilibrium
+description: Nash均衡 — Nash equilibrium。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nash-equilibrium
-  zh: 纳什均衡
+  zh: Nash均衡
   en: Nash equilibrium
   variants:
     - 納什平衡
     - Nash solution
     - 納什均衡
+    - 纳什均衡
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**纳什均衡** · **Nash equilibrium**
+**Nash均衡** · **Nash equilibrium**
 
 数值分析与优化 / Numerical analysis and optimization
 

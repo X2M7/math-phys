@@ -1,17 +1,18 @@
 ---
-title: 分数傅立叶变换 / Fractional Fourier transform
-description: 分数傅立叶变换 — Fractional Fourier transform。中英文名称、参考来源与关联词条。
+title: 分数Fourier变换 / Fractional Fourier transform
+description: 分数Fourier变换 — Fractional Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fractional-fourier-transform
-  zh: 分数傅立叶变换
+  zh: 分数Fourier变换
   en: Fractional Fourier transform
   variants:
     - 分數傅利葉轉換
     - 分數傅立葉轉換
     - fractional Fourier transform
     - 分數傅立葉變換
+    - 分数傅立叶变换
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**分数傅立叶变换** · **Fractional Fourier transform**
+**分数Fourier变换** · **Fractional Fourier transform**
 
 分析学 / Analysis
 

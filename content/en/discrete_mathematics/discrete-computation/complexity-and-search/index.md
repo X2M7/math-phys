@@ -46,7 +46,7 @@ This branch and its subdivisions contain **7 concepts**.
 - [P versus NP problem / P/NP问题](/concepts/p-versus-np-problem)
 - [State space (computer science) / 状态空间 (计算机科学)](/concepts/state-space-computer-science)
 - [R (complexity) / R (复杂度)](/concepts/r-complexity)
-- [Kolmogorov complexity / 柯氏复杂性](/concepts/kolmogorov-complexity)
+- [Kolmogorov complexity / Kolmogorov复杂性](/concepts/kolmogorov-complexity)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

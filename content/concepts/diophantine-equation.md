@@ -1,15 +1,16 @@
 ---
-title: 丢番图方程 / Diophantine equation
-description: 丢番图方程 — Diophantine equation。中英文名称、参考来源与关联词条。
+title: Diophantus方程 / Diophantine equation
+description: Diophantus方程 — Diophantine equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: diophantine-equation
-  zh: 丢番图方程
+  zh: Diophantus方程
   en: Diophantine equation
   variants:
     - Diophantic equation
     - 丟番圖方程
+    - 丢番图方程
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**丢番图方程** · **Diophantine equation**
+**Diophantus方程** · **Diophantine equation**
 
 数论 / Number theory
 

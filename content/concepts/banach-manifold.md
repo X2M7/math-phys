@@ -1,13 +1,14 @@
 ---
-title: 巴拿赫流形 / Banach manifold
-description: 巴拿赫流形 — Banach manifold。中英文名称、参考来源与关联词条。
+title: Banach流形 / Banach manifold
+description: Banach流形 — Banach manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: banach-manifold
-  zh: 巴拿赫流形
+  zh: Banach流形
   en: Banach manifold
-  variants: []
+  variants:
+    - 巴拿赫流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**巴拿赫流形** · **Banach manifold**
+**Banach流形** · **Banach manifold**
 
 几何学 / Geometry
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**巴拿赫流形**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**巴拿赫流形**。
 
 - [术语在线：《数学名词》（1993，第一版）—巴拿赫流形](https://www.termonline.cn/wordDetail?base=1&subject=a16e1db626a911ee83aab068e6519520&termName=%E5%B7%B4%E6%8B%BF%E8%B5%AB%E6%B5%81%E5%BD%A2)（全国科学技术名词审定委员会）。来源原译名：巴拿赫流形；原文英文：Banach manifold。定位：术语编码 07\.0375；数学\_泛函分析\_非线性泛函分析；公布年度 1993；记录 ID a16e1db626a911ee83aab068e6519520。
 

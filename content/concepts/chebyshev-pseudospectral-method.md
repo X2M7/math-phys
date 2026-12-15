@@ -1,14 +1,15 @@
 ---
-title: 切比雪夫拟谱法 / Chebyshev pseudospectral method
-description: 切比雪夫拟谱法 — Chebyshev pseudospectral method。中英文名称、参考来源与关联词条。
+title: Chebyshev拟谱法 / Chebyshev pseudospectral method
+description: Chebyshev拟谱法 — Chebyshev pseudospectral method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chebyshev-pseudospectral-method
-  zh: 切比雪夫拟谱法
+  zh: Chebyshev拟谱法
   en: Chebyshev pseudospectral method
   variants:
     - 切比雪夫擬譜法
+    - 切比雪夫拟谱法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**切比雪夫拟谱法** · **Chebyshev pseudospectral method**
+**Chebyshev拟谱法** · **Chebyshev pseudospectral method**
 
 数值分析与优化 / Numerical analysis and optimization
 

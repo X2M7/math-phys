@@ -1,15 +1,15 @@
 ---
-title: 德卡斯特里奥算法 / De Casteljau's algorithm
-description: 德卡斯特里奥算法 — De Casteljau's algorithm。中英文名称、参考来源与关联词条。
+title: De Casteljau算法 / De Casteljau's algorithm
+description: De Casteljau算法 — De Casteljau's algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-casteljau-s-algorithm
-  zh: 德卡斯特里奥算法
+  zh: De Casteljau算法
   en: De Casteljau's algorithm
   variants:
-    - De Casteljau算法
     - 德卡斯特里奧算法
+    - 德卡斯特里奥算法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德卡斯特里奥算法** · **De Casteljau's algorithm**
+**De Casteljau算法** · **De Casteljau's algorithm**
 
 数值分析与优化 / Numerical analysis and optimization
 

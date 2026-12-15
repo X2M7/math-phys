@@ -1,17 +1,18 @@
 ---
-title: 文丘里效应 / Venturi effect
-description: 文丘里效应 — Venturi effect。中英文名称、参考来源与关联词条。
+title: Venturi效应 / Venturi effect
+description: Venturi效应 — Venturi effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: venturi-effect
-  zh: 文丘里效应
+  zh: Venturi效应
   en: Venturi effect
   variants:
     - 文氏管效應
     - 文丘里量測儀
     - 文丘里效應
     - 文丘裏量測儀
+    - 文丘里效应
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**文丘里效应** · **Venturi effect**
+**Venturi效应** · **Venturi effect**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

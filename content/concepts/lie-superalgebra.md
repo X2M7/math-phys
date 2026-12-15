@@ -1,15 +1,16 @@
 ---
-title: 李超代数 / Lie superalgebra
-description: 李超代数 — Lie superalgebra。中英文名称、参考来源与关联词条。
+title: Lie超代数 / Lie superalgebra
+description: Lie超代数 — Lie superalgebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-superalgebra
-  zh: 李超代数
+  zh: Lie超代数
   en: Lie superalgebra
   variants:
     - 李超代數
     - super Lie algebra
+    - 李超代数
   subjects:
     - 代数 / Algebra
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李超代数** · **Lie superalgebra**
+**Lie超代数** · **Lie superalgebra**
 
 代数 / Algebra · 量子场论与粒子物理 / Quantum field theory and particles
 

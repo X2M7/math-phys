@@ -1,16 +1,17 @@
 ---
-title: 斯梅尔悖论 / Sphere eversion
-description: 斯梅尔悖论 — Sphere eversion。中英文名称、参考来源与关联词条。
+title: Smale悖论 / Sphere eversion
+description: Smale悖论 — Sphere eversion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sphere-eversion
-  zh: 斯梅尔悖论
+  zh: Smale悖论
   en: Sphere eversion
   variants:
     - sphere eversion
     - Turning a sphere inside-out
     - 斯梅爾悖論
+    - 斯梅尔悖论
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯梅尔悖论** · **Sphere eversion**
+**Smale悖论** · **Sphere eversion**
 
 几何学 / Geometry
 

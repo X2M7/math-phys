@@ -1,16 +1,17 @@
 ---
-title: 洛伦兹-亥维赛单位制 / Heaviside–Lorentz units
-description: 洛伦兹-亥维赛单位制 — Heaviside–Lorentz units。中英文名称、参考来源与关联词条。
+title: Heaviside–Lorentz单位制 / Heaviside–Lorentz units
+description: Heaviside–Lorentz单位制 — Heaviside–Lorentz units。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heavisidelorentz-units
-  zh: 洛伦兹-亥维赛单位制
+  zh: Heaviside–Lorentz单位制
   en: Heaviside–Lorentz units
   variants:
     - 勞侖茲-黑維塞單位制
     - Lorentz–Heaviside units
     - 洛倫茲-亥維賽單位制
+    - 洛伦兹-亥维赛单位制
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
     - 相对论与引力 / Relativity and gravitation
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛伦兹-亥维赛单位制** · **Heaviside–Lorentz units**
+**Heaviside–Lorentz单位制** · **Heaviside–Lorentz units**
 
 电磁学与光学 / Electromagnetism and optics · 相对论与引力 / Relativity and gravitation
 

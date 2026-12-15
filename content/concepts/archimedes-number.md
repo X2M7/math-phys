@@ -1,15 +1,16 @@
 ---
-title: 阿基米德数 / Archimedes number
-description: 阿基米德数 — Archimedes number。中英文名称、参考来源与关联词条。
+title: Archimedes数 / Archimedes number
+description: Archimedes数 — Archimedes number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: archimedes-number
-  zh: 阿基米德数
+  zh: Archimedes数
   en: Archimedes number
   variants:
     - Ar
     - 阿基米德數
+    - 阿基米德数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿基米德数** · **Archimedes number**
+**Archimedes数** · **Archimedes number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

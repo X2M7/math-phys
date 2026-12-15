@@ -1,13 +1,14 @@
 ---
-title: 索列斯能量 / Thouless energy
-description: 索列斯能量 — Thouless energy。中英文名称、参考来源与关联词条。
+title: Thouless能量 / Thouless energy
+description: Thouless能量 — Thouless energy。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: thouless-energy
-  zh: 索列斯能量
+  zh: Thouless能量
   en: Thouless energy
-  variants: []
+  variants:
+    - 索列斯能量
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**索列斯能量** · **Thouless energy**
+**Thouless能量** · **Thouless energy**
 
 凝聚态物理 / Condensed matter physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**索列斯能量**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**索列斯能量**。
 
 - [术语在线：《物理学名词》（2019，第三版）—索列斯能量](https://www.termonline.cn/wordDetail?base=1&subject=bfd498a626ac11eebacfb068e6519520&termName=%E7%B4%A2%E5%88%97%E6%96%AF%E8%83%BD%E9%87%8F)（全国科学技术名词审定委员会）。来源原译名：索列斯能量；原文英文：Thouless energy。定位：术语编码 08\.3459；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID bfd498a626ac11eebacfb068e6519520。
 

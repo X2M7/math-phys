@@ -1,14 +1,15 @@
 ---
-title: 波普尔实验 / Popper's experiment
-description: 波普尔实验 — Popper's experiment。中英文名称、参考来源与关联词条。
+title: Popper实验 / Popper's experiment
+description: Popper实验 — Popper's experiment。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: popper-s-experiment
-  zh: 波普尔实验
+  zh: Popper实验
   en: Popper's experiment
   variants:
     - 波普爾實驗
+    - 波普尔实验
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**波普尔实验** · **Popper's experiment**
+**Popper实验** · **Popper's experiment**
 
 量子力学与量子信息 / Quantum mechanics and information
 

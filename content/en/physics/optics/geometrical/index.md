@@ -60,14 +60,14 @@ This branch and its subdivisions contain **28 concepts**.
 ## Concept entries
 
 - [Geometrical optics / 几何光学](/concepts/geometrical-optics)
-- [Fermat's principle / 费马原理](/concepts/fermat-s-principle)
+- [Fermat's principle / Fermat原理](/concepts/fermat-s-principle)
 - [Imaging / 成像](/concepts/imaging)
 - [Magnification / 放大](/concepts/magnification)
 - [Aperture / 光圈](/concepts/aperture)
 - [Angular resolution / 角分辨率](/concepts/angular-resolution)
 - [Catoptrics / 反射光学](/concepts/catoptrics)
 - [Collimated beam / 准直束](/concepts/collimated-beam)
-- [Dawes' limit / 道斯极限](/concepts/dawes-limit)
+- [Dawes' limit / Dawes极限](/concepts/dawes-limit)
 - [Dialyte lens / 分离透镜](/concepts/dialyte-lens)
 - [Dioptre / 屈光度](/concepts/dioptre)
 - [Dioptrics / 屈光学](/concepts/dioptrics)

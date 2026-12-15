@@ -1,16 +1,17 @@
 ---
-title: 庞加莱映射 / Poincaré map
-description: 庞加莱映射 — Poincaré map。中英文名称、参考来源与关联词条。
+title: Poincaré映射 / Poincaré map
+description: Poincaré映射 — Poincaré map。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-map
-  zh: 庞加莱映射
+  zh: Poincaré映射
   en: Poincaré map
   variants:
     - first recurrence map
     - Poincare map
     - 龐加萊映射
+    - 庞加莱映射
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱映射** · **Poincaré map**
+**Poincaré映射** · **Poincaré map**
 
 微分方程与动力系统 / Differential equations and dynamics
 

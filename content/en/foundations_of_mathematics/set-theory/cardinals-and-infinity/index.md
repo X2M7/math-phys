@@ -52,14 +52,14 @@ This branch and its subdivisions contain **15 concepts**.
 - [Aleph number / 阿列夫数](/concepts/aleph-number)
 - [Continuum (set theory) / 连续统](/concepts/continuum-set-theory)
 - [Cardinality of the continuum / 连续统的势](/concepts/cardinality-of-the-continuum)
-- [Cantor's theorem / 康托尔定理](/concepts/cantor-s-theorem)
-- [Cantor's diagonal argument / 对角论证法](/concepts/cantor-s-diagonal-argument)
-- [Hartogs number / 哈特格斯数](/concepts/hartogs-number)
+- [Cantor's theorem / Cantor定理](/concepts/cantor-s-theorem)
+- [Cantor's diagonal argument / Cantor对角论证法](/concepts/cantor-s-diagonal-argument)
+- [Hartogs number / Hartogs数](/concepts/hartogs-number)
 - [Hereditarily countable set / 继承可数集合](/concepts/hereditarily-countable-set)
 - [Inaccessible cardinal / 不可达基数](/concepts/inaccessible-cardinal)
 - [Large cardinal / 大基数](/concepts/large-cardinal)
 - [Measurable cardinal / 可测基数](/concepts/measurable-cardinal)
-- [Schröder–Bernstein theorem / 康托尔-伯恩斯坦-施罗德定理](/concepts/schroderbernstein-theorem)
+- [Schröder–Bernstein theorem / Schröder–Bernstein定理](/concepts/schroderbernstein-theorem)
 - [Surreal number / 超现实数](/concepts/surreal-number)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

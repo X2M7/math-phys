@@ -1,11 +1,11 @@
 ---
-title: 泊松方程 / Poisson's equation
-description: 泊松方程 — Poisson's equation。中英文名称、参考来源与关联词条。
+title: Poisson方程 / Poisson's equation
+description: Poisson方程 — Poisson's equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-s-equation
-  zh: 泊松方程
+  zh: Poisson方程
   en: Poisson's equation
   variants:
     - 普瓦松方程
@@ -13,6 +13,7 @@ concept:
     - Poisson equation
     - Poisson differential equation
     - Poisson partial differential equation
+    - 泊松方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 电磁学与光学 / Electromagnetism and optics
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松方程** · **Poisson's equation**
+**Poisson方程** · **Poisson's equation**
 
 微分方程与动力系统 / Differential equations and dynamics · 电磁学与光学 / Electromagnetism and optics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

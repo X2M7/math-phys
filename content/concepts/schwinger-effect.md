@@ -1,11 +1,11 @@
 ---
-title: 施温格效应 / Schwinger effect
-description: 施温格效应 — Schwinger effect。中英文名称、参考来源与关联词条。
+title: Schwinger效应 / Schwinger effect
+description: Schwinger效应 — Schwinger effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schwinger-effect
-  zh: 施温格效应
+  zh: Schwinger效应
   en: Schwinger effect
   variants:
     - 施溫格機制
@@ -15,6 +15,7 @@ concept:
     - Schwinger mechanism
     - Schwinger pair production
     - 施溫格效應
+    - 施温格效应
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**施温格效应** · **Schwinger effect**
+**Schwinger效应** · **Schwinger effect**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

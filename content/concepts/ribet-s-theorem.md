@@ -1,14 +1,15 @@
 ---
-title: Ε-猜想 / Ribet's theorem
-description: Ε-猜想 — Ribet's theorem。中英文名称、参考来源与关联词条。
+title: Ribet定理 / Ribet's theorem
+description: Ribet定理 — Ribet's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ribet-s-theorem
-  zh: Ε-猜想
+  zh: Ribet定理
   en: Ribet's theorem
   variants:
     - 黎貝定理
+    - Ε-猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**Ε-猜想** · **Ribet's theorem**
+**Ribet定理** · **Ribet's theorem**
 
 数论 / Number theory
 

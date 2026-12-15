@@ -1,15 +1,16 @@
 ---
-title: 李亚普诺夫指数 / Lyapunov exponent
-description: 李亚普诺夫指数 — Lyapunov exponent。中英文名称、参考来源与关联词条。
+title: Lyapunov指数 / Lyapunov exponent
+description: Lyapunov指数 — Lyapunov exponent。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lyapunov-exponent
-  zh: 李亚普诺夫指数
+  zh: Lyapunov指数
   en: Lyapunov exponent
   variants:
     - Lyapunov characteristic exponent
     - 李亞普諾夫指數
+    - 李亚普诺夫指数
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李亚普诺夫指数** · **Lyapunov exponent**
+**Lyapunov指数** · **Lyapunov exponent**
 
 微分方程与动力系统 / Differential equations and dynamics
 

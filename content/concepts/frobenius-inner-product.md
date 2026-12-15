@@ -1,15 +1,16 @@
 ---
-title: 弗罗比尼乌斯内积 / Frobenius inner product
-description: 弗罗比尼乌斯内积 — Frobenius inner product。中英文名称、参考来源与关联词条。
+title: Frobenius内积 / Frobenius inner product
+description: Frobenius内积 — Frobenius inner product。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frobenius-inner-product
-  zh: 弗罗比尼乌斯内积
+  zh: Frobenius内积
   en: Frobenius inner product
   variants:
     - 弗羅貝尼烏斯內積
     - 弗羅比尼烏斯內積
+    - 弗罗比尼乌斯内积
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗罗比尼乌斯内积** · **Frobenius inner product**
+**Frobenius内积** · **Frobenius inner product**
 
 数值分析与优化 / Numerical analysis and optimization
 

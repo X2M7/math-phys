@@ -42,7 +42,7 @@ This branch and its subdivisions contain **7 concepts**.
 - [Computational statistics / 计算统计学](/concepts/computational-statistics)
 - [Multiphysics simulation / 多物理场](/concepts/multiphysics-simulation)
 - [Surrogate model / 代理模型](/concepts/surrogate-model)
-- [Born–Oppenheimer approximation / 玻恩-奥本海默近似](/concepts/bornoppenheimer-approximation)
+- [Born–Oppenheimer approximation / Born–Oppenheimer近似](/concepts/bornoppenheimer-approximation)
 - [Density functional theory / 密度泛函理论](/concepts/density-functional-theory)
 - [Response surface methodology / 响应曲面法](/concepts/response-surface-methodology)
 

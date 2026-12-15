@@ -1,11 +1,11 @@
 ---
-title: 豪斯多夫空间 / Hausdorff space
-description: 豪斯多夫空间 — Hausdorff space。中英文名称、参考来源与关联词条。
+title: Hausdorff空间 / Hausdorff space
+description: Hausdorff空间 — Hausdorff space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hausdorff-space
-  zh: 豪斯多夫空间
+  zh: Hausdorff空间
   en: Hausdorff space
   variants:
     - 预正则空间
@@ -15,11 +15,11 @@ concept:
     - T2空间
     - R1空间
     - 分离空间
-    - Hausdorff空间
     - 豪斯多夫空間
     - separated space
     - T₂ space
     - T2 space
+    - 豪斯多夫空间
   subjects:
     - 数学基础与逻辑 / Foundations and logic
     - 拓扑学 / Topology
@@ -29,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**豪斯多夫空间** · **Hausdorff space**
+**Hausdorff空间** · **Hausdorff space**
 
 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

@@ -1,15 +1,16 @@
 ---
-title: 马丁公理 / Martin's axiom
-description: 马丁公理 — Martin's axiom。中英文名称、参考来源与关联词条。
+title: Martin公理 / Martin's axiom
+description: Martin公理 — Martin's axiom。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: martin-s-axiom
-  zh: 马丁公理
+  zh: Martin公理
   en: Martin's axiom
   variants:
     - MA
     - 馬丁公理
+    - 马丁公理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马丁公理** · **Martin's axiom**
+**Martin公理** · **Martin's axiom**
 
 数学基础与逻辑 / Foundations and logic
 

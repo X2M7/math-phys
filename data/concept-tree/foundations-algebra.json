@@ -569,7 +569,7 @@
             },
             {
               "id": "foundations_of_mathematics-category-theory-additive-and-derived-categories",
-              "zh": "加性、阿贝尔与导出范畴",
+              "zh": "加性、Abel与导出范畴",
               "en": "Additive, abelian, and derived categories",
               "descriptionZh": "范畴论组织线性结构、正合性和同调代数。",
               "descriptionEn": "Categorical organization of linear structures, exactness, and homological algebra.",
@@ -1122,9 +1122,9 @@
             },
             {
               "id": "algebra-nonassociative-and-general-structures-composition-and-clifford-algebras",
-              "zh": "超复数与克利福德代数",
+              "zh": "超复数与Clifford代数",
               "en": "Hypercomplex numbers and Clifford algebras",
-              "descriptionZh": "四元数、八元数和克利福德代数等数系与几何代数。",
+              "descriptionZh": "四元数、八元数和Clifford代数等数系与几何代数。",
               "descriptionEn": "Quaternions, octonions, Clifford algebras, and related geometric number systems.",
               "concepts": [
                 "quaternion",
@@ -1280,7 +1280,7 @@
             },
             {
               "id": "algebra-rings-and-fields-fields-and-galois-theory",
-              "zh": "域与伽罗瓦理论",
+              "zh": "域与Galois理论",
               "en": "Fields and Galois theory",
               "descriptionZh": "多项式可解性、域扩张及其自同构群。",
               "descriptionEn": "Solvability of polynomial equations, field extensions, and their automorphism groups.",
@@ -1329,7 +1329,7 @@
         },
         {
           "id": "algebra-representations-and-lie-theory",
-          "zh": "表示与李理论",
+          "zh": "表示与Lie理论",
           "en": "Representations and Lie theory",
           "descriptionZh": "线性表示与连续对称性联系群、几何和物理。",
           "descriptionEn": "Linear representations and continuous symmetries linking groups, geometry, and physics.",
@@ -1339,7 +1339,7 @@
               "id": "algebra-representations-and-lie-theory-continuous-groups",
               "zh": "连续群与经典群",
               "en": "Continuous and classical groups",
-              "descriptionZh": "李群、经典矩阵群和齐性对称性提供连接代数与几何的入口。",
+              "descriptionZh": "Lie群、经典矩阵群和齐性对称性提供连接代数与几何的入口。",
               "descriptionEn": "Lie groups, classical matrix groups, and homogeneous symmetries linking algebra and geometry.",
               "concepts": [
                 "lie-group",
@@ -1372,7 +1372,7 @@
             },
             {
               "id": "algebra-representations-and-lie-theory-lie-groups-and-algebras",
-              "zh": "李群与李代数",
+              "zh": "Lie群与Lie代数",
               "en": "Lie groups and Lie algebras",
               "descriptionZh": "连续群、无穷小括号、根系与表示的结构。",
               "descriptionEn": "Continuous groups, infinitesimal brackets, root systems, and representations.",
@@ -1451,7 +1451,7 @@
               "id": "algebra-representations-and-lie-theory-quantum-and-infinite-symmetry",
               "zh": "量子、超与无限维对称性",
               "en": "Quantum, super, and infinite-dimensional symmetry",
-              "descriptionZh": "量子群、分次对称性以及无限维李代数和顶点代数。",
+              "descriptionZh": "量子群、分次对称性以及无限维Lie代数和顶点代数。",
               "descriptionEn": "Quantum groups, graded symmetries, infinite-dimensional Lie algebras, and vertex algebras.",
               "concepts": [
                 "kacmoody-algebra",
@@ -1629,7 +1629,7 @@
             },
             {
               "id": "number_theory-classical-arithmetic-congruences-and-diophantine-equations",
-              "zh": "同余与丢番图方程",
+              "zh": "同余与Diophantus方程",
               "en": "Congruences and Diophantine equations",
               "descriptionZh": "模算术、互反律以及整数方程的解法与猜想。",
               "descriptionEn": "Modular arithmetic, reciprocity laws, and solutions and conjectures for integer equations.",
@@ -1706,7 +1706,7 @@
               "id": "number_theory-analytic-methods-zeta-functions-and-prime-distribution",
               "zh": "ζ 函数与素数分布",
               "en": "Zeta functions and prime distribution",
-              "descriptionZh": "黎曼 ζ 函数、L 函数与素数计数的联系。",
+              "descriptionZh": "Riemannζ函数、L 函数与素数计数的联系。",
               "descriptionEn": "Connections between the Riemann zeta function, L-functions, and prime counting.",
               "concepts": [
                 "riemann-zeta-function",
@@ -1899,7 +1899,7 @@
             },
             {
               "id": "number_theory-arithmetic-geometry-and-modularity-modern-arithmetic-geometry",
-              "zh": "现代算术几何与朗兰兹纲领",
+              "zh": "现代算术几何与Langlands纲领",
               "en": "Modern arithmetic geometry and the Langlands program",
               "descriptionZh": "概形、上同调与表示之间的算术联系。",
               "descriptionEn": "Arithmetic links between schemes, cohomology, and representations.",

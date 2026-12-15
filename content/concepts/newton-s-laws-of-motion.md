@@ -1,11 +1,11 @@
 ---
-title: 牛顿运动定律 / Newton's laws of motion
-description: 牛顿运动定律 — Newton's laws of motion。中英文名称、参考来源与关联词条。
+title: Newton运动定律 / Newton's laws of motion
+description: Newton运动定律 — Newton's laws of motion。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: newton-s-laws-of-motion
-  zh: 牛顿运动定律
+  zh: Newton运动定律
   en: Newton's laws of motion
   variants:
     - 运动定律
@@ -18,6 +18,7 @@ concept:
     - Newton's laws
     - three laws of motion
     - Newton's first and second laws of mechanics
+    - 牛顿运动定律
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**牛顿运动定律** · **Newton's laws of motion**
+**Newton运动定律** · **Newton's laws of motion**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

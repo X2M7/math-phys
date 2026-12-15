@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第六问题 / Hilbert's sixth problem
-description: 希尔伯特第六问题 — Hilbert's sixth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第六问题 / Hilbert's sixth problem
+description: Hilbert第六问题 — Hilbert's sixth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-sixth-problem
-  zh: 希尔伯特第六问题
+  zh: Hilbert第六问题
   en: Hilbert's sixth problem
   variants:
     - 希爾伯特第六問題
+    - 希尔伯特第六问题
   subjects:
     - 分析学 / Analysis
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第六问题** · **Hilbert's sixth problem**
+**Hilbert第六问题** · **Hilbert's sixth problem**
 
 分析学 / Analysis · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

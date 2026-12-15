@@ -1,13 +1,14 @@
 ---
-title: 玻茨模型 / Potts model
-description: 玻茨模型 — Potts model。中英文名称、参考来源与关联词条。
+title: Potts模型 / Potts model
+description: Potts模型 — Potts model。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: potts-model
-  zh: 玻茨模型
+  zh: Potts模型
   en: Potts model
-  variants: []
+  variants:
+    - 玻茨模型
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻茨模型** · **Potts model**
+**Potts模型** · **Potts model**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -45,12 +45,12 @@ treeConcepts: []
   - [全纯函数与复几何方法](/zh/analysis/complex/holomorphic/) · 39 个概念
   - [特殊函数与正交展开](/zh/analysis/complex/special-functions/) · 50 个概念
   - [解析数论与自守函数](/zh/analysis/complex/number-theoretic-functions/) · 10 个概念
-- [调和分析与信号变换](/zh/analysis/harmonic/) · 19世纪傅里叶方法；20世纪抽象与离散推广 · 70 个概念
-  - [傅里叶分析与群上的调和分析](/zh/analysis/harmonic/fourier/) · 29 个概念
+- [调和分析与信号变换](/zh/analysis/harmonic/) · 19世纪Fourier方法；20世纪抽象与离散推广 · 70 个概念
+  - [Fourier分析与群上的调和分析](/zh/analysis/harmonic/fourier/) · 29 个概念
   - [积分变换与时频分析](/zh/analysis/harmonic/transforms-signals/) · 42 个概念
 - [实分析与测度](/zh/analysis/real-measure/) · 19世纪实分析；19世纪末至20世纪初测度理论 · 62 个概念
   - [函数正则性与反例](/zh/analysis/real-measure/regularity/) · 24 个概念
-  - [测度与勒贝格积分](/zh/analysis/real-measure/measure-integration/) · 38 个概念
+  - [测度与Lebesgue积分](/zh/analysis/real-measure/measure-integration/) · 38 个概念
 - [泛函分析与算子](/zh/analysis/functional/) · 19世纪末积分方程推动；20世纪形成抽象理论 · 139 个概念
   - [赋范空间、内积与对偶](/zh/analysis/functional/spaces-duality/) · 57 个概念
   - [线性算子与谱理论](/zh/analysis/functional/operators-spectra/) · 45 个概念

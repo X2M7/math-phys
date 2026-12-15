@@ -1,14 +1,15 @@
 ---
-title: 利特尔-帕克斯效应 / Little–Parks effect
-description: 利特尔-帕克斯效应 — Little–Parks effect。中英文名称、参考来源与关联词条。
+title: Little–Parks效应 / Little–Parks effect
+description: Little–Parks效应 — Little–Parks effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: littleparks-effect
-  zh: 利特尔-帕克斯效应
+  zh: Little–Parks效应
   en: Little–Parks effect
   variants:
     - 利特爾-帕克斯效應
+    - 利特尔-帕克斯效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**利特尔-帕克斯效应** · **Little–Parks effect**
+**Little–Parks效应** · **Little–Parks effect**
 
 凝聚态物理 / Condensed matter physics
 

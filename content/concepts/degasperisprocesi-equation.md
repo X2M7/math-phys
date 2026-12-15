@@ -1,13 +1,14 @@
 ---
-title: DP 方程 / Degasperis–Procesi equation
-description: DP 方程 — Degasperis–Procesi equation。中英文名称、参考来源与关联词条。
+title: Degasperis–Procesi方程 / Degasperis–Procesi equation
+description: Degasperis–Procesi方程 — Degasperis–Procesi equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: degasperisprocesi-equation
-  zh: DP 方程
+  zh: Degasperis–Procesi方程
   en: Degasperis–Procesi equation
-  variants: []
+  variants:
+    - DP 方程
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**DP 方程** · **Degasperis–Procesi equation**
+**Degasperis–Procesi方程** · **Degasperis–Procesi equation**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

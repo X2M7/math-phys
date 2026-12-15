@@ -1,14 +1,15 @@
 ---
-title: 沃尔什函数 / Walsh function
-description: 沃尔什函数 — Walsh function。中英文名称、参考来源与关联词条。
+title: Walsh函数 / Walsh function
+description: Walsh函数 — Walsh function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: walsh-function
-  zh: 沃尔什函数
+  zh: Walsh函数
   en: Walsh function
   variants:
     - 沃爾什函數
+    - 沃尔什函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**沃尔什函数** · **Walsh function**
+**Walsh函数** · **Walsh function**
 
 分析学 / Analysis
 

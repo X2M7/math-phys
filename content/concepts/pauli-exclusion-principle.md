@@ -1,11 +1,11 @@
 ---
-title: 泡利不相容原理 / Pauli exclusion principle
-description: 泡利不相容原理 — Pauli exclusion principle。中英文名称、参考来源与关联词条。
+title: Pauli不相容原理 / Pauli exclusion principle
+description: Pauli不相容原理 — Pauli exclusion principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pauli-exclusion-principle
-  zh: 泡利不相容原理
+  zh: Pauli不相容原理
   en: Pauli exclusion principle
   variants:
     - 鮑立不相容原理
@@ -21,6 +21,7 @@ concept:
     - principle of exclusion (quantum mechanics)
     - exclusion principle (Fermi-Dirac statistics)
     - Pauli principle
+    - 泡利不相容原理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -32,7 +33,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泡利不相容原理** · **Pauli exclusion principle**
+**Pauli不相容原理** · **Pauli exclusion principle**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles · 量子力学与量子信息 / Quantum mechanics and information
 

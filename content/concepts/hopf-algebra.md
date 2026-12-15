@@ -1,14 +1,15 @@
 ---
-title: 霍普夫代数 / Hopf algebra
-description: 霍普夫代数 — Hopf algebra。中英文名称、参考来源与关联词条。
+title: Hopf代数 / Hopf algebra
+description: Hopf代数 — Hopf algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hopf-algebra
-  zh: 霍普夫代数
+  zh: Hopf代数
   en: Hopf algebra
   variants:
     - 霍普夫代數
+    - 霍普夫代数
   subjects:
     - 代数 / Algebra
     - 范畴论 / Category theory
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍普夫代数** · **Hopf algebra**
+**Hopf代数** · **Hopf algebra**
 
 代数 / Algebra · 范畴论 / Category theory
 

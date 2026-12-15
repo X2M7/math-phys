@@ -1,14 +1,15 @@
 ---
-title: 雅可比旋转 / Jacobi rotation
-description: 雅可比旋转 — Jacobi rotation。中英文名称、参考来源与关联词条。
+title: Jacobi旋转 / Jacobi rotation
+description: Jacobi旋转 — Jacobi rotation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobi-rotation
-  zh: 雅可比旋转
+  zh: Jacobi旋转
   en: Jacobi rotation
   variants:
     - 雅可比旋轉
+    - 雅可比旋转
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比旋转** · **Jacobi rotation**
+**Jacobi旋转** · **Jacobi rotation**
 
 数值分析与优化 / Numerical analysis and optimization
 

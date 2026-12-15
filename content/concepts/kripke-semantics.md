@@ -1,18 +1,18 @@
 ---
-title: 关系语义 / Kripke semantics
-description: 关系语义 — Kripke semantics。中英文名称、参考来源与关联词条。
+title: Kripke语义 / Kripke semantics
+description: Kripke语义 — Kripke semantics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kripke-semantics
-  zh: 关系语义
+  zh: Kripke语义
   en: Kripke semantics
   variants:
     - 克里普克语义
     - 框架语义
-    - Kripke语义
     - Kripke框架
     - 關係語義
+    - 关系语义
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -21,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**关系语义** · **Kripke semantics**
+**Kripke语义** · **Kripke semantics**
 
 数学基础与逻辑 / Foundations and logic
 

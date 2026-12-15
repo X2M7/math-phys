@@ -1,15 +1,16 @@
 ---
-title: 克劳修斯-迪昂不等式 / Clausius–Duhem inequality
-description: 克劳修斯-迪昂不等式 — Clausius–Duhem inequality。中英文名称、参考来源与关联词条。
+title: Clausius–Duhem不等式 / Clausius–Duhem inequality
+description: Clausius–Duhem不等式 — Clausius–Duhem inequality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clausiusduhem-inequality
-  zh: 克劳修斯-迪昂不等式
+  zh: Clausius–Duhem不等式
   en: Clausius–Duhem inequality
   variants:
     - 克劳修斯－迪昂不等式
     - 克勞修斯-迪昂不等式
+    - 克劳修斯-迪昂不等式
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克劳修斯-迪昂不等式** · **Clausius–Duhem inequality**
+**Clausius–Duhem不等式** · **Clausius–Duhem inequality**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

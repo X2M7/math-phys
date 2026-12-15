@@ -1,16 +1,17 @@
 ---
-title: 薛定谔猫 / Schrödinger's cat
-description: 薛定谔猫 — Schrödinger's cat。中英文名称、参考来源与关联词条。
+title: Schrödinger猫 / Schrödinger's cat
+description: Schrödinger猫 — Schrödinger's cat。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schrodinger-s-cat
-  zh: 薛定谔猫
+  zh: Schrödinger猫
   en: Schrödinger's cat
   variants:
     - 薛定谔的猫
     - Erwin Schrödinger's Cat
     - 薛定諤貓
+    - 薛定谔猫
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**薛定谔猫** · **Schrödinger's cat**
+**Schrödinger猫** · **Schrödinger's cat**
 
 量子力学与量子信息 / Quantum mechanics and information
 

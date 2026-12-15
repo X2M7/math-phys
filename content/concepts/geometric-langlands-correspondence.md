@@ -1,11 +1,11 @@
 ---
-title: 几何朗兰兹纲领 / Geometric Langlands correspondence
-description: 几何朗兰兹纲领 — Geometric Langlands correspondence。中英文名称、参考来源与关联词条。
+title: 几何Langlands纲领 / Geometric Langlands correspondence
+description: 几何Langlands纲领 — Geometric Langlands correspondence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: geometric-langlands-correspondence
-  zh: 几何朗兰兹纲领
+  zh: 几何Langlands纲领
   en: Geometric Langlands correspondence
   variants:
     - 幾何化朗蘭兹綱領
@@ -13,6 +13,7 @@ concept:
     - 幾何朗蘭茲綱領
     - 幾何化朗蘭茲綱領
     - geometric Langlands correspondence
+    - 几何朗兰兹纲领
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**几何朗兰兹纲领** · **Geometric Langlands correspondence**
+**几何Langlands纲领** · **Geometric Langlands correspondence**
 
 代数 / Algebra · 几何学 / Geometry
 

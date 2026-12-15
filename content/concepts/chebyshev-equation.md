@@ -1,13 +1,14 @@
 ---
-title: 切比雪夫方程 / Chebyshev equation
-description: 切比雪夫方程 — Chebyshev equation。中英文名称、参考来源与关联词条。
+title: Chebyshev方程 / Chebyshev equation
+description: Chebyshev方程 — Chebyshev equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chebyshev-equation
-  zh: 切比雪夫方程
+  zh: Chebyshev方程
   en: Chebyshev equation
-  variants: []
+  variants:
+    - 切比雪夫方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**切比雪夫方程** · **Chebyshev equation**
+**Chebyshev方程** · **Chebyshev equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

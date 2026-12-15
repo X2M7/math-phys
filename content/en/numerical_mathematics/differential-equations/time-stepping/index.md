@@ -38,11 +38,11 @@ This branch and its subdivisions contain **6 concepts**.
 ## Concept entries
 
 - [Numerical methods for ordinary differential equations / 常微分方程数值方法](/concepts/numerical-methods-for-ordinary-differential-equations)
-- [Runge–Kutta methods / 龙格-库塔法](/concepts/rungekutta-methods)
+- [Runge–Kutta methods / Runge–Kutta法](/concepts/rungekutta-methods)
 - [Linear multistep method / 线性多步法](/concepts/linear-multistep-method)
-- [Euler–Maruyama method / 欧拉-丸山法](/concepts/eulermaruyama-method)
+- [Euler–Maruyama method / Euler–Maruyama法](/concepts/eulermaruyama-method)
 - [Predictor–corrector method / 预估-校正方法](/concepts/predictorcorrector-method)
-- [Von Neumann stability analysis / 冯诺依曼稳定性分析](/concepts/von-neumann-stability-analysis)
+- [Von Neumann stability analysis / Von Neumann稳定性分析](/concepts/von-neumann-stability-analysis)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

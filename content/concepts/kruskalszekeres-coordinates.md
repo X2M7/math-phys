@@ -1,17 +1,18 @@
 ---
-title: 克鲁斯卡尔坐标系 / Kruskal–Szekeres coordinates
-description: 克鲁斯卡尔坐标系 — Kruskal–Szekeres coordinates。中英文名称、参考来源与关联词条。
+title: Kruskal–Szekeres坐标系 / Kruskal–Szekeres coordinates
+description: Kruskal–Szekeres坐标系 — Kruskal–Szekeres coordinates。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kruskalszekeres-coordinates
-  zh: 克鲁斯卡尔坐标系
+  zh: Kruskal–Szekeres坐标系
   en: Kruskal–Szekeres coordinates
   variants:
     - Kruskal坐标系
     - 克魯斯克爾坐標系
     - Kruskal coordinates
     - 克魯斯卡爾坐標系
+    - 克鲁斯卡尔坐标系
   subjects:
     - 几何学 / Geometry
     - 相对论与引力 / Relativity and gravitation
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克鲁斯卡尔坐标系** · **Kruskal–Szekeres coordinates**
+**Kruskal–Szekeres坐标系** · **Kruskal–Szekeres coordinates**
 
 几何学 / Geometry · 相对论与引力 / Relativity and gravitation
 

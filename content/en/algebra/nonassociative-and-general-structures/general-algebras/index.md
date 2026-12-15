@@ -55,9 +55,9 @@ This branch and its subdivisions contain **14 concepts**.
 - [Arity / 元数](/concepts/arity)
 - [Anticommutative property / 反交换律](/concepts/anticommutative-property)
 - [Associative property / 结合律](/concepts/associative-property)
-- [Boolean algebra (structure) / 布尔代数](/concepts/boolean-algebra-structure)
-- [Heyting algebra / 海廷代数](/concepts/heyting-algebra)
-- [Kleene algebra / 克莱尼代数](/concepts/kleene-algebra)
+- [Boolean algebra (structure) / Boole代数](/concepts/boolean-algebra-structure)
+- [Heyting algebra / Heyting代数](/concepts/heyting-algebra)
+- [Kleene algebra / Kleene代数](/concepts/kleene-algebra)
 - [Semiring / 半环](/concepts/semiring)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

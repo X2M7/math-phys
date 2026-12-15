@@ -66,15 +66,15 @@ treeConcepts:
 - [累积分布函数 / Cumulative distribution function](/concepts/cumulative-distribution-function)
 - [指数分布 / Exponential distribution](/concepts/exponential-distribution)
 - [极值理论 / Extreme value theory](/concepts/extreme-value-theory)
-- [柯尔莫哥洛夫不等式 / Kolmogorov's inequality](/concepts/kolmogorov-s-inequality)
+- [Kolmogorov不等式 / Kolmogorov's inequality](/concepts/kolmogorov-s-inequality)
 - [重对数律 / Law of the iterated logarithm](/concepts/law-of-the-iterated-logarithm)
 - [逻辑斯谛分布 / Logistic distribution](/concepts/logistic-distribution)
 - [矩 (数学) / Moment (mathematics)](/concepts/moment-mathematics)
 - [矩生成函数 / Moment generating function](/concepts/moment-generating-function)
-- [卜瓦松分布 / Poisson distribution](/concepts/poisson-distribution)
-- [司徒顿t分布 / Student's t-distribution](/concepts/student-s-t-distribution)
+- [Poisson分布 / Poisson distribution](/concepts/poisson-distribution)
+- [Student t分布 / Student's t-distribution](/concepts/student-s-t-distribution)
 - [全变差距离 / Total variation distance of probability measures](/concepts/total-variation-distance-of-probability-measures)
-- [沃瑟斯坦度量 / Wasserstein metric](/concepts/wasserstein-metric)
+- [Wasserstein度量 / Wasserstein metric](/concepts/wasserstein-metric)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

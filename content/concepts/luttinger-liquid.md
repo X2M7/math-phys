@@ -1,15 +1,16 @@
 ---
-title: 拉廷格液体 / Luttinger liquid
-description: 拉廷格液体 — Luttinger liquid。中英文名称、参考来源与关联词条。
+title: Luttinger液体 / Luttinger liquid
+description: Luttinger液体 — Luttinger liquid。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: luttinger-liquid
-  zh: 拉廷格液体
+  zh: Luttinger液体
   en: Luttinger liquid
   variants:
     - 拉廷格液體
     - Tomonaga–Luttinger liquid; TLL
+    - 拉廷格液体
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉廷格液体** · **Luttinger liquid**
+**Luttinger液体** · **Luttinger liquid**
 
 凝聚态物理 / Condensed matter physics · 热力学与统计物理 / Thermodynamics and statistical physics
 

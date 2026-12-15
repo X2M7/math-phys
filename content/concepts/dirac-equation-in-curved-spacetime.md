@@ -1,15 +1,16 @@
 ---
-title: 弯曲时空中的狄拉克方程 / Dirac equation in curved spacetime
-description: 弯曲时空中的狄拉克方程 — Dirac equation in curved spacetime。中英文名称、参考来源与关联词条。
+title: 弯曲时空中的Dirac方程 / Dirac equation in curved spacetime
+description: 弯曲时空中的Dirac方程 — Dirac equation in curved spacetime。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirac-equation-in-curved-spacetime
-  zh: 弯曲时空中的狄拉克方程
+  zh: 弯曲时空中的Dirac方程
   en: Dirac equation in curved spacetime
   variants:
     - 彎曲時空中的狄拉克方程式
     - 彎曲時空中的狄拉克方程
+    - 弯曲时空中的狄拉克方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弯曲时空中的狄拉克方程** · **Dirac equation in curved spacetime**
+**弯曲时空中的Dirac方程** · **Dirac equation in curved spacetime**
 
 微分方程与动力系统 / Differential equations and dynamics · 量子场论与粒子物理 / Quantum field theory and particles
 

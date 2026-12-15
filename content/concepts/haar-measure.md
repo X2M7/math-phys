@@ -1,11 +1,11 @@
 ---
-title: 哈尔测度 / Haar measure
-description: 哈尔测度 — Haar measure。中英文名称、参考来源与关联词条。
+title: Haar测度 / Haar measure
+description: Haar测度 — Haar measure。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: haar-measure
-  zh: 哈尔测度
+  zh: Haar测度
   en: Haar measure
   variants:
     - Harr 测度
@@ -13,6 +13,7 @@ concept:
     - left Haar measure
     - right Haar measure
     - Haar integral
+    - 哈尔测度
   subjects:
     - 分析学 / Analysis
     - 几何学 / Geometry
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈尔测度** · **Haar measure**
+**Haar测度** · **Haar measure**
 
 分析学 / Analysis · 几何学 / Geometry
 

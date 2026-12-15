@@ -1,11 +1,11 @@
 ---
-title: 欧拉示性数 / Euler characteristic
-description: 欧拉示性数 — Euler characteristic。中英文名称、参考来源与关联词条。
+title: Euler示性数 / Euler characteristic
+description: Euler示性数 — Euler characteristic。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-characteristic
-  zh: 欧拉示性数
+  zh: Euler示性数
   en: Euler characteristic
   variants:
     - 欧拉特征数
@@ -14,6 +14,7 @@ concept:
     - 欧拉－笛卡尔公式
     - 歐拉示性數
     - Euler-Poincaré characteristic
+    - 欧拉示性数
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉示性数** · **Euler characteristic**
+**Euler示性数** · **Euler characteristic**
 
 拓扑学 / Topology
 

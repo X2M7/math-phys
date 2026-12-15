@@ -1,16 +1,17 @@
 ---
-title: 帕斯卡法则 / Pascal's rule
-description: 帕斯卡法则 — Pascal's rule。中英文名称、参考来源与关联词条。
+title: Pascal法则 / Pascal's rule
+description: Pascal法则 — Pascal's rule。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pascal-s-rule
-  zh: 帕斯卡法则
+  zh: Pascal法则
   en: Pascal's rule
   variants:
     - Pascal's formula
     - Pascal's identity
     - 帕斯卡法則
+    - 帕斯卡法则
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**帕斯卡法则** · **Pascal's rule**
+**Pascal法则** · **Pascal's rule**
 
 离散数学 / Discrete mathematics
 

@@ -56,7 +56,7 @@ This branch and its subdivisions contain **22 concepts**.
 - [Gravitational field / 引力场](/concepts/gravitational-field)
 - [Linearized gravity / 线性化重力](/concepts/linearized-gravity)
 - [Gravitational wave / 引力波](/concepts/gravitational-wave)
-- [Post-Newtonian expansion / 后牛顿力学近似方法](/concepts/post-newtonian-expansion)
+- [Post-Newtonian expansion / 后Newton力学近似方法](/concepts/post-newtonian-expansion)
 - [Neutron star / 中子星](/concepts/neutron-star)
 - [Accretion disk / 吸积盘](/concepts/accretion-disk)
 - [Astrophysical jet / 相对论性喷流](/concepts/astrophysical-jet)
@@ -67,14 +67,14 @@ This branch and its subdivisions contain **22 concepts**.
 - [Gravitational-wave astronomy / 引力波天文学](/concepts/gravitational-wave-astronomy)
 - [Gravitoelectromagnetism / 重力电磁性](/concepts/gravitoelectromagnetism)
 - [Innermost stable circular orbit / 最内侧稳定圆轨道](/concepts/innermost-stable-circular-orbit)
-- [Lense–Thirring precession / 冷泽-提尔苓进动](/concepts/lensethirring-precession)
+- [Lense–Thirring precession / Lense–Thirring进动](/concepts/lensethirring-precession)
 - [Paradox of radiation of charged particles in a gravitational field / 重力场中电荷辐射悖论](/concepts/paradox-of-radiation-of-charged-particles-in-a-gravitational-field)
-- [Parameterized post-Newtonian formalism / 后牛顿形式论](/concepts/parameterized-post-newtonian-formalism)
-- [Poynting–Robertson effect / 坡印亭-罗伯逊效应](/concepts/poyntingrobertson-effect)
+- [Parameterized post-Newtonian formalism / 后Newton形式论](/concepts/parameterized-post-newtonian-formalism)
+- [Poynting–Robertson effect / Poynting–Robertson效应](/concepts/poyntingrobertson-effect)
 - [Spin-flip / 自旋翻转](/concepts/spin-flip)
 - [Surface gravity / 表面重力](/concepts/surface-gravity)
 - [Tidal disruption event / 潮汐瓦解事件](/concepts/tidal-disruption-event)
-- [Tolman–Oppenheimer–Volkoff limit / 托尔曼-奥本海默-沃尔科夫极限](/concepts/tolmanoppenheimervolkoff-limit)
+- [Tolman–Oppenheimer–Volkoff limit / Tolman–Oppenheimer–Volkoff极限](/concepts/tolmanoppenheimervolkoff-limit)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

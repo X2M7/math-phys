@@ -1,14 +1,15 @@
 ---
-title: 诺特第二定理 / Noether's second theorem
-description: 诺特第二定理 — Noether's second theorem。中英文名称、参考来源与关联词条。
+title: Noether第二定理 / Noether's second theorem
+description: Noether第二定理 — Noether's second theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: noether-s-second-theorem
-  zh: 诺特第二定理
+  zh: Noether第二定理
   en: Noether's second theorem
   variants:
     - 諾特第二定理
+    - 诺特第二定理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**诺特第二定理** · **Noether's second theorem**
+**Noether第二定理** · **Noether's second theorem**
 
 微分方程与动力系统 / Differential equations and dynamics · 量子场论与粒子物理 / Quantum field theory and particles
 

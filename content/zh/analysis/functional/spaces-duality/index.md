@@ -1,6 +1,6 @@
 ---
 title: 赋范空间、内积与对偶
-description: 从内积空间到巴拿赫空间、局部凸结构与函数空间的拓扑。
+description: 从内积空间到Banach空间、局部凸结构与函数空间的拓扑。
 lang: zh
 alt: /en/analysis/functional/spaces-duality/
 pageType: concept-tree
@@ -82,7 +82,7 @@ treeConcepts:
 
 [数学物理 Wiki](/zh/) → [分析学](/zh/analysis/) → [泛函分析与算子](/zh/analysis/functional/)
 
-从内积空间到巴拿赫空间、局部凸结构与函数空间的拓扑。
+从内积空间到Banach空间、局部凸结构与函数空间的拓扑。
 
 本分支及下级分类收录 **57 个概念**。
 
@@ -91,42 +91,42 @@ treeConcepts:
 - [泛函分析 / Functional analysis](/concepts/functional-analysis)
 - [范数 / Norm (mathematics)](/concepts/norm-mathematics)
 - [内积空间 / Inner product space](/concepts/inner-product-space)
-- [巴拿赫空间 / Banach space](/concepts/banach-space)
-- [希尔伯特空间 / Hilbert space](/concepts/hilbert-space)
+- [Banach空间 / Banach space](/concepts/banach-space)
+- [Hilbert空间 / Hilbert space](/concepts/hilbert-space)
 - [对偶空间 / Dual space](/concepts/dual-space)
 - [吸收集 / Absorbing set](/concepts/absorbing-set)
 - [代数内部 / Algebraic interior](/concepts/algebraic-interior)
 - [平衡集 / Balanced set](/concepts/balanced-set)
-- [伯格曼空间 / Bergman space](/concepts/bergman-space)
-- [贝塞尔不等式 / Bessel's inequality](/concepts/bessel-s-inequality)
-- [布洛赫空间 / Bloch space](/concepts/bloch-space)
+- [Bergman空间 / Bergman space](/concepts/bergman-space)
+- [Bessel不等式 / Bessel's inequality](/concepts/bessel-s-inequality)
+- [Bloch空间 / Bloch space](/concepts/bloch-space)
 - [有界集合 / Bounded set](/concepts/bounded-set)
-- [狄拉克符号 / Bra–ket notation](/concepts/braket-notation)
-- [柯西-施瓦茨不等式 / Cauchy–Schwarz inequality](/concepts/cauchyschwarz-inequality)
-- [克拉克森不等式 / Clarkson's inequalities](/concepts/clarkson-s-inequalities)
+- [Dirac符号 / Bra–ket notation](/concepts/braket-notation)
+- [Cauchy–Schwarz不等式 / Cauchy–Schwarz inequality](/concepts/cauchyschwarz-inequality)
+- [Clarkson不等式 / Clarkson's inequalities](/concepts/clarkson-s-inequalities)
 - [闭图像定理 / Closed graph theorem](/concepts/closed-graph-theorem)
 - [共轭指数 / Conjugate index](/concepts/conjugate-index)
 - [退化双线性形式 / Degenerate bilinear form](/concepts/degenerate-bilinear-form)
-- [狄利克雷空间 / Dirichlet space](/concepts/dirichlet-space)
+- [Dirichlet空间 / Dirichlet space](/concepts/dirichlet-space)
 - [对偶范数 / Dual norm](/concepts/dual-norm)
 - [对偶系统 / Dual system](/concepts/dual-system)
 - [函数空间 / Function space](/concepts/function-space)
-- [格拉姆-施密特正交化 / Gram–Schmidt process](/concepts/gramschmidt-process)
-- [格罗滕迪克不等式 / Grothendieck inequality](/concepts/grothendieck-inequality)
-- [哈恩-巴拿赫定理 / Hahn–Banach theorem](/concepts/hahnbanach-theorem)
-- [哈代空间 / Hardy space](/concepts/hardy-space)
-- [赫尔德不等式 / Hölder's inequality](/concepts/holder-s-inequality)
+- [Gram–Schmidt正交化 / Gram–Schmidt process](/concepts/gramschmidt-process)
+- [Grothendieck不等式 / Grothendieck inequality](/concepts/grothendieck-inequality)
+- [Hahn–Banach定理 / Hahn–Banach theorem](/concepts/hahnbanach-theorem)
+- [Hardy空间 / Hardy space](/concepts/hardy-space)
+- [Hölder不等式 / Hölder's inequality](/concepts/holder-s-inequality)
 - [插值空间 / Interpolation space](/concepts/interpolation-space)
 - [线性泛函 / Linear form](/concepts/linear-form)
 - [线性子空间 / Linear subspace](/concepts/linear-subspace)
 - [Lp空间 / Lp space](/concepts/lp-space)
 - [非紧测度 / Measure of non-compactness](/concepts/measure-of-non-compactness)
-- [度规函数 / Minkowski functional](/concepts/minkowski-functional)
-- [闵可夫斯基不等式 / Minkowski inequality](/concepts/minkowski-inequality)
-- [蒙泰尔空间 / Montel space](/concepts/montel-space)
+- [Minkowski泛函 / Minkowski functional](/concepts/minkowski-functional)
+- [Minkowski不等式 / Minkowski inequality](/concepts/minkowski-inequality)
+- [Montel空间 / Montel space](/concepts/montel-space)
 - [核型空间 / Nuclear space](/concepts/nuclear-space)
 - [有序向量空间 / Ordered vector space](/concepts/ordered-vector-space)
-- [奥尔利奇空间 / Orlicz space](/concepts/orlicz-space)
+- [Orlicz空间 / Orlicz space](/concepts/orlicz-space)
 - [正交基 / Orthogonal basis](/concepts/orthogonal-basis)
 - [正交补 / Orthogonal complement](/concepts/orthogonal-complement)
 - [标准正交基 / Orthonormal basis](/concepts/orthonormal-basis)
@@ -136,7 +136,7 @@ treeConcepts:
 - [商空间 (线性代数) / Quotient space (linear algebra)](/concepts/quotient-space-linear-algebra)
 - [径向集 / Radial set](/concepts/radial-set)
 - [自反空间 / Reflexive space](/concepts/reflexive-space)
-- [里斯表示定理 / Riesz representation theorem](/concepts/riesz-representation-theorem)
+- [Riesz表示定理 / Riesz representation theorem](/concepts/riesz-representation-theorem)
 - [数列空间 / Sequence space](/concepts/sequence-space)
 - [半双线性形式 / Sesquilinear form](/concepts/sesquilinear-form)
 - [平方可积函数 / Square-integrable function](/concepts/square-integrable-function)

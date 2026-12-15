@@ -1,14 +1,15 @@
 ---
-title: 莫林相变 / Morin transition
-description: 莫林相变 — Morin transition。中英文名称、参考来源与关联词条。
+title: Morin相变 / Morin transition
+description: Morin相变 — Morin transition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morin-transition
-  zh: 莫林相变
+  zh: Morin相变
   en: Morin transition
   variants:
     - Spin-flop
+    - 莫林相变
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**莫林相变** · **Morin transition**
+**Morin相变** · **Morin transition**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**莫林相变**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**莫林相变**。
 
 - [术语在线：《物理学名词》（2019，第三版）—莫林相变](https://www.termonline.cn/wordDetail?base=1&subject=8b448f0326ac11eeaa64b068e6519520&termName=%E8%8E%AB%E6%9E%97%E7%9B%B8%E5%8F%98)（全国科学技术名词审定委员会）。来源原译名：莫林相变；原文英文：Morin transition。定位：术语编码 08\.1969；物理学\_凝聚态物理学\_固体及其性质；公布年度 2019；记录 ID 8b448f0326ac11eeaa64b068e6519520。
 

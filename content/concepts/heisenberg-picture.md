@@ -1,15 +1,16 @@
 ---
-title: 海森堡绘景 / Heisenberg picture
-description: 海森堡绘景 — Heisenberg picture。中英文名称、参考来源与关联词条。
+title: Heisenberg绘景 / Heisenberg picture
+description: Heisenberg绘景 — Heisenberg picture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heisenberg-picture
-  zh: 海森堡绘景
+  zh: Heisenberg绘景
   en: Heisenberg picture
   variants:
     - Heisenberg representation
     - 海森堡繪景
+    - 海森堡绘景
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**海森堡绘景** · **Heisenberg picture**
+**Heisenberg绘景** · **Heisenberg picture**
 
 量子力学与量子信息 / Quantum mechanics and information
 

@@ -1,11 +1,11 @@
 ---
-title: 杨-米尔斯理论 / Yang–Mills theory
-description: 杨-米尔斯理论 — Yang–Mills theory。中英文名称、参考来源与关联词条。
+title: Yang–Mills理论 / Yang–Mills theory
+description: Yang–Mills理论 — Yang–Mills theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yangmills-theory
-  zh: 杨-米尔斯理论
+  zh: Yang–Mills理论
   en: Yang–Mills theory
   variants:
     - 杨－米尔斯理论
@@ -14,6 +14,7 @@ concept:
     - Yang-Mills theory
     - non-abelian gauge theory
     - 楊-米爾斯理論
+    - 杨-米尔斯理论
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨-米尔斯理论** · **Yang–Mills theory**
+**Yang–Mills理论** · **Yang–Mills theory**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

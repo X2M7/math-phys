@@ -1,17 +1,18 @@
 ---
-title: 魏尔施特拉斯函数 / Weierstrass function (nowhere-differentiable function)
-description: 魏尔施特拉斯函数 — Weierstrass function (nowhere-differentiable function)。中英文名称、参考来源与关联词条。
+title: Weierstrass函数 / Weierstrass function (nowhere-differentiable function)
+description: Weierstrass函数 — Weierstrass function (nowhere-differentiable function)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weierstrass-function-nowhere-differentiable-function
-  zh: 魏尔施特拉斯函数
+  zh: Weierstrass函数
   en: Weierstrass function (nowhere-differentiable function)
   variants:
     - 魏尔斯特拉斯函数
     - 魏爾斯特拉斯函數
     - Weierstrass function
     - 魏爾施特拉斯函數
+    - 魏尔施特拉斯函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏尔施特拉斯函数** · **Weierstrass function \(nowhere-differentiable function\)**
+**Weierstrass函数** · **Weierstrass function \(nowhere-differentiable function\)**
 
 分析学 / Analysis
 

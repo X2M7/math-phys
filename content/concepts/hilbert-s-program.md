@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特计划 / Hilbert's program
-description: 希尔伯特计划 — Hilbert's program。中英文名称、参考来源与关联词条。
+title: Hilbert计划 / Hilbert's program
+description: Hilbert计划 — Hilbert's program。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-program
-  zh: 希尔伯特计划
+  zh: Hilbert计划
   en: Hilbert's program
   variants:
     - 希爾伯特計劃
+    - 希尔伯特计划
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特计划** · **Hilbert's program**
+**Hilbert计划** · **Hilbert's program**
 
 数学基础与逻辑 / Foundations and logic
 

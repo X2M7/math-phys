@@ -1,11 +1,11 @@
 ---
-title: 伪黎曼流形 / Pseudo-Riemannian manifold
-description: 伪黎曼流形 — Pseudo-Riemannian manifold。中英文名称、参考来源与关联词条。
+title: 伪Riemann流形 / Pseudo-Riemannian manifold
+description: 伪Riemann流形 — Pseudo-Riemannian manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pseudo-riemannian-manifold
-  zh: 伪黎曼流形
+  zh: 伪Riemann流形
   en: Pseudo-Riemannian manifold
   variants:
     - 洛侖茲流形
@@ -20,6 +20,7 @@ concept:
     - pseudo-Riemannian manifold
     - generalized Riemannian manifold
     - semi-Riemannian manifold
+    - 伪黎曼流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伪黎曼流形** · **Pseudo-Riemannian manifold**
+**伪Riemann流形** · **Pseudo-Riemannian manifold**
 
 几何学 / Geometry
 

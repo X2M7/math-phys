@@ -1,17 +1,18 @@
 ---
-title: 拓朴交换群 / Topological abelian group
-description: 拓朴交换群 — Topological abelian group。中英文名称、参考来源与关联词条。
+title: 拓扑Abel群 / Topological abelian group
+description: 拓扑Abel群 — Topological abelian group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: topological-abelian-group
-  zh: 拓朴交换群
+  zh: 拓扑Abel群
   en: Topological abelian group
   variants:
     - 拓撲交換群
     - abelian topological group
     - topological abelian group
     - 拓樸交換群
+    - 拓朴交换群
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拓朴交换群** · **Topological abelian group**
+**拓扑Abel群** · **Topological abelian group**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

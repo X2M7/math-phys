@@ -1,16 +1,17 @@
 ---
-title: 德哈斯-范阿尔芬效应 / De Haas–Van Alphen effect
-description: 德哈斯-范阿尔芬效应 — De Haas–Van Alphen effect。中英文名称、参考来源与关联词条。
+title: De Haas–Van Alphen效应 / De Haas–Van Alphen effect
+description: De Haas–Van Alphen效应 — De Haas–Van Alphen effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-haasvan-alphen-effect
-  zh: 德哈斯-范阿尔芬效应
+  zh: De Haas–Van Alphen效应
   en: De Haas–Van Alphen effect
   variants:
     - 德哈斯-万尔芬效应
     - dHvA
     - 德哈斯-范阿爾芬效應
+    - 德哈斯-范阿尔芬效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德哈斯-范阿尔芬效应** · **De Haas–Van Alphen effect**
+**De Haas–Van Alphen效应** · **De Haas–Van Alphen effect**
 
 凝聚态物理 / Condensed matter physics
 

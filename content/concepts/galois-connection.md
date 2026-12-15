@@ -1,14 +1,15 @@
 ---
-title: 伽罗瓦连接 / Galois connection
-description: 伽罗瓦连接 — Galois connection。中英文名称、参考来源与关联词条。
+title: Galois连接 / Galois connection
+description: Galois连接 — Galois connection。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galois-connection
-  zh: 伽罗瓦连接
+  zh: Galois连接
   en: Galois connection
   variants:
     - 伽羅瓦連接
+    - 伽罗瓦连接
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽罗瓦连接** · **Galois connection**
+**Galois连接** · **Galois connection**
 
 离散数学 / Discrete mathematics
 

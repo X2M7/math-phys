@@ -1,15 +1,16 @@
 ---
-title: 哈代-李特尔伍德圆法 / Hardy–Ramanujan–Littlewood circle method
-description: 哈代-李特尔伍德圆法 — Hardy–Ramanujan–Littlewood circle method。中英文名称、参考来源与关联词条。
+title: Hardy–Ramanujan–Littlewood圆法 / Hardy–Ramanujan–Littlewood circle method
+description: Hardy–Ramanujan–Littlewood圆法 — Hardy–Ramanujan–Littlewood circle method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hardyramanujanlittlewood-circle-method
-  zh: 哈代-李特尔伍德圆法
+  zh: Hardy–Ramanujan–Littlewood圆法
   en: Hardy–Ramanujan–Littlewood circle method
   variants:
     - Hardy–Littlewood circle method
     - 哈代-李特爾伍德圓法
+    - 哈代-李特尔伍德圆法
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈代-李特尔伍德圆法** · **Hardy–Ramanujan–Littlewood circle method**
+**Hardy–Ramanujan–Littlewood圆法** · **Hardy–Ramanujan–Littlewood circle method**
 
 数论 / Number theory
 

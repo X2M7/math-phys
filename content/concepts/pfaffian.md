@@ -1,13 +1,14 @@
 ---
-title: 普法夫值 / Pfaffian
-description: 普法夫值 — Pfaffian。中英文名称、参考来源与关联词条。
+title: Pfaff值 / Pfaffian
+description: Pfaff值 — Pfaffian。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pfaffian
-  zh: 普法夫值
+  zh: Pfaff值
   en: Pfaffian
-  variants: []
+  variants:
+    - 普法夫值
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普法夫值** · **Pfaffian**
+**Pfaff值** · **Pfaffian**
 
 代数 / Algebra
 

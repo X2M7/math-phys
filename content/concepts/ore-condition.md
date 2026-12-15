@@ -1,15 +1,16 @@
 ---
-title: 欧尔条件 / Ore condition
-description: 欧尔条件 — Ore condition。中英文名称、参考来源与关联词条。
+title: Ore条件 / Ore condition
+description: Ore条件 — Ore condition。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ore-condition
-  zh: 欧尔条件
+  zh: Ore条件
   en: Ore condition
   variants:
     - right Ore domain
     - 歐爾條件
+    - 欧尔条件
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧尔条件** · **Ore condition**
+**Ore条件** · **Ore condition**
 
 代数 / Algebra
 

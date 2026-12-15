@@ -1,17 +1,18 @@
 ---
-title: 电位-pH图 / Pourbaix diagram
-description: 电位-pH图 — Pourbaix diagram。中英文名称、参考来源与关联词条。
+title: Pourbaix图 / Pourbaix diagram
+description: Pourbaix图 — Pourbaix diagram。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pourbaix-diagram
-  zh: 电位-pH图
+  zh: Pourbaix图
   en: Pourbaix diagram
   variants:
     - 電位-pH圖
     - potential/pH diagram
     - pE/pH diagram
     - EH-pH diagram
+    - 电位-pH图
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**电位-pH图** · **Pourbaix diagram**
+**Pourbaix图** · **Pourbaix diagram**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,14 +1,15 @@
 ---
-title: 拉东测度 / Radon measure
-description: 拉东测度 — Radon measure。中英文名称、参考来源与关联词条。
+title: Radon测度 / Radon measure
+description: Radon测度 — Radon measure。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: radon-measure
-  zh: 拉东测度
+  zh: Radon测度
   en: Radon measure
   variants:
     - 拉東測度
+    - 拉东测度
   subjects:
     - 代数 / Algebra
     - 分析学 / Analysis
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉东测度** · **Radon measure**
+**Radon测度** · **Radon measure**
 
 代数 / Algebra · 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

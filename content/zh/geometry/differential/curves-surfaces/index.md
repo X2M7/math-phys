@@ -52,15 +52,15 @@ treeConcepts:
 ## 概念词条
 
 - [曲线的微分几何 / Differentiable curve](/concepts/differentiable-curve)
-- [弗莱纳公式 / Frenet–Serret formulas](/concepts/frenetserret-formulas)
-- [高斯曲率 / Gaussian curvature](/concepts/gaussian-curvature)
+- [Frenet–Serret公式 / Frenet–Serret formulas](/concepts/frenetserret-formulas)
+- [Gauss曲率 / Gaussian curvature](/concepts/gaussian-curvature)
 - [第一基本形式 / First fundamental form](/concepts/first-fundamental-form)
 - [焦散线 / Caustic (mathematics)](/concepts/caustic-mathematics)
 - [曲率中心 / Center of curvature](/concepts/center-of-curvature)
 - [切点 / Contact (mathematics)](/concepts/contact-mathematics)
 - [包络线 / Envelope (mathematics)](/concepts/envelope-mathematics)
 - [渐屈线 / Evolute](/concepts/evolute)
-- [高斯映射 / Gauss map](/concepts/gauss-map)
+- [Gauss映射 / Gauss map](/concepts/gauss-map)
 - [拐点 / Inflection point](/concepts/inflection-point)
 - [渐伸线 / Involute](/concepts/involute)
 - [平均曲率 / Mean curvature](/concepts/mean-curvature)

@@ -1,14 +1,15 @@
 ---
-title: 拉格朗日力学 / Lagrangian mechanics
-description: 拉格朗日力学 — Lagrangian mechanics。中英文名称、参考来源与关联词条。
+title: Lagrange力学 / Lagrangian mechanics
+description: Lagrange力学 — Lagrangian mechanics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lagrangian-mechanics
-  zh: 拉格朗日力学
+  zh: Lagrange力学
   en: Lagrangian mechanics
   variants:
     - 拉格朗日力學
+    - 拉格朗日力学
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉格朗日力学** · **Lagrangian mechanics**
+**Lagrange力学** · **Lagrangian mechanics**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

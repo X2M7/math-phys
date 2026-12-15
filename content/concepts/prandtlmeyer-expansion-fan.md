@@ -1,15 +1,16 @@
 ---
-title: 普朗特-迈耶膨胀扇 / Prandtl–Meyer expansion fan
-description: 普朗特-迈耶膨胀扇 — Prandtl–Meyer expansion fan。中英文名称、参考来源与关联词条。
+title: Prandtl–Meyer膨胀扇 / Prandtl–Meyer expansion fan
+description: Prandtl–Meyer膨胀扇 — Prandtl–Meyer expansion fan。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: prandtlmeyer-expansion-fan
-  zh: 普朗特-迈耶膨胀扇
+  zh: Prandtl–Meyer膨胀扇
   en: Prandtl–Meyer expansion fan
   variants:
     - 普朗特－迈耶膨胀扇
     - 普朗特-邁耶膨脹扇
+    - 普朗特-迈耶膨胀扇
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗特-迈耶膨胀扇** · **Prandtl–Meyer expansion fan**
+**Prandtl–Meyer膨胀扇** · **Prandtl–Meyer expansion fan**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

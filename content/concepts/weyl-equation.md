@@ -1,15 +1,16 @@
 ---
-title: 外尔方程式 / Weyl equation
-description: 外尔方程式 — Weyl equation。中英文名称、参考来源与关联词条。
+title: Weyl方程式 / Weyl equation
+description: Weyl方程式 — Weyl equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weyl-equation
-  zh: 外尔方程式
+  zh: Weyl方程式
   en: Weyl equation
   variants:
     - 外爾方程式
     - Weyl spinor
+    - 外尔方程式
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**外尔方程式** · **Weyl equation**
+**Weyl方程式** · **Weyl equation**
 
 量子力学与量子信息 / Quantum mechanics and information
 

@@ -1,11 +1,11 @@
 ---
-title: 洛伦兹力 / Lorentz force
-description: 洛伦兹力 — Lorentz force。中英文名称、参考来源与关联词条。
+title: Lorentz力 / Lorentz force
+description: Lorentz力 — Lorentz force。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lorentz-force
-  zh: 洛伦兹力
+  zh: Lorentz力
   en: Lorentz force
   variants:
     - 勞侖茲力
@@ -16,6 +16,7 @@ concept:
     - electromagnetic force
     - Coulomb-Lorentz force
     - Lorentz's law
+    - 洛伦兹力
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -24,7 +25,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**洛伦兹力** · **Lorentz force**
+**Lorentz力** · **Lorentz force**
 
 电磁学与光学 / Electromagnetism and optics
 

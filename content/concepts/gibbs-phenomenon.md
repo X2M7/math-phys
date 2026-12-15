@@ -1,14 +1,15 @@
 ---
-title: 吉布斯现象 / Gibbs phenomenon
-description: 吉布斯现象 — Gibbs phenomenon。中英文名称、参考来源与关联词条。
+title: Gibbs现象 / Gibbs phenomenon
+description: Gibbs现象 — Gibbs phenomenon。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gibbs-phenomenon
-  zh: 吉布斯现象
+  zh: Gibbs现象
   en: Gibbs phenomenon
   variants:
     - 吉布斯現象
+    - 吉布斯现象
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吉布斯现象** · **Gibbs phenomenon**
+**Gibbs现象** · **Gibbs phenomenon**
 
 分析学 / Analysis
 

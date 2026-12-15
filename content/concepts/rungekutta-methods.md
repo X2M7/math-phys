@@ -1,11 +1,11 @@
 ---
-title: 龙格-库塔法 / Runge–Kutta methods
-description: 龙格-库塔法 — Runge–Kutta methods。中英文名称、参考来源与关联词条。
+title: Runge–Kutta法 / Runge–Kutta methods
+description: Runge–Kutta法 — Runge–Kutta methods。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rungekutta-methods
-  zh: 龙格-库塔法
+  zh: Runge–Kutta法
   en: Runge–Kutta methods
   variants:
     - 龙格－库塔法
@@ -17,6 +17,7 @@ concept:
     - RK
     - Runge-Kutta method
     - RK method
+    - 龙格-库塔法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -25,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**龙格-库塔法** · **Runge–Kutta methods**
+**Runge–Kutta法** · **Runge–Kutta methods**
 
 数值分析与优化 / Numerical analysis and optimization
 

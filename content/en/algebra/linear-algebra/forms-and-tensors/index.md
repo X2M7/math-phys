@@ -72,7 +72,7 @@ This branch and its subdivisions contain **26 concepts**.
 - [Definite quadratic form / 确定双线性形式](/concepts/definite-quadratic-form)
 - [Degenerate bilinear form / 退化双线性形式](/concepts/degenerate-bilinear-form)
 - [Geometric algebra / 几何代数](/concepts/geometric-algebra)
-- [Levi-Civita symbol / 列维-奇维塔符号](/concepts/levi-civita-symbol)
+- [Levi-Civita symbol / Levi-Civita符号](/concepts/levi-civita-symbol)
 - [Linear form / 线性泛函](/concepts/linear-form)
 - [Metric tensor / 度量张量](/concepts/metric-tensor)
 - [Multilinear form / 多重线性形式](/concepts/multilinear-form)

@@ -1,16 +1,17 @@
 ---
-title: 穆尔-彭罗斯广义逆 / Moore–Penrose inverse
-description: 穆尔-彭罗斯广义逆 — Moore–Penrose inverse。中英文名称、参考来源与关联词条。
+title: Moore–Penrose广义逆 / Moore–Penrose inverse
+description: Moore–Penrose广义逆 — Moore–Penrose inverse。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: moorepenrose-inverse
-  zh: 穆尔-彭罗斯广义逆
+  zh: Moore–Penrose广义逆
   en: Moore–Penrose inverse
   variants:
     - Moore–Penrose pseudoinverse
     - pseudoinverse
     - 穆爾-彭羅斯廣義逆
+    - 穆尔-彭罗斯广义逆
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**穆尔-彭罗斯广义逆** · **Moore–Penrose inverse**
+**Moore–Penrose广义逆** · **Moore–Penrose inverse**
 
 数值分析与优化 / Numerical analysis and optimization
 

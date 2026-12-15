@@ -1,11 +1,11 @@
 ---
-title: 泊松流形 / Poisson manifold
-description: 泊松流形 — Poisson manifold。中英文名称、参考来源与关联词条。
+title: Poisson流形 / Poisson manifold
+description: Poisson流形 — Poisson manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poisson-manifold
-  zh: 泊松流形
+  zh: Poisson流形
   en: Poisson manifold
   variants:
     - 复泊松流形
@@ -13,6 +13,7 @@ concept:
     - 泊松映射
     - 泊松结构
     - Poisson geometry
+    - 泊松流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泊松流形** · **Poisson manifold**
+**Poisson流形** · **Poisson manifold**
 
 几何学 / Geometry
 

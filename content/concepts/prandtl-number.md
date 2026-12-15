@@ -1,17 +1,18 @@
 ---
-title: 普朗特数 / Prandtl number
-description: 普朗特数 — Prandtl number。中英文名称、参考来源与关联词条。
+title: Prandtl数 / Prandtl number
+description: Prandtl数 — Prandtl number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: prandtl-number
-  zh: 普朗特数
+  zh: Prandtl数
   en: Prandtl number
   variants:
     - 普兰特数
     - 普兰特尔数
     - 普蘭特數
     - 普朗特數
+    - 普朗特数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗特数** · **Prandtl number**
+**Prandtl数** · **Prandtl number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

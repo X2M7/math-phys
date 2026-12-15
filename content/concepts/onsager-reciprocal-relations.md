@@ -1,15 +1,16 @@
 ---
-title: 昂萨格倒易关系 / Onsager reciprocal relations
-description: 昂萨格倒易关系 — Onsager reciprocal relations。中英文名称、参考来源与关联词条。
+title: Onsager倒易关系 / Onsager reciprocal relations
+description: Onsager倒易关系 — Onsager reciprocal relations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: onsager-reciprocal-relations
-  zh: 昂萨格倒易关系
+  zh: Onsager倒易关系
   en: Onsager reciprocal relations
   variants:
     - 昂薩格倒易關係
     - reciprocal theorem
+    - 昂萨格倒易关系
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**昂萨格倒易关系** · **Onsager reciprocal relations**
+**Onsager倒易关系** · **Onsager reciprocal relations**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

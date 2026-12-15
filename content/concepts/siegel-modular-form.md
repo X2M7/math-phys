@@ -1,14 +1,15 @@
 ---
-title: 西格尔模形式 / Siegel modular form
-description: 西格尔模形式 — Siegel modular form。中英文名称、参考来源与关联词条。
+title: Siegel模形式 / Siegel modular form
+description: Siegel模形式 — Siegel modular form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: siegel-modular-form
-  zh: 西格尔模形式
+  zh: Siegel模形式
   en: Siegel modular form
   variants:
     - 西格爾模形式
+    - 西格尔模形式
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**西格尔模形式** · **Siegel modular form**
+**Siegel模形式** · **Siegel modular form**
 
 数论 / Number theory
 

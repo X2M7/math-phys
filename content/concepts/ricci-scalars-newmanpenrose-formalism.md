@@ -1,15 +1,16 @@
 ---
-title: 里奇标量 (纽曼-彭罗斯形式) / Ricci scalars (Newman–Penrose formalism)
-description: 里奇标量 (纽曼-彭罗斯形式) — Ricci scalars (Newman–Penrose formalism)。中英文名称、参考来源与关联词条。
+title: Ricci标量 (Newman–Penrose形式) / Ricci scalars (Newman–Penrose formalism)
+description: Ricci标量 (Newman–Penrose形式) — Ricci scalars (Newman–Penrose formalism)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ricci-scalars-newmanpenrose-formalism
-  zh: 里奇标量 (纽曼-彭罗斯形式)
+  zh: Ricci标量 (Newman–Penrose形式)
   en: Ricci scalars (Newman–Penrose formalism)
   variants:
     - Ricci scalars
     - 里奇標量 (紐曼-彭羅斯形式)
+    - 里奇标量 (纽曼-彭罗斯形式)
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里奇标量 \(纽曼-彭罗斯形式\)** · **Ricci scalars \(Newman–Penrose formalism\)**
+**Ricci标量 \(Newman–Penrose形式\)** · **Ricci scalars \(Newman–Penrose formalism\)**
 
 相对论与引力 / Relativity and gravitation
 

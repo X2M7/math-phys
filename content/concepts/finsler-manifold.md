@@ -1,13 +1,14 @@
 ---
-title: 芬斯勒流形 / Finsler manifold
-description: 芬斯勒流形 — Finsler manifold。中英文名称、参考来源与关联词条。
+title: Finsler流形 / Finsler manifold
+description: Finsler流形 — Finsler manifold。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: finsler-manifold
-  zh: 芬斯勒流形
+  zh: Finsler流形
   en: Finsler manifold
-  variants: []
+  variants:
+    - 芬斯勒流形
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**芬斯勒流形** · **Finsler manifold**
+**Finsler流形** · **Finsler manifold**
 
 几何学 / Geometry
 

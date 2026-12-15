@@ -1,11 +1,11 @@
 ---
-title: 哈密顿路径 / Hamiltonian path
-description: 哈密顿路径 — Hamiltonian path。中英文名称、参考来源与关联词条。
+title: Hamilton路径 / Hamiltonian path
+description: Hamilton路径 — Hamiltonian path。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamiltonian-path
-  zh: 哈密顿路径
+  zh: Hamilton路径
   en: Hamiltonian path
   variants:
     - 哈密顿图
@@ -21,6 +21,7 @@ concept:
     - Hamilton path
     - traceable path
     - 哈密頓路徑
+    - 哈密顿路径
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -29,7 +30,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿路径** · **Hamiltonian path**
+**Hamilton路径** · **Hamiltonian path**
 
 离散数学 / Discrete mathematics
 

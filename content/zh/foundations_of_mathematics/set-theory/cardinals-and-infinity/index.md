@@ -52,14 +52,14 @@ treeConcepts:
 - [阿列夫数 / Aleph number](/concepts/aleph-number)
 - [连续统 / Continuum (set theory)](/concepts/continuum-set-theory)
 - [连续统的势 / Cardinality of the continuum](/concepts/cardinality-of-the-continuum)
-- [康托尔定理 / Cantor's theorem](/concepts/cantor-s-theorem)
-- [对角论证法 / Cantor's diagonal argument](/concepts/cantor-s-diagonal-argument)
-- [哈特格斯数 / Hartogs number](/concepts/hartogs-number)
+- [Cantor定理 / Cantor's theorem](/concepts/cantor-s-theorem)
+- [Cantor对角论证法 / Cantor's diagonal argument](/concepts/cantor-s-diagonal-argument)
+- [Hartogs数 / Hartogs number](/concepts/hartogs-number)
 - [继承可数集合 / Hereditarily countable set](/concepts/hereditarily-countable-set)
 - [不可达基数 / Inaccessible cardinal](/concepts/inaccessible-cardinal)
 - [大基数 / Large cardinal](/concepts/large-cardinal)
 - [可测基数 / Measurable cardinal](/concepts/measurable-cardinal)
-- [康托尔-伯恩斯坦-施罗德定理 / Schröder–Bernstein theorem](/concepts/schroderbernstein-theorem)
+- [Schröder–Bernstein定理 / Schröder–Bernstein theorem](/concepts/schroderbernstein-theorem)
 - [超现实数 / Surreal number](/concepts/surreal-number)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。

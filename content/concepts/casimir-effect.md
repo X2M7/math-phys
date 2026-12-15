@@ -1,11 +1,11 @@
 ---
-title: 卡西米尔效应 / Casimir effect
-description: 卡西米尔效应 — Casimir effect。中英文名称、参考来源与关联词条。
+title: Casimir效应 / Casimir effect
+description: Casimir效应 — Casimir effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: casimir-effect
-  zh: 卡西米尔效应
+  zh: Casimir效应
   en: Casimir effect
   variants:
     - 喀希米爾效應
@@ -13,6 +13,7 @@ concept:
     - 卡西米尔力
     - Casimir–Polder force
     - 卡西米爾效應
+    - 卡西米尔效应
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡西米尔效应** · **Casimir effect**
+**Casimir效应** · **Casimir effect**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

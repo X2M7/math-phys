@@ -1,15 +1,16 @@
 ---
-title: 普朗克恒星 / Planck star
-description: 普朗克恒星 — Planck star。中英文名称、参考来源与关联词条。
+title: Planck恒星 / Planck star
+description: Planck恒星 — Planck star。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: planck-star
-  zh: 普朗克恒星
+  zh: Planck恒星
   en: Planck star
   variants:
     - 普朗克星
     - 普朗克恆星
+    - 普朗克恒星
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**普朗克恒星** · **Planck star**
+**Planck恒星** · **Planck star**
 
 相对论与引力 / Relativity and gravitation
 

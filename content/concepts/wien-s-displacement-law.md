@@ -1,16 +1,17 @@
 ---
-title: 维恩位移定律 / Wien's displacement law
-description: 维恩位移定律 — Wien's displacement law。中英文名称、参考来源与关联词条。
+title: Wien位移定律 / Wien's displacement law
+description: Wien位移定律 — Wien's displacement law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wien-s-displacement-law
-  zh: 维恩位移定律
+  zh: Wien位移定律
   en: Wien's displacement law
   variants:
     - 維恩位移定律
     - 維恩定律
     - 韋恩定律
+    - 维恩位移定律
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维恩位移定律** · **Wien's displacement law**
+**Wien位移定律** · **Wien's displacement law**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

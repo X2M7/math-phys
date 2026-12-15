@@ -1,17 +1,18 @@
 ---
-title: 非阿贝尔群 / Non-abelian group
-description: 非阿贝尔群 — Non-abelian group。中英文名称、参考来源与关联词条。
+title: 非Abel群 / Non-abelian group
+description: 非Abel群 — Non-abelian group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: non-abelian-group
-  zh: 非阿贝尔群
+  zh: 非Abel群
   en: Non-abelian group
   variants:
     - non-abelian group
     - non-commutative group
     - nonabelian group
     - 非阿貝爾群
+    - 非阿贝尔群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**非阿贝尔群** · **Non-abelian group**
+**非Abel群** · **Non-abelian group**
 
 代数 / Algebra
 

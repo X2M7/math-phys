@@ -1,15 +1,16 @@
 ---
-title: 纳什嵌入定理 / Nash embedding theorems
-description: 纳什嵌入定理 — Nash embedding theorems。中英文名称、参考来源与关联词条。
+title: Nash嵌入定理 / Nash embedding theorems
+description: Nash嵌入定理 — Nash embedding theorems。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: nash-embedding-theorems
-  zh: 纳什嵌入定理
+  zh: Nash嵌入定理
   en: Nash embedding theorems
   variants:
     - Nash embedding theorem
     - 納什嵌入定理
+    - 纳什嵌入定理
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**纳什嵌入定理** · **Nash embedding theorems**
+**Nash嵌入定理** · **Nash embedding theorems**
 
 几何学 / Geometry
 

@@ -1,11 +1,11 @@
 ---
-title: 欧拉数 (物理学) / Euler number (physics)
-description: 欧拉数 (物理学) — Euler number (physics)。中英文名称、参考来源与关联词条。
+title: Euler数 (物理学) / Euler number (physics)
+description: Euler数 (物理学) — Euler number (physics)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: euler-number-physics
-  zh: 欧拉数 (物理学)
+  zh: Euler数 (物理学)
   en: Euler number (physics)
   variants:
     - 欧拉数
@@ -13,6 +13,7 @@ concept:
     - Euler number
     - cavitation number
     - 歐拉數 (物理學)
+    - 欧拉数 (物理学)
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**欧拉数 \(物理学\)** · **Euler number \(physics\)**
+**Euler数 \(物理学\)** · **Euler number \(physics\)**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,15 +1,16 @@
 ---
-title: 瓦特蒸汽机 / Watt steam engine
-description: 瓦特蒸汽机 — Watt steam engine。中英文名称、参考来源与关联词条。
+title: Watt蒸汽机 / Watt steam engine
+description: Watt蒸汽机 — Watt steam engine。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: watt-steam-engine
-  zh: 瓦特蒸汽机
+  zh: Watt蒸汽机
   en: Watt steam engine
   variants:
     - 瓦特蒸氣機
     - 瓦特蒸汽機
+    - 瓦特蒸汽机
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瓦特蒸汽机** · **Watt steam engine**
+**Watt蒸汽机** · **Watt steam engine**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

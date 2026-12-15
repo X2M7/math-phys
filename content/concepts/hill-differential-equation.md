@@ -1,14 +1,15 @@
 ---
-title: 希尔微分方程 / Hill differential equation
-description: 希尔微分方程 — Hill differential equation。中英文名称、参考来源与关联词条。
+title: Hill微分方程 / Hill differential equation
+description: Hill微分方程 — Hill differential equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hill-differential-equation
-  zh: 希尔微分方程
+  zh: Hill微分方程
   en: Hill differential equation
   variants:
     - 希爾微分方程
+    - 希尔微分方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔微分方程** · **Hill differential equation**
+**Hill微分方程** · **Hill differential equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

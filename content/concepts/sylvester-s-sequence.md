@@ -1,14 +1,15 @@
 ---
-title: 西尔维斯特数列 / Sylvester's sequence
-description: 西尔维斯特数列 — Sylvester's sequence。中英文名称、参考来源与关联词条。
+title: Sylvester数列 / Sylvester's sequence
+description: Sylvester数列 — Sylvester's sequence。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sylvester-s-sequence
-  zh: 西尔维斯特数列
+  zh: Sylvester数列
   en: Sylvester's sequence
   variants:
     - 西爾維斯特數列
+    - 西尔维斯特数列
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**西尔维斯特数列** · **Sylvester's sequence**
+**Sylvester数列** · **Sylvester's sequence**
 
 数论 / Number theory
 

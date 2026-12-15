@@ -1,16 +1,17 @@
 ---
-title: 勒贝格积分 / Lebesgue integral
-description: 勒贝格积分 — Lebesgue integral。中英文名称、参考来源与关联词条。
+title: Lebesgue积分 / Lebesgue integral
+description: Lebesgue积分 — Lebesgue integral。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lebesgue-integral
-  zh: 勒贝格积分
+  zh: Lebesgue积分
   en: Lebesgue integral
   variants:
     - 勒贝格可积
     - Lebesgue integration
     - 勒貝格積分
+    - 勒贝格积分
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒贝格积分** · **Lebesgue integral**
+**Lebesgue积分** · **Lebesgue integral**
 
 分析学 / Analysis
 

@@ -52,7 +52,7 @@ treeConcepts:
 - [灾难性抵消 / Catastrophic cancellation](/concepts/catastrophic-cancellation)
 - [假精确 / False precision](/concepts/false-precision)
 - [警戒位 / Guard digit](/concepts/guard-digit)
-- [卡韩求和算法 / Kahan summation algorithm](/concepts/kahan-summation-algorithm)
+- [Kahan求和算法 / Kahan summation algorithm](/concepts/kahan-summation-algorithm)
 - [误差传播 / Propagation of uncertainty](/concepts/propagation-of-uncertainty)
 - [舍入误差 / Round-off error](/concepts/round-off-error)
 - [有效数字 / Significant figures](/concepts/significant-figures)

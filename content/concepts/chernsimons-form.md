@@ -1,14 +1,15 @@
 ---
-title: 陈-西蒙斯形式 / Chern–Simons form
-description: 陈-西蒙斯形式 — Chern–Simons form。中英文名称、参考来源与关联词条。
+title: Chern–Simons形式 / Chern–Simons form
+description: Chern–Simons形式 — Chern–Simons form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chernsimons-form
-  zh: 陈-西蒙斯形式
+  zh: Chern–Simons形式
   en: Chern–Simons form
   variants:
     - 陳-西蒙斯形式
+    - 陈-西蒙斯形式
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**陈-西蒙斯形式** · **Chern–Simons form**
+**Chern–Simons形式** · **Chern–Simons form**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity · 拓扑学 / Topology
 

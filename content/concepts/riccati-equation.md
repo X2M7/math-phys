@@ -1,16 +1,16 @@
 ---
-title: 黎卡提方程 / Riccati equation
-description: 黎卡提方程 — Riccati equation。中英文名称、参考来源与关联词条。
+title: Riccati方程 / Riccati equation
+description: Riccati方程 — Riccati equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riccati-equation
-  zh: 黎卡提方程
+  zh: Riccati方程
   en: Riccati equation
   variants:
-    - Riccati方程
     - 里卡蒂方程
     - Riccati's differential equation
+    - 黎卡提方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎卡提方程** · **Riccati equation**
+**Riccati方程** · **Riccati equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

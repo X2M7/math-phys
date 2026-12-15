@@ -1,14 +1,15 @@
 ---
-title: 雅可比法 / Jacobi method
-description: 雅可比法 — Jacobi method。中英文名称、参考来源与关联词条。
+title: Jacobi法 / Jacobi method
+description: Jacobi法 — Jacobi method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jacobi-method
-  zh: 雅可比法
+  zh: Jacobi法
   en: Jacobi method
   variants:
     - 雅可比方法
+    - 雅可比法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**雅可比法** · **Jacobi method**
+**Jacobi法** · **Jacobi method**
 
 数值分析与优化 / Numerical analysis and optimization
 

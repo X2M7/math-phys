@@ -1,16 +1,17 @@
 ---
-title: 帕德近似 / Padé approximant
-description: 帕德近似 — Padé approximant。中英文名称、参考来源与关联词条。
+title: Padé近似 / Padé approximant
+description: Padé近似 — Padé approximant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pade-approximant
-  zh: 帕德近似
+  zh: Padé近似
   en: Padé approximant
   variants:
     - Padé approximation
     - Pade approximation
     - Pade approximant
+    - 帕德近似
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**帕德近似** · **Padé approximant**
+**Padé近似** · **Padé approximant**
 
 数值分析与优化 / Numerical analysis and optimization
 

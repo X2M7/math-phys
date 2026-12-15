@@ -1,14 +1,15 @@
 ---
-title: 伯特兰定理 / Bertrand's theorem
-description: 伯特兰定理 — Bertrand's theorem。中英文名称、参考来源与关联词条。
+title: Bertrand定理 / Bertrand's theorem
+description: Bertrand定理 — Bertrand's theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bertrand-s-theorem
-  zh: 伯特兰定理
+  zh: Bertrand定理
   en: Bertrand's theorem
   variants:
     - 伯特蘭定理
+    - 伯特兰定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伯特兰定理** · **Bertrand's theorem**
+**Bertrand定理** · **Bertrand's theorem**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,14 +1,15 @@
 ---
-title: 拉普拉斯压力 / Laplace pressure
-description: 拉普拉斯压力 — Laplace pressure。中英文名称、参考来源与关联词条。
+title: Laplace压力 / Laplace pressure
+description: Laplace压力 — Laplace pressure。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: laplace-pressure
-  zh: 拉普拉斯压力
+  zh: Laplace压力
   en: Laplace pressure
   variants:
     - 拉普拉斯壓力
+    - 拉普拉斯压力
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉普拉斯压力** · **Laplace pressure**
+**Laplace压力** · **Laplace pressure**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

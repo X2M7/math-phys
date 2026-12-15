@@ -51,7 +51,7 @@ treeConcepts:
 
 - [标量-张量理论 / Scalar–tensor theory](/concepts/scalartensor-theory)
 - [双度量引力 / Bimetric gravity](/concepts/bimetric-gravity)
-- [修正牛顿动力学 / Modified Newtonian dynamics](/concepts/modified-newtonian-dynamics)
+- [修正Newton动力学 / Modified Newtonian dynamics](/concepts/modified-newtonian-dynamics)
 - [量子引力 / Quantum gravity](/concepts/quantum-gravity)
 - [共形引力 / Conformal gravity](/concepts/conformal-gravity)
 - [简并高阶标量-张量理论 / Degenerate Higher-Order Scalar-Tensor theories](/concepts/degenerate-higher-order-scalar-tensor-theories)

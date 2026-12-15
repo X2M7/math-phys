@@ -1,11 +1,11 @@
 ---
-title: 费曼图 / Feynman diagram
-description: 费曼图 — Feynman diagram。中英文名称、参考来源与关联词条。
+title: Feynman图 / Feynman diagram
+description: Feynman图 — Feynman diagram。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: feynman-diagram
-  zh: 费曼图
+  zh: Feynman图
   en: Feynman diagram
   variants:
     - 真空图
@@ -16,6 +16,7 @@ concept:
     - 費曼圖
     - 真空圖
     - Feynman rules
+    - 费曼图
   subjects:
     - 代数 / Algebra
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费曼图** · **Feynman diagram**
+**Feynman图** · **Feynman diagram**
 
 代数 / Algebra · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子场论与粒子物理 / Quantum field theory and particles
 

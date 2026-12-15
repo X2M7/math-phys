@@ -1,13 +1,14 @@
 ---
-title: 布饶尔群 / Brauer group
-description: 布饶尔群 — Brauer group。中英文名称、参考来源与关联词条。
+title: Brauer群 / Brauer group
+description: Brauer群 — Brauer group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: brauer-group
-  zh: 布饶尔群
+  zh: Brauer群
   en: Brauer group
-  variants: []
+  variants:
+    - 布饶尔群
   subjects:
     - 代数 / Algebra
     - 数论 / Number theory
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**布饶尔群** · **Brauer group**
+**Brauer群** · **Brauer group**
 
 代数 / Algebra · 数论 / Number theory
 
@@ -31,7 +32,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**布饶尔群**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**布饶尔群**。
 
 - [术语在线：《数学名词》（1993，第一版）—布饶尔群](https://www.termonline.cn/wordDetail?base=1&subject=8d3efadc26a911eeaebeb068e6519520&termName=%E5%B8%83%E9%A5%B6%E5%B0%94%E7%BE%A4)（全国科学技术名词审定委员会）。来源原译名：布饶尔群；原文英文：Brauer group。定位：术语编码 04\.1432；数学\_代数学\_代数几何学\_结合环；公布年度 1993；记录 ID 8d3efadc26a911eeaebeb068e6519520。
 

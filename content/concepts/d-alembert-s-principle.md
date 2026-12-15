@@ -1,17 +1,18 @@
 ---
-title: 达朗贝尔原理 / D'Alembert's principle
-description: 达朗贝尔原理 — D'Alembert's principle。中英文名称、参考来源与关联词条。
+title: D'Alembert原理 / D'Alembert's principle
+description: D'Alembert原理 — D'Alembert's principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: d-alembert-s-principle
-  zh: 达朗贝尔原理
+  zh: D'Alembert原理
   en: D'Alembert's principle
   variants:
     - 達朗伯特原理
     - 達朗伯原理
     - d'Alembert principle
     - 達朗貝爾原理
+    - 达朗贝尔原理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**达朗贝尔原理** · **D'Alembert's principle**
+**D'Alembert原理** · **D'Alembert's principle**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,14 +1,15 @@
 ---
-title: 庞加莱-勒隆方程 / Poincaré–Lelong equation
-description: 庞加莱-勒隆方程 — Poincaré–Lelong equation。中英文名称、参考来源与关联词条。
+title: Poincaré–Lelong方程 / Poincaré–Lelong equation
+description: Poincaré–Lelong方程 — Poincaré–Lelong equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincarelelong-equation
-  zh: 庞加莱-勒隆方程
+  zh: Poincaré–Lelong方程
   en: Poincaré–Lelong equation
   variants:
     - 龐加萊-勒隆方程
+    - 庞加莱-勒隆方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱-勒隆方程** · **Poincaré–Lelong equation**
+**Poincaré–Lelong方程** · **Poincaré–Lelong equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

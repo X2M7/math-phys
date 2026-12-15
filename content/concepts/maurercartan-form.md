@@ -1,11 +1,11 @@
 ---
-title: 马尤厄-嘉当形式 / Maurer–Cartan form
-description: 马尤厄-嘉当形式 — Maurer–Cartan form。中英文名称、参考来源与关联词条。
+title: Maurer–Cartan形式 / Maurer–Cartan form
+description: Maurer–Cartan形式 — Maurer–Cartan form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maurercartan-form
-  zh: 马尤厄-嘉当形式
+  zh: Maurer–Cartan形式
   en: Maurer–Cartan form
   variants:
     - 马尤厄－嘉当形式
@@ -13,6 +13,7 @@ concept:
     - 马尤厄－嘉当方程
     - 馬尤厄－嘉當形式
     - 馬尤厄-嘉當形式
+    - 马尤厄-嘉当形式
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马尤厄-嘉当形式** · **Maurer–Cartan form**
+**Maurer–Cartan形式** · **Maurer–Cartan form**
 
 几何学 / Geometry
 

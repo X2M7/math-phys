@@ -1,15 +1,16 @@
 ---
-title: 莱斯纳-诺德斯特洛姆度规 / Reissner–Nordström metric
-description: 莱斯纳-诺德斯特洛姆度规 — Reissner–Nordström metric。中英文名称、参考来源与关联词条。
+title: Reissner–Nordström度规 / Reissner–Nordström metric
+description: Reissner–Nordström度规 — Reissner–Nordström metric。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: reissnernordstrom-metric
-  zh: 莱斯纳-诺德斯特洛姆度规
+  zh: Reissner–Nordström度规
   en: Reissner–Nordström metric
   variants:
     - Reissner–Nordström solution
     - 萊斯納-諾德斯特洛姆度規
+    - 莱斯纳-诺德斯特洛姆度规
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莱斯纳-诺德斯特洛姆度规** · **Reissner–Nordström metric**
+**Reissner–Nordström度规** · **Reissner–Nordström metric**
 
 相对论与引力 / Relativity and gravitation
 

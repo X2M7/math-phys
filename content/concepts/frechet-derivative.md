@@ -1,16 +1,17 @@
 ---
-title: 弗雷歇导数 / Fréchet derivative
-description: 弗雷歇导数 — Fréchet derivative。中英文名称、参考来源与关联词条。
+title: Fréchet导数 / Fréchet derivative
+description: Fréchet导数 — Fréchet derivative。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frechet-derivative
-  zh: 弗雷歇导数
+  zh: Fréchet导数
   en: Fréchet derivative
   variants:
     - Fréchet導數
     - Frechet derivative
     - 弗雷歇導數
+    - 弗雷歇导数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗雷歇导数** · **Fréchet derivative**
+**Fréchet导数** · **Fréchet derivative**
 
 分析学 / Analysis
 

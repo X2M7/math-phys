@@ -1,17 +1,18 @@
 ---
-title: 弗洛里-哈金斯溶液理论 / Flory–Huggins solution theory
-description: 弗洛里-哈金斯溶液理论 — Flory–Huggins solution theory。中英文名称、参考来源与关联词条。
+title: Flory–Huggins溶液理论 / Flory–Huggins solution theory
+description: Flory–Huggins溶液理论 — Flory–Huggins solution theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: floryhuggins-solution-theory
-  zh: 弗洛里-哈金斯溶液理论
+  zh: Flory–Huggins溶液理论
   en: Flory–Huggins solution theory
   variants:
     - 弗洛里－哈金斯溶液理论
     - Flory-Huggins solution theory
     - Flory–Huggins theory
     - 弗洛里-哈金斯溶液理論
+    - 弗洛里-哈金斯溶液理论
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗洛里-哈金斯溶液理论** · **Flory–Huggins solution theory**
+**Flory–Huggins溶液理论** · **Flory–Huggins solution theory**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

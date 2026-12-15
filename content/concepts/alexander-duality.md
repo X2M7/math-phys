@@ -1,14 +1,15 @@
 ---
-title: 亚历山大对偶 / Alexander duality
-description: 亚历山大对偶 — Alexander duality。中英文名称、参考来源与关联词条。
+title: Alexander对偶 / Alexander duality
+description: Alexander对偶 — Alexander duality。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: alexander-duality
-  zh: 亚历山大对偶
+  zh: Alexander对偶
   en: Alexander duality
   variants:
     - 亞歷山大對偶
+    - 亚历山大对偶
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亚历山大对偶** · **Alexander duality**
+**Alexander对偶** · **Alexander duality**
 
 拓扑学 / Topology
 

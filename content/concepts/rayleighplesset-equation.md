@@ -1,15 +1,16 @@
 ---
-title: 瑞利-普莱塞特方程式 / Rayleigh–Plesset equation
-description: 瑞利-普莱塞特方程式 — Rayleigh–Plesset equation。中英文名称、参考来源与关联词条。
+title: Rayleigh–Plesset方程式 / Rayleigh–Plesset equation
+description: Rayleigh–Plesset方程式 — Rayleigh–Plesset equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rayleighplesset-equation
-  zh: 瑞利-普莱塞特方程式
+  zh: Rayleigh–Plesset方程式
   en: Rayleigh–Plesset equation
   variants:
     - Rayleigh-Plesset方程式
     - 瑞利-普萊塞特方程式
+    - 瑞利-普莱塞特方程式
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**瑞利-普莱塞特方程式** · **Rayleigh–Plesset equation**
+**Rayleigh–Plesset方程式** · **Rayleigh–Plesset equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

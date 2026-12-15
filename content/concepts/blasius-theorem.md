@@ -1,13 +1,14 @@
 ---
-title: 布拉休斯定理 / Blasius theorem
-description: 布拉休斯定理 — Blasius theorem。中英文名称、参考来源与关联词条。
+title: Blasius定理 / Blasius theorem
+description: Blasius定理 — Blasius theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: blasius-theorem
-  zh: 布拉休斯定理
+  zh: Blasius定理
   en: Blasius theorem
-  variants: []
+  variants:
+    - 布拉休斯定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**布拉休斯定理** · **Blasius theorem**
+**Blasius定理** · **Blasius theorem**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

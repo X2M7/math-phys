@@ -80,12 +80,12 @@ This branch and its subdivisions contain **32 concepts**.
 - [Density matrix renormalization group / 密度矩阵重整化群](/concepts/density-matrix-renormalization-group)
 - [Dimensional reduction / 维度减化](/concepts/dimensional-reduction)
 - [Dimensional regularization / 维度正规化](/concepts/dimensional-regularization)
-- [Gaussian fixed point / 高斯不动点](/concepts/gaussian-fixed-point)
+- [Gaussian fixed point / Gauss不动点](/concepts/gaussian-fixed-point)
 - [Infrared divergence / 红外发散](/concepts/infrared-divergence)
 - [Infrared fixed point / 红外不动点](/concepts/infrared-fixed-point)
-- [Landau pole / 朗道极点](/concepts/landau-pole)
+- [Landau pole / Landau极点](/concepts/landau-pole)
 - [Mass gap / 质量间隙](/concepts/mass-gap)
-- [Mermin–Wagner theorem / 梅尔曼–瓦格纳定理](/concepts/merminwagner-theorem)
+- [Mermin–Wagner theorem / Mermin–Wagner定理](/concepts/merminwagner-theorem)
 - [Multicritical point / 多相临界点](/concepts/multicritical-point)
 - [No-go theorem / 不可行定理](/concepts/no-go-theorem)
 - [Quantum critical point / 量子临界点](/concepts/quantum-critical-point)
@@ -93,8 +93,8 @@ This branch and its subdivisions contain **32 concepts**.
 - [Tricritical point / 三相临界点](/concepts/tricritical-point)
 - [Ultraviolet divergence / 紫外发散](/concepts/ultraviolet-divergence)
 - [Ultraviolet fixed point / 紫外定点](/concepts/ultraviolet-fixed-point)
-- [Weinberg–Witten theorem / 温伯格-维腾定理](/concepts/weinbergwitten-theorem)
-- [Yang–Mills existence and mass gap / 杨-米尔斯存在性与质量间隙](/concepts/yangmills-existence-and-mass-gap)
+- [Weinberg–Witten theorem / Weinberg–Witten定理](/concepts/weinbergwitten-theorem)
+- [Yang–Mills existence and mass gap / Yang–Mills存在性与质量间隙](/concepts/yangmills-existence-and-mass-gap)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

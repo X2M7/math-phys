@@ -1,14 +1,15 @@
 ---
-title: 超希格斯粒子 / Higgsino
-description: 超希格斯粒子 — Higgsino。中英文名称、参考来源与关联词条。
+title: 超Higgs粒子 / Higgsino
+description: 超Higgs粒子 — Higgsino。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: higgsino
-  zh: 超希格斯粒子
+  zh: 超Higgs粒子
   en: Higgsino
   variants:
     - higgsino
+    - 超希格斯粒子
   subjects:
     - 代数 / Algebra
     - 量子场论与粒子物理 / Quantum field theory and particles
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**超希格斯粒子** · **Higgsino**
+**超Higgs粒子** · **Higgsino**
 
 代数 / Algebra · 量子场论与粒子物理 / Quantum field theory and particles
 

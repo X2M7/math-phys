@@ -1,13 +1,14 @@
 ---
-title: 霍夫施塔特蝴蝶 / Hofstadter's butterfly
-description: 霍夫施塔特蝴蝶 — Hofstadter's butterfly。中英文名称、参考来源与关联词条。
+title: Hofstadter蝴蝶 / Hofstadter's butterfly
+description: Hofstadter蝴蝶 — Hofstadter's butterfly。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hofstadter-s-butterfly
-  zh: 霍夫施塔特蝴蝶
+  zh: Hofstadter蝴蝶
   en: Hofstadter's butterfly
-  variants: []
+  variants:
+    - 霍夫施塔特蝴蝶
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍夫施塔特蝴蝶** · **Hofstadter's butterfly**
+**Hofstadter蝴蝶** · **Hofstadter's butterfly**
 
 凝聚态物理 / Condensed matter physics
 

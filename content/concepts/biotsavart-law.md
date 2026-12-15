@@ -1,11 +1,11 @@
 ---
-title: 毕奥-萨伐尔定律 / Biot–Savart law
-description: 毕奥-萨伐尔定律 — Biot–Savart law。中英文名称、参考来源与关联词条。
+title: Biot–Savart定律 / Biot–Savart law
+description: Biot–Savart定律 — Biot–Savart law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: biotsavart-law
-  zh: 毕奥-萨伐尔定律
+  zh: Biot–Savart定律
   en: Biot–Savart law
   variants:
     - Biot-Savart定律
@@ -14,6 +14,7 @@ concept:
     - 畢歐-沙伐定律
     - Biot-Savart law
     - 畢奧-薩伐爾定律
+    - 毕奥-萨伐尔定律
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**毕奥-萨伐尔定律** · **Biot–Savart law**
+**Biot–Savart定律** · **Biot–Savart law**
 
 电磁学与光学 / Electromagnetism and optics
 

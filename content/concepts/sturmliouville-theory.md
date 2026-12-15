@@ -1,16 +1,17 @@
 ---
-title: 施图姆-刘维尔理论 / Sturm–Liouville theory
-description: 施图姆-刘维尔理论 — Sturm–Liouville theory。中英文名称、参考来源与关联词条。
+title: Sturm–Liouville理论 / Sturm–Liouville theory
+description: Sturm–Liouville理论 — Sturm–Liouville theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sturmliouville-theory
-  zh: 施图姆-刘维尔理论
+  zh: Sturm–Liouville理论
   en: Sturm–Liouville theory
   variants:
     - 施图姆–刘维尔理论
     - 施圖姆-劉維爾理論
     - 施圖姆–劉維爾理論
+    - 施图姆-刘维尔理论
   subjects:
     - 分析学 / Analysis
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**施图姆-刘维尔理论** · **Sturm–Liouville theory**
+**Sturm–Liouville理论** · **Sturm–Liouville theory**
 
 分析学 / Analysis · 微分方程与动力系统 / Differential equations and dynamics
 

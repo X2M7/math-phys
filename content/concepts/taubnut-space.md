@@ -1,15 +1,16 @@
 ---
-title: 托布-NUT度规 / Taub–NUT space
-description: 托布-NUT度规 — Taub–NUT space。中英文名称、参考来源与关联词条。
+title: Taub–NUT度规 / Taub–NUT space
+description: Taub–NUT度规 — Taub–NUT space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: taubnut-space
-  zh: 托布-NUT度规
+  zh: Taub–NUT度规
   en: Taub–NUT space
   variants:
     - Taub–NUT metric
     - 托布-NUT度規
+    - 托布-NUT度规
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**托布-NUT度规** · **Taub–NUT space**
+**Taub–NUT度规** · **Taub–NUT space**
 
 相对论与引力 / Relativity and gravitation
 

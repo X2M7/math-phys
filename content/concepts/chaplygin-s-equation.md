@@ -1,13 +1,14 @@
 ---
-title: 查普里金方程 / Chaplygin's equation
-description: 查普里金方程 — Chaplygin's equation。中英文名称、参考来源与关联词条。
+title: Chaplygin方程 / Chaplygin's equation
+description: Chaplygin方程 — Chaplygin's equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: chaplygin-s-equation
-  zh: 查普里金方程
+  zh: Chaplygin方程
   en: Chaplygin's equation
-  variants: []
+  variants:
+    - 查普里金方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**查普里金方程** · **Chaplygin's equation**
+**Chaplygin方程** · **Chaplygin's equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

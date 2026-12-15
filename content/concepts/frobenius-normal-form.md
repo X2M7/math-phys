@@ -1,15 +1,16 @@
 ---
-title: 弗罗贝尼乌斯标准形 / Frobenius normal form
-description: 弗罗贝尼乌斯标准形 — Frobenius normal form。中英文名称、参考来源与关联词条。
+title: Frobenius标准形 / Frobenius normal form
+description: Frobenius标准形 — Frobenius normal form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: frobenius-normal-form
-  zh: 弗罗贝尼乌斯标准形
+  zh: Frobenius标准形
   en: Frobenius normal form
   variants:
     - rational canonical form
     - 弗羅貝尼烏斯標準形
+    - 弗罗贝尼乌斯标准形
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弗罗贝尼乌斯标准形** · **Frobenius normal form**
+**Frobenius标准形** · **Frobenius normal form**
 
 代数 / Algebra
 

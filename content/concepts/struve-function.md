@@ -1,14 +1,15 @@
 ---
-title: 司徒卢威函数 / Struve function
-description: 司徒卢威函数 — Struve function。中英文名称、参考来源与关联词条。
+title: Struve函数 / Struve function
+description: Struve函数 — Struve function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: struve-function
-  zh: 司徒卢威函数
+  zh: Struve函数
   en: Struve function
   variants:
     - 司徒盧威函數
+    - 司徒卢威函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**司徒卢威函数** · **Struve function**
+**Struve函数** · **Struve function**
 
 分析学 / Analysis
 

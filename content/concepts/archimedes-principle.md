@@ -1,17 +1,18 @@
 ---
-title: 阿基米德浮体原理 / Archimedes' principle
-description: 阿基米德浮体原理 — Archimedes' principle。中英文名称、参考来源与关联词条。
+title: Archimedes浮体原理 / Archimedes' principle
+description: Archimedes浮体原理 — Archimedes' principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: archimedes-principle
-  zh: 阿基米德浮体原理
+  zh: Archimedes浮体原理
   en: Archimedes' principle
   variants:
     - 阿基米德浮力的原理
     - 阿基米德定律
     - Archimedes’ Law
     - 阿基米德浮體原理
+    - 阿基米德浮体原理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿基米德浮体原理** · **Archimedes' principle**
+**Archimedes浮体原理** · **Archimedes' principle**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

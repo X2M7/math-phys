@@ -1,16 +1,17 @@
 ---
-title: 杨氏格 / Young's lattice
-description: 杨氏格 — Young's lattice。中英文名称、参考来源与关联词条。
+title: Young格 / Young's lattice
+description: Young格 — Young's lattice。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: young-s-lattice
-  zh: 杨氏格
+  zh: Young格
   en: Young's lattice
   variants:
     - 楊格
     - 楊氏方格
     - 楊氏格
+    - 杨氏格
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杨氏格** · **Young's lattice**
+**Young格** · **Young's lattice**
 
 代数 / Algebra
 

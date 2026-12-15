@@ -1,15 +1,16 @@
 ---
-title: 基灵型 / Killing form
-description: 基灵型 — Killing form。中英文名称、参考来源与关联词条。
+title: Killing型 / Killing form
+description: Killing型 — Killing form。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: killing-form
-  zh: 基灵型
+  zh: Killing型
   en: Killing form
   variants:
     - 基灵形式
     - 基靈型
+    - 基灵型
   subjects:
     - 代数 / Algebra
     - 几何学 / Geometry
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**基灵型** · **Killing form**
+**Killing型** · **Killing form**
 
 代数 / Algebra · 几何学 / Geometry
 

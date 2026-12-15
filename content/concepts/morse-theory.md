@@ -1,15 +1,16 @@
 ---
-title: 莫尔斯理论 / Morse theory
-description: 莫尔斯理论 — Morse theory。中英文名称、参考来源与关联词条。
+title: Morse理论 / Morse theory
+description: Morse理论 — Morse theory。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morse-theory
-  zh: 莫尔斯理论
+  zh: Morse理论
   en: Morse theory
   variants:
     - 莫尔斯函数
     - 莫爾斯理論
+    - 莫尔斯理论
   subjects:
     - 分析学 / Analysis
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫尔斯理论** · **Morse theory**
+**Morse理论** · **Morse theory**
 
 分析学 / Analysis · 拓扑学 / Topology
 

@@ -1,6 +1,6 @@
 ---
 title: 连续群与经典群
-description: 李群、经典矩阵群和齐性对称性提供连接代数与几何的入口。
+description: Lie群、经典矩阵群和齐性对称性提供连接代数与几何的入口。
 lang: zh
 alt: /en/algebra/representations-and-lie-theory/continuous-groups/
 pageType: concept-tree
@@ -12,7 +12,7 @@ navOrder: 0
 treeNode: algebra-representations-and-lie-theory-continuous-groups
 treePathZh:
   - 代数
-  - 表示与李理论
+  - 表示与Lie理论
   - 连续群与经典群
 treePathEn:
   - Algebra
@@ -48,15 +48,15 @@ treeConcepts:
 
 <!-- concept-tree:start -->
 
-[数学物理 Wiki](/zh/) → [代数](/zh/algebra/) → [表示与李理论](/zh/algebra/representations-and-lie-theory/)
+[数学物理 Wiki](/zh/) → [代数](/zh/algebra/) → [表示与Lie理论](/zh/algebra/representations-and-lie-theory/)
 
-李群、经典矩阵群和齐性对称性提供连接代数与几何的入口。
+Lie群、经典矩阵群和齐性对称性提供连接代数与几何的入口。
 
 本分支及下级分类收录 **25 个概念**。
 
 ## 概念词条
 
-- [李群 / Lie group](/concepts/lie-group)
+- [Lie群 / Lie group](/concepts/lie-group)
 - [拓扑群 / Topological group](/concepts/topological-group)
 - [圆群 / Circle group](/concepts/circle-group)
 - [旋转群 / 3D rotation group](/concepts/3d-rotation-group)
@@ -65,18 +65,18 @@ treeConcepts:
 - [正交群 / Orthogonal group](/concepts/orthogonal-group)
 - [酉群 / Unitary group](/concepts/unitary-group)
 - [紧群 / Compact group](/concepts/compact-group)
-- [复李群 / Complex Lie group](/concepts/complex-lie-group)
+- [复Lie群 / Complex Lie group](/concepts/complex-lie-group)
 - [连续对称 / Continuous symmetry](/concepts/continuous-symmetry)
 - [覆叠群 / Covering group](/concepts/covering-group)
-- [欧几里得群 / Euclidean group](/concepts/euclidean-group)
+- [Euclid群 / Euclidean group](/concepts/euclidean-group)
 - [广义正交群 / Indefinite orthogonal group](/concepts/indefinite-orthogonal-group)
 - [等距群 / Isometry group](/concepts/isometry-group)
-- [李群胚 / Lie groupoid](/concepts/lie-groupoid)
+- [Lie群胚 / Lie groupoid](/concepts/lie-groupoid)
 - [极大紧子群 / Maximal compact subgroup](/concepts/maximal-compact-subgroup)
 - [单参数群 / One-parameter group](/concepts/one-parameter-group)
 - [Pin群 / Pin group](/concepts/pin-group)
-- [庞加莱群 / Poincaré group](/concepts/poincare-group)
-- [泊松李群 / Poisson–Lie group](/concepts/poissonlie-group)
+- [Poincaré群 / Poincaré group](/concepts/poincare-group)
+- [Poisson–Lie群 / Poisson–Lie group](/concepts/poissonlie-group)
 - [射影线性群 / Projective linear group](/concepts/projective-linear-group)
 - [约化群 / Reductive group](/concepts/reductive-group)
 - [特殊酉群 / Special unitary group](/concepts/special-unitary-group)

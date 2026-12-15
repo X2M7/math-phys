@@ -1,11 +1,11 @@
 ---
-title: 科亨-施佩克尔定理 / Kochen–Specker theorem
-description: 科亨-施佩克尔定理 — Kochen–Specker theorem。中英文名称、参考来源与关联词条。
+title: Kochen–Specker定理 / Kochen–Specker theorem
+description: Kochen–Specker定理 — Kochen–Specker theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kochenspecker-theorem
-  zh: 科亨-施佩克尔定理
+  zh: Kochen–Specker定理
   en: Kochen–Specker theorem
   variants:
     - 科亨－施佩克尔定理
@@ -13,6 +13,7 @@ concept:
     - KS theorem
     - Bell–Kochen–Specker theorem
     - 科亨-施佩克爾定理
+    - 科亨-施佩克尔定理
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科亨-施佩克尔定理** · **Kochen–Specker theorem**
+**Kochen–Specker定理** · **Kochen–Specker theorem**
 
 经典力学与连续介质 / Classical and continuum mechanics · 量子力学与量子信息 / Quantum mechanics and information
 

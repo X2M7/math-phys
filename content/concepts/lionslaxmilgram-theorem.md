@@ -1,17 +1,18 @@
 ---
-title: 拉克斯-米尔格拉姆定理 / Lions–Lax–Milgram theorem
-description: 拉克斯-米尔格拉姆定理 — Lions–Lax–Milgram theorem。中英文名称、参考来源与关联词条。
+title: Lions–Lax–Milgram定理 / Lions–Lax–Milgram theorem
+description: Lions–Lax–Milgram定理 — Lions–Lax–Milgram theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lionslaxmilgram-theorem
-  zh: 拉克斯-米尔格拉姆定理
+  zh: Lions–Lax–Milgram定理
   en: Lions–Lax–Milgram theorem
   variants:
     - 拉克斯－米爾格拉姆定理
     - Lions–Lax–Milgram lemma
     - Lax–Milgram theorem
     - 拉克斯-米爾格拉姆定理
+    - 拉克斯-米尔格拉姆定理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉克斯-米尔格拉姆定理** · **Lions–Lax–Milgram theorem**
+**Lions–Lax–Milgram定理** · **Lions–Lax–Milgram theorem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

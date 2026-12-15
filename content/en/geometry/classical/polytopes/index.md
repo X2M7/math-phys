@@ -50,7 +50,7 @@ This branch and its subdivisions contain **17 concepts**.
 
 - [Polytope / 多胞形](/concepts/polytope)
 - [Regular polyhedron / 正多面体](/concepts/regular-polyhedron)
-- [Platonic solid / 柏拉图立体](/concepts/platonic-solid)
+- [Platonic solid / Plato立体](/concepts/platonic-solid)
 - [Tesseract / 四维超正方体](/concepts/tesseract)
 - [120-cell / 正一百二十胞体](/concepts/120-cell)
 - [24-cell / 正二十四胞体](/concepts/24-cell)
@@ -58,11 +58,11 @@ This branch and its subdivisions contain **17 concepts**.
 - [600-cell / 正六百胞体](/concepts/600-cell)
 - [Cake number / 蛋糕数](/concepts/cake-number)
 - [Dodecahedron / 十二面体](/concepts/dodecahedron)
-- [Hessian polyhedron / 黑塞二十七面体](/concepts/hessian-polyhedron)
+- [Hessian polyhedron / Hesse二十七面体](/concepts/hessian-polyhedron)
 - [Hosohedron / 多面形](/concepts/hosohedron)
 - [Icosahedron / 二十面体](/concepts/icosahedron)
-- [Leech lattice / 利奇格](/concepts/leech-lattice)
-- [Möbius–Kantor polygon / 莫比乌斯-坎特八边形](/concepts/mobiuskantor-polygon)
+- [Leech lattice / Leech格](/concepts/leech-lattice)
+- [Möbius–Kantor polygon / Möbius–Kantor八边形](/concepts/mobiuskantor-polygon)
 - [Octahedron / 八面体](/concepts/octahedron)
 - [Sphere packing / 最密堆积](/concepts/sphere-packing)
 

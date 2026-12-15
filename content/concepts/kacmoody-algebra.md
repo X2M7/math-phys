@@ -1,17 +1,18 @@
 ---
-title: 卡茨-穆迪代数 / Kac–Moody algebra
-description: 卡茨-穆迪代数 — Kac–Moody algebra。中英文名称、参考来源与关联词条。
+title: Kac–Moody代数 / Kac–Moody algebra
+description: Kac–Moody代数 — Kac–Moody algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kacmoody-algebra
-  zh: 卡茨-穆迪代数
+  zh: Kac–Moody代数
   en: Kac–Moody algebra
   variants:
     - Kac-Moody代數
     - 卡克-穆迪代数
     - Kac-Moody代数
     - 卡茨-穆迪代數
+    - 卡茨-穆迪代数
   subjects:
     - 代数 / Algebra
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡茨-穆迪代数** · **Kac–Moody algebra**
+**Kac–Moody代数** · **Kac–Moody algebra**
 
 代数 / Algebra · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

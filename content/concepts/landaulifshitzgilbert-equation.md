@@ -1,16 +1,17 @@
 ---
-title: 朗道-利夫希兹方程 / Landau–Lifshitz–Gilbert equation
-description: 朗道-利夫希兹方程 — Landau–Lifshitz–Gilbert equation。中英文名称、参考来源与关联词条。
+title: Landau–Lifshitz–Gilbert方程 / Landau–Lifshitz–Gilbert equation
+description: Landau–Lifshitz–Gilbert方程 — Landau–Lifshitz–Gilbert equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: landaulifshitzgilbert-equation
-  zh: 朗道-利夫希兹方程
+  zh: Landau–Lifshitz–Gilbert方程
   en: Landau–Lifshitz–Gilbert equation
   variants:
     - 朗道-利夫希茨-吉尔伯特方程
     - 朗道-利夫希茨-吉爾伯特方程
     - 朗道-利夫希茲方程
+    - 朗道-利夫希兹方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**朗道-利夫希兹方程** · **Landau–Lifshitz–Gilbert equation**
+**Landau–Lifshitz–Gilbert方程** · **Landau–Lifshitz–Gilbert equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,11 +1,11 @@
 ---
-title: 斯通-冯诺伊曼定理 / Stone–von Neumann theorem
-description: 斯通-冯诺伊曼定理 — Stone–von Neumann theorem。中英文名称、参考来源与关联词条。
+title: Stone–von Neumann定理 / Stone–von Neumann theorem
+description: Stone–von Neumann定理 — Stone–von Neumann theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stonevon-neumann-theorem
-  zh: 斯通-冯诺伊曼定理
+  zh: Stone–von Neumann定理
   en: Stone–von Neumann theorem
   variants:
     - 斯通-冯诺依曼定理
@@ -14,6 +14,7 @@ concept:
     - 史東－凡紐曼定理
     - 斯通-馮諾依曼定理
     - 斯通-馮諾伊曼定理
+    - 斯通-冯诺伊曼定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯通-冯诺伊曼定理** · **Stone–von Neumann theorem**
+**Stone–von Neumann定理** · **Stone–von Neumann theorem**
 
 分析学 / Analysis
 

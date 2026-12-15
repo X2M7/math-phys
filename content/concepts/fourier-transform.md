@@ -1,14 +1,15 @@
 ---
-title: 傅里叶变换 / Fourier transform
-description: 傅里叶变换 — Fourier transform。中英文名称、参考来源与关联词条。
+title: Fourier变换 / Fourier transform
+description: Fourier变换 — Fourier transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fourier-transform
-  zh: 傅里叶变换
+  zh: Fourier变换
   en: Fourier transform
   variants:
     - 傅里葉變換
+    - 傅里叶变换
   subjects:
     - 分析学 / Analysis
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**傅里叶变换** · **Fourier transform**
+**Fourier变换** · **Fourier transform**
 
 分析学 / Analysis · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

@@ -1,14 +1,15 @@
 ---
-title: 嘉当矩阵 / Cartan matrix
-description: 嘉当矩阵 — Cartan matrix。中英文名称、参考来源与关联词条。
+title: Cartan矩阵 / Cartan matrix
+description: Cartan矩阵 — Cartan matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cartan-matrix
-  zh: 嘉当矩阵
+  zh: Cartan矩阵
   en: Cartan matrix
   variants:
     - 嘉當矩陣
+    - 嘉当矩阵
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**嘉当矩阵** · **Cartan matrix**
+**Cartan矩阵** · **Cartan matrix**
 
 代数 / Algebra
 

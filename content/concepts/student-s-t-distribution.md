@@ -1,11 +1,11 @@
 ---
-title: 司徒顿t分布 / Student's t-distribution
-description: 司徒顿t分布 — Student's t-distribution。中英文名称、参考来源与关联词条。
+title: Student t分布 / Student's t-distribution
+description: Student t分布 — Student's t-distribution。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: student-s-t-distribution
-  zh: 司徒顿t分布
+  zh: Student t分布
   en: Student's t-distribution
   variants:
     - 学生t-分布
@@ -13,6 +13,7 @@ concept:
     - Student's distribution
     - t-distribution
     - 司徒頓t分布
+    - 司徒顿t分布
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**司徒顿t分布** · **Student's t-distribution**
+**Student t分布** · **Student's t-distribution**
 
 分析学 / Analysis
 

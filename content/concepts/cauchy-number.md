@@ -1,16 +1,17 @@
 ---
-title: 柯西数 / Cauchy number
-description: 柯西数 — Cauchy number。中英文名称、参考来源与关联词条。
+title: Cauchy数 / Cauchy number
+description: Cauchy数 — Cauchy number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-number
-  zh: 柯西数
+  zh: Cauchy数
   en: Cauchy number
   variants:
     - aeroelasticity parameter
     - Ca
     - 柯西數
+    - 柯西数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西数** · **Cauchy number**
+**Cauchy数** · **Cauchy number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

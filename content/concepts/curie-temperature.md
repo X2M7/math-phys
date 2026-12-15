@@ -1,17 +1,18 @@
 ---
-title: 居里点 / Curie temperature
-description: 居里点 — Curie temperature。中英文名称、参考来源与关联词条。
+title: Curie点 / Curie temperature
+description: Curie点 — Curie temperature。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: curie-temperature
-  zh: 居里点
+  zh: Curie点
   en: Curie temperature
   variants:
     - 居里温度
     - 居里點
     - 居禮溫度
     - Curie point
+    - 居里点
   subjects:
     - 凝聚态物理 / Condensed matter physics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**居里点** · **Curie temperature**
+**Curie点** · **Curie temperature**
 
 凝聚态物理 / Condensed matter physics · 热力学与统计物理 / Thermodynamics and statistical physics
 

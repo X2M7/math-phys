@@ -1,11 +1,11 @@
 ---
-title: 马克士威应力张量 / Maxwell stress tensor
-description: 马克士威应力张量 — Maxwell stress tensor。中英文名称、参考来源与关联词条。
+title: Maxwell应力张量 / Maxwell stress tensor
+description: Maxwell应力张量 — Maxwell stress tensor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maxwell-stress-tensor
-  zh: 马克士威应力张量
+  zh: Maxwell应力张量
   en: Maxwell stress tensor
   variants:
     - 麦克斯韦应力张量
@@ -14,6 +14,7 @@ concept:
     - 馬克斯威應力張量
     - 麦克斯韦胁强张量
     - 馬克士威應力張量
+    - 马克士威应力张量
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**马克士威应力张量** · **Maxwell stress tensor**
+**Maxwell应力张量** · **Maxwell stress tensor**
 
 电磁学与光学 / Electromagnetism and optics
 

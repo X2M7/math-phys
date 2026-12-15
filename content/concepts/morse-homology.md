@@ -1,14 +1,15 @@
 ---
-title: 莫尔斯同调 / Morse homology
-description: 莫尔斯同调 — Morse homology。中英文名称、参考来源与关联词条。
+title: Morse同调 / Morse homology
+description: Morse同调 — Morse homology。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: morse-homology
-  zh: 莫尔斯同调
+  zh: Morse同调
   en: Morse homology
   variants:
     - 莫爾斯同調
+    - 莫尔斯同调
   subjects:
     - 分析学 / Analysis
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**莫尔斯同调** · **Morse homology**
+**Morse同调** · **Morse homology**
 
 分析学 / Analysis · 拓扑学 / Topology
 

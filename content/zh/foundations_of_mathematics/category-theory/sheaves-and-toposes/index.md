@@ -40,11 +40,11 @@ treeConcepts:
 ## 概念词条
 
 - [预层 (范畴论) / Presheaf (category theory)](/concepts/presheaf-category-theory)
-- [格罗滕迪克拓扑 / Grothendieck topology](/concepts/grothendieck-topology)
+- [Grothendieck拓扑 / Grothendieck topology](/concepts/grothendieck-topology)
 - [拓扑斯 / Topos](/concepts/topos)
 - [叠 (数学) / Stack (mathematics)](/concepts/stack-mathematics)
 - [常层 / Constant sheaf](/concepts/constant-sheaf)
-- [格罗滕迪克伽罗瓦理论 / Grothendieck's Galois theory](/concepts/grothendieck-s-galois-theory)
+- [Grothendieck的Galois理论 / Grothendieck's Galois theory](/concepts/grothendieck-s-galois-theory)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

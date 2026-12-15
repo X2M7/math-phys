@@ -35,7 +35,7 @@ treeConcepts:
 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 
 - [椭圆曲线与模形式](/zh/number_theory/arithmetic-geometry-and-modularity/elliptic-curves-and-modular-forms/) · 22 个概念
-- [现代算术几何与朗兰兹纲领](/zh/number_theory/arithmetic-geometry-and-modularity/modern-arithmetic-geometry/) · 8 个概念
+- [现代算术几何与Langlands纲领](/zh/number_theory/arithmetic-geometry-and-modularity/modern-arithmetic-geometry/) · 8 个概念
 
 ## 本层概念
 

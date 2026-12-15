@@ -1,17 +1,18 @@
 ---
-title: 克莱布希-高登系数 / Clebsch–Gordan coefficients
-description: 克莱布希-高登系数 — Clebsch–Gordan coefficients。中英文名称、参考来源与关联词条。
+title: Clebsch–Gordan系数 / Clebsch–Gordan coefficients
+description: Clebsch–Gordan系数 — Clebsch–Gordan coefficients。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: clebschgordan-coefficients
-  zh: 克莱布希-高登系数
+  zh: Clebsch–Gordan系数
   en: Clebsch–Gordan coefficients
   variants:
     - 克莱布希－高登系数
     - Clebsch–Gordan coefficient
     - Clebsch-Gordan coefficient
     - 克萊布希-高登係數
+    - 克莱布希-高登系数
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱布希-高登系数** · **Clebsch–Gordan coefficients**
+**Clebsch–Gordan系数** · **Clebsch–Gordan coefficients**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子力学与量子信息 / Quantum mechanics and information
 

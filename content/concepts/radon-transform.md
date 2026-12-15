@@ -1,14 +1,15 @@
 ---
-title: 拉东变换 / Radon transform
-description: 拉东变换 — Radon transform。中英文名称、参考来源与关联词条。
+title: Radon变换 / Radon transform
+description: Radon变换 — Radon transform。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: radon-transform
-  zh: 拉东变换
+  zh: Radon变换
   en: Radon transform
   variants:
     - 拉東變換
+    - 拉东变换
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**拉东变换** · **Radon transform**
+**Radon变换** · **Radon transform**
 
 几何学 / Geometry
 

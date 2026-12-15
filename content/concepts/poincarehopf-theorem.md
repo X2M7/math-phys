@@ -1,11 +1,11 @@
 ---
-title: 庞加莱-霍普夫定理 / Poincaré–Hopf theorem
-description: 庞加莱-霍普夫定理 — Poincaré–Hopf theorem。中英文名称、参考来源与关联词条。
+title: Poincaré–Hopf定理 / Poincaré–Hopf theorem
+description: Poincaré–Hopf定理 — Poincaré–Hopf theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincarehopf-theorem
-  zh: 庞加莱-霍普夫定理
+  zh: Poincaré–Hopf定理
   en: Poincaré–Hopf theorem
   variants:
     - 庞加莱－霍普夫定理
@@ -13,6 +13,7 @@ concept:
     - Poincaré–Hopf index theorem
     - Hopf index theorem
     - 龐加萊-霍普夫定理
+    - 庞加莱-霍普夫定理
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱-霍普夫定理** · **Poincaré–Hopf theorem**
+**Poincaré–Hopf定理** · **Poincaré–Hopf theorem**
 
 几何学 / Geometry
 

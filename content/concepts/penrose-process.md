@@ -1,14 +1,15 @@
 ---
-title: 潘罗斯过程 / Penrose process
-description: 潘罗斯过程 — Penrose process。中英文名称、参考来源与关联词条。
+title: Penrose过程 / Penrose process
+description: Penrose过程 — Penrose process。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: penrose-process
-  zh: 潘罗斯过程
+  zh: Penrose过程
   en: Penrose process
   variants:
     - 潘羅斯過程
+    - 潘罗斯过程
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**潘罗斯过程** · **Penrose process**
+**Penrose过程** · **Penrose process**
 
 相对论与引力 / Relativity and gravitation
 

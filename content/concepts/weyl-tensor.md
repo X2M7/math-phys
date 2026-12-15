@@ -1,15 +1,16 @@
 ---
-title: 外尔张量 / Weyl tensor
-description: 外尔张量 — Weyl tensor。中英文名称、参考来源与关联词条。
+title: Weyl张量 / Weyl tensor
+description: Weyl张量 — Weyl tensor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weyl-tensor
-  zh: 外尔张量
+  zh: Weyl张量
   en: Weyl tensor
   variants:
     - Weyl curvature
     - Weyl curvature tensor
+    - 外尔张量
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**外尔张量** · **Weyl tensor**
+**Weyl张量** · **Weyl tensor**
 
 几何学 / Geometry
 
@@ -32,7 +33,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**外尔张量**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**外尔张量**。
 
 - [术语在线：《物理学名词》（2019，第三版）—外尔张量](https://www.termonline.cn/wordDetail?base=1&subject=c8285a3e26ac11ee9db6b068e6519520&termName=%E5%A4%96%E5%B0%94%E5%BC%A0%E9%87%8F)（全国科学技术名词审定委员会）。来源原译名：外尔张量；原文英文：Weyl tensor。定位：术语编码 06\.0263；物理学\_相对论、量子理论\_相对论；公布年度 2019；记录 ID c8285a3e26ac11ee9db6b068e6519520。
 

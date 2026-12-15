@@ -1,16 +1,17 @@
 ---
-title: 单位阶跃函数 / Heaviside step function
-description: 单位阶跃函数 — Heaviside step function。中英文名称、参考来源与关联词条。
+title: Heaviside阶跃函数 / Heaviside step function
+description: Heaviside阶跃函数 — Heaviside step function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: heaviside-step-function
-  zh: 单位阶跃函数
+  zh: Heaviside阶跃函数
   en: Heaviside step function
   variants:
     - 單位階躍函數
     - unit step function
     - Heaviside function
+    - 单位阶跃函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**单位阶跃函数** · **Heaviside step function**
+**Heaviside阶跃函数** · **Heaviside step function**
 
 分析学 / Analysis
 

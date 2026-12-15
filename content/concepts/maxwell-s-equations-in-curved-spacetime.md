@@ -1,14 +1,15 @@
 ---
-title: 弯曲时空中的麦克斯韦方程组 / Maxwell's equations in curved spacetime
-description: 弯曲时空中的麦克斯韦方程组 — Maxwell's equations in curved spacetime。中英文名称、参考来源与关联词条。
+title: 弯曲时空中的Maxwell方程组 / Maxwell's equations in curved spacetime
+description: 弯曲时空中的Maxwell方程组 — Maxwell's equations in curved spacetime。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: maxwell-s-equations-in-curved-spacetime
-  zh: 弯曲时空中的麦克斯韦方程组
+  zh: 弯曲时空中的Maxwell方程组
   en: Maxwell's equations in curved spacetime
   variants:
     - 彎曲時空中的麥克斯韋方程組
+    - 弯曲时空中的麦克斯韦方程组
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 相对论与引力 / Relativity and gravitation
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**弯曲时空中的麦克斯韦方程组** · **Maxwell's equations in curved spacetime**
+**弯曲时空中的Maxwell方程组** · **Maxwell's equations in curved spacetime**
 
 微分方程与动力系统 / Differential equations and dynamics · 相对论与引力 / Relativity and gravitation
 

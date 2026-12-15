@@ -1,14 +1,15 @@
 ---
-title: 德拜-沃勒因子 / Debye–Waller factor
-description: 德拜-沃勒因子 — Debye–Waller factor。中英文名称、参考来源与关联词条。
+title: Debye–Waller因子 / Debye–Waller factor
+description: Debye–Waller因子 — Debye–Waller factor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: debyewaller-factor
-  zh: 德拜-沃勒因子
+  zh: Debye–Waller因子
   en: Debye–Waller factor
   variants:
     - Debye-Waller factor
+    - 德拜-沃勒因子
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德拜-沃勒因子** · **Debye–Waller factor**
+**Debye–Waller因子** · **Debye–Waller factor**
 
 凝聚态物理 / Condensed matter physics
 

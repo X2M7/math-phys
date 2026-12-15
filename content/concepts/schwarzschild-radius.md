@@ -1,15 +1,16 @@
 ---
-title: 史瓦西半径 / Schwarzschild radius
-description: 史瓦西半径 — Schwarzschild radius。中英文名称、参考来源与关联词条。
+title: Schwarzschild半径 / Schwarzschild radius
+description: Schwarzschild半径 — Schwarzschild radius。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schwarzschild-radius
-  zh: 史瓦西半径
+  zh: Schwarzschild半径
   en: Schwarzschild radius
   variants:
     - gravitational radius
     - 史瓦西半徑
+    - 史瓦西半径
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 相对论与引力 / Relativity and gravitation
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**史瓦西半径** · **Schwarzschild radius**
+**Schwarzschild半径** · **Schwarzschild radius**
 
 经典力学与连续介质 / Classical and continuum mechanics · 相对论与引力 / Relativity and gravitation
 

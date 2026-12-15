@@ -1,14 +1,15 @@
 ---
-title: 高斯复合律 / Gauss composition law
-description: 高斯复合律 — Gauss composition law。中英文名称、参考来源与关联词条。
+title: Gauss复合律 / Gauss composition law
+description: Gauss复合律 — Gauss composition law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gauss-composition-law
-  zh: 高斯复合律
+  zh: Gauss复合律
   en: Gauss composition law
   variants:
     - 高斯複合律
+    - 高斯复合律
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯复合律** · **Gauss composition law**
+**Gauss复合律** · **Gauss composition law**
 
 数论 / Number theory
 

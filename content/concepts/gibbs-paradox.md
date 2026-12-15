@@ -1,14 +1,15 @@
 ---
-title: 吉布斯悖论 / Gibbs paradox
-description: 吉布斯悖论 — Gibbs paradox。中英文名称、参考来源与关联词条。
+title: Gibbs悖论 / Gibbs paradox
+description: Gibbs悖论 — Gibbs paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gibbs-paradox
-  zh: 吉布斯悖论
+  zh: Gibbs悖论
   en: Gibbs paradox
   variants:
     - 吉布斯悖論
+    - 吉布斯悖论
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**吉布斯悖论** · **Gibbs paradox**
+**Gibbs悖论** · **Gibbs paradox**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

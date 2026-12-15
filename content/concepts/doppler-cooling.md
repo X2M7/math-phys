@@ -1,13 +1,14 @@
 ---
-title: 多普勒冷却 / Doppler cooling
-description: 多普勒冷却 — Doppler cooling。中英文名称、参考来源与关联词条。
+title: Doppler冷却 / Doppler cooling
+description: Doppler冷却 — Doppler cooling。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: doppler-cooling
-  zh: 多普勒冷却
+  zh: Doppler冷却
   en: Doppler cooling
-  variants: []
+  variants:
+    - 多普勒冷却
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**多普勒冷却** · **Doppler cooling**
+**Doppler冷却** · **Doppler cooling**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**多普勒冷却**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**多普勒冷却**。
 
 - [术语在线：《物理学名词》（2019，第三版）—多普勒冷却](https://www.termonline.cn/wordDetail?base=1&subject=7b89cdd926ac11ee9ca6b068e6519520&termName=%E5%A4%9A%E6%99%AE%E5%8B%92%E5%86%B7%E5%8D%B4)（全国科学技术名词审定委员会）。来源原译名：多普勒冷却；原文英文：Doppler cooling。定位：术语编码 04\.2286；物理学\_光学、声学\_光学\_光谱学、激光、非线性光学；公布年度 2019；记录 ID 7b89cdd926ac11ee9ca6b068e6519520。
 

@@ -1,15 +1,14 @@
 ---
-title: 科恩-沈吕九方程 / Kohn–Sham equations
-description: 科恩-沈吕九方程 — Kohn–Sham equations。中英文名称、参考来源与关联词条。
+title: Kohn–Sham方程 / Kohn–Sham equations
+description: Kohn–Sham方程 — Kohn–Sham equations。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kohnsham-equations
-  zh: 科恩-沈吕九方程
+  zh: Kohn–Sham方程
   en: Kohn–Sham equations
   variants:
     - 科恩－沈吕九方程
-    - Kohn–Sham方程
     - Kohn–Sham
     - Kohn-Sham方程
     - 科恩-沈方程
@@ -18,6 +17,7 @@ concept:
     - 科恩－沈呂九方程
     - Kohn-Sham equations
     - 科恩-沈呂九方程
+    - 科恩-沈吕九方程
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -26,7 +26,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**科恩-沈吕九方程** · **Kohn–Sham equations**
+**Kohn–Sham方程** · **Kohn–Sham equations**
 
 量子力学与量子信息 / Quantum mechanics and information
 

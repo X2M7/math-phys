@@ -1,14 +1,15 @@
 ---
-title: 斜汉弥尔顿矩阵 / Skew-Hamiltonian matrix
-description: 斜汉弥尔顿矩阵 — Skew-Hamiltonian matrix。中英文名称、参考来源与关联词条。
+title: 斜Hamilton矩阵 / Skew-Hamiltonian matrix
+description: 斜Hamilton矩阵 — Skew-Hamiltonian matrix。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: skew-hamiltonian-matrix
-  zh: 斜汉弥尔顿矩阵
+  zh: 斜Hamilton矩阵
   en: Skew-Hamiltonian matrix
   variants:
     - 斜漢彌爾頓矩陣
+    - 斜汉弥尔顿矩阵
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斜汉弥尔顿矩阵** · **Skew-Hamiltonian matrix**
+**斜Hamilton矩阵** · **Skew-Hamiltonian matrix**
 
 代数 / Algebra
 

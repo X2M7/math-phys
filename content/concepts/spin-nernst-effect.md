@@ -1,15 +1,16 @@
 ---
-title: 自旋能斯特效应 / Spin Nernst Effect
-description: 自旋能斯特效应 — Spin Nernst Effect。中英文名称、参考来源与关联词条。
+title: 自旋Nernst效应 / Spin Nernst Effect
+description: 自旋Nernst效应 — Spin Nernst Effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: spin-nernst-effect
-  zh: 自旋能斯特效应
+  zh: 自旋Nernst效应
   en: Spin Nernst Effect
   variants:
     - spin Nernst effect
     - 自旋能斯特效應
+    - 自旋能斯特效应
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**自旋能斯特效应** · **Spin Nernst Effect**
+**自旋Nernst效应** · **Spin Nernst Effect**
 
 凝聚态物理 / Condensed matter physics
 

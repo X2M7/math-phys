@@ -1,15 +1,16 @@
 ---
-title: 相对论性多普勒效应 / Relativistic Doppler effect
-description: 相对论性多普勒效应 — Relativistic Doppler effect。中英文名称、参考来源与关联词条。
+title: 相对论性Doppler效应 / Relativistic Doppler effect
+description: 相对论性Doppler效应 — Relativistic Doppler effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: relativistic-doppler-effect
-  zh: 相对论性多普勒效应
+  zh: 相对论性Doppler效应
   en: Relativistic Doppler effect
   variants:
     - relativistic Doppler effect
     - 相對論性多普勒效應
+    - 相对论性多普勒效应
   subjects:
     - 相对论与引力 / Relativity and gravitation
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**相对论性多普勒效应** · **Relativistic Doppler effect**
+**相对论性Doppler效应** · **Relativistic Doppler effect**
 
 相对论与引力 / Relativity and gravitation
 

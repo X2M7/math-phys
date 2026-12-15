@@ -1,11 +1,11 @@
 ---
-title: 哈密顿力学 / Hamiltonian mechanics
-description: 哈密顿力学 — Hamiltonian mechanics。中英文名称、参考来源与关联词条。
+title: Hamilton力学 / Hamiltonian mechanics
+description: Hamilton力学 — Hamiltonian mechanics。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamiltonian-mechanics
-  zh: 哈密顿力学
+  zh: Hamilton力学
   en: Hamiltonian mechanics
   variants:
     - 哈密顿运动方程
@@ -18,6 +18,7 @@ concept:
     - 漢密爾頓表述
     - 哈密顿系统
     - 哈密頓力學
+    - 哈密顿力学
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 微分方程与动力系统 / Differential equations and dynamics
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈密顿力学** · **Hamiltonian mechanics**
+**Hamilton力学** · **Hamiltonian mechanics**
 
 经典力学与连续介质 / Classical and continuum mechanics · 微分方程与动力系统 / Differential equations and dynamics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

@@ -1,14 +1,15 @@
 ---
-title: 阿廷猜想 / Artin's conjecture on primitive roots
-description: 阿廷猜想 — Artin's conjecture on primitive roots。中英文名称、参考来源与关联词条。
+title: Artin猜想 / Artin's conjecture on primitive roots
+description: Artin猜想 — Artin's conjecture on primitive roots。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: artin-s-conjecture-on-primitive-roots
-  zh: 阿廷猜想
+  zh: Artin猜想
   en: Artin's conjecture on primitive roots
   variants:
     - 阿廷原根猜想
+    - 阿廷猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿廷猜想** · **Artin's conjecture on primitive roots**
+**Artin猜想** · **Artin's conjecture on primitive roots**
 
 数论 / Number theory
 

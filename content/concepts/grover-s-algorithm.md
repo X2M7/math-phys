@@ -1,11 +1,11 @@
 ---
-title: 格罗弗算法 / Grover's algorithm
-description: 格罗弗算法 — Grover's algorithm。中英文名称、参考来源与关联词条。
+title: Grover算法 / Grover's algorithm
+description: Grover算法 — Grover's algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: grover-s-algorithm
-  zh: 格罗弗算法
+  zh: Grover算法
   en: Grover's algorithm
   variants:
     - Grover演算法
@@ -17,6 +17,7 @@ concept:
     - Grover's search algorithm
     - quantum search algorithm
     - 格羅弗算法
+    - 格罗弗算法
   subjects:
     - 概率与统计 / Probability and statistics
     - 量子力学与量子信息 / Quantum mechanics and information
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**格罗弗算法** · **Grover's algorithm**
+**Grover算法** · **Grover's algorithm**
 
 概率与统计 / Probability and statistics · 量子力学与量子信息 / Quantum mechanics and information
 

@@ -1,11 +1,11 @@
 ---
-title: 皮亚诺公理 / Peano axioms
-description: 皮亚诺公理 — Peano axioms。中英文名称、参考来源与关联词条。
+title: Peano公理 / Peano axioms
+description: Peano公理 — Peano axioms。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: peano-axioms
-  zh: 皮亚诺公理
+  zh: Peano公理
   en: Peano axioms
   variants:
     - 皮亞諾公理
@@ -15,6 +15,7 @@ concept:
     - 形式算术
     - Dedekind–Peano axioms
     - Peano postulates
+    - 皮亚诺公理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**皮亚诺公理** · **Peano axioms**
+**Peano公理** · **Peano axioms**
 
 数学基础与逻辑 / Foundations and logic
 

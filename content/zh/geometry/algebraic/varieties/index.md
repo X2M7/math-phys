@@ -49,16 +49,16 @@ treeConcepts:
 - [代数簇 / Algebraic variety](/concepts/algebraic-variety)
 - [双有理几何 / Birational geometry](/concepts/birational-geometry)
 - [奇点解消 / Resolution of singularities](/concepts/resolution-of-singularities)
-- [贝祖定理 / Bézout's theorem](/concepts/bezout-s-theorem)
+- [Bézout定理 / Bézout's theorem](/concepts/bezout-s-theorem)
 - [枚举几何 / Enumerative geometry](/concepts/enumerative-geometry)
-- [费马曲线 / Fermat curve](/concepts/fermat-curve)
-- [希尔伯特第十五问题 / Hilbert's fifteenth problem](/concepts/hilbert-s-fifteenth-problem)
+- [Fermat曲线 / Fermat curve](/concepts/fermat-curve)
+- [Hilbert第十五问题 / Hilbert's fifteenth problem](/concepts/hilbert-s-fifteenth-problem)
 - [超曲面 / Hypersurface](/concepts/hypersurface)
-- [雅可比猜想 / Jacobian conjecture](/concepts/jacobian-conjecture)
+- [Jacobi猜想 / Jacobian conjecture](/concepts/jacobian-conjecture)
 - [有理映射 / Rational mapping](/concepts/rational-mapping)
 - [有理簇 / Rational variety](/concepts/rational-variety)
 - [热带几何 / Tropical geometry](/concepts/tropical-geometry)
-- [吴消元法 / Wu's method of characteristic set](/concepts/wu-s-method-of-characteristic-set)
+- [Wu消元法 / Wu's method of characteristic set](/concepts/wu-s-method-of-characteristic-set)
 
 > 各分支按研究方向的历史形成与后续发展分层排列。年代说明的是方向的形成时期，并非组内每个术语的首次出现年份；同一时期的概念兼顾先修关系。交叉概念在多个分支中列出，均指向同一个词条。
 

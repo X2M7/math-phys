@@ -1,11 +1,11 @@
 ---
-title: 康托尔-伯恩斯坦-施罗德定理 / Schröder–Bernstein theorem
-description: 康托尔-伯恩斯坦-施罗德定理 — Schröder–Bernstein theorem。中英文名称、参考来源与关联词条。
+title: Schröder–Bernstein定理 / Schröder–Bernstein theorem
+description: Schröder–Bernstein定理 — Schröder–Bernstein theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schroderbernstein-theorem
-  zh: 康托尔-伯恩斯坦-施罗德定理
+  zh: Schröder–Bernstein定理
   en: Schröder–Bernstein theorem
   variants:
     - 康托尔－伯恩斯坦－施罗德定理
@@ -19,6 +19,7 @@ concept:
     - Bernstein–Schroeder theorem
     - Cantor–Schröder–Bernstein theorem
     - 康托爾-伯恩斯坦-施羅德定理
+    - 康托尔-伯恩斯坦-施罗德定理
   subjects:
     - 分析学 / Analysis
     - 数学基础与逻辑 / Foundations and logic
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康托尔-伯恩斯坦-施罗德定理** · **Schröder–Bernstein theorem**
+**Schröder–Bernstein定理** · **Schröder–Bernstein theorem**
 
 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic
 

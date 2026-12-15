@@ -1,15 +1,16 @@
 ---
-title: 完全布尔代数 / Complete Boolean algebra
-description: 完全布尔代数 — Complete Boolean algebra。中英文名称、参考来源与关联词条。
+title: 完全Boole代数 / Complete Boolean algebra
+description: 完全Boole代数 — Complete Boolean algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: complete-boolean-algebra
-  zh: 完全布尔代数
+  zh: 完全Boole代数
   en: Complete Boolean algebra
   variants:
     - complete Boolean algebra
     - 完全布爾代數
+    - 完全布尔代数
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**完全布尔代数** · **Complete Boolean algebra**
+**完全Boole代数** · **Complete Boolean algebra**
 
 离散数学 / Discrete mathematics
 

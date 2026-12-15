@@ -1,15 +1,16 @@
 ---
-title: 若尔当曲线定理 / Jordan curve theorem
-description: 若尔当曲线定理 — Jordan curve theorem。中英文名称、参考来源与关联词条。
+title: Jordan曲线定理 / Jordan curve theorem
+description: Jordan曲线定理 — Jordan curve theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: jordan-curve-theorem
-  zh: 若尔当曲线定理
+  zh: Jordan曲线定理
   en: Jordan curve theorem
   variants:
     - plane simple closed curve theorem
     - 若爾當曲線定理
+    - 若尔当曲线定理
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**若尔当曲线定理** · **Jordan curve theorem**
+**Jordan曲线定理** · **Jordan curve theorem**
 
 几何学 / Geometry · 拓扑学 / Topology
 

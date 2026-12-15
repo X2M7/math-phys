@@ -1,15 +1,15 @@
 ---
-title: 克莱尼代数 / Kleene algebra
-description: 克莱尼代数 — Kleene algebra。中英文名称、参考来源与关联词条。
+title: Kleene代数 / Kleene algebra
+description: Kleene代数 — Kleene algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kleene-algebra
-  zh: 克莱尼代数
+  zh: Kleene代数
   en: Kleene algebra
   variants:
-    - Kleene代数
     - 克萊尼代數
+    - 克莱尼代数
   subjects:
     - 代数 / Algebra
     - 数学基础与逻辑 / Foundations and logic
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**克莱尼代数** · **Kleene algebra**
+**Kleene代数** · **Kleene algebra**
 
 代数 / Algebra · 数学基础与逻辑 / Foundations and logic
 

@@ -1,16 +1,17 @@
 ---
-title: 维廷格函数不等式 / Wirtinger's inequality for functions
-description: 维廷格函数不等式 — Wirtinger's inequality for functions。中英文名称、参考来源与关联词条。
+title: Wirtinger函数不等式 / Wirtinger's inequality for functions
+description: Wirtinger函数不等式 — Wirtinger's inequality for functions。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wirtinger-s-inequality-for-functions
-  zh: 维廷格函数不等式
+  zh: Wirtinger函数不等式
   en: Wirtinger's inequality for functions
   variants:
     - 維爾丁格函數不等式
     - 維爾丁格函式不等式
     - 維廷格函數不等式
+    - 维廷格函数不等式
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维廷格函数不等式** · **Wirtinger's inequality for functions**
+**Wirtinger函数不等式** · **Wirtinger's inequality for functions**
 
 分析学 / Analysis
 

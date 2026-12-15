@@ -1,11 +1,11 @@
 ---
-title: 阿伦尼乌斯方程 / Arrhenius equation
-description: 阿伦尼乌斯方程 — Arrhenius equation。中英文名称、参考来源与关联词条。
+title: Arrhenius方程 / Arrhenius equation
+description: Arrhenius方程 — Arrhenius equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: arrhenius-equation
-  zh: 阿伦尼乌斯方程
+  zh: Arrhenius方程
   en: Arrhenius equation
   variants:
     - 阿仑尼乌斯方程
@@ -15,6 +15,7 @@ concept:
     - 阿伦尼乌斯公式
     - Arrhenius function
     - 阿倫尼烏斯方程
+    - 阿伦尼乌斯方程
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿伦尼乌斯方程** · **Arrhenius equation**
+**Arrhenius方程** · **Arrhenius equation**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

@@ -1,17 +1,17 @@
 ---
-title: 亨泽尔引理 / Hensel's lemma
-description: 亨泽尔引理 — Hensel's lemma。中英文名称、参考来源与关联词条。
+title: Hensel引理 / Hensel's lemma
+description: Hensel引理 — Hensel's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hensel-s-lemma
-  zh: 亨泽尔引理
+  zh: Hensel引理
   en: Hensel's lemma
   variants:
     - 亨塞尔引理
-    - Hensel引理
     - 亨澤爾引理
     - Hensel's lifting lemma
+    - 亨泽尔引理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**亨泽尔引理** · **Hensel's lemma**
+**Hensel引理** · **Hensel's lemma**
 
 代数 / Algebra
 

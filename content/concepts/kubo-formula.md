@@ -1,14 +1,15 @@
 ---
-title: 久保公式 / Kubo formula
-description: 久保公式 — Kubo formula。中英文名称、参考来源与关联词条。
+title: Kubo公式 / Kubo formula
+description: Kubo公式 — Kubo formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: kubo-formula
-  zh: 久保公式
+  zh: Kubo公式
   en: Kubo formula
   variants:
     - Kubo equation
+    - 久保公式
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**久保公式** · **Kubo formula**
+**Kubo公式** · **Kubo formula**
 
 量子力学与量子信息 / Quantum mechanics and information
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**久保公式**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**久保公式**。
 
 - [术语在线：《物理学名词》（2019，第三版）—久保公式](https://www.termonline.cn/wordDetail?base=1&subject=da29c19026ac11ee956eb068e6519520&termName=%E4%B9%85%E4%BF%9D%E5%85%AC%E5%BC%8F)（全国科学技术名词审定委员会）。来源原译名：久保公式；原文英文：Kubo formula。定位：术语编码 05\.0894；物理学\_热学、统计物理学\_统计物理学；公布年度 2019；记录 ID da29c19026ac11ee956eb068e6519520。
 

@@ -1,6 +1,6 @@
 ---
 title: 拓扑相与量子临界现象
-description: 量子霍尔效应、拓扑绝缘体、拓扑序及量子临界点。
+description: 量子Hall效应、拓扑绝缘体、拓扑序及量子临界点。
 lang: zh
 alt: /en/physics/condensed/topological/
 pageType: concept-tree
@@ -49,7 +49,7 @@ treeConcepts:
 
 [数学物理 Wiki](/zh/) → [物理学](/zh/physics/) → [凝聚态与多体物理](/zh/physics/condensed/)
 
-量子霍尔效应、拓扑绝缘体、拓扑序及量子临界点。
+量子Hall效应、拓扑绝缘体、拓扑序及量子临界点。
 
 **发展阶段**：1970—1980年代以来拓扑思想进入量子物质研究
 
@@ -57,30 +57,30 @@ treeConcepts:
 
 ## 概念词条
 
-- [量子霍尔效应 / Quantum Hall effect](/concepts/quantum-hall-effect)
+- [量子Hall效应 / Quantum Hall effect](/concepts/quantum-hall-effect)
 - [拓扑序 / Topological order](/concepts/topological-order)
 - [拓扑绝缘体 / Topological insulator](/concepts/topological-insulator)
-- [量子自旋霍尔效应 / Quantum spin Hall effect](/concepts/quantum-spin-hall-effect)
+- [量子自旋Hall效应 / Quantum spin Hall effect](/concepts/quantum-spin-hall-effect)
 - [量子临界点 / Quantum critical point](/concepts/quantum-critical-point)
 - [向量丛 / Vector bundle](/concepts/vector-bundle)
-- [陈类 / Chern class](/concepts/chern-class)
-- [别列津斯基-科斯特利茨-索利斯相变 / Berezinskii–Kosterlitz–Thouless transition](/concepts/berezinskiikosterlitzthouless-transition)
+- [Chern类 / Chern class](/concepts/chern-class)
+- [Berezinskii–Kosterlitz–Thouless相变 / Berezinskii–Kosterlitz–Thouless transition](/concepts/berezinskiikosterlitzthouless-transition)
 - [辫群 / Braid group](/concepts/braid-group)
-- [复合费米子 / Composite fermion](/concepts/composite-fermion)
-- [费米弧 / Fermi arc](/concepts/fermi-arc)
-- [霍夫施塔特蝴蝶 / Hofstadter's butterfly](/concepts/hofstadter-s-butterfly)
-- [朗道量子化 / Landau levels](/concepts/landau-levels)
+- [复合Fermi子 / Composite fermion](/concepts/composite-fermion)
+- [Fermi弧 / Fermi arc](/concepts/fermi-arc)
+- [Hofstadter蝴蝶 / Hofstadter's butterfly](/concepts/hofstadter-s-butterfly)
+- [Landau量子化 / Landau levels](/concepts/landau-levels)
 - [模张量范畴 / Modular tensor category](/concepts/modular-tensor-category)
 - [不可逆对称性 / Non-invertible symmetry](/concepts/non-invertible-symmetry)
 - [量子相变 / Quantum phase transition](/concepts/quantum-phase-transition)
 - [量子自旋液体 / Quantum spin liquid](/concepts/quantum-spin-liquid)
-- [自旋能斯特效应 / Spin Nernst Effect](/concepts/spin-nernst-effect)
+- [自旋Nernst效应 / Spin Nernst Effect](/concepts/spin-nernst-effect)
 - [表面码 / Surface code](/concepts/surface-code)
-- [里吉-勒杜克效应 / Thermal Hall effect](/concepts/thermal-hall-effect)
+- [热Hall效应 / Thermal Hall effect](/concepts/thermal-hall-effect)
 - [时间晶体 / Time crystal](/concepts/time-crystal)
 - [拓扑缺陷 / Topological defect](/concepts/topological-defect)
 - [拓扑简并 / Topological degeneracy](/concepts/topological-degeneracy)
-- [魏尔费米子 / Weyl semimetal](/concepts/weyl-semimetal)
+- [Weyl半金属 / Weyl semimetal](/concepts/weyl-semimetal)
 
 ## 分支与历史参考
 

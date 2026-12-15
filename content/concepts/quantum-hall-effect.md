@@ -1,11 +1,11 @@
 ---
-title: 量子霍尔效应 / Quantum Hall effect
-description: 量子霍尔效应 — Quantum Hall effect。中英文名称、参考来源与关联词条。
+title: 量子Hall效应 / Quantum Hall effect
+description: 量子Hall效应 — Quantum Hall effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: quantum-hall-effect
-  zh: 量子霍尔效应
+  zh: 量子Hall效应
   en: Quantum Hall effect
   variants:
     - 馮克立曾常數
@@ -13,6 +13,7 @@ concept:
     - 量子霍爾效應
     - quantum Hall effect
     - integer quantum Hall effect
+    - 量子霍尔效应
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 凝聚态物理 / Condensed matter physics
@@ -23,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**量子霍尔效应** · **Quantum Hall effect**
+**量子Hall效应** · **Quantum Hall effect**
 
 经典力学与连续介质 / Classical and continuum mechanics · 凝聚态物理 / Condensed matter physics · 数学物理与量子引力 / Mathematical physics and quantum gravity
 

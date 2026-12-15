@@ -1,11 +1,11 @@
 ---
-title: 哥德尔不完备定理 / Gödel's incompleteness theorems
-description: 哥德尔不完备定理 — Gödel's incompleteness theorems。中英文名称、参考来源与关联词条。
+title: Gödel不完备定理 / Gödel's incompleteness theorems
+description: Gödel不完备定理 — Gödel's incompleteness theorems。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: godel-s-incompleteness-theorems
-  zh: 哥德尔不完备定理
+  zh: Gödel不完备定理
   en: Gödel's incompleteness theorems
   variants:
     - 哥德尔不完全性定理
@@ -14,6 +14,7 @@ concept:
     - 歌德尔不完备定理
     - 哥德尔不完备性定理
     - 哥德爾不完備定理
+    - 哥德尔不完备定理
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哥德尔不完备定理** · **Gödel's incompleteness theorems**
+**Gödel不完备定理** · **Gödel's incompleteness theorems**
 
 数学基础与逻辑 / Foundations and logic
 

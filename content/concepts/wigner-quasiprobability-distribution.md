@@ -1,14 +1,15 @@
 ---
-title: 维格纳准概率分布 / Wigner quasiprobability distribution
-description: 维格纳准概率分布 — Wigner quasiprobability distribution。中英文名称、参考来源与关联词条。
+title: Wigner准概率分布 / Wigner quasiprobability distribution
+description: Wigner准概率分布 — Wigner quasiprobability distribution。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wigner-quasiprobability-distribution
-  zh: 维格纳准概率分布
+  zh: Wigner准概率分布
   en: Wigner quasiprobability distribution
   variants:
     - 維格納準概率分佈
+    - 维格纳准概率分布
   subjects:
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维格纳准概率分布** · **Wigner quasiprobability distribution**
+**Wigner准概率分布** · **Wigner quasiprobability distribution**
 
 数学物理与量子引力 / Mathematical physics and quantum gravity
 

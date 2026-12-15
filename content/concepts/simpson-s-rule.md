@@ -1,11 +1,11 @@
 ---
-title: 辛普森积分法 / Simpson's rule
-description: 辛普森积分法 — Simpson's rule。中英文名称、参考来源与关联词条。
+title: Simpson积分法 / Simpson's rule
+description: Simpson积分法 — Simpson's rule。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: simpson-s-rule
-  zh: 辛普森积分法
+  zh: Simpson积分法
   en: Simpson's rule
   variants:
     - 辛普森法则
@@ -19,6 +19,7 @@ concept:
     - Simpson's 3/8 rule
     - composite Simpson's rule
     - 辛普森積分法
+    - 辛普森积分法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -27,7 +28,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**辛普森积分法** · **Simpson's rule**
+**Simpson积分法** · **Simpson's rule**
 
 数值分析与优化 / Numerical analysis and optimization
 

@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第五问题 / Hilbert's fifth problem
-description: 希尔伯特第五问题 — Hilbert's fifth problem。中英文名称、参考来源与关联词条。
+title: Hilbert第五问题 / Hilbert's fifth problem
+description: Hilbert第五问题 — Hilbert's fifth problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-fifth-problem
-  zh: 希尔伯特第五问题
+  zh: Hilbert第五问题
   en: Hilbert's fifth problem
   variants:
     - 希爾伯特第五問題
+    - 希尔伯特第五问题
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第五问题** · **Hilbert's fifth problem**
+**Hilbert第五问题** · **Hilbert's fifth problem**
 
 几何学 / Geometry
 

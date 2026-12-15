@@ -1,15 +1,16 @@
 ---
-title: 汉明码 / Hamming code
-description: 汉明码 — Hamming code。中英文名称、参考来源与关联词条。
+title: Hamming码 / Hamming code
+description: Hamming码 — Hamming code。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hamming-code
-  zh: 汉明码
+  zh: Hamming码
   en: Hamming code
   variants:
     - 海明码
     - 漢明碼
+    - 汉明码
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**汉明码** · **Hamming code**
+**Hamming码** · **Hamming code**
 
 数论 / Number theory
 

@@ -1,16 +1,17 @@
 ---
-title: 玻恩-奥本海默近似 / Born–Oppenheimer approximation
-description: 玻恩-奥本海默近似 — Born–Oppenheimer approximation。中英文名称、参考来源与关联词条。
+title: Born–Oppenheimer近似 / Born–Oppenheimer approximation
+description: Born–Oppenheimer近似 — Born–Oppenheimer approximation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: bornoppenheimer-approximation
-  zh: 玻恩-奥本海默近似
+  zh: Born–Oppenheimer近似
   en: Born–Oppenheimer approximation
   variants:
     - Born-Oppenheimer approximation
     - Adiabatic approximation
     - 玻恩-奧本海默近似
+    - 玻恩-奥本海默近似
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
     - 数值分析与优化 / Numerical analysis and optimization
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻恩-奥本海默近似** · **Born–Oppenheimer approximation**
+**Born–Oppenheimer近似** · **Born–Oppenheimer approximation**
 
 经典力学与连续介质 / Classical and continuum mechanics · 数值分析与优化 / Numerical analysis and optimization
 

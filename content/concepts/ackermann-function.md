@@ -1,14 +1,15 @@
 ---
-title: 阿克曼函数 / Ackermann function
-description: 阿克曼函数 — Ackermann function。中英文名称、参考来源与关联词条。
+title: Ackermann函数 / Ackermann function
+description: Ackermann函数 — Ackermann function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ackermann-function
-  zh: 阿克曼函数
+  zh: Ackermann函数
   en: Ackermann function
   variants:
     - 阿克曼函數
+    - 阿克曼函数
   subjects:
     - 分析学 / Analysis
     - 数学基础与逻辑 / Foundations and logic
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿克曼函数** · **Ackermann function**
+**Ackermann函数** · **Ackermann function**
 
 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic
 

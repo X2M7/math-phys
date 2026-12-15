@@ -1,15 +1,16 @@
 ---
-title: 山边问题 / Yamabe problem
-description: 山边问题 — Yamabe problem。中英文名称、参考来源与关联词条。
+title: Yamabe问题 / Yamabe problem
+description: Yamabe问题 — Yamabe problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: yamabe-problem
-  zh: 山边问题
+  zh: Yamabe问题
   en: Yamabe problem
   variants:
     - Yamabe conjecture
     - 山邊問題
+    - 山边问题
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**山边问题** · **Yamabe problem**
+**Yamabe问题** · **Yamabe problem**
 
 几何学 / Geometry
 

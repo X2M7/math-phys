@@ -1,11 +1,11 @@
 ---
-title: 爱因斯坦-波多尔斯基-罗森佯谬 / Einstein–Podolsky–Rosen paradox
-description: 爱因斯坦-波多尔斯基-罗森佯谬 — Einstein–Podolsky–Rosen paradox。中英文名称、参考来源与关联词条。
+title: Einstein–Podolsky–Rosen佯谬 / Einstein–Podolsky–Rosen paradox
+description: Einstein–Podolsky–Rosen佯谬 — Einstein–Podolsky–Rosen paradox。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: einsteinpodolskyrosen-paradox
-  zh: 爱因斯坦-波多尔斯基-罗森佯谬
+  zh: Einstein–Podolsky–Rosen佯谬
   en: Einstein–Podolsky–Rosen paradox
   variants:
     - 爱因斯坦-波多尔斯基-罗森悖论
@@ -26,6 +26,7 @@ concept:
     - 愛因斯坦-波多爾斯基-羅森悖論
     - EPR paradox
     - 愛因斯坦-波多爾斯基-羅森佯謬
+    - 爱因斯坦-波多尔斯基-罗森佯谬
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -34,7 +35,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**爱因斯坦-波多尔斯基-罗森佯谬** · **Einstein–Podolsky–Rosen paradox**
+**Einstein–Podolsky–Rosen佯谬** · **Einstein–Podolsky–Rosen paradox**
 
 量子力学与量子信息 / Quantum mechanics and information
 

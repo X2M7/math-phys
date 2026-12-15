@@ -1,15 +1,16 @@
 ---
-title: 薛丁格绘景 / Schrödinger picture
-description: 薛丁格绘景 — Schrödinger picture。中英文名称、参考来源与关联词条。
+title: Schrödinger绘景 / Schrödinger picture
+description: Schrödinger绘景 — Schrödinger picture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: schrodinger-picture
-  zh: 薛丁格绘景
+  zh: Schrödinger绘景
   en: Schrödinger picture
   variants:
     - Schroedinger picture
     - 薛丁格繪景
+    - 薛丁格绘景
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**薛丁格绘景** · **Schrödinger picture**
+**Schrödinger绘景** · **Schrödinger picture**
 
 量子力学与量子信息 / Quantum mechanics and information
 

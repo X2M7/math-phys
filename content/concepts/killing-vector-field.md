@@ -1,11 +1,11 @@
 ---
-title: 基灵矢量场 / Killing vector field
-description: 基灵矢量场 — Killing vector field。中英文名称、参考来源与关联词条。
+title: Killing矢量场 / Killing vector field
+description: Killing矢量场 — Killing vector field。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: killing-vector-field
-  zh: 基灵矢量场
+  zh: Killing矢量场
   en: Killing vector field
   variants:
     - 基灵向量场
@@ -18,6 +18,7 @@ concept:
     - Killing field
     - infinitesimal isometry
     - KVF
+    - 基灵矢量场
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -26,7 +27,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**基灵矢量场** · **Killing vector field**
+**Killing矢量场** · **Killing vector field**
 
 几何学 / Geometry
 

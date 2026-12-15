@@ -1,16 +1,16 @@
 ---
-title: 夏皮罗引理 / Shapiro's lemma
-description: 夏皮罗引理 — Shapiro's lemma。中英文名称、参考来源与关联词条。
+title: Shapiro引理 / Shapiro's lemma
+description: Shapiro引理 — Shapiro's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: shapiro-s-lemma
-  zh: 夏皮罗引理
+  zh: Shapiro引理
   en: Shapiro's lemma
   variants:
-    - Shapiro引理
     - Eckmann–Shapiro lemma
     - 夏皮羅引理
+    - 夏皮罗引理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**夏皮罗引理** · **Shapiro's lemma**
+**Shapiro引理** · **Shapiro's lemma**
 
 代数 / Algebra
 

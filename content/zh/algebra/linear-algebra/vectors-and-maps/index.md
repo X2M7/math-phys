@@ -62,7 +62,7 @@ treeConcepts:
 ## 概念词条
 
 - [向量空间 / Vector space](/concepts/vector-space)
-- [向量 / Euclidean vector](/concepts/euclidean-vector)
+- [Euclid向量 / Euclidean vector](/concepts/euclidean-vector)
 - [标量 (数学) / Scalar (mathematics)](/concepts/scalar-mathematics)
 - [线性组合 / Linear combination](/concepts/linear-combination)
 - [线性无关 / Linear independence](/concepts/linear-independence)
@@ -77,7 +77,7 @@ treeConcepts:
 - [维度 / Dimension](/concepts/dimension)
 - [直和 / Direct sum](/concepts/direct-sum)
 - [对偶空间 / Dual space](/concepts/dual-space)
-- [欧几里得空间 / Euclidean space](/concepts/euclidean-space)
+- [Euclid空间 / Euclidean space](/concepts/euclidean-space)
 - [标记 (线性代数) / Flag (linear algebra)](/concepts/flag-linear-algebra)
 - [超平面 / Hyperplane](/concepts/hyperplane)
 - [不变子空间 / Invariant subspace](/concepts/invariant-subspace)

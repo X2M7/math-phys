@@ -1,16 +1,17 @@
 ---
-title: 柯西-利普希茨定理 / Picard–Lindelöf theorem
-description: 柯西-利普希茨定理 — Picard–Lindelöf theorem。中英文名称、参考来源与关联词条。
+title: Picard–Lindelöf定理 / Picard–Lindelöf theorem
+description: Picard–Lindelöf定理 — Picard–Lindelöf theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: picardlindelof-theorem
-  zh: 柯西-利普希茨定理
+  zh: Picard–Lindelöf定理
   en: Picard–Lindelöf theorem
   variants:
     - 柯西－利普希茨定理
     - Picard's existence theorem
     - Cauchy–Lipschitz theorem
+    - 柯西-利普希茨定理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西-利普希茨定理** · **Picard–Lindelöf theorem**
+**Picard–Lindelöf定理** · **Picard–Lindelöf theorem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,14 +1,15 @@
 ---
-title: 梅西积 / Massey product
-description: 梅西积 — Massey product。中英文名称、参考来源与关联词条。
+title: Massey积 / Massey product
+description: Massey积 — Massey product。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: massey-product
-  zh: 梅西积
+  zh: Massey积
   en: Massey product
   variants:
     - 梅西積
+    - 梅西积
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**梅西积** · **Massey product**
+**Massey积** · **Massey product**
 
 几何学 / Geometry · 拓扑学 / Topology
 

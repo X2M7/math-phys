@@ -1,14 +1,15 @@
 ---
-title: 朗道尔公式 / Landauer formula
-description: 朗道尔公式 — Landauer formula。中英文名称、参考来源与关联词条。
+title: Landauer公式 / Landauer formula
+description: Landauer公式 — Landauer formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: landauer-formula
-  zh: 朗道尔公式
+  zh: Landauer公式
   en: Landauer formula
   variants:
     - Laundauer formula
+    - 朗道尔公式
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**朗道尔公式** · **Landauer formula**
+**Landauer公式** · **Landauer formula**
 
 量子力学与量子信息 / Quantum mechanics and information
 
@@ -30,7 +31,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**朗道尔公式**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**朗道尔公式**。
 
 - [术语在线：《物理学名词》（2019，第三版）—朗道尔公式](https://www.termonline.cn/wordDetail?base=1&subject=de9d227026ac11ee9edcb068e6519520&termName=%E6%9C%97%E9%81%93%E5%B0%94%E5%85%AC%E5%BC%8F)（全国科学技术名词审定委员会）。来源原译名：朗道尔公式；原文英文：Landauer formula。定位：术语编码 08\.3473；物理学\_凝聚态物理学\_特殊物相与极端条件；公布年度 2019；记录 ID de9d227026ac11ee9edcb068e6519520。
 

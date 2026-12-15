@@ -1,15 +1,16 @@
 ---
-title: 卡恩-希利亚德方程 / Cahn–Hilliard equation
-description: 卡恩-希利亚德方程 — Cahn–Hilliard equation。中英文名称、参考来源与关联词条。
+title: Cahn–Hilliard方程 / Cahn–Hilliard equation
+description: Cahn–Hilliard方程 — Cahn–Hilliard equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cahnhilliard-equation
-  zh: 卡恩-希利亚德方程
+  zh: Cahn–Hilliard方程
   en: Cahn–Hilliard equation
   variants:
     - Cahn-Hilliard equation
     - 卡恩-希利亞德方程
+    - 卡恩-希利亚德方程
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**卡恩-希利亚德方程** · **Cahn–Hilliard equation**
+**Cahn–Hilliard方程** · **Cahn–Hilliard equation**
 
 微分方程与动力系统 / Differential equations and dynamics
 

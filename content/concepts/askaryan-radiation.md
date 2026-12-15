@@ -1,15 +1,16 @@
 ---
-title: 阿斯卡莱恩效应 / Askaryan radiation
-description: 阿斯卡莱恩效应 — Askaryan radiation。中英文名称、参考来源与关联词条。
+title: Askaryan效应 / Askaryan radiation
+description: Askaryan效应 — Askaryan radiation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: askaryan-radiation
-  zh: 阿斯卡莱恩效应
+  zh: Askaryan效应
   en: Askaryan radiation
   variants:
     - Askaryan effect
     - 阿斯卡萊恩效應
+    - 阿斯卡莱恩效应
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿斯卡莱恩效应** · **Askaryan radiation**
+**Askaryan效应** · **Askaryan radiation**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

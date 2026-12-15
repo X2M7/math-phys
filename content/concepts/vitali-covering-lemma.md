@@ -1,14 +1,15 @@
 ---
-title: 维塔利覆盖引理 / Vitali covering lemma
-description: 维塔利覆盖引理 — Vitali covering lemma。中英文名称、参考来源与关联词条。
+title: Vitali覆盖引理 / Vitali covering lemma
+description: Vitali覆盖引理 — Vitali covering lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: vitali-covering-lemma
-  zh: 维塔利覆盖引理
+  zh: Vitali覆盖引理
   en: Vitali covering lemma
   variants:
     - 維塔利覆蓋引理
+    - 维塔利覆盖引理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维塔利覆盖引理** · **Vitali covering lemma**
+**Vitali覆盖引理** · **Vitali covering lemma**
 
 分析学 / Analysis
 

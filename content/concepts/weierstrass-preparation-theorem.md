@@ -1,14 +1,15 @@
 ---
-title: 魏尔斯特拉斯预备定理 / Weierstrass preparation theorem
-description: 魏尔斯特拉斯预备定理 — Weierstrass preparation theorem。中英文名称、参考来源与关联词条。
+title: Weierstrass预备定理 / Weierstrass preparation theorem
+description: Weierstrass预备定理 — Weierstrass preparation theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weierstrass-preparation-theorem
-  zh: 魏尔斯特拉斯预备定理
+  zh: Weierstrass预备定理
   en: Weierstrass preparation theorem
   variants:
     - 魏爾斯特拉斯預備定理
+    - 魏尔斯特拉斯预备定理
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏尔斯特拉斯预备定理** · **Weierstrass preparation theorem**
+**Weierstrass预备定理** · **Weierstrass preparation theorem**
 
 代数 / Algebra
 

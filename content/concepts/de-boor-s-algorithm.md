@@ -1,15 +1,15 @@
 ---
-title: 德布尔算法 / De Boor's algorithm
-description: 德布尔算法 — De Boor's algorithm。中英文名称、参考来源与关联词条。
+title: De Boor算法 / De Boor's algorithm
+description: De Boor算法 — De Boor's algorithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: de-boor-s-algorithm
-  zh: 德布尔算法
+  zh: De Boor算法
   en: De Boor's algorithm
   variants:
-    - De Boor算法
     - 德布爾算法
+    - 德布尔算法
   subjects:
     - 数值分析与优化 / Numerical analysis and optimization
 dictionarySource:
@@ -18,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**德布尔算法** · **De Boor's algorithm**
+**De Boor算法** · **De Boor's algorithm**
 
 数值分析与优化 / Numerical analysis and optimization
 

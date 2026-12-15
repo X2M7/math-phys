@@ -1,14 +1,15 @@
 ---
-title: 高斯自由场 / Gaussian free field
-description: 高斯自由场 — Gaussian free field。中英文名称、参考来源与关联词条。
+title: Gauss自由场 / Gaussian free field
+description: Gauss自由场 — Gaussian free field。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: gaussian-free-field
-  zh: 高斯自由场
+  zh: Gauss自由场
   en: Gaussian free field
   variants:
     - 高斯自由場
+    - 高斯自由场
   subjects:
     - 概率与统计 / Probability and statistics
     - 热力学与统计物理 / Thermodynamics and statistical physics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯自由场** · **Gaussian free field**
+**Gauss自由场** · **Gaussian free field**
 
 概率与统计 / Probability and statistics · 热力学与统计物理 / Thermodynamics and statistical physics
 

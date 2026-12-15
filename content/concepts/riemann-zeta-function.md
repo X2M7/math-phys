@@ -1,11 +1,11 @@
 ---
-title: 黎曼ζ函数 / Riemann zeta function
-description: 黎曼ζ函数 — Riemann zeta function。中英文名称、参考来源与关联词条。
+title: Riemannζ函数 / Riemann zeta function
+description: Riemannζ函数 — Riemann zeta function。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemann-zeta-function
-  zh: 黎曼ζ函数
+  zh: Riemannζ函数
   en: Riemann zeta function
   variants:
     - 黎曼zeta函数
@@ -13,6 +13,7 @@ concept:
     - Euler-Riemann zeta function
     - zeta function
     - 黎曼ζ函數
+    - 黎曼ζ函数
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼ζ函数** · **Riemann zeta function**
+**Riemannζ函数** · **Riemann zeta function**
 
 数论 / Number theory
 

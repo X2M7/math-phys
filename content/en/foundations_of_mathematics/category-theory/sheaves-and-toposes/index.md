@@ -40,11 +40,11 @@ This branch and its subdivisions contain **6 concepts**.
 ## Concept entries
 
 - [Presheaf (category theory) / 预层 (范畴论)](/concepts/presheaf-category-theory)
-- [Grothendieck topology / 格罗滕迪克拓扑](/concepts/grothendieck-topology)
+- [Grothendieck topology / Grothendieck拓扑](/concepts/grothendieck-topology)
 - [Topos / 拓扑斯](/concepts/topos)
 - [Stack (mathematics) / 叠 (数学)](/concepts/stack-mathematics)
 - [Constant sheaf / 常层](/concepts/constant-sheaf)
-- [Grothendieck's Galois theory / 格罗滕迪克伽罗瓦理论](/concepts/grothendieck-s-galois-theory)
+- [Grothendieck's Galois theory / Grothendieck的Galois理论](/concepts/grothendieck-s-galois-theory)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

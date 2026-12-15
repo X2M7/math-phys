@@ -1,15 +1,16 @@
 ---
-title: 哈勃–勒梅特定律 / Hubble's law
-description: 哈勃–勒梅特定律 — Hubble's law。中英文名称、参考来源与关联词条。
+title: Hubble–Lemaître定律 / Hubble's law
+description: Hubble–Lemaître定律 — Hubble's law。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hubble-s-law
-  zh: 哈勃–勒梅特定律
+  zh: Hubble–Lemaître定律
   en: Hubble's law
   variants:
     - Hubble–Lemaître law
     - Hubble law
+    - 哈勃–勒梅特定律
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈勃–勒梅特定律** · **Hubble's law**
+**Hubble–Lemaître定律** · **Hubble's law**
 
 宇宙学 / Cosmology
 

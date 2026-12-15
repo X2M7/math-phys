@@ -1,11 +1,11 @@
 ---
-title: 默比乌斯反演公式 / Möbius inversion formula
-description: 默比乌斯反演公式 — Möbius inversion formula。中英文名称、参考来源与关联词条。
+title: Möbius反演公式 / Möbius inversion formula
+description: Möbius反演公式 — Möbius inversion formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: mobius-inversion-formula
-  zh: 默比乌斯反演公式
+  zh: Möbius反演公式
   en: Möbius inversion formula
   variants:
     - 默比乌斯反转公式
@@ -14,6 +14,7 @@ concept:
     - 莫比乌斯反演公式
     - 默比乌斯倒置算法
     - 默比烏斯反演公式
+    - 默比乌斯反演公式
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**默比乌斯反演公式** · **Möbius inversion formula**
+**Möbius反演公式** · **Möbius inversion formula**
 
 离散数学 / Discrete mathematics
 

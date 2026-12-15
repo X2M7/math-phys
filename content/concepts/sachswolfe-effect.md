@@ -1,16 +1,17 @@
 ---
-title: 萨克斯-沃尔夫效应 / Sachs–Wolfe effect
-description: 萨克斯-沃尔夫效应 — Sachs–Wolfe effect。中英文名称、参考来源与关联词条。
+title: Sachs–Wolfe效应 / Sachs–Wolfe effect
+description: Sachs–Wolfe效应 — Sachs–Wolfe effect。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: sachswolfe-effect
-  zh: 萨克斯-沃尔夫效应
+  zh: Sachs–Wolfe效应
   en: Sachs–Wolfe effect
   variants:
     - 薩克斯-瓦福效應
     - Sachs-Wolfe effect
     - 薩克斯-沃爾夫效應
+    - 萨克斯-沃尔夫效应
   subjects:
     - 宇宙学 / Cosmology
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**萨克斯-沃尔夫效应** · **Sachs–Wolfe effect**
+**Sachs–Wolfe效应** · **Sachs–Wolfe effect**
 
 宇宙学 / Cosmology
 

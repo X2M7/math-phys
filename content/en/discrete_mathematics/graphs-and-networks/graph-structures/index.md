@@ -57,7 +57,7 @@ This branch and its subdivisions contain **18 concepts**.
 - [Multigraph / 重图](/concepts/multigraph)
 - [Hypergraph / 超图](/concepts/hypergraph)
 - [Graph isomorphism / 图同构](/concepts/graph-isomorphism)
-- [Cayley graph / 凯莱图](/concepts/cayley-graph)
+- [Cayley graph / Cayley图](/concepts/cayley-graph)
 - [Cycle graph (algebra) / 环图](/concepts/cycle-graph-algebra)
 - [Graph homomorphism / 图同态](/concepts/graph-homomorphism)
 - [Graph minor / 图子式](/concepts/graph-minor)

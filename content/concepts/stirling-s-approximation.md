@@ -1,21 +1,21 @@
 ---
-title: 史特灵公式 / Stirling's approximation
-description: 史特灵公式 — Stirling's approximation。中英文名称、参考来源与关联词条。
+title: Stirling公式 / Stirling's approximation
+description: Stirling公式 — Stirling's approximation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: stirling-s-approximation
-  zh: 史特灵公式
+  zh: Stirling公式
   en: Stirling's approximation
   variants:
     - 斯特灵公式
     - 斯特靈公式
     - Stirling近似公式
     - 斯特靈近似公式
-    - Stirling公式
     - 斯特林公式
     - Stirling's formula
     - 史特靈公式
+    - 史特灵公式
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -24,7 +24,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**史特灵公式** · **Stirling's approximation**
+**Stirling公式** · **Stirling's approximation**
 
 数论 / Number theory
 

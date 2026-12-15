@@ -1,20 +1,20 @@
 ---
-title: 勒让德多项式 / Legendre polynomials
-description: 勒让德多项式 — Legendre polynomials。中英文名称、参考来源与关联词条。
+title: Legendre多项式 / Legendre polynomials
+description: Legendre多项式 — Legendre polynomials。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: legendre-polynomials
-  zh: 勒让德多项式
+  zh: Legendre多项式
   en: Legendre polynomials
   variants:
     - 勒让德方程
     - 勒壤得多項式
     - 勒让德微分方程
-    - Legendre多项式
     - 勒讓德多項式
     - Legendre polynomial
     - legendre polynomials
+    - 勒让德多项式
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -23,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**勒让德多项式** · **Legendre polynomials**
+**Legendre多项式** · **Legendre polynomials**
 
 微分方程与动力系统 / Differential equations and dynamics
 

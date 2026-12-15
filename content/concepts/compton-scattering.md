@@ -1,14 +1,15 @@
 ---
-title: 康普顿散射 / Compton scattering
-description: 康普顿散射 — Compton scattering。中英文名称、参考来源与关联词条。
+title: Compton散射 / Compton scattering
+description: Compton散射 — Compton scattering。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: compton-scattering
-  zh: 康普顿散射
+  zh: Compton散射
   en: Compton scattering
   variants:
     - 康普頓散射
+    - 康普顿散射
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**康普顿散射** · **Compton scattering**
+**Compton散射** · **Compton scattering**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

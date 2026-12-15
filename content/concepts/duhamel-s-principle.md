@@ -1,14 +1,15 @@
 ---
-title: 杜哈梅原理 / Duhamel's principle
-description: 杜哈梅原理 — Duhamel's principle。中英文名称、参考来源与关联词条。
+title: Duhamel原理 / Duhamel's principle
+description: Duhamel原理 — Duhamel's principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: duhamel-s-principle
-  zh: 杜哈梅原理
+  zh: Duhamel原理
   en: Duhamel's principle
   variants:
     - 齐次化原理
+    - 杜哈梅原理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 电磁学与光学 / Electromagnetism and optics
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**杜哈梅原理** · **Duhamel's principle**
+**Duhamel原理** · **Duhamel's principle**
 
 微分方程与动力系统 / Differential equations and dynamics · 电磁学与光学 / Electromagnetism and optics
 

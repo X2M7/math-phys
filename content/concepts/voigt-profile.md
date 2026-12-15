@@ -1,14 +1,15 @@
 ---
-title: 福格特函数 / Voigt profile
-description: 福格特函数 — Voigt profile。中英文名称、参考来源与关联词条。
+title: Voigt函数 / Voigt profile
+description: Voigt函数 — Voigt profile。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: voigt-profile
-  zh: 福格特函数
+  zh: Voigt函数
   en: Voigt profile
   variants:
     - 福格特函數
+    - 福格特函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**福格特函数** · **Voigt profile**
+**Voigt函数** · **Voigt profile**
 
 分析学 / Analysis
 

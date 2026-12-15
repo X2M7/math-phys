@@ -1,17 +1,18 @@
 ---
-title: 泡利矩阵 / Pauli matrices
-description: 泡利矩阵 — Pauli matrices。中英文名称、参考来源与关联词条。
+title: Pauli矩阵 / Pauli matrices
+description: Pauli矩阵 — Pauli matrices。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pauli-matrices
-  zh: 泡利矩阵
+  zh: Pauli矩阵
   en: Pauli matrices
   variants:
     - 包立矩陣
     - 庖利矩陣
     - Pauli matrix
     - 泡利矩陣
+    - 泡利矩阵
   subjects:
     - 几何学 / Geometry
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**泡利矩阵** · **Pauli matrices**
+**Pauli矩阵** · **Pauli matrices**
 
 几何学 / Geometry · 数学物理与量子引力 / Mathematical physics and quantum gravity · 量子力学与量子信息 / Quantum mechanics and information
 

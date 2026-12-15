@@ -1,15 +1,16 @@
 ---
-title: 皮卡德群 / Picard group
-description: 皮卡德群 — Picard group。中英文名称、参考来源与关联词条。
+title: Picard群 / Picard group
+description: Picard群 — Picard group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: picard-group
-  zh: 皮卡德群
+  zh: Picard群
   en: Picard group
   variants:
     - Picard variety
     - Picard scheme
+    - 皮卡德群
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**皮卡德群** · **Picard group**
+**Picard群** · **Picard group**
 
 几何学 / Geometry
 

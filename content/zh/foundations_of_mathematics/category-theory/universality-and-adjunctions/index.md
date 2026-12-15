@@ -56,7 +56,7 @@ treeConcepts:
 - [积 (范畴论) / Product (category theory)](/concepts/product-category-theory)
 - [伴随函子 / Adjoint functors](/concepts/adjoint-functors)
 - [可表函子 / Representable functor](/concepts/representable-functor)
-- [米田引理 / Yoneda lemma](/concepts/yoneda-lemma)
+- [Yoneda引理 / Yoneda lemma](/concepts/yoneda-lemma)
 - [单子 (范畴论) / Monad (category theory)](/concepts/monad-category-theory)
 - [锥 (范畴论) / Cone (category theory)](/concepts/cone-category-theory)
 - [对偶 (数学) / Duality (mathematics)](/concepts/duality-mathematics)

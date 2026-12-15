@@ -13,7 +13,7 @@ treeNode: physics-mechanics-newtonian
 treePathZh:
   - 物理学
   - 经典力学与连续介质
-  - 牛顿动力学与守恒定律
+  - Newton动力学与守恒定律
 treePathEn:
   - Physics
   - Classical and continuum mechanics
@@ -75,7 +75,7 @@ This branch and its subdivisions contain **42 concepts**.
 
 ## Concept entries
 
-- [Newton's laws of motion / 牛顿运动定律](/concepts/newton-s-laws-of-motion)
+- [Newton's laws of motion / Newton运动定律](/concepts/newton-s-laws-of-motion)
 - [Mass / 质量](/concepts/mass)
 - [Force / 力](/concepts/force)
 - [Momentum / 动量](/concepts/momentum)
@@ -89,7 +89,7 @@ This branch and its subdivisions contain **42 concepts**.
 - [Constant of motion / 运动常数](/concepts/constant-of-motion)
 - [Elastic collision / 弹性碰撞](/concepts/elastic-collision)
 - [Equations of motion / 运动方程](/concepts/equations-of-motion)
-- [Euler's Disk / 欧拉盘](/concepts/euler-s-disk)
+- [Euler's Disk / Euler盘](/concepts/euler-s-disk)
 - [Free particle / 自由粒子](/concepts/free-particle)
 - [Friction / 摩擦力](/concepts/friction)
 - [Impulse (physics) / 冲量](/concepts/impulse-physics)
@@ -98,9 +98,9 @@ This branch and its subdivisions contain **42 concepts**.
 - [Kinetic energy / 动能](/concepts/kinetic-energy)
 - [Moment of inertia / 转动惯量](/concepts/moment-of-inertia)
 - [Multibody system / 多体系统](/concepts/multibody-system)
-- [Newton's theorem of revolving orbits / 牛顿旋转轨道定理](/concepts/newton-s-theorem-of-revolving-orbits)
-- [Newton-second / 牛顿秒](/concepts/newton-second)
-- [Norton's dome / 诺顿穹顶](/concepts/norton-s-dome)
+- [Newton's theorem of revolving orbits / Newton旋转轨道定理](/concepts/newton-s-theorem-of-revolving-orbits)
+- [Newton-second / Newton秒](/concepts/newton-second)
+- [Norton's dome / Norton穹顶](/concepts/norton-s-dome)
 - [Perpendicular axis theorem / 垂直轴定理](/concepts/perpendicular-axis-theorem)
 - [Point particle / 点粒子](/concepts/point-particle)
 - [Potential energy / 势能](/concepts/potential-energy)
@@ -114,7 +114,7 @@ This branch and its subdivisions contain **42 concepts**.
 - [Tippe top / 倒立陀螺](/concepts/tippe-top)
 - [Torque / 力矩](/concepts/torque)
 - [Variable-mass system / 变质量系](/concepts/variable-mass-system)
-- [Varignon's theorem (mechanics) / 伐里农定理 (力学)](/concepts/varignon-s-theorem-mechanics)
+- [Varignon's theorem (mechanics) / Varignon定理 (力学)](/concepts/varignon-s-theorem-mechanics)
 - [Vis viva / 活力](/concepts/vis-viva)
 - [Work (physics) / 功](/concepts/work-physics)
 

@@ -1,14 +1,15 @@
 ---
-title: 度规函数 / Minkowski functional
-description: 度规函数 — Minkowski functional。中英文名称、参考来源与关联词条。
+title: Minkowski泛函 / Minkowski functional
+description: Minkowski泛函 — Minkowski functional。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: minkowski-functional
-  zh: 度规函数
+  zh: Minkowski泛函
   en: Minkowski functional
   variants:
     - 度規函數
+    - 度规函数
   subjects:
     - 分析学 / Analysis
     - 数值分析与优化 / Numerical analysis and optimization
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**度规函数** · **Minkowski functional**
+**Minkowski泛函** · **Minkowski functional**
 
 分析学 / Analysis · 数值分析与优化 / Numerical analysis and optimization
 

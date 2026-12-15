@@ -57,7 +57,7 @@ This branch and its subdivisions contain **20 concepts**.
 - [Random variable / 随机变量](/concepts/random-variable)
 - [Expected value / 期望值](/concepts/expected-value)
 - [Almost surely / 几乎必然](/concepts/almost-surely)
-- [Bayes' theorem / 贝叶斯定理](/concepts/bayes-theorem)
+- [Bayes' theorem / Bayes定理](/concepts/bayes-theorem)
 - [Collectively exhaustive events / 互补事件](/concepts/collectively-exhaustive-events)
 - [Conditional expectation / 条件期望](/concepts/conditional-expectation)
 - [Conditional probability / 条件概率](/concepts/conditional-probability)

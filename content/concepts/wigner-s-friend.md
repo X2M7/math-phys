@@ -1,14 +1,15 @@
 ---
-title: 维格纳的友人 / Wigner's friend
-description: 维格纳的友人 — Wigner's friend。中英文名称、参考来源与关联词条。
+title: Wigner的友人 / Wigner's friend
+description: Wigner的友人 — Wigner's friend。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wigner-s-friend
-  zh: 维格纳的友人
+  zh: Wigner的友人
   en: Wigner's friend
   variants:
     - 維格納的友人
+    - 维格纳的友人
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维格纳的友人** · **Wigner's friend**
+**Wigner的友人** · **Wigner's friend**
 
 量子力学与量子信息 / Quantum mechanics and information
 

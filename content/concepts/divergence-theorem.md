@@ -1,11 +1,11 @@
 ---
-title: 高斯散度定理 / Divergence theorem
-description: 高斯散度定理 — Divergence theorem。中英文名称、参考来源与关联词条。
+title: Gauss散度定理 / Divergence theorem
+description: Gauss散度定理 — Divergence theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: divergence-theorem
-  zh: 高斯散度定理
+  zh: Gauss散度定理
   en: Divergence theorem
   variants:
     - 散度定理
@@ -13,6 +13,7 @@ concept:
     - divergence theorem
     - Gauss's theorem
     - Ostrogradsky's theorem
+    - 高斯散度定理
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**高斯散度定理** · **Divergence theorem**
+**Gauss散度定理** · **Divergence theorem**
 
 分析学 / Analysis
 

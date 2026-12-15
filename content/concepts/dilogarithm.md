@@ -1,17 +1,18 @@
 ---
-title: 斯盆司函数 / Dilogarithm
-description: 斯盆司函数 — Dilogarithm。中英文名称、参考来源与关联词条。
+title: Spence函数 / Dilogarithm
+description: Spence函数 — Dilogarithm。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dilogarithm
-  zh: 斯盆司函数
+  zh: Spence函数
   en: Dilogarithm
   variants:
     - 二重对数函数
     - Spence's function
     - dilogarithm
     - 斯盆司函數
+    - 斯盆司函数
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -20,7 +21,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**斯盆司函数** · **Dilogarithm**
+**Spence函数** · **Dilogarithm**
 
 分析学 / Analysis
 

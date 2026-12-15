@@ -1,16 +1,17 @@
 ---
-title: 魏尔施特拉斯判别法 / Weierstrass M-test
-description: 魏尔施特拉斯判别法 — Weierstrass M-test。中英文名称、参考来源与关联词条。
+title: Weierstrass判别法 / Weierstrass M-test
+description: Weierstrass判别法 — Weierstrass M-test。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: weierstrass-m-test
-  zh: 魏尔施特拉斯判别法
+  zh: Weierstrass判别法
   en: Weierstrass M-test
   variants:
     - 魏尔斯特拉斯判别法
     - 魏爾施特拉斯判別法
     - 魏爾斯特拉斯判別法
+    - 魏尔施特拉斯判别法
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**魏尔施特拉斯判别法** · **Weierstrass M-test**
+**Weierstrass判别法** · **Weierstrass M-test**
 
 分析学 / Analysis
 

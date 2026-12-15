@@ -1,16 +1,17 @@
 ---
-title: 波利亚计数定理 / Pólya enumeration theorem
-description: 波利亚计数定理 — Pólya enumeration theorem。中英文名称、参考来源与关联词条。
+title: Pólya计数定理 / Pólya enumeration theorem
+description: Pólya计数定理 — Pólya enumeration theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: polya-enumeration-theorem
-  zh: 波利亚计数定理
+  zh: Pólya计数定理
   en: Pólya enumeration theorem
   variants:
     - Polya enumeration theorem
     - Redfield–Pólya theorem
     - 波利亞計數定理
+    - 波利亚计数定理
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**波利亚计数定理** · **Pólya enumeration theorem**
+**Pólya计数定理** · **Pólya enumeration theorem**
 
 离散数学 / Discrete mathematics
 

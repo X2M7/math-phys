@@ -1,17 +1,17 @@
 ---
-title: 李群 / Lie group
-description: 李群 — Lie group。中英文名称、参考来源与关联词条。
+title: Lie群 / Lie group
+description: Lie群 — Lie group。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-group
-  zh: 李群
+  zh: Lie群
   en: Lie group
   variants:
     - 李氏群
     - 幂零李群
-    - Lie群
     - 矩陣李群
+    - 李群
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李群** · **Lie group**
+**Lie群** · **Lie group**
 
 几何学 / Geometry
 

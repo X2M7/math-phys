@@ -1,15 +1,16 @@
 ---
-title: 哈代-李特尔伍德第二猜想 / Second Hardy–Littlewood conjecture
-description: 哈代-李特尔伍德第二猜想 — Second Hardy–Littlewood conjecture。中英文名称、参考来源与关联词条。
+title: Hardy–Littlewood第二猜想 / Second Hardy–Littlewood conjecture
+description: Hardy–Littlewood第二猜想 — Second Hardy–Littlewood conjecture。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: second-hardylittlewood-conjecture
-  zh: 哈代-李特尔伍德第二猜想
+  zh: Hardy–Littlewood第二猜想
   en: Second Hardy–Littlewood conjecture
   variants:
     - 哈代－李特尔伍德第二猜想
     - 哈代-李特爾伍德第二猜想
+    - 哈代-李特尔伍德第二猜想
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈代-李特尔伍德第二猜想** · **Second Hardy–Littlewood conjecture**
+**Hardy–Littlewood第二猜想** · **Second Hardy–Littlewood conjecture**
 
 数论 / Number theory
 

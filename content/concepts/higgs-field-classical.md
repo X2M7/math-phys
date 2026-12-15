@@ -1,15 +1,16 @@
 ---
-title: 希格斯场 / Higgs field (classical)
-description: 希格斯场 — Higgs field (classical)。中英文名称、参考来源与关联词条。
+title: Higgs场 / Higgs field (classical)
+description: Higgs场 — Higgs field (classical)。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: higgs-field-classical
-  zh: 希格斯场
+  zh: Higgs场
   en: Higgs field (classical)
   variants:
     - Higgs field
     - 希格斯場
+    - 希格斯场
   subjects:
     - 量子场论与粒子物理 / Quantum field theory and particles
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希格斯场** · **Higgs field \(classical\)**
+**Higgs场** · **Higgs field \(classical\)**
 
 量子场论与粒子物理 / Quantum field theory and particles
 

@@ -1,17 +1,17 @@
 ---
-title: 达姆科勒数 / Damköhler numbers
-description: 达姆科勒数 — Damköhler numbers。中英文名称、参考来源与关联词条。
+title: Damköhler数 / Damköhler numbers
+description: Damköhler数 — Damköhler numbers。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: damkohler-numbers
-  zh: 达姆科勒数
+  zh: Damköhler数
   en: Damköhler numbers
   variants:
-    - Damköhler数
     - Damköhler數
     - Da
     - 達姆科勒數
+    - 达姆科勒数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -20,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**达姆科勒数** · **Damköhler numbers**
+**Damköhler数** · **Damköhler numbers**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

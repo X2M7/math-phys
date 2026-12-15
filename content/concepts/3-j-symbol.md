@@ -1,16 +1,17 @@
 ---
-title: 维格纳 3-j 符号 / 3-j symbol
-description: 维格纳 3-j 符号 — 3-j symbol。中英文名称、参考来源与关联词条。
+title: Wigner 3-j符号 / 3-j symbol
+description: Wigner 3-j符号 — 3-j symbol。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: 3-j-symbol
-  zh: 维格纳 3-j 符号
+  zh: Wigner 3-j符号
   en: 3-j symbol
   variants:
     - Wigner 3-j symbol
     - 3-jm symbol
     - 維格納 3-j 符號
+    - 维格纳 3-j 符号
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维格纳 3-j 符号** · **3-j symbol**
+**Wigner 3-j符号** · **3-j symbol**
 
 量子力学与量子信息 / Quantum mechanics and information
 

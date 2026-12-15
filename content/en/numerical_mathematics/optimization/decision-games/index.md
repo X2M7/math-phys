@@ -39,14 +39,14 @@ This branch and its subdivisions contain **8 concepts**.
 
 ## Concept entries
 
-- [Nash equilibrium / 纳什均衡](/concepts/nash-equilibrium)
+- [Nash equilibrium / Nash均衡](/concepts/nash-equilibrium)
 - [Minimax theorem / 最小最大值定理](/concepts/minimax-theorem)
-- [Pareto efficiency / 帕累托效率](/concepts/pareto-efficiency)
-- [Faustmann's formula / 福斯特曼模型](/concepts/faustmann-s-formula)
+- [Pareto efficiency / Pareto效率](/concepts/pareto-efficiency)
+- [Faustmann's formula / Faustmann模型](/concepts/faustmann-s-formula)
 - [Folk theorem (game theory) / 无名氏定理](/concepts/folk-theorem-game-theory)
-- [Keynes–Ramsey rule / 凯恩斯-拉姆齐规则](/concepts/keynesramsey-rule)
+- [Keynes–Ramsey rule / Keynes–Ramsey规则](/concepts/keynesramsey-rule)
 - [Utility maximization problem / 效用最大化](/concepts/utility-maximization-problem)
-- [Walrasian auction / 瓦尔拉斯拍卖](/concepts/walrasian-auction)
+- [Walrasian auction / Walras拍卖](/concepts/walrasian-auction)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.
 

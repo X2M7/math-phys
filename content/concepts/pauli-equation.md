@@ -1,13 +1,14 @@
 ---
-title: 包立方程式 / Pauli equation
-description: 包立方程式 — Pauli equation。中英文名称、参考来源与关联词条。
+title: Pauli方程式 / Pauli equation
+description: Pauli方程式 — Pauli equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: pauli-equation
-  zh: 包立方程式
+  zh: Pauli方程式
   en: Pauli equation
-  variants: []
+  variants:
+    - 包立方程式
   subjects:
     - 量子力学与量子信息 / Quantum mechanics and information
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**包立方程式** · **Pauli equation**
+**Pauli方程式** · **Pauli equation**
 
 量子力学与量子信息 / Quantum mechanics and information
 

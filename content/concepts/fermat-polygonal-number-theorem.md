@@ -1,15 +1,16 @@
 ---
-title: 费马多边形数定理 / Fermat polygonal number theorem
-description: 费马多边形数定理 — Fermat polygonal number theorem。中英文名称、参考来源与关联词条。
+title: Fermat多边形数定理 / Fermat polygonal number theorem
+description: Fermat多边形数定理 — Fermat polygonal number theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: fermat-polygonal-number-theorem
-  zh: 费马多边形数定理
+  zh: Fermat多边形数定理
   en: Fermat polygonal number theorem
   variants:
     - 费尔马多边形数定理
     - 費馬多邊形數定理
+    - 费马多边形数定理
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**费马多边形数定理** · **Fermat polygonal number theorem**
+**Fermat多边形数定理** · **Fermat polygonal number theorem**
 
 数论 / Number theory
 

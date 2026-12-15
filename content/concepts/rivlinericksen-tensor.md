@@ -1,15 +1,16 @@
 ---
-title: 里夫林-埃里克森张量 / Rivlin–Ericksen tensor
-description: 里夫林-埃里克森张量 — Rivlin–Ericksen tensor。中英文名称、参考来源与关联词条。
+title: Rivlin–Ericksen张量 / Rivlin–Ericksen tensor
+description: Rivlin–Ericksen张量 — Rivlin–Ericksen tensor。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rivlinericksen-tensor
-  zh: 里夫林-埃里克森张量
+  zh: Rivlin–Ericksen张量
   en: Rivlin–Ericksen tensor
   variants:
     - 里夫林－埃里克森张量
     - 里夫林-埃里克森張量
+    - 里夫林-埃里克森张量
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里夫林-埃里克森张量** · **Rivlin–Ericksen tensor**
+**Rivlin–Ericksen张量** · **Rivlin–Ericksen tensor**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

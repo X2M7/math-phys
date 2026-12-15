@@ -1,14 +1,15 @@
 ---
-title: 希尔伯特第二十一问题 / Hilbert's twenty-first problem
-description: 希尔伯特第二十一问题 — Hilbert's twenty-first problem。中英文名称、参考来源与关联词条。
+title: Hilbert第二十一问题 / Hilbert's twenty-first problem
+description: Hilbert第二十一问题 — Hilbert's twenty-first problem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hilbert-s-twenty-first-problem
-  zh: 希尔伯特第二十一问题
+  zh: Hilbert第二十一问题
   en: Hilbert's twenty-first problem
   variants:
     - 希爾伯特第二十一問題
+    - 希尔伯特第二十一问题
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希尔伯特第二十一问题** · **Hilbert's twenty-first problem**
+**Hilbert第二十一问题** · **Hilbert's twenty-first problem**
 
 微分方程与动力系统 / Differential equations and dynamics
 

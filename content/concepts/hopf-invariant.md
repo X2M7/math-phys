@@ -1,15 +1,16 @@
 ---
-title: 霍普夫不变量 / Hopf invariant
-description: 霍普夫不变量 — Hopf invariant。中英文名称、参考来源与关联词条。
+title: Hopf不变量 / Hopf invariant
+description: Hopf不变量 — Hopf invariant。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hopf-invariant
-  zh: 霍普夫不变量
+  zh: Hopf不变量
   en: Hopf invariant
   variants:
     - 霍普夫不變數
     - 霍普夫不變量
+    - 霍普夫不变量
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**霍普夫不变量** · **Hopf invariant**
+**Hopf不变量** · **Hopf invariant**
 
 拓扑学 / Topology
 

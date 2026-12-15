@@ -1,14 +1,15 @@
 ---
-title: 阿贝尔求和公式 / Abel's summation formula
-description: 阿贝尔求和公式 — Abel's summation formula。中英文名称、参考来源与关联词条。
+title: Abel求和公式 / Abel's summation formula
+description: Abel求和公式 — Abel's summation formula。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: abel-s-summation-formula
-  zh: 阿贝尔求和公式
+  zh: Abel求和公式
   en: Abel's summation formula
   variants:
     - 阿貝爾求和公式
+    - 阿贝尔求和公式
   subjects:
     - 数论 / Number theory
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿贝尔求和公式** · **Abel's summation formula**
+**Abel求和公式** · **Abel's summation formula**
 
 数论 / Number theory
 

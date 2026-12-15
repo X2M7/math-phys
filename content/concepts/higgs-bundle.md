@@ -1,14 +1,15 @@
 ---
-title: 希格斯丛 / Higgs bundle
-description: 希格斯丛 — Higgs bundle。中英文名称、参考来源与关联词条。
+title: Higgs丛 / Higgs bundle
+description: Higgs丛 — Higgs bundle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: higgs-bundle
-  zh: 希格斯丛
+  zh: Higgs丛
   en: Higgs bundle
   variants:
     - 希格斯叢
+    - 希格斯丛
   subjects:
     - 几何学 / Geometry
     - 拓扑学 / Topology
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**希格斯丛** · **Higgs bundle**
+**Higgs丛** · **Higgs bundle**
 
 几何学 / Geometry · 拓扑学 / Topology
 

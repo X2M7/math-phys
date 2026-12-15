@@ -1,13 +1,14 @@
 ---
-title: 狄利克雷空间 / Dirichlet space
-description: 狄利克雷空间 — Dirichlet space。中英文名称、参考来源与关联词条。
+title: Dirichlet空间 / Dirichlet space
+description: Dirichlet空间 — Dirichlet space。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: dirichlet-space
-  zh: 狄利克雷空间
+  zh: Dirichlet空间
   en: Dirichlet space
-  variants: []
+  variants:
+    - 狄利克雷空间
   subjects:
     - 分析学 / Analysis
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   wikipediaVerifiedOn: "2026-11-10"
 ---
 
-**狄利克雷空间** · **Dirichlet space**
+**Dirichlet空间** · **Dirichlet space**
 
 分析学 / Analysis
 
@@ -29,7 +30,7 @@ dictionarySource:
 
 ## 中文译名依据 / Chinese translation references
 
-术语来源译名。核验日期：2026-11-10。采用简体名：**狄利克雷空间**。
+术语来源译名。核验日期：2026-11-10。来源简体名：**狄利克雷空间**。
 
 - [术语在线：《数学名词》（1993，第一版）—狄利克雷空间](https://www.termonline.cn/wordDetail?base=1&subject=bdb4a9a126a911eeb990b068e6519520&termName=%E7%8B%84%E5%88%A9%E5%85%8B%E9%9B%B7%E7%A9%BA%E9%97%B4)（全国科学技术名词审定委员会）。来源原译名：狄利克雷空间；原文英文：Dirichlet space。定位：术语编码 05\.0675；数学\_分析学\_位势论；公布年度 1993；记录 ID bdb4a9a126a911eeb990b068e6519520。
 

@@ -1,15 +1,16 @@
 ---
-title: 凯莱图 / Cayley graph
-description: 凯莱图 — Cayley graph。中英文名称、参考来源与关联词条。
+title: Cayley图 / Cayley graph
+description: Cayley图 — Cayley graph。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cayley-graph
-  zh: 凯莱图
+  zh: Cayley图
   en: Cayley graph
   variants:
     - Cayley graph, Cayley diagram
     - 凱萊圖
+    - 凯莱图
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**凯莱图** · **Cayley graph**
+**Cayley图** · **Cayley graph**
 
 代数 / Algebra
 

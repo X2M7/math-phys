@@ -1,11 +1,11 @@
 ---
-title: 里氏替换原则 / Liskov substitution principle
-description: 里氏替换原则 — Liskov substitution principle。中英文名称、参考来源与关联词条。
+title: Liskov替换原则 / Liskov substitution principle
+description: Liskov替换原则 — Liskov substitution principle。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: liskov-substitution-principle
-  zh: 里氏替换原则
+  zh: Liskov替换原则
   en: Liskov substitution principle
   variants:
     - Liskov代換原則
@@ -14,6 +14,7 @@ concept:
     - strong behavioural subtyping
     - Liskov substitutibility
     - 里氏替換原則
+    - 里氏替换原则
   subjects:
     - 数学基础与逻辑 / Foundations and logic
 dictionarySource:
@@ -22,7 +23,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**里氏替换原则** · **Liskov substitution principle**
+**Liskov替换原则** · **Liskov substitution principle**
 
 数学基础与逻辑 / Foundations and logic
 

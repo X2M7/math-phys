@@ -1,14 +1,15 @@
 ---
-title: 哈斯图 / Hasse diagram
-description: 哈斯图 — Hasse diagram。中英文名称、参考来源与关联词条。
+title: Hasse图 / Hasse diagram
+description: Hasse图 — Hasse diagram。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: hasse-diagram
-  zh: 哈斯图
+  zh: Hasse图
   en: Hasse diagram
   variants:
     - 哈斯圖
+    - 哈斯图
   subjects:
     - 离散数学 / Discrete mathematics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**哈斯图** · **Hasse diagram**
+**Hasse图** · **Hasse diagram**
 
 离散数学 / Discrete mathematics
 

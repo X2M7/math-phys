@@ -1,18 +1,18 @@
 ---
-title: 阿蒂亚-辛格指标定理 / Atiyah–Singer index theorem
-description: 阿蒂亚-辛格指标定理 — Atiyah–Singer index theorem。中英文名称、参考来源与关联词条。
+title: Atiyah–Singer指标定理 / Atiyah–Singer index theorem
+description: Atiyah–Singer指标定理 — Atiyah–Singer index theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: atiyahsinger-index-theorem
-  zh: 阿蒂亚-辛格指标定理
+  zh: Atiyah–Singer指标定理
   en: Atiyah–Singer index theorem
   variants:
     - 阿蒂亞－辛格指標定理
-    - Atiyah–Singer指标定理
     - 阿蒂亚–辛格指标定理
     - 指标定理
     - 阿蒂亞-辛格指標定理
+    - 阿蒂亚-辛格指标定理
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
     - 几何学 / Geometry
@@ -22,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**阿蒂亚-辛格指标定理** · **Atiyah–Singer index theorem**
+**Atiyah–Singer指标定理** · **Atiyah–Singer index theorem**
 
 微分方程与动力系统 / Differential equations and dynamics · 几何学 / Geometry
 

@@ -1,16 +1,17 @@
 ---
-title: 李型群 / Group of Lie type
-description: 李型群 — Group of Lie type。中英文名称、参考来源与关联词条。
+title: Lie型群 / Group of Lie type
+description: Lie型群 — Group of Lie type。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: group-of-lie-type
-  zh: 李型群
+  zh: Lie型群
   en: Group of Lie type
   variants:
     - 有限約化群
     - 有限約化羣
     - group of Lie type
+    - 李型群
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李型群** · **Group of Lie type**
+**Lie型群** · **Group of Lie type**
 
 代数 / Algebra
 

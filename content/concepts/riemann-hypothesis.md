@@ -1,16 +1,17 @@
 ---
-title: 黎曼猜想 / Riemann hypothesis
-description: 黎曼猜想 — Riemann hypothesis。中英文名称、参考来源与关联词条。
+title: Riemann猜想 / Riemann hypothesis
+description: Riemann猜想 — Riemann hypothesis。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: riemann-hypothesis
-  zh: 黎曼猜想
+  zh: Riemann猜想
   en: Riemann hypothesis
   variants:
     - 黎曼假設
     - RH
     - Riemann Hypothesis
+    - 黎曼猜想
   subjects:
     - 分析学 / Analysis
     - 数学物理与量子引力 / Mathematical physics and quantum gravity
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**黎曼猜想** · **Riemann hypothesis**
+**Riemann猜想** · **Riemann hypothesis**
 
 分析学 / Analysis · 数学物理与量子引力 / Mathematical physics and quantum gravity · 数论 / Number theory
 

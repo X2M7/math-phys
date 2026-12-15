@@ -1,14 +1,15 @@
 ---
-title: 乌雷松引理 / Urysohn's lemma
-description: 乌雷松引理 — Urysohn's lemma。中英文名称、参考来源与关联词条。
+title: Urysohn引理 / Urysohn's lemma
+description: Urysohn引理 — Urysohn's lemma。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: urysohn-s-lemma
-  zh: 乌雷松引理
+  zh: Urysohn引理
   en: Urysohn's lemma
   variants:
     - 烏雷松引理
+    - 乌雷松引理
   subjects:
     - 分析学 / Analysis
     - 数学基础与逻辑 / Foundations and logic
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**乌雷松引理** · **Urysohn's lemma**
+**Urysohn引理** · **Urysohn's lemma**
 
 分析学 / Analysis · 数学基础与逻辑 / Foundations and logic · 拓扑学 / Topology
 

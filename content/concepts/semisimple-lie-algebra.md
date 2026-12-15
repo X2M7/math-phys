@@ -1,16 +1,17 @@
 ---
-title: 半单李代数 / Semisimple Lie algebra
-description: 半单李代数 — Semisimple Lie algebra。中英文名称、参考来源与关联词条。
+title: 半单Lie代数 / Semisimple Lie algebra
+description: 半单Lie代数 — Semisimple Lie algebra。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: semisimple-lie-algebra
-  zh: 半单李代数
+  zh: 半单Lie代数
   en: Semisimple Lie algebra
   variants:
     - 單李代數
     - semisimple Lie algebra
     - 半單李代數
+    - 半单李代数
   subjects:
     - 代数 / Algebra
 dictionarySource:
@@ -19,7 +20,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**半单李代数** · **Semisimple Lie algebra**
+**半单Lie代数** · **Semisimple Lie algebra**
 
 代数 / Algebra
 

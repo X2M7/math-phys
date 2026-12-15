@@ -1,14 +1,15 @@
 ---
-title: 埃克曼数 / Ekman number
-description: 埃克曼数 — Ekman number。中英文名称、参考来源与关联词条。
+title: Ekman数 / Ekman number
+description: Ekman数 — Ekman number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: ekman-number
-  zh: 埃克曼数
+  zh: Ekman数
   en: Ekman number
   variants:
     - 埃克曼數
+    - 埃克曼数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**埃克曼数** · **Ekman number**
+**Ekman数** · **Ekman number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -1,11 +1,11 @@
 ---
-title: 李氏括号 / Lie bracket of vector fields
-description: 李氏括号 — Lie bracket of vector fields。中英文名称、参考来源与关联词条。
+title: Lie括号 / Lie bracket of vector fields
+description: Lie括号 — Lie bracket of vector fields。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lie-bracket-of-vector-fields
-  zh: 李氏括号
+  zh: Lie括号
   en: Lie bracket of vector fields
   variants:
     - 向量場中的李括號
@@ -13,6 +13,7 @@ concept:
     - Jacobi-Lie bracket
     - commutator of vector fields
     - fisherman derivative
+    - 李氏括号
   subjects:
     - 几何学 / Geometry
 dictionarySource:
@@ -21,7 +22,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**李氏括号** · **Lie bracket of vector fields**
+**Lie括号** · **Lie bracket of vector fields**
 
 几何学 / Geometry
 

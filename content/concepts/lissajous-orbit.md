@@ -1,14 +1,15 @@
 ---
-title: 利萨如轨道 / Lissajous orbit
-description: 利萨如轨道 — Lissajous orbit。中英文名称、参考来源与关联词条。
+title: Lissajous轨道 / Lissajous orbit
+description: Lissajous轨道 — Lissajous orbit。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lissajous-orbit
-  zh: 利萨如轨道
+  zh: Lissajous轨道
   en: Lissajous orbit
   variants:
     - 利薩如軌道
+    - 利萨如轨道
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**利萨如轨道** · **Lissajous orbit**
+**Lissajous轨道** · **Lissajous orbit**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

@@ -33,7 +33,7 @@ treeConcepts:
 
 - [古典算术与同余](/zh/number_theory/classical-arithmetic/) · 古代传统；17—19世纪系统化 · 64 个概念
   - [整除与素数](/zh/number_theory/classical-arithmetic/divisibility-and-primes/) · 21 个概念
-  - [同余与丢番图方程](/zh/number_theory/classical-arithmetic/congruences-and-diophantine-equations/) · 22 个概念
+  - [同余与Diophantus方程](/zh/number_theory/classical-arithmetic/congruences-and-diophantine-equations/) · 22 个概念
   - [表示、数列与特殊整数](/zh/number_theory/classical-arithmetic/expansions-and-sequences/) · 21 个概念
 - [解析数论](/zh/number_theory/analytic-methods/) · 18世纪起步；19世纪形成现代方法 · 46 个概念
   - [ζ 函数与素数分布](/zh/number_theory/analytic-methods/zeta-functions-and-prime-distribution/) · 25 个概念
@@ -43,7 +43,7 @@ treeConcepts:
   - [局部、整体与互反理论](/zh/number_theory/algebraic-number-theory/local-global-and-reciprocity/) · 21 个概念
 - [算术几何与模性](/zh/number_theory/arithmetic-geometry-and-modularity/) · 19世纪椭圆函数起源；20世纪以来统一发展 · 31 个概念
   - [椭圆曲线与模形式](/zh/number_theory/arithmetic-geometry-and-modularity/elliptic-curves-and-modular-forms/) · 22 个概念
-  - [现代算术几何与朗兰兹纲领](/zh/number_theory/arithmetic-geometry-and-modularity/modern-arithmetic-geometry/) · 8 个概念
+  - [现代算术几何与Langlands纲领](/zh/number_theory/arithmetic-geometry-and-modularity/modern-arithmetic-geometry/) · 8 个概念
 
 ## 本层概念
 

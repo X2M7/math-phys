@@ -1,14 +1,15 @@
 ---
-title: 维纳-霍普夫方法 / Wiener–Hopf method
-description: 维纳-霍普夫方法 — Wiener–Hopf method。中英文名称、参考来源与关联词条。
+title: Wiener–Hopf方法 / Wiener–Hopf method
+description: Wiener–Hopf方法 — Wiener–Hopf method。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: wienerhopf-method
-  zh: 维纳-霍普夫方法
+  zh: Wiener–Hopf方法
   en: Wiener–Hopf method
   variants:
     - 維納-霍普夫方法
+    - 维纳-霍普夫方法
   subjects:
     - 微分方程与动力系统 / Differential equations and dynamics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**维纳-霍普夫方法** · **Wiener–Hopf method**
+**Wiener–Hopf方法** · **Wiener–Hopf method**
 
 微分方程与动力系统 / Differential equations and dynamics
 

@@ -1,13 +1,14 @@
 ---
-title: 柯西等式 / Cauchy's equation
-description: 柯西等式 — Cauchy's equation。中英文名称、参考来源与关联词条。
+title: Cauchy等式 / Cauchy's equation
+description: Cauchy等式 — Cauchy's equation。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: cauchy-s-equation
-  zh: 柯西等式
+  zh: Cauchy等式
   en: Cauchy's equation
-  variants: []
+  variants:
+    - 柯西等式
   subjects:
     - 电磁学与光学 / Electromagnetism and optics
 dictionarySource:
@@ -16,7 +17,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**柯西等式** · **Cauchy's equation**
+**Cauchy等式** · **Cauchy's equation**
 
 电磁学与光学 / Electromagnetism and optics
 

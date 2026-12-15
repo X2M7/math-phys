@@ -1,14 +1,15 @@
 ---
-title: 劳斯数 / Rouse number
-description: 劳斯数 — Rouse number。中英文名称、参考来源与关联词条。
+title: Rouse数 / Rouse number
+description: Rouse数 — Rouse number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: rouse-number
-  zh: 劳斯数
+  zh: Rouse数
   en: Rouse number
   variants:
     - 勞斯數
+    - 劳斯数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**劳斯数** · **Rouse number**
+**Rouse数** · **Rouse number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 

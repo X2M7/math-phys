@@ -1,15 +1,16 @@
 ---
-title: LS范畴 / Lusternik–Schnirelmann category
-description: LS范畴 — Lusternik–Schnirelmann category。中英文名称、参考来源与关联词条。
+title: Lusternik–Schnirelmann范畴 / Lusternik–Schnirelmann category
+description: Lusternik–Schnirelmann范畴 — Lusternik–Schnirelmann category。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: lusternikschnirelmann-category
-  zh: LS范畴
+  zh: Lusternik–Schnirelmann范畴
   en: Lusternik–Schnirelmann category
   variants:
     - Lyusternik-Schnirelmann类
     - LS範疇
+    - LS范畴
   subjects:
     - 拓扑学 / Topology
 dictionarySource:
@@ -18,7 +19,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**LS范畴** · **Lusternik–Schnirelmann category**
+**Lusternik–Schnirelmann范畴** · **Lusternik–Schnirelmann category**
 
 拓扑学 / Topology
 

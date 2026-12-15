@@ -1,11 +1,11 @@
 ---
-title: 玻色–爱因斯坦凝聚 / Bose–Einstein condensate
-description: 玻色–爱因斯坦凝聚 — Bose–Einstein condensate。中英文名称、参考来源与关联词条。
+title: Bose–Einstein凝聚 / Bose–Einstein condensate
+description: Bose–Einstein凝聚 — Bose–Einstein condensate。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: boseeinstein-condensate
-  zh: 玻色–爱因斯坦凝聚
+  zh: Bose–Einstein凝聚
   en: Bose–Einstein condensate
   variants:
     - 玻色-爱因斯坦凝聚
@@ -28,6 +28,7 @@ concept:
     - BEC
     - Bose-Einstein condensation
     - Bose-Einstein Condensate
+    - 玻色–爱因斯坦凝聚
   subjects:
     - 凝聚态物理 / Condensed matter physics
 dictionarySource:
@@ -36,7 +37,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**玻色–爱因斯坦凝聚** · **Bose–Einstein condensate**
+**Bose–Einstein凝聚** · **Bose–Einstein condensate**
 
 凝聚态物理 / Condensed matter physics
 

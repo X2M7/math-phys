@@ -48,22 +48,22 @@ This branch and its subdivisions contain **17 concepts**.
 
 ## Concept entries
 
-- [Fast Fourier transform / 快速傅里叶变换](/concepts/fast-fourier-transform)
+- [Fast Fourier transform / 快速Fourier变换](/concepts/fast-fourier-transform)
 - [Monte Carlo method / 蒙地卡罗方法](/concepts/monte-carlo-method)
 - [Compressed sensing / 压缩感知](/concepts/compressed-sensing)
 - [Curse of dimensionality / 维数灾难](/concepts/curse-of-dimensionality)
-- [DFT matrix / 离散傅里叶变换矩阵](/concepts/dft-matrix)
-- [Discrete Fourier transform / 离散傅里叶变换](/concepts/discrete-fourier-transform)
-- [Discrete Fourier transform over a ring / 数论转换](/concepts/discrete-fourier-transform-over-a-ring)
+- [DFT matrix / 离散Fourier变换矩阵](/concepts/dft-matrix)
+- [Discrete Fourier transform / 离散Fourier变换](/concepts/discrete-fourier-transform)
+- [Discrete Fourier transform over a ring / 环上的离散Fourier变换](/concepts/discrete-fourier-transform-over-a-ring)
 - [Discrete wavelet transform / 离散小波变换](/concepts/discrete-wavelet-transform)
-- [Ewald summation / 埃瓦尔德求和](/concepts/ewald-summation)
+- [Ewald summation / Ewald求和](/concepts/ewald-summation)
 - [Least-squares spectral analysis / 最小平方频谱分析法](/concepts/least-squares-spectral-analysis)
 - [LoRA (machine learning) / LoRA](/concepts/lora-machine-learning)
 - [Low-rank approximation / 低秩近似](/concepts/low-rank-approximation)
 - [Nearest neighbor search / 最邻近搜索](/concepts/nearest-neighbor-search)
 - [Overlap–add method / 重叠-相加之折积法](/concepts/overlapadd-method)
 - [Overlap–save method / 重叠-储存之折积法](/concepts/overlapsave-method)
-- [Quantum Fourier transform / 量子傅立叶变换](/concepts/quantum-fourier-transform)
+- [Quantum Fourier transform / 量子Fourier变换](/concepts/quantum-fourier-transform)
 - [Sparse grid / 稀疏网格](/concepts/sparse-grid)
 
 > Branches follow the historical formation and subsequent development of each subject. Periods describe the emergence of a research direction, not the first appearance of every term in it; concepts within a stage also take prerequisites into account. Interdisciplinary concepts appear in several branches, all linking to the same entry.

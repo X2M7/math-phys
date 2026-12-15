@@ -1,11 +1,11 @@
 ---
-title: 庞加莱复现定理 / Poincaré recurrence theorem
-description: 庞加莱复现定理 — Poincaré recurrence theorem。中英文名称、参考来源与关联词条。
+title: Poincaré复现定理 / Poincaré recurrence theorem
+description: Poincaré复现定理 — Poincaré recurrence theorem。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: poincare-recurrence-theorem
-  zh: 庞加莱复现定理
+  zh: Poincaré复现定理
   en: Poincaré recurrence theorem
   variants:
     - 庞加莱回归理论
@@ -20,6 +20,7 @@ concept:
     - Poincare recurrence theorem
     - Poincare recurrence
     - 龐加萊復現定理
+    - 庞加莱复现定理
   subjects:
     - 热力学与统计物理 / Thermodynamics and statistical physics
 dictionarySource:
@@ -28,7 +29,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**庞加莱复现定理** · **Poincaré recurrence theorem**
+**Poincaré复现定理** · **Poincaré recurrence theorem**
 
 热力学与统计物理 / Thermodynamics and statistical physics
 

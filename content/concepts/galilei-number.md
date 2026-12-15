@@ -1,14 +1,15 @@
 ---
-title: 伽利莱数 / Galilei number
-description: 伽利莱数 — Galilei number。中英文名称、参考来源与关联词条。
+title: Galilei数 / Galilei number
+description: Galilei数 — Galilei number。中英文名称、参考来源与关联词条。
 socialImage: og-image.png
 graph: false
 concept:
   id: galilei-number
-  zh: 伽利莱数
+  zh: Galilei数
   en: Galilei number
   variants:
     - 伽利萊數
+    - 伽利莱数
   subjects:
     - 经典力学与连续介质 / Classical and continuum mechanics
 dictionarySource:
@@ -17,7 +18,7 @@ dictionarySource:
   translationBasis: wikipedia-same-wikidata-item
 ---
 
-**伽利莱数** · **Galilei number**
+**Galilei数** · **Galilei number**
 
 经典力学与连续介质 / Classical and continuum mechanics
 
