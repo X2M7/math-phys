@@ -3,7 +3,7 @@
 ## Math-Phys development
 
 Use Node.js **26.13.0** (the version in `.node-version` and Docker) and npm >=10.9.2.
-The supported Node.js minimum is 22.12.0; Node typings stay on the 22.x line.
+The supported Node.js minimum is 22.12.0. Node typings follow the 26.x line used in CI.
 
 ```sh
 npm ci
@@ -76,9 +76,8 @@ Two overrides remain necessary until upstream dependency ranges catch up:
 - `satori > fflate: ^0.8.2` replaces Satori's vulnerable 0.7.x dependency,
   including its font parser dependency, with the patched compatible API.
 
-Preact 11, TypeScript 7, js-yaml 5, chokidar 6, simple-git 1, and Typst 0.7
-are deferred to separate migrations. This update retains their existing
-release lines (TypeScript moves to 6) while applying available security fixes.
+The November update deferred Preact 11, TypeScript 7, js-yaml 5, chokidar 6,
+simple-git 1, and Typst 0.7. These migrations are now included in the lockfile.
 Mermaid's browser CDN dependency is updated separately to 11.17.2.
 
 Validation completed with Node 26.13.0 and 22.23.4: type/style checks, all 86

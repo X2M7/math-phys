@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { readFile, mkdir, readdir, writeFile } from "node:fs/promises"
 import path from "node:path"
 import matter from "gray-matter"
-import yaml from "js-yaml"
+import { dump } from "js-yaml"
 
 export interface WikipediaPage {
   title: string
@@ -311,7 +311,7 @@ ${translation.sources
   )
   .join("\n")}${translation.note ? `\n\n${plain(translation.note)}` : ""}`
     : ""
-  return `---\n${yaml.dump(metadata, { lineWidth: -1, noRefs: true, quotingType: '"' })}---
+  return `---\n${dump(metadata, { lineWidth: -1, noRefs: true, quoteStyle: "double" })}---
 
 **${plain(chinese)}** · **${plain(entry.en)}**
 

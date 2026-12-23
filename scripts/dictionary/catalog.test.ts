@@ -99,6 +99,18 @@ test("imported names remain literal text while aliases stay only in searchable f
   assert(body.includes("oldid=2"))
 })
 
+test("generated YAML preserves dates and names that require quoting as strings", () => {
+  const entry = structuredClone(catalog.entries[0])
+  entry.en = "Tensor: product"
+  entry.variants = ["false", "2026-01-01", "A # B"]
+  const page = renderConcept(entry, catalog, subjects)
+  assert.match(page, /^  en: "Tensor: product"$/m)
+  const { concept, dictionarySource } = matter(page).data
+  assert.equal(concept.en, entry.en)
+  assert.deepEqual(concept.variants, entry.variants)
+  assert.equal(dictionarySource.collectedOn, catalog.collectedOn)
+})
+
 test("concept presentation uses verified simplified titles while source identities stay intact", () => {
   const entry = structuredClone(catalog.entries[0])
   const before = structuredClone(entry.sources)
