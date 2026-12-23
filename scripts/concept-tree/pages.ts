@@ -1,5 +1,5 @@
 import matter from "gray-matter"
-import yaml from "js-yaml"
+import { dump } from "js-yaml"
 import { format, type Options } from "prettier"
 
 export const treeBlockStart = "<!-- concept-tree:start -->"
@@ -32,7 +32,7 @@ export async function composeTreePage(
     .filter(Boolean)
     .join("\n\n")
   return format(
-    `---\n${yaml.dump({ ...parsed.data, ...metadata }, { lineWidth: -1, noRefs: true, quotingType: '"' })}---\n\n${content}\n`,
+    `---\n${dump({ ...parsed.data, ...metadata }, { lineWidth: -1, noRefs: true, quoteStyle: "double" })}---\n\n${content}\n`,
     { ...config, parser: "markdown" },
   )
 }
